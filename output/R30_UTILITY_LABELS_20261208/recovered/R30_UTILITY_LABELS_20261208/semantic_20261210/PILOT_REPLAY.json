@@ -1,0 +1,172 @@
+[
+  {
+    "split": "TRAIN",
+    "query_id": "controlled_v1_TRAIN_00_00_copy_number",
+    "exact_text": true
+  },
+  {
+    "split": "TRAIN",
+    "query_id": "controlled_v1_TRAIN_00_00_add",
+    "exact_text": true
+  },
+  {
+    "split": "TRAIN",
+    "query_id": "controlled_v1_TRAIN_00_00_subtract",
+    "exact_text": true
+  },
+  {
+    "split": "TRAIN",
+    "query_id": "controlled_v1_TRAIN_00_00_percent",
+    "exact_text": true
+  },
+  {
+    "split": "TRAIN",
+    "query_id": "controlled_v1_TRAIN_01_00_date_iso",
+    "exact_text": true
+  },
+  {
+    "split": "TRAIN",
+    "query_id": "controlled_v1_TRAIN_01_00_lowercase",
+    "exact_text": true
+  },
+  {
+    "split": "TRAIN",
+    "query_id": "controlled_v1_TRAIN_00_00_copy_number_text",
+    "exact_text": true
+  },
+  {
+    "split": "TRAIN",
+    "query_id": "controlled_v1_TRAIN_00_00_copy_number_api_numeric",
+    "exact_text": true
+  },
+  {
+    "split": "TRAIN",
+    "query_id": "schema_demand_TRAIN_4b61e01d50aaf627_3def58db_add",
+    "exact_text": true
+  },
+  {
+    "split": "TRAIN",
+    "query_id": "schema_demand_TRAIN_4b61e01d50aaf627_3def58db_copy_number",
+    "exact_text": true
+  },
+  {
+    "split": "TRAIN",
+    "query_id": "schema_demand_TRAIN_65c26fcac38c5746_3def58db_subtract",
+    "exact_text": true
+  },
+  {
+    "split": "TRAIN",
+    "query_id": "schema_demand_TRAIN_5691603fb7ea21cf_27c4dbd0_percent",
+    "exact_text": true
+  },
+  {
+    "split": "TRAIN",
+    "query_id": "schema_demand_TRAIN_5691603fb7ea21cf_27c4dbd0_copy_decimal",
+    "exact_text": true
+  },
+  {
+    "split": "TRAIN",
+    "query_id": "schema_demand_TRAIN_188c88efd81d76ef_bb549c95_lowercase",
+    "exact_text": true
+  },
+  {
+    "split": "TRAIN",
+    "query_id": "schema_demand_TRAIN_188c88efd81d76ef_bb549c95_copy_text",
+    "exact_text": true
+  },
+  {
+    "split": "TRAIN",
+    "query_id": "schema_demand_TRAIN_1378aa530b163ad0_7100dfbb_date_iso",
+    "exact_text": true
+  },
+  {
+    "split": "TRAIN",
+    "query_id": "schema_demand_TRAIN_1378aa530b163ad0_7100dfbb_copy_date",
+    "exact_text": true
+  },
+  {
+    "split": "CALIB",
+    "query_id": "controlled_v1_CALIB_00_00_copy_number",
+    "exact_text": true
+  },
+  {
+    "split": "CALIB",
+    "query_id": "controlled_v1_CALIB_00_00_add",
+    "exact_text": true
+  },
+  {
+    "split": "CALIB",
+    "query_id": "controlled_v1_CALIB_00_00_subtract",
+    "exact_text": true
+  },
+  {
+    "split": "CALIB",
+    "query_id": "controlled_v1_CALIB_00_00_percent",
+    "exact_text": true
+  },
+  {
+    "split": "CALIB",
+    "query_id": "controlled_v1_CALIB_01_00_date_iso",
+    "exact_text": true
+  },
+  {
+    "split": "CALIB",
+    "query_id": "controlled_v1_CALIB_01_00_lowercase",
+    "exact_text": true
+  },
+  {
+    "split": "CALIB",
+    "query_id": "controlled_v1_CALIB_00_00_copy_number_text",
+    "exact_text": true
+  },
+  {
+    "split": "CALIB",
+    "query_id": "controlled_v1_CALIB_00_00_copy_number_api_numeric",
+    "exact_text": true
+  },
+  {
+    "split": "CALIB",
+    "query_id": "schema_demand_CALIB_d1ac86a414b46a54_54a40711_add",
+    "exact_text": true
+  },
+  {
+    "split": "CALIB",
+    "query_id": "schema_demand_CALIB_d1ac86a414b46a54_54a40711_copy_number",
+    "exact_text": true
+  },
+  {
+    "split": "CALIB",
+    "query_id": "schema_demand_CALIB_1e9cb289388b8e35_54a40711_subtract",
+    "exact_text": true
+  },
+  {
+    "split": "CALIB",
+    "query_id": "schema_demand_CALIB_2839368e83a7cdbe_2b1904f7_percent",
+    "exact_text": true
+  },
+  {
+    "split": "CALIB",
+    "query_id": "schema_demand_CALIB_2839368e83a7cdbe_2b1904f7_copy_decimal",
+    "exact_text": true
+  },
+  {
+    "split": "CALIB",
+    "query_id": "schema_demand_CALIB_68f1ff9e684b3708_a906d4f4_lowercase",
+    "exact_text": true
+  },
+  {
+    "split": "CALIB",
+    "query_id": "schema_demand_CALIB_68f1ff9e684b3708_a906d4f4_copy_text",
+    "exact_text": true
+  },
+  {
+    "split": "CALIB",
+    "query_id": "schema_demand_CALIB_acae1a7eca031fbf_998e7355_date_iso",
+    "exact_text": true
+  },
+  {
+    "split": "CALIB",
+    "query_id": "schema_demand_CALIB_acae1a7eca031fbf_998e7355_copy_date",
+    "exact_text": true
+  }
+]

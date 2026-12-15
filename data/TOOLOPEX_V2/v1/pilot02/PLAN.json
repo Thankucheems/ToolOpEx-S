@@ -1,0 +1,22 @@
+{
+  "files": {
+    "data/TOOLOPEX_V2/v1/language_train/revised/a.tsv": "4944a43f452f8e277492bc269593b8afc043e876229277a937c4e25778ba4919",
+    "data/TOOLOPEX_V2/v1/language_train/revised/b.tsv": "f1e596080aa9945cfbac31a7003722c33f86c1f96ede35afef8268920ef20039",
+    "data/TOOLOPEX_V2/v1/language_train/revised/c.tsv": "ab18b7d26c5088f87e4b145e0a35c8d02aec50d531162094e19b93d9182162a2",
+    "data/TOOLOPEX_V2/v1/pilot02/blind/r00.jsonl": "b584b874209f9f0f341c457b794f6cb69c706b37503c58d5553d621f7731e85d",
+    "data/TOOLOPEX_V2/v1/pilot02/blind/r01.jsonl": "87f335d9c87bbffffaf925c76e21b6e976a0bf3fc1d3094d29a0f1d46307ac08",
+    "data/TOOLOPEX_V2/v1/pilot02/blind/r02.jsonl": "91559293b74007e71dbd7fd512a3f2f6fc16e819fa45604f311d58a4b1061632",
+    "data/TOOLOPEX_V2/v1/pilot02/blind/r03.jsonl": "6f3fcddbd4e69e13e24bc58304364a517054d6a8d98444fe92b06a5e0f6dd24f",
+    "data/TOOLOPEX_V2/v1/pilot02/blind/r04.jsonl": "6626c9cf814d8f7600faef597f6392255ce00fc1c19b0835df792365d9892e28",
+    "data/TOOLOPEX_V2/v1/pilot02/blind/r05.jsonl": "9f2353fc3648234d5f2fdaaeab5cb0531ffc332c9a1113e47a7184c0071abf44",
+    "data/TOOLOPEX_V2/v1/pilot02/blind/r06.jsonl": "c3846a0a09e80e13dd79ab4cbaf66a73328c0f2751c44f9fecda97bf9c1e8e21",
+    "data/TOOLOPEX_V2/v1/pilot02/blind/r07.jsonl": "16ecf8646283c277952102680e788873770f2b1f678ee2818812c4e58a2a5073",
+    "data/TOOLOPEX_V2/v1/pilot02/blind/r08.jsonl": "79d49bb5f5bd24a36ea63ffc8d5d35b9fa7a2964f51c50e929c1cf1e990dae38",
+    "data/TOOLOPEX_V2/v1/pilot02/blind/r09.jsonl": "aac67407773f0ee8dee19c39605f3e44e5bcd3287181ac667beb5ce41fe8b2d8",
+    "data/TOOLOPEX_V2/v1/pilot02/private.jsonl": "217e1f6cec7ce637e5ccb2ef339cb49bd2a0b83cb6e09fd4919af3858ef1dea4",
+    "repo/opex_v2/language.py": "3e4981d344498f689e3079e70877e696ad19202b31a01e7c9a97cb8638e89fd2",
+    "repo/opex_v2/scenarios.py": "33b3c5cc87452006ef3e6b0d22e5e8640916b4942bdc023f8c602cfe1427d0b0",
+    "tools/opex_v2/training_corpus.py": "ab354b48e55055649be7bc78c83857d97e65b89d76f774b5156df9dcf82382c9"
+  },
+  "pilot": "02"
+}

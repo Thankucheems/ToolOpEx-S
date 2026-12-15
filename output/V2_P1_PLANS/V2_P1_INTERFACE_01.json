@@ -1,0 +1,21 @@
+{
+  "run_id": "V2_P1_INTERFACE_01",
+  "gpus": [
+    0
+  ],
+  "minimum_free_mib": 20000,
+  "purpose": "Interface pilot, two fixed-fixture updates per arm; exact initial zero delta. Before full studies require max relative RMS <= 0.03, report all top2 and greedy disagreements, investigate each. No performance selection.",
+  "jobs": [
+    {
+      "name": "E",
+      "gpu": 0,
+      "module": "opex_v2.probe",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "E"
+      ]
+    }
+  ]
+}

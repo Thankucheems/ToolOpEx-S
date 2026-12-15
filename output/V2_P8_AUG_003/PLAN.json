@@ -1,0 +1,169 @@
+{
+  "gpus": [
+    1,
+    2
+  ],
+  "jobs": [
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/training_d5cb509ae946dd03",
+        "--arm",
+        "I",
+        "--seed",
+        "20261213",
+        "--lr",
+        "3e-5",
+        "--cap",
+        "23552",
+        "--recipe",
+        "Augmented",
+        "--registration",
+        "a74ff6047166de859b42d365c8ea50f351a9e7b15d8712b3d0845d0d1c1cd0d9"
+      ],
+      "gpu": 1,
+      "module": "opex_v2.fit",
+      "name": "I_20261213_3"
+    },
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/training_d5cb509ae946dd03",
+        "--arm",
+        "B1",
+        "--seed",
+        "20261213",
+        "--lr",
+        "3e-5",
+        "--cap",
+        "18432",
+        "--recipe",
+        "Augmented",
+        "--registration",
+        "a74ff6047166de859b42d365c8ea50f351a9e7b15d8712b3d0845d0d1c1cd0d9"
+      ],
+      "gpu": 2,
+      "module": "opex_v2.fit",
+      "name": "B1_20261213_3"
+    }
+  ],
+  "minimum_free_mib": 21504,
+  "purpose": "Phase 1 original-base training and constrained CALIB only",
+  "registration": {
+    "arms": [
+      "B0",
+      "B1",
+      "B2",
+      "E",
+      "I"
+    ],
+    "calib": {
+      "native": "39dd71ed76ed992fee91d127650a8c777de27cdefa4b471290f9dc829fb1bf1d",
+      "synthetic": "84dc7b27ac96fa9abba0f4d69ab8f6de0bc87e9490d3de86ae9168d750397528"
+    },
+    "calib_seeds": [
+      20261213,
+      20261214,
+      20261215
+    ],
+    "core": {
+      "baseline.py": "0cb4b6aeb59ca1f83d1823d45979c1bd15857b149803c2c69fc785eae4856606",
+      "batch_generate.py": "ccba43e1f66da7acaa17acd9ff0c01266390df3d85a876e459a5705e7b7c0dfc",
+      "encoding.py": "81b310e145a13c623e0927a805ec2315151c31f35edf9d7e4a8130ea99f6c2ba",
+      "generate.py": "b612688c36fbb895cbdb9f7877448148712ba168e31498048872a91d63a8d667",
+      "io.py": "ed5d1d98b06e1248163893a787fd746695d4ff9d8898150479e827114abdd21c",
+      "material.py": "c546631c2bbb737a022c4136122cfe39eadcfb5a29e44ff5356f0ea6423e2c9f",
+      "prefix.py": "dc44358cf30252553e2475d4295a8c068e503174bdd2810ace5ca79ee44236a8",
+      "routing.py": "1bc9297b2adb76d9c6dea7ea371760af1906ea7be4bf4afdc8184c8c4980379c",
+      "schedule.py": "4eee800d0b487aa2f56d3393dbdc1cf711c40888f605a1a83ec626311d24e199",
+      "schema.py": "2e71563eedc1fa71a7417fd8ecb7d8365a6714ffe150adc86ac85b469df93153",
+      "short_run.py": "d3fbbc4a747b978e9f05c103294ed6f49f71a26328f55cc52ce2f08c7903b769",
+      "training.py": "3a3664552d17756db9afc0cccf6a8ea63ad0857837fbf50b56c2e9b0a6ebfb1c"
+    },
+    "evaluation": "greedy structured 512, visible-length batches <=8 and <=4608 prefill tokens unless singleton",
+    "freeze": "e691833d8e8e40066ed5dddf69f16c9f58872e534d92f15d0f08284579075080",
+    "lr": [
+      3e-05,
+      0.0001
+    ],
+    "manifest": "1686ac05638b41fb550747df857e3496df88d521cc6cb353261affc9a5f8e34e",
+    "model_files": {
+      "config.json": "39fb36dc5416f445ebc4e71cb71fbcf6727e80a35836d8ba1a1474c318467b7a",
+      "generation_config.json": "88effbb63300dbbc7390143fbbdd9d9fa50587b37e8bfd16c8c90d4970a74a36",
+      "model-00001-of-00002.safetensors": "13cbd6d16e927a0c5bad54102514e6e18b4a47b3a6eb911e39d678d328d19f55",
+      "model-00002-of-00002.safetensors": "7b770216613ac5c34d7c54bdff1fa616bc4e338a9d0b20af6303e48c295ee23c",
+      "model.safetensors.index.json": "0a57c30afc07c81610ae7fe013bea3b9d50365f9a8145ae98e8714220f3d7c7c",
+      "special_tokens_map.json": "6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec",
+      "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+      "tokenizer_config.json": "9823dcfdc1121869029da45192238e85cf44f0b232a6d9dc20e4fe6f4242a14e"
+    },
+    "packages": {
+      "accelerate": "1.14.0",
+      "huggingface_hub": "1.3.5",
+      "jsonschema": "4.23.0",
+      "numpy": "2.4.6",
+      "peft": "0.7.1",
+      "safetensors": "0.7.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.9.1",
+      "transformers": "5.0.0"
+    },
+    "recipe": "Augmented",
+    "schedule": "epoch 2 only, effective batch 8, shape-only widths 1/2/4/8, partial epoch tail retained",
+    "seeds": [
+      20261213,
+      20261214,
+      20261215,
+      20261216,
+      20261217
+    ],
+    "selection": {
+      "epoch": "final only",
+      "freeze": "no seed selection; freeze all five confirmation seeds at selected LR; independent confirmation and native TEST once after final freeze",
+      "score": "0.5 natural micro + 0.5 synthetic panel macro of primary object accuracy, average paired three seeds per arm per recipe; ties choose lower LR",
+      "shared_lr_sensitivity": "report both candidates for E and I on DEV only"
+    }
+  },
+  "resume": null,
+  "root": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207",
+  "run_id": "V2_P8_AUG_003",
+  "source_sha256": {
+    "controller/events.py": "047c35cc77c4863a422782da06137c1219876ba05c20f3fa2098b6d07786a7c7",
+    "controller/io_utils.py": "41e6b9232ca351089449316efbdd54a32240d9a0adbdfff77b49a89f31dab4a0",
+    "controller/supervisor.py": "bc5387befaaa8887fc6c2d7071b1542e9d63ba7fb35377b3c87a434baafb9188",
+    "opex_v2/__init__.py": "6c198e2dafec32e0bd772cee0975c2741775f9f3670fde4730114e4be428d5b9",
+    "opex_v2/baseline.py": "0cb4b6aeb59ca1f83d1823d45979c1bd15857b149803c2c69fc785eae4856606",
+    "opex_v2/batch_check.py": "86d0215a15ce7e7b03a899ca0cf59db59dc4f78b10a654cac72e87e078a92f83",
+    "opex_v2/batch_generate.py": "ccba43e1f66da7acaa17acd9ff0c01266390df3d85a876e459a5705e7b7c0dfc",
+    "opex_v2/blueprints.py": "958627051e704fa2890bc99655f05b2cae0b05214895538c7467a3cf17971ae4",
+    "opex_v2/durable.py": "1a8e79276c4e7f479058b09eec35a731303da3e274c17d06f5882f5c0c3480a2",
+    "opex_v2/efficiency.py": "ed602e4be14c3c17b7291f5fb9f108dab9fd3a3a2e430b79ac87fcdd1e58c4cd",
+    "opex_v2/encoding.py": "81b310e145a13c623e0927a805ec2315151c31f35edf9d7e4a8130ea99f6c2ba",
+    "opex_v2/fit.py": "3a8ce9797ab686bcddd91709e83e711db837adb86f8ab6b31466aef272819bf8",
+    "opex_v2/generate.py": "b612688c36fbb895cbdb9f7877448148712ba168e31498048872a91d63a8d667",
+    "opex_v2/io.py": "ed5d1d98b06e1248163893a787fd746695d4ff9d8898150479e827114abdd21c",
+    "opex_v2/language.py": "3e4981d344498f689e3079e70877e696ad19202b31a01e7c9a97cb8638e89fd2",
+    "opex_v2/material.py": "c546631c2bbb737a022c4136122cfe39eadcfb5a29e44ff5356f0ea6423e2c9f",
+    "opex_v2/mechanism_check.py": "202a1aa03592245aa8a8c8de1e879624797215da563c58b62100c87d0154cca3",
+    "opex_v2/natural.py": "43079c98d163c44f8d3a6f618635181d12fc6f3d6d4c7ea033ca18bd618e4ed0",
+    "opex_v2/panel_logic.py": "26dcc02b120197a64094c238129ba46d52082afa56a2a10e23ef62e0cb6552c8",
+    "opex_v2/panel_scenarios.py": "0f5ca0f04c2caf5eca4a0989146c636b4c96e5d0142b25877520f1980f745ccf",
+    "opex_v2/parity_controls.py": "a8ca6307f7c6bc43f3d97e7aac9153b3b9b47a70d1042db1e4d66cffaa4dcbd8",
+    "opex_v2/pilot.py": "40455faa863e8c705178b165ca36e3138f2a76daf5547165b422fb3350a1ad6c",
+    "opex_v2/predict.py": "2d943d9cc57f0700da6f732c7f50b896d95a407b7189dd8b64b4d47129c2bfcd",
+    "opex_v2/prefix.py": "dc44358cf30252553e2475d4295a8c068e503174bdd2810ace5ca79ee44236a8",
+    "opex_v2/probe.py": "c9ba06ca810a5865bc1cfbc3d000d00cd0367fe9d31a84ace446a8d9d4d9dbdf",
+    "opex_v2/release_language.py": "7a1203e7acac1f6f2c0efa8a21e2f9d018ba2fbd4ee3e4d41d3f570b27f67d9d",
+    "opex_v2/routing.py": "1bc9297b2adb76d9c6dea7ea371760af1906ea7be4bf4afdc8184c8c4980379c",
+    "opex_v2/scenarios.py": "33b3c5cc87452006ef3e6b0d22e5e8640916b4942bdc023f8c602cfe1427d0b0",
+    "opex_v2/schedule.py": "4eee800d0b487aa2f56d3393dbdc1cf711c40888f605a1a83ec626311d24e199",
+    "opex_v2/schedule_check.py": "6e5e0edbb3a4333ac432dfc4b4dc99a394f3ce38b5c868b5e2b867b59da88b7d",
+    "opex_v2/schema.py": "2e71563eedc1fa71a7417fd8ecb7d8365a6714ffe150adc86ac85b469df93153",
+    "opex_v2/short_run.py": "d3fbbc4a747b978e9f05c103294ed6f49f71a26328f55cc52ce2f08c7903b769",
+    "opex_v2/training.py": "3a3664552d17756db9afc0cccf6a8ea63ad0857837fbf50b56c2e9b0a6ebfb1c"
+  }
+}

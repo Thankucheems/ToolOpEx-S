@@ -1,0 +1,44 @@
+{
+  "completion": {
+    "error": null,
+    "exit_code": 0,
+    "finished_at": 1797174919.7589717,
+    "jobs": [
+      {
+        "command": [
+          "/opt/anaconda3/bin/python",
+          "-m",
+          "opex_v2.probe",
+          "--model",
+          "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+          "--arm",
+          "E",
+          "--out",
+          "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P1_INTERFACE_01/E"
+        ],
+        "exit_code": 0,
+        "gpu_index": "0",
+        "gpu_uuid": "GPU_94aca70534",
+        "name": "E",
+        "pid": 845429,
+        "run_id": "V2_P1_INTERFACE_01",
+        "start_ticks": "298559557",
+        "uid": 1007
+      }
+    ],
+    "pid": 844852,
+    "run_id": "V2_P1_INTERFACE_01",
+    "start_ticks": "298558959",
+    "uid": 1007
+  },
+  "event": "completed",
+  "launch": {
+    "gpus": [
+      0
+    ],
+    "pid": 844852,
+    "run_id": "V2_P1_INTERFACE_01",
+    "start_ticks": "298558959",
+    "uid": 1007
+  }
+}

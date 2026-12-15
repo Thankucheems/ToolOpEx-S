@@ -1,0 +1,26 @@
+{
+  "files": {
+    "blueprints": "063244bf3a9e29f0343c793dadf8e948801a51076982bfe986ba977ca059aaf2",
+    "examples": "856594bd1ecd4dbbbbfc696da67a0f309faae7722f1dbeaa713d13df276f577a",
+    "lineage": "b4983f4998daf0cd8290c351fe8ec0db126d8d838674eb82eefc6f757180a1ce",
+    "operations": "0de422b0df029b368b9fa8378a465c1f5d18fbec0ce4c7bb4f0fb21bf1719625",
+    "reviews": "42d059bea0afc27dc889be4fae2fdecf8ea0515e9fa06e8eb8e3758a6cac3387"
+  },
+  "groups": 14000,
+  "primary_context_samples": 1767,
+  "provenance": {
+    "data/TOOLOPEX_V2/v1/train_candidate_01/PLAN.json": "cd514baf41b13bc6ca727d347a44feb8c0ca52bf2f87d747d773a723d0e1d041",
+    "data/TOOLOPEX_V2/v1/train_candidate_02/PLAN.json": "dfd15523b7919e942cc8d32ac34172edfa3adb003dfeb48ea8d754494b3f2a32",
+    "output/V2_P4_TRAIN_01/FLAGS.jsonl": "4044023ed8d81933623d0322361f866a8c1b3d0a58fdec898750734484e6c107",
+    "output/V2_P4_TRAIN_02/BATCH_QA.json": "f0d9e5c00bf978c13e5c45fba4b15c1339ae566fe7aa22426d51ae22949db812",
+    "output/V2_P4_TRAIN_02/PROGRAM_CHECKS.json": "858ad8b3a6d455b24f4529fc7bec069770c1ab86ee608fa8ed66ced4b60766ca",
+    "tools/opex_v2/release_train.py": "ace91acde497d17f4e9063366ef20da3df3047f45d7d9a403b8edd9a55197906"
+  },
+  "reviewers": {
+    "a": 4912,
+    "b": 4963,
+    "c": 4881,
+    "revision": 1244
+  },
+  "rows": 16000
+}

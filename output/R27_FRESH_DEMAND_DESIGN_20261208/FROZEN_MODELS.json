@@ -1,0 +1,153 @@
+{
+  "models": [
+    {
+      "seed": 20261208,
+      "group": "semantic",
+      "interface": "target_pair",
+      "parent": "R19_INTERFACE_TRAIN_20261208",
+      "arm": "target_pair_semantic_20261208",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_semantic_20261208/checkpoint_432.pt",
+      "sha256": "3f841e9c32e96800b5d785d73743719728d55412114b81840f915db6c2405257",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "calib_correct": 136,
+      "last_quarter_ce": 0.022464795254543795,
+      "lr": 3e-05
+    },
+    {
+      "seed": 20261209,
+      "group": "semantic",
+      "interface": "target_pair",
+      "parent": "R19_INTERFACE_TRAIN_20261208",
+      "arm": "target_pair_semantic_20261209",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_semantic_20261209/checkpoint_432.pt",
+      "sha256": "a05ae6597ab19b594b7bba77d49705b0e075bd83bf6cec50e0eff0fed312cfed",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "calib_correct": 136,
+      "last_quarter_ce": 0.024883556335324825,
+      "lr": 3e-05
+    },
+    {
+      "seed": 20261210,
+      "group": "semantic",
+      "interface": "target_pair",
+      "parent": "R19_INTERFACE_TRAIN_20261208",
+      "arm": "target_pair_semantic_20261210",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_semantic_20261210/checkpoint_432.pt",
+      "sha256": "b29d6429751bee8f9f71d74a6e03f8fe97bf8cef7b1c57c96ce4ee98dc116b7b",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "calib_correct": 135,
+      "last_quarter_ce": 0.019612328666144648,
+      "lr": 3e-05
+    },
+    {
+      "seed": 20261208,
+      "group": "shared",
+      "interface": "target_pair",
+      "parent": "R19_INTERFACE_TRAIN_20261208",
+      "arm": "target_pair_shared_20261208",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_shared_20261208/checkpoint_432.pt",
+      "sha256": "8d4eca0127c0b7c830e03500292a82ba19f32521cbe4d95eacc0dc117dd2f6c8",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "calib_correct": 134,
+      "last_quarter_ce": 0.025390716820592938,
+      "lr": 3e-05
+    },
+    {
+      "seed": 20261209,
+      "group": "shared",
+      "interface": "target_pair",
+      "parent": "R19_INTERFACE_TRAIN_20261208",
+      "arm": "target_pair_shared_20261209",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_shared_20261209/checkpoint_432.pt",
+      "sha256": "6943c849e459db8d676356f103e7c652b73f27ff1f7f8ae170fa8925e584db1c",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "calib_correct": 133,
+      "last_quarter_ce": 0.022349159726923484,
+      "lr": 3e-05
+    },
+    {
+      "seed": 20261210,
+      "group": "shared",
+      "interface": "target_pair",
+      "parent": "R19_INTERFACE_TRAIN_20261208",
+      "arm": "target_pair_shared_20261210",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_shared_20261210/checkpoint_432.pt",
+      "sha256": "949b9bd0892329463cef72ddbf07e759a800fb73a5bf0426fb4a0fc773feb3f4",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "calib_correct": 130,
+      "last_quarter_ce": 0.022703507250759633,
+      "lr": 3e-05
+    },
+    {
+      "seed": 20261208,
+      "group": "type",
+      "interface": "target_pair",
+      "parent": "R21_INTERFACE_LR_20261208",
+      "arm": "target_pair_type_20261208",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R21_INTERFACE_LR_20261208/target_pair_type_20261208/checkpoint_432.pt",
+      "sha256": "1d9bbc7a0444b8a7f6024be2899eaeee7237e43fda09ce39e341c2995abc423c",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "calib_correct": 130,
+      "last_quarter_ce": 0.03301002770668102,
+      "lr": 3e-06
+    },
+    {
+      "seed": 20261209,
+      "group": "type",
+      "interface": "target_pair",
+      "parent": "R21_INTERFACE_LR_20261208",
+      "arm": "target_pair_type_20261209",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R21_INTERFACE_LR_20261208/target_pair_type_20261209/checkpoint_432.pt",
+      "sha256": "ecdfe4248e9ee8274774a406c8176d057362775b30c7003012ba70e45fef2804",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "calib_correct": 131,
+      "last_quarter_ce": 0.029225654864297387,
+      "lr": 3e-06
+    },
+    {
+      "seed": 20261210,
+      "group": "type",
+      "interface": "target_pair",
+      "parent": "R21_INTERFACE_LR_20261208",
+      "arm": "target_pair_type_20261210",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R21_INTERFACE_LR_20261208/target_pair_type_20261210/checkpoint_432.pt",
+      "sha256": "e68a9d1af15814f8576a0a12049a3c729137c8322b5d833f9595d796fa3021e6",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "calib_correct": 135,
+      "last_quarter_ce": 0.02725568096479736,
+      "lr": 3e-06
+    }
+  ],
+  "routers": [
+    {
+      "selected_epoch": 77,
+      "selection": "CALIB macro-F1, earliest tie",
+      "seed": 20261208,
+      "kind": "contextual",
+      "parameters": 9219,
+      "sha256": "905b98a960058238e84a8d8ba8c8ca6ab7cef41ef535f9a424f7c9ce836fe435",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R26_SCHEMA_DEMAND_20261208/routing/contextual_20261208.pt"
+    },
+    {
+      "selected_epoch": 92,
+      "selection": "CALIB macro-F1, earliest tie",
+      "seed": 20261209,
+      "kind": "contextual",
+      "parameters": 9219,
+      "sha256": "0957933b2eafb984930b5ab2b8905db080865950cb20ce16006ccc91201b7073",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R26_SCHEMA_DEMAND_20261208/routing/contextual_20261209.pt"
+    },
+    {
+      "selected_epoch": 100,
+      "selection": "CALIB macro-F1, earliest tie",
+      "seed": 20261210,
+      "kind": "contextual",
+      "parameters": 9219,
+      "sha256": "7554daada83a872450ea3ece251195844a154ff826a7c087f4bf4fef5c5c6787",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R26_SCHEMA_DEMAND_20261208/routing/contextual_20261210.pt"
+    }
+  ],
+  "selection_sha256": "33b12d14c142fccb744959dae380ea3bd19c9f478267aaf338dcefdcefb66f14",
+  "router_readout_sha256": "eeb86f84c911ddaa5f1d852e324b935a0adab43c9721ec9ce99e0484acecb9d4",
+  "policy": "All nine CALIB-selected B adapters and all three R26 contextual heads; fixed before fresh probe construction/inference. No seed selection or new thresholds."
+}

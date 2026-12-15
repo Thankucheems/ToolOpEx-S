@@ -1,0 +1,121 @@
+{
+  "run_id": "V2_P1_QUALIFY_01",
+  "pid": 1046305,
+  "start_ticks": "298739309",
+  "uid": 1007,
+  "exit_code": 0,
+  "error": null,
+  "jobs": [
+    {
+      "name": "B0",
+      "pid": 1046366,
+      "start_ticks": "298739320",
+      "uid": 1007,
+      "gpu_index": "2",
+      "gpu_uuid": "GPU_d3f789c0c0",
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-m",
+        "opex_v2.probe",
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B0",
+        "--qualification",
+        "--out",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P1_QUALIFY_01/B0"
+      ],
+      "run_id": "V2_P1_QUALIFY_01",
+      "exit_code": 0
+    },
+    {
+      "name": "B1",
+      "pid": 1049225,
+      "start_ticks": "298743325",
+      "uid": 1007,
+      "gpu_index": "2",
+      "gpu_uuid": "GPU_d3f789c0c0",
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-m",
+        "opex_v2.probe",
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B1",
+        "--qualification",
+        "--out",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P1_QUALIFY_01/B1"
+      ],
+      "run_id": "V2_P1_QUALIFY_01",
+      "exit_code": 0
+    },
+    {
+      "name": "B2",
+      "pid": 1051698,
+      "start_ticks": "298746635",
+      "uid": 1007,
+      "gpu_index": "2",
+      "gpu_uuid": "GPU_d3f789c0c0",
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-m",
+        "opex_v2.probe",
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B2",
+        "--qualification",
+        "--out",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P1_QUALIFY_01/B2"
+      ],
+      "run_id": "V2_P1_QUALIFY_01",
+      "exit_code": 0
+    },
+    {
+      "name": "E",
+      "pid": 1054314,
+      "start_ticks": "298749949",
+      "uid": 1007,
+      "gpu_index": "2",
+      "gpu_uuid": "GPU_d3f789c0c0",
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-m",
+        "opex_v2.probe",
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "E",
+        "--qualification",
+        "--out",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P1_QUALIFY_01/E"
+      ],
+      "run_id": "V2_P1_QUALIFY_01",
+      "exit_code": 0
+    },
+    {
+      "name": "I",
+      "pid": 1056916,
+      "start_ticks": "298753265",
+      "uid": 1007,
+      "gpu_index": "2",
+      "gpu_uuid": "GPU_d3f789c0c0",
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-m",
+        "opex_v2.probe",
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "I",
+        "--qualification",
+        "--out",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P1_QUALIFY_01/I"
+      ],
+      "run_id": "V2_P1_QUALIFY_01",
+      "exit_code": 0
+    }
+  ],
+  "finished_at": 1797176816.3931162
+}

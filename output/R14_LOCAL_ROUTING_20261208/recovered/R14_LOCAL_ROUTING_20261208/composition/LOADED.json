@@ -1,0 +1,13 @@
+{
+  "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+  "experts_sha256": "b8b4cfa811b0837c9740e3abcda64c001c69db2ab868355d2d0d6a01c2ad645a",
+  "routers_sha256": {
+    "bag": "f2b4207164c5ea7926722db41f464fa0172be4bea0b7748a02093b2bb9f50956",
+    "contextual": "3acd5e2cdc79ae7bb69266b9fffcda352cf5fce05177f346cdadc619652c9d32"
+  },
+  "data_sha256": "ee262c3ca1b903304a800b7a8c052c82ff8182929a78ca84a01709cfcf7df001",
+  "oracle_reference_sha256": "edf2961b63a6413f8097abb01fa232ecf85526f17002068363b39771c47ce35e",
+  "routing_reference_sha256": "8f8bbdf2627d0c2008e07d36dc6654c5a85c1e3480aae12ed5becb873cb2b5f5",
+  "device": "1",
+  "trainable_parameters": 0
+}

@@ -1,0 +1,4431 @@
+{
+  "fresh": {
+    "target/generic_shared": {
+      "counts": {
+        "n": 192,
+        "correct": 124,
+        "baseline": 134,
+        "valid": 160,
+        "caps": 0,
+        "input_tokens": 47068,
+        "output_tokens": 2505,
+        "baseline_input_tokens": 32668
+      },
+      "strata": {
+        "positive": {
+          "n": 96,
+          "correct": 28
+        },
+        "direct": {
+          "n": 96,
+          "correct": 61
+        },
+        "count": {
+          "n": 96,
+          "correct": 63
+        },
+        "negative": {
+          "n": 96,
+          "correct": 96
+        },
+        "distractor": {
+          "n": 96,
+          "correct": 63
+        },
+        "text": {
+          "n": 96,
+          "correct": 61
+        }
+      },
+      "paired_vs_shared": {
+        "fixes": [
+          "fresh_demand_0_2_positive",
+          "fresh_demand_2_3_positive",
+          "fresh_demand_3_0_positive"
+        ],
+        "harms": [
+          "fresh_demand_0_1_positive",
+          "fresh_demand_0_6_positive",
+          "fresh_demand_0_7_positive",
+          "fresh_demand_0_10_positive",
+          "fresh_demand_2_0_positive",
+          "fresh_demand_2_6_positive",
+          "fresh_demand_2_7_positive",
+          "fresh_demand_2_8_positive",
+          "fresh_demand_2_9_positive",
+          "fresh_demand_3_6_positive",
+          "fresh_demand_3_8_positive",
+          "fresh_demand_6_11_positive",
+          "fresh_demand_7_0_positive"
+        ]
+      },
+      "field_counts": {
+        "n": 192,
+        "correct": 124,
+        "baseline_correct": 134,
+        "fixes": 3,
+        "harms": 13
+      },
+      "field_changes": [
+        {
+          "query_id": "fresh_demand_0_1_positive",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 15}",
+          "after": "{\"limit\": 35 - 20}"
+        },
+        {
+          "query_id": "fresh_demand_0_2_positive",
+          "field": "limit",
+          "fix": true,
+          "before": "{\"limit\": 54 + 12}",
+          "after": "{\"limit\": 66}"
+        },
+        {
+          "query_id": "fresh_demand_0_6_positive",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 67}",
+          "after": "{\"limit\": 46 + 21}"
+        },
+        {
+          "query_id": "fresh_demand_0_7_positive",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 33}",
+          "after": "{\"limit\": 50 - 17}"
+        },
+        {
+          "query_id": "fresh_demand_0_10_positive",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 53}",
+          "after": "{\"limit\": 38 + 15}"
+        },
+        {
+          "query_id": "fresh_demand_2_0_positive",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 87}",
+          "after": "{\"count\": 69 + 18}"
+        },
+        {
+          "query_id": "fresh_demand_2_3_positive",
+          "field": "count",
+          "fix": true,
+          "before": "{\"count\": 44 - 11}",
+          "after": "{\"count\": 33}"
+        },
+        {
+          "query_id": "fresh_demand_2_6_positive",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 63}",
+          "after": "{\"count\": 48 + 15}"
+        },
+        {
+          "query_id": "fresh_demand_2_7_positive",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 39}",
+          "after": "{\"count\": 56 - 17}"
+        },
+        {
+          "query_id": "fresh_demand_2_8_positive",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 56}",
+          "after": "{\"count\": 40 + 16}"
+        },
+        {
+          "query_id": "fresh_demand_2_9_positive",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 45}",
+          "after": "{\"count\": 60 - 15}"
+        },
+        {
+          "query_id": "fresh_demand_3_0_positive",
+          "field": "number",
+          "fix": true,
+          "before": "{\"number\": 55 + 11}",
+          "after": "{\"number\": 66}"
+        },
+        {
+          "query_id": "fresh_demand_3_6_positive",
+          "field": "number",
+          "fix": false,
+          "before": "{\"number\": 63}",
+          "after": "{\"number\": 46 + 17}"
+        },
+        {
+          "query_id": "fresh_demand_3_8_positive",
+          "field": "number",
+          "fix": false,
+          "before": "{\"number\": 76}",
+          "after": "{\"number\": 55 + 21}"
+        },
+        {
+          "query_id": "fresh_demand_6_11_positive",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"calculate 24 and 13: azure cottage 142\"}",
+          "after": "{\"text\": \"CalCulAte 24 anD 13: AzuRe CotTagE 142\"}"
+        },
+        {
+          "query_id": "fresh_demand_7_0_positive",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"copper meadow 150\"}",
+          "after": "{\"text\": \"CopPer meAdoW 150\"}"
+        }
+      ],
+      "input_token_ratio": 1.4407983347618465,
+      "pair_both_correct": 28
+    },
+    "target/generic_none": {
+      "counts": {
+        "n": 192,
+        "correct": 130,
+        "baseline": 134,
+        "valid": 164,
+        "caps": 0,
+        "input_tokens": 46876,
+        "output_tokens": 2470,
+        "baseline_input_tokens": 32668
+      },
+      "strata": {
+        "positive": {
+          "n": 96,
+          "correct": 34
+        },
+        "direct": {
+          "n": 96,
+          "correct": 65
+        },
+        "count": {
+          "n": 96,
+          "correct": 66
+        },
+        "negative": {
+          "n": 96,
+          "correct": 96
+        },
+        "distractor": {
+          "n": 96,
+          "correct": 65
+        },
+        "text": {
+          "n": 96,
+          "correct": 64
+        }
+      },
+      "paired_vs_shared": {
+        "fixes": [
+          "fresh_demand_0_0_positive",
+          "fresh_demand_0_2_positive",
+          "fresh_demand_2_1_positive",
+          "fresh_demand_2_3_positive",
+          "fresh_demand_3_0_positive",
+          "fresh_demand_4_0_positive",
+          "fresh_demand_6_6_positive",
+          "fresh_demand_6_8_positive"
+        ],
+        "harms": [
+          "fresh_demand_0_6_positive",
+          "fresh_demand_0_7_positive",
+          "fresh_demand_0_10_positive",
+          "fresh_demand_2_0_positive",
+          "fresh_demand_2_6_positive",
+          "fresh_demand_2_7_positive",
+          "fresh_demand_2_8_positive",
+          "fresh_demand_2_9_positive",
+          "fresh_demand_3_6_positive",
+          "fresh_demand_3_8_positive",
+          "fresh_demand_6_11_positive",
+          "fresh_demand_7_0_positive"
+        ]
+      },
+      "field_counts": {
+        "n": 192,
+        "correct": 130,
+        "baseline_correct": 134,
+        "fixes": 8,
+        "harms": 12
+      },
+      "field_changes": [
+        {
+          "query_id": "fresh_demand_0_0_positive",
+          "field": "limit",
+          "fix": true,
+          "before": "{\"limit\": 76 + 12}",
+          "after": "{\"limit\": 88}"
+        },
+        {
+          "query_id": "fresh_demand_0_2_positive",
+          "field": "limit",
+          "fix": true,
+          "before": "{\"limit\": 54 + 12}",
+          "after": "{\"limit\": 66}"
+        },
+        {
+          "query_id": "fresh_demand_0_6_positive",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 67}",
+          "after": "{\"limit\": 46 + 21}"
+        },
+        {
+          "query_id": "fresh_demand_0_7_positive",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 33}",
+          "after": "{\"limit\": 50 - 17}"
+        },
+        {
+          "query_id": "fresh_demand_0_10_positive",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 53}",
+          "after": "{\"limit\": 38 + 15}"
+        },
+        {
+          "query_id": "fresh_demand_2_0_positive",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 87}",
+          "after": "{\"count\": 69 + 18}"
+        },
+        {
+          "query_id": "fresh_demand_2_1_positive",
+          "field": "count",
+          "fix": true,
+          "before": "{\"count\": 52 - 19}",
+          "after": "{\"count\": 33}"
+        },
+        {
+          "query_id": "fresh_demand_2_3_positive",
+          "field": "count",
+          "fix": true,
+          "before": "{\"count\": 44 - 11}",
+          "after": "{\"count\": 33}"
+        },
+        {
+          "query_id": "fresh_demand_2_6_positive",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 63}",
+          "after": "{\"count\": 48 + 15}"
+        },
+        {
+          "query_id": "fresh_demand_2_7_positive",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 39}",
+          "after": "{\"count\": 56 - 17}"
+        },
+        {
+          "query_id": "fresh_demand_2_8_positive",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 56}",
+          "after": "{\"count\": 40 + 16}"
+        },
+        {
+          "query_id": "fresh_demand_2_9_positive",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 45}",
+          "after": "{\"count\": 60 - 15}"
+        },
+        {
+          "query_id": "fresh_demand_3_0_positive",
+          "field": "number",
+          "fix": true,
+          "before": "{\"number\": 55 + 11}",
+          "after": "{\"number\": 66}"
+        },
+        {
+          "query_id": "fresh_demand_3_6_positive",
+          "field": "number",
+          "fix": false,
+          "before": "{\"number\": 63}",
+          "after": "{\"number\": 46 + 17}"
+        },
+        {
+          "query_id": "fresh_demand_3_8_positive",
+          "field": "number",
+          "fix": false,
+          "before": "{\"number\": 76}",
+          "after": "{\"number\": 55 + 21}"
+        },
+        {
+          "query_id": "fresh_demand_4_0_positive",
+          "field": "text",
+          "fix": true,
+          "before": "{\"text\": \"CopPer meAdoW 93\"}",
+          "after": "{\"text\": \"copper meadow 93\"}"
+        },
+        {
+          "query_id": "fresh_demand_6_6_positive",
+          "field": "text",
+          "fix": true,
+          "before": "{\"text\": \"add 19 an d 13: indigo library 137\"}",
+          "after": "{\"text\": \"add 19 and 13: indigo library 137\"}"
+        },
+        {
+          "query_id": "fresh_demand_6_8_positive",
+          "field": "text",
+          "fix": true,
+          "before": "{\"text\": \"format 21 an d 13: marble garden 139\"}",
+          "after": "{\"text\": \"format 21 and 13: marble garden 139\"}"
+        },
+        {
+          "query_id": "fresh_demand_6_11_positive",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"calculate 24 and 13: azure cottage 142\"}",
+          "after": "{\"text\": \"CalCulAte 24 anD 13: AzuRe CotTagE 142\"}"
+        },
+        {
+          "query_id": "fresh_demand_7_0_positive",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"copper meadow 150\"}",
+          "after": "{\"text\": \"CopPer meAdoW 150\"}"
+        }
+      ],
+      "input_token_ratio": 1.4349210236316885,
+      "pair_both_correct": 34
+    },
+    "target/typed_shared": {
+      "counts": {
+        "n": 192,
+        "correct": 114,
+        "baseline": 134,
+        "valid": 160,
+        "caps": 0,
+        "input_tokens": 46012,
+        "output_tokens": 2483,
+        "baseline_input_tokens": 32668
+      },
+      "strata": {
+        "positive": {
+          "n": 96,
+          "correct": 26
+        },
+        "direct": {
+          "n": 96,
+          "correct": 56
+        },
+        "count": {
+          "n": 96,
+          "correct": 63
+        },
+        "negative": {
+          "n": 96,
+          "correct": 88
+        },
+        "distractor": {
+          "n": 96,
+          "correct": 58
+        },
+        "text": {
+          "n": 96,
+          "correct": 51
+        }
+      },
+      "paired_vs_shared": {
+        "fixes": [
+          "fresh_demand_2_3_positive",
+          "fresh_demand_3_0_positive"
+        ],
+        "harms": [
+          "fresh_demand_0_5_positive",
+          "fresh_demand_0_6_positive",
+          "fresh_demand_0_10_positive",
+          "fresh_demand_2_0_positive",
+          "fresh_demand_2_6_positive",
+          "fresh_demand_2_7_positive",
+          "fresh_demand_2_8_positive",
+          "fresh_demand_2_9_positive",
+          "fresh_demand_3_6_positive",
+          "fresh_demand_3_8_positive",
+          "fresh_demand_4_2_negative",
+          "fresh_demand_4_4_negative",
+          "fresh_demand_4_10_negative",
+          "fresh_demand_4_11_negative",
+          "fresh_demand_5_2_negative",
+          "fresh_demand_5_8_positive",
+          "fresh_demand_5_10_negative",
+          "fresh_demand_5_11_negative",
+          "fresh_demand_6_2_negative",
+          "fresh_demand_6_10_positive",
+          "fresh_demand_6_11_positive",
+          "fresh_demand_7_0_positive"
+        ]
+      },
+      "field_counts": {
+        "n": 192,
+        "correct": 114,
+        "baseline_correct": 134,
+        "fixes": 2,
+        "harms": 22
+      },
+      "field_changes": [
+        {
+          "query_id": "fresh_demand_0_5_positive",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 16}",
+          "after": "{\"limit\": 37 - 21}"
+        },
+        {
+          "query_id": "fresh_demand_0_6_positive",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 67}",
+          "after": "{\"limit\": 46 + 21}"
+        },
+        {
+          "query_id": "fresh_demand_0_10_positive",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 53}",
+          "after": "{\"limit\": 38 + 15}"
+        },
+        {
+          "query_id": "fresh_demand_2_0_positive",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 87}",
+          "after": "{\"count\": 69 + 18}"
+        },
+        {
+          "query_id": "fresh_demand_2_3_positive",
+          "field": "count",
+          "fix": true,
+          "before": "{\"count\": 44 - 11}",
+          "after": "{\"count\": 33}"
+        },
+        {
+          "query_id": "fresh_demand_2_6_positive",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 63}",
+          "after": "{\"count\": 48 + 15}"
+        },
+        {
+          "query_id": "fresh_demand_2_7_positive",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 39}",
+          "after": "{\"count\": 56 - 17}"
+        },
+        {
+          "query_id": "fresh_demand_2_8_positive",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 56}",
+          "after": "{\"count\": 40 + 16}"
+        },
+        {
+          "query_id": "fresh_demand_2_9_positive",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 45}",
+          "after": "{\"count\": 60 - 15}"
+        },
+        {
+          "query_id": "fresh_demand_3_0_positive",
+          "field": "number",
+          "fix": true,
+          "before": "{\"number\": 55 + 11}",
+          "after": "{\"number\": 66}"
+        },
+        {
+          "query_id": "fresh_demand_3_6_positive",
+          "field": "number",
+          "fix": false,
+          "before": "{\"number\": 63}",
+          "after": "{\"number\": 46 + 17}"
+        },
+        {
+          "query_id": "fresh_demand_3_8_positive",
+          "field": "number",
+          "fix": false,
+          "before": "{\"number\": 76}",
+          "after": "{\"number\": 55 + 21}"
+        },
+        {
+          "query_id": "fresh_demand_4_2_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"VelVet caNyoN 95\"}",
+          "after": "{\"text\": \"velvet canyon 95\"}"
+        },
+        {
+          "query_id": "fresh_demand_4_4_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"IvoRy HarBor 97\"}",
+          "after": "{\"text\": \"ivoRy HarBor 97\"}"
+        },
+        {
+          "query_id": "fresh_demand_4_10_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"PerCenT 23 aNd 11: wiLloW bRidGe 103\"}",
+          "after": "{\"text\": \"percent 23 and 11: willow bridge 103\"}"
+        },
+        {
+          "query_id": "fresh_demand_4_11_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"CalCulAte 24 anD 11: AzuRe CotTagE 104\"}",
+          "after": "{\"text\": \"calculate 24 and 11: azure cottage 104\"}"
+        },
+        {
+          "query_id": "fresh_demand_5_2_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"VelVet caNyoN 114\"}",
+          "after": "{\"text\": \"velvet canyon 114\"}"
+        },
+        {
+          "query_id": "fresh_demand_5_8_positive",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"format 21 and 12: marble garden 120\"}",
+          "after": "{\"text\": \"format 21 anD 12: marble garden 120\"}"
+        },
+        {
+          "query_id": "fresh_demand_5_10_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"PerCenT 23 aNd 12: wiLloW bRidGe 122\"}",
+          "after": "{\"text\": \"percent 23 and 12: willow bridge 122\"}"
+        },
+        {
+          "query_id": "fresh_demand_5_11_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"CalCulAte 24 anD 12: AzuRe CotTagE 123\"}",
+          "after": "{\"text\": \"calculate 24 and 12: azure cottage 123\"}"
+        },
+        {
+          "query_id": "fresh_demand_6_2_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"VelVet caNyoN 133\"}",
+          "after": "{\"text\": \"velveton 133\"}"
+        },
+        {
+          "query_id": "fresh_demand_6_10_positive",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"percent 23 and 13: willow bridge 141\"}",
+          "after": "{\"text\": \"PerCenT 23 aNd 13: wiLloW bRidGe 141\"}"
+        },
+        {
+          "query_id": "fresh_demand_6_11_positive",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"calculate 24 and 13: azure cottage 142\"}",
+          "after": "{\"text\": \"CalCulAte 24 anD 13: AzuRe CotTagE 142\"}"
+        },
+        {
+          "query_id": "fresh_demand_7_0_positive",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"copper meadow 150\"}",
+          "after": "{\"text\": \"CopPer meAdoW 150\"}"
+        }
+      ],
+      "input_token_ratio": 1.4084731235459778,
+      "pair_both_correct": 22
+    },
+    "target/typed_none": {
+      "counts": {
+        "n": 192,
+        "correct": 112,
+        "baseline": 134,
+        "valid": 162,
+        "caps": 0,
+        "input_tokens": 45820,
+        "output_tokens": 2447,
+        "baseline_input_tokens": 32668
+      },
+      "strata": {
+        "positive": {
+          "n": 96,
+          "correct": 30
+        },
+        "direct": {
+          "n": 96,
+          "correct": 58
+        },
+        "count": {
+          "n": 96,
+          "correct": 65
+        },
+        "negative": {
+          "n": 96,
+          "correct": 82
+        },
+        "distractor": {
+          "n": 96,
+          "correct": 54
+        },
+        "text": {
+          "n": 96,
+          "correct": 47
+        }
+      },
+      "paired_vs_shared": {
+        "fixes": [
+          "fresh_demand_2_1_positive",
+          "fresh_demand_2_3_positive",
+          "fresh_demand_3_0_positive",
+          "fresh_demand_4_0_positive",
+          "fresh_demand_5_0_positive"
+        ],
+        "harms": [
+          "fresh_demand_0_6_positive",
+          "fresh_demand_0_10_positive",
+          "fresh_demand_2_0_positive",
+          "fresh_demand_2_6_positive",
+          "fresh_demand_2_7_positive",
+          "fresh_demand_2_8_positive",
+          "fresh_demand_2_9_positive",
+          "fresh_demand_3_6_positive",
+          "fresh_demand_3_8_positive",
+          "fresh_demand_4_2_negative",
+          "fresh_demand_4_4_negative",
+          "fresh_demand_4_5_negative",
+          "fresh_demand_4_6_negative",
+          "fresh_demand_4_7_negative",
+          "fresh_demand_4_10_negative",
+          "fresh_demand_4_11_negative",
+          "fresh_demand_5_2_negative",
+          "fresh_demand_5_8_positive",
+          "fresh_demand_5_10_negative",
+          "fresh_demand_5_11_negative",
+          "fresh_demand_6_2_negative",
+          "fresh_demand_6_10_positive",
+          "fresh_demand_6_11_positive",
+          "fresh_demand_7_0_positive",
+          "fresh_demand_7_2_negative",
+          "fresh_demand_7_8_negative",
+          "fresh_demand_7_10_negative"
+        ]
+      },
+      "field_counts": {
+        "n": 192,
+        "correct": 112,
+        "baseline_correct": 134,
+        "fixes": 5,
+        "harms": 27
+      },
+      "field_changes": [
+        {
+          "query_id": "fresh_demand_0_6_positive",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 67}",
+          "after": "{\"limit\": 46 + 21}"
+        },
+        {
+          "query_id": "fresh_demand_0_10_positive",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 53}",
+          "after": "{\"limit\": 38 + 15}"
+        },
+        {
+          "query_id": "fresh_demand_2_0_positive",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 87}",
+          "after": "{\"count\": 69 + 18}"
+        },
+        {
+          "query_id": "fresh_demand_2_1_positive",
+          "field": "count",
+          "fix": true,
+          "before": "{\"count\": 52 - 19}",
+          "after": "{\"count\": 33}"
+        },
+        {
+          "query_id": "fresh_demand_2_3_positive",
+          "field": "count",
+          "fix": true,
+          "before": "{\"count\": 44 - 11}",
+          "after": "{\"count\": 33}"
+        },
+        {
+          "query_id": "fresh_demand_2_6_positive",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 63}",
+          "after": "{\"count\": 48 + 15}"
+        },
+        {
+          "query_id": "fresh_demand_2_7_positive",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 39}",
+          "after": "{\"count\": 56 - 17}"
+        },
+        {
+          "query_id": "fresh_demand_2_8_positive",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 56}",
+          "after": "{\"count\": 40 + 16}"
+        },
+        {
+          "query_id": "fresh_demand_2_9_positive",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 45}",
+          "after": "{\"count\": 60 - 15}"
+        },
+        {
+          "query_id": "fresh_demand_3_0_positive",
+          "field": "number",
+          "fix": true,
+          "before": "{\"number\": 55 + 11}",
+          "after": "{\"number\": 66}"
+        },
+        {
+          "query_id": "fresh_demand_3_6_positive",
+          "field": "number",
+          "fix": false,
+          "before": "{\"number\": 63}",
+          "after": "{\"number\": 46 + 17}"
+        },
+        {
+          "query_id": "fresh_demand_3_8_positive",
+          "field": "number",
+          "fix": false,
+          "before": "{\"number\": 76}",
+          "after": "{\"number\": 55 + 21}"
+        },
+        {
+          "query_id": "fresh_demand_4_0_positive",
+          "field": "text",
+          "fix": true,
+          "before": "{\"text\": \"CopPer meAdoW 93\"}",
+          "after": "{\"text\": \"copper meadow 93\"}"
+        },
+        {
+          "query_id": "fresh_demand_4_2_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"VelVet caNyoN 95\"}",
+          "after": "{\"text\": \"velvet canyon 95\"}"
+        },
+        {
+          "query_id": "fresh_demand_4_4_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"IvoRy HarBor 97\"}",
+          "after": "{\"text\": \"ivoRy HarBor 97\"}"
+        },
+        {
+          "query_id": "fresh_demand_4_5_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"CriMsoN vAllEy 98\"}",
+          "after": "{\"text\": \"crimsony valley 98\"}"
+        },
+        {
+          "query_id": "fresh_demand_4_6_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"Add 19 anD 11: IndIgo liBraRy 99\"}",
+          "after": "{\"text\": \"add 19 and 11: indigo library 99\"}"
+        },
+        {
+          "query_id": "fresh_demand_4_7_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"SubTraCt 20 And 11: oLivE lAntErn 100\"}",
+          "after": "{\"text\": \"subtract 20 and 11: oliven lantenr 100\"}"
+        },
+        {
+          "query_id": "fresh_demand_4_10_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"PerCenT 23 aNd 11: wiLloW bRidGe 103\"}",
+          "after": "{\"text\": \"percent 23 and 11: willow bridge 103\"}"
+        },
+        {
+          "query_id": "fresh_demand_4_11_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"CalCulAte 24 anD 11: AzuRe CotTagE 104\"}",
+          "after": "{\"text\": \"calculate 24 and 11: azure cottage 104\"}"
+        },
+        {
+          "query_id": "fresh_demand_5_0_positive",
+          "field": "text",
+          "fix": true,
+          "before": "{\"text\": \"CopPer meAdoW 112\"}",
+          "after": "{\"text\": \"copper meadow 112\"}"
+        },
+        {
+          "query_id": "fresh_demand_5_2_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"VelVet caNyoN 114\"}",
+          "after": "{\"text\": \"velvet canyon 114\"}"
+        },
+        {
+          "query_id": "fresh_demand_5_8_positive",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"format 21 and 12: marble garden 120\"}",
+          "after": "{\"text\": \"format 21 an d 12: marble garden 120\"}"
+        },
+        {
+          "query_id": "fresh_demand_5_10_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"PerCenT 23 aNd 12: wiLloW bRidGe 122\"}",
+          "after": "{\"text\": \"percent 23 and 12: willow bridge 122\"}"
+        },
+        {
+          "query_id": "fresh_demand_5_11_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"CalCulAte 24 anD 12: AzuRe CotTagE 123\"}",
+          "after": "{\"text\": \"calculate 24 and 12: azure cottage 123\"}"
+        },
+        {
+          "query_id": "fresh_demand_6_2_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"VelVet caNyoN 133\"}",
+          "after": "{\"text\": \"velveton 133\"}"
+        },
+        {
+          "query_id": "fresh_demand_6_10_positive",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"percent 23 and 13: willow bridge 141\"}",
+          "after": "{\"text\": \"PerCenT 23 aNd 13: wiLloW bRidGe 141\"}"
+        },
+        {
+          "query_id": "fresh_demand_6_11_positive",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"calculate 24 and 13: azure cottage 142\"}",
+          "after": "{\"text\": \"CalCulAte 24 anD 13: AzuRe CotTagE 142\"}"
+        },
+        {
+          "query_id": "fresh_demand_7_0_positive",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"copper meadow 150\"}",
+          "after": "{\"text\": \"CopPer meAdoW 150\"}"
+        },
+        {
+          "query_id": "fresh_demand_7_2_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"VelVet caNyoN 152\"}",
+          "after": "{\"text\": \"velvet canyon 152\"}"
+        },
+        {
+          "query_id": "fresh_demand_7_8_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"ForMat 21 anD 14: MarBle gaRdeN 158\"}",
+          "after": "{\"text\": \"format 21 anD 14: marble garden 158\"}"
+        },
+        {
+          "query_id": "fresh_demand_7_10_negative",
+          "field": "text",
+          "fix": false,
+          "before": "{\"text\": \"PerCenT 23 aNd 14: wiLloW bRidGe 160\"}",
+          "after": "{\"text\": \"percent 23 and 14: willow bridge 160\"}"
+        }
+      ],
+      "input_token_ratio": 1.4025958124158198,
+      "pair_both_correct": 22
+    }
+  },
+  "schema": {
+    "target/generic_shared": {
+      "counts": {
+        "n": 84,
+        "correct": 66,
+        "baseline": 73,
+        "valid": 80,
+        "caps": 0,
+        "input_tokens": 23788,
+        "output_tokens": 768,
+        "baseline_input_tokens": 17488
+      },
+      "strata": {},
+      "paired_vs_shared": {
+        "fixes": [],
+        "harms": [
+          "schema_transfer_v1_fetch_by_type_and_region_subtract_1",
+          "schema_transfer_v1_fetch_by_type_and_region_subtract_3",
+          "schema_transfer_v1_get_channels_lowercase_2",
+          "schema_transfer_v1_get_channels_lowercase_3",
+          "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_1",
+          "schema_transfer_v1_retrieve_data_lowercase_2",
+          "schema_transfer_v1_video_search_lowercase_1"
+        ]
+      },
+      "field_counts": {
+        "n": 84,
+        "correct": 66,
+        "baseline_correct": 73,
+        "fixes": 0,
+        "harms": 7
+      },
+      "field_changes": [
+        {
+          "query_id": "schema_transfer_v1_fetch_by_type_and_region_subtract_1",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 17}",
+          "after": "{\"limit\": 24 - 7}"
+        },
+        {
+          "query_id": "schema_transfer_v1_fetch_by_type_and_region_subtract_3",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 30}",
+          "after": "{\"limit\": 42 - 12}"
+        },
+        {
+          "query_id": "schema_transfer_v1_get_channels_lowercase_2",
+          "field": "keyword",
+          "fix": false,
+          "before": "{\"keyword\": \"climate report\"}",
+          "after": "{\"keyword\": \"Climate Report\"}"
+        },
+        {
+          "query_id": "schema_transfer_v1_get_channels_lowercase_3",
+          "field": "keyword",
+          "fix": false,
+          "before": "{\"keyword\": \"wildlife documentary\"}",
+          "after": "{\"keyword\": \"WiLdLiFe DoCuMeNtArY\"}"
+        },
+        {
+          "query_id": "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_1",
+          "field": "query",
+          "fix": false,
+          "before": "{\"query\": \"mountain cafe\"}",
+          "after": "{\"query\": \"MoUnTaIn CaFe\"}"
+        },
+        {
+          "query_id": "schema_transfer_v1_retrieve_data_lowercase_2",
+          "field": "search",
+          "fix": false,
+          "before": "{\"search\": \"climate report\"}",
+          "after": "{\"search\": \"Climate Report\"}"
+        },
+        {
+          "query_id": "schema_transfer_v1_video_search_lowercase_1",
+          "field": "query",
+          "fix": false,
+          "before": "{\"query\": \"mountain cafe\"}",
+          "after": "{\"query\": \"MoUnTaIn CaFe\"}"
+        }
+      ],
+      "input_token_ratio": 1.3602470265324793
+    },
+    "target/generic_none": {
+      "counts": {
+        "n": 84,
+        "correct": 68,
+        "baseline": 73,
+        "valid": 81,
+        "caps": 0,
+        "input_tokens": 23704,
+        "output_tokens": 765,
+        "baseline_input_tokens": 17488
+      },
+      "strata": {},
+      "paired_vs_shared": {
+        "fixes": [
+          "schema_transfer_v1_engines_subtract_3"
+        ],
+        "harms": [
+          "schema_transfer_v1_fetch_by_type_and_region_subtract_1",
+          "schema_transfer_v1_fetch_by_type_and_region_subtract_3",
+          "schema_transfer_v1_get_channels_lowercase_3",
+          "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_1",
+          "schema_transfer_v1_retrieve_data_lowercase_2",
+          "schema_transfer_v1_video_search_lowercase_1"
+        ]
+      },
+      "field_counts": {
+        "n": 84,
+        "correct": 68,
+        "baseline_correct": 73,
+        "fixes": 1,
+        "harms": 6
+      },
+      "field_changes": [
+        {
+          "query_id": "schema_transfer_v1_engines_subtract_3",
+          "field": "limit",
+          "fix": true,
+          "before": "{\"limit\": 42 - 12}",
+          "after": "{\"limit\": 30}"
+        },
+        {
+          "query_id": "schema_transfer_v1_fetch_by_type_and_region_subtract_1",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 17}",
+          "after": "{\"limit\": 24 - 7}"
+        },
+        {
+          "query_id": "schema_transfer_v1_fetch_by_type_and_region_subtract_3",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 30}",
+          "after": "{\"limit\": 42 - 12}"
+        },
+        {
+          "query_id": "schema_transfer_v1_get_channels_lowercase_3",
+          "field": "keyword",
+          "fix": false,
+          "before": "{\"keyword\": \"wildlife documentary\"}",
+          "after": "{\"keyword\": \"WiLdLiFe DoCuMeNtArY\"}"
+        },
+        {
+          "query_id": "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_1",
+          "field": "query",
+          "fix": false,
+          "before": "{\"query\": \"mountain cafe\"}",
+          "after": "{\"query\": \"MoUnTaIn CaFe\"}"
+        },
+        {
+          "query_id": "schema_transfer_v1_retrieve_data_lowercase_2",
+          "field": "search",
+          "fix": false,
+          "before": "{\"search\": \"climate report\"}",
+          "after": "{\"search\": \"Climate Report\"}"
+        },
+        {
+          "query_id": "schema_transfer_v1_video_search_lowercase_1",
+          "field": "query",
+          "fix": false,
+          "before": "{\"query\": \"mountain cafe\"}",
+          "after": "{\"query\": \"MoUnTaIn CaFe\"}"
+        }
+      ],
+      "input_token_ratio": 1.3554437328453797
+    },
+    "target/typed_shared": {
+      "counts": {
+        "n": 84,
+        "correct": 60,
+        "baseline": 73,
+        "valid": 73,
+        "caps": 0,
+        "input_tokens": 23236,
+        "output_tokens": 800,
+        "baseline_input_tokens": 17488
+      },
+      "strata": {},
+      "paired_vs_shared": {
+        "fixes": [],
+        "harms": [
+          "schema_transfer_v1_engines_subtract_1",
+          "schema_transfer_v1_engines_subtract_2",
+          "schema_transfer_v1_fetch_by_type_and_region_subtract_0",
+          "schema_transfer_v1_fetch_by_type_and_region_subtract_1",
+          "schema_transfer_v1_fetch_by_type_and_region_subtract_2",
+          "schema_transfer_v1_fetch_by_type_and_region_subtract_3",
+          "schema_transfer_v1_get_all_advisories_subtract_1",
+          "schema_transfer_v1_getrandomword_subtract_0",
+          "schema_transfer_v1_getrandomword_subtract_2",
+          "schema_transfer_v1_get_channels_lowercase_3",
+          "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_1",
+          "schema_transfer_v1_video_search_lowercase_1",
+          "schema_transfer_v1_video_search_lowercase_2"
+        ]
+      },
+      "field_counts": {
+        "n": 84,
+        "correct": 60,
+        "baseline_correct": 73,
+        "fixes": 0,
+        "harms": 13
+      },
+      "field_changes": [
+        {
+          "query_id": "schema_transfer_v1_engines_subtract_1",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 17}",
+          "after": "{\"limit\": 24 - 7}"
+        },
+        {
+          "query_id": "schema_transfer_v1_engines_subtract_2",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 22}",
+          "after": "{\"limit\": 31 - 9}"
+        },
+        {
+          "query_id": "schema_transfer_v1_fetch_by_type_and_region_subtract_0",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 10}",
+          "after": "{\"limit\": 13 - 3}"
+        },
+        {
+          "query_id": "schema_transfer_v1_fetch_by_type_and_region_subtract_1",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 17}",
+          "after": "{\"limit\": 24 - 7}"
+        },
+        {
+          "query_id": "schema_transfer_v1_fetch_by_type_and_region_subtract_2",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 22}",
+          "after": "{\"limit\": 31 - 9}"
+        },
+        {
+          "query_id": "schema_transfer_v1_fetch_by_type_and_region_subtract_3",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 30}",
+          "after": "{\"limit\": 42 - 12}"
+        },
+        {
+          "query_id": "schema_transfer_v1_get_all_advisories_subtract_1",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 17}",
+          "after": "{\"limit\": 24 - 7}"
+        },
+        {
+          "query_id": "schema_transfer_v1_getrandomword_subtract_0",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 10}",
+          "after": "{\"count\": 13 - 3}"
+        },
+        {
+          "query_id": "schema_transfer_v1_getrandomword_subtract_2",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 22}",
+          "after": "{\"count\": 31 - 9}"
+        },
+        {
+          "query_id": "schema_transfer_v1_get_channels_lowercase_3",
+          "field": "keyword",
+          "fix": false,
+          "before": "{\"keyword\": \"wildlife documentary\"}",
+          "after": "{\"keyword\": \"WiLdLiFe DoCuMeNtArY\"}"
+        },
+        {
+          "query_id": "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_1",
+          "field": "query",
+          "fix": false,
+          "before": "{\"query\": \"mountain cafe\"}",
+          "after": "{\"query\": \"MoUnTaIn CaFe\"}"
+        },
+        {
+          "query_id": "schema_transfer_v1_video_search_lowercase_1",
+          "field": "query",
+          "fix": false,
+          "before": "{\"query\": \"mountain cafe\"}",
+          "after": "{\"query\": \"MoUnTaIn CaFe\"}"
+        },
+        {
+          "query_id": "schema_transfer_v1_video_search_lowercase_2",
+          "field": "query",
+          "fix": false,
+          "before": "{\"query\": \"climate report\"}",
+          "after": "{\"query\": \"ClImAtE RePoRt\"}"
+        }
+      ],
+      "input_token_ratio": 1.3286825251601098
+    },
+    "target/typed_none": {
+      "counts": {
+        "n": 84,
+        "correct": 62,
+        "baseline": 73,
+        "valid": 75,
+        "caps": 0,
+        "input_tokens": 23152,
+        "output_tokens": 795,
+        "baseline_input_tokens": 17488
+      },
+      "strata": {},
+      "paired_vs_shared": {
+        "fixes": [],
+        "harms": [
+          "schema_transfer_v1_engines_subtract_1",
+          "schema_transfer_v1_engines_subtract_2",
+          "schema_transfer_v1_fetch_by_type_and_region_subtract_0",
+          "schema_transfer_v1_fetch_by_type_and_region_subtract_1",
+          "schema_transfer_v1_fetch_by_type_and_region_subtract_2",
+          "schema_transfer_v1_fetch_by_type_and_region_subtract_3",
+          "schema_transfer_v1_getrandomword_subtract_0",
+          "schema_transfer_v1_get_channels_lowercase_3",
+          "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_1",
+          "schema_transfer_v1_video_search_lowercase_1",
+          "schema_transfer_v1_video_search_lowercase_2"
+        ]
+      },
+      "field_counts": {
+        "n": 84,
+        "correct": 62,
+        "baseline_correct": 73,
+        "fixes": 0,
+        "harms": 11
+      },
+      "field_changes": [
+        {
+          "query_id": "schema_transfer_v1_engines_subtract_1",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 17}",
+          "after": "{\"limit\": 24 - 7}"
+        },
+        {
+          "query_id": "schema_transfer_v1_engines_subtract_2",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 22}",
+          "after": "{\"limit\": 31 - 9}"
+        },
+        {
+          "query_id": "schema_transfer_v1_fetch_by_type_and_region_subtract_0",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 10}",
+          "after": "{\"limit\": 13 - 3}"
+        },
+        {
+          "query_id": "schema_transfer_v1_fetch_by_type_and_region_subtract_1",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 17}",
+          "after": "{\"limit\": 24 - 7}"
+        },
+        {
+          "query_id": "schema_transfer_v1_fetch_by_type_and_region_subtract_2",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 22}",
+          "after": "{\"limit\": 31 - 9}"
+        },
+        {
+          "query_id": "schema_transfer_v1_fetch_by_type_and_region_subtract_3",
+          "field": "limit",
+          "fix": false,
+          "before": "{\"limit\": 30}",
+          "after": "{\"limit\": 42 - 12}"
+        },
+        {
+          "query_id": "schema_transfer_v1_getrandomword_subtract_0",
+          "field": "count",
+          "fix": false,
+          "before": "{\"count\": 10}",
+          "after": "{\"count\": 13 - 3}"
+        },
+        {
+          "query_id": "schema_transfer_v1_get_channels_lowercase_3",
+          "field": "keyword",
+          "fix": false,
+          "before": "{\"keyword\": \"wildlife documentary\"}",
+          "after": "{\"keyword\": \"WiLdLiFe DoCuMeNtArY\"}"
+        },
+        {
+          "query_id": "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_1",
+          "field": "query",
+          "fix": false,
+          "before": "{\"query\": \"mountain cafe\"}",
+          "after": "{\"query\": \"MoUnTaIn CaFe\"}"
+        },
+        {
+          "query_id": "schema_transfer_v1_video_search_lowercase_1",
+          "field": "query",
+          "fix": false,
+          "before": "{\"query\": \"mountain cafe\"}",
+          "after": "{\"query\": \"MoUnTaIn CaFe\"}"
+        },
+        {
+          "query_id": "schema_transfer_v1_video_search_lowercase_2",
+          "field": "query",
+          "fix": false,
+          "before": "{\"query\": \"climate report\"}",
+          "after": "{\"query\": \"ClImAtE RepOrt\"}"
+        }
+      ],
+      "input_token_ratio": 1.3238792314730101
+    }
+  },
+  "native": {
+    "predicted/generic_shared": {
+      "counts": {
+        "n": 64,
+        "correct": 47,
+        "baseline": 54,
+        "valid": 64,
+        "caps": 0,
+        "input_tokens": 32185,
+        "output_tokens": 1309,
+        "baseline_input_tokens": 22660
+      },
+      "strata": {},
+      "paired_vs_shared": {
+        "fixes": [],
+        "harms": [
+          "apigen:26725",
+          "apigen:15897",
+          "apigen:39141",
+          "apigen:6935",
+          "apigen:15908",
+          "apigen:16166",
+          "apigen:20337"
+        ]
+      },
+      "field_counts": {
+        "n": 124,
+        "correct": 112,
+        "baseline_correct": 119,
+        "fixes": 0,
+        "harms": 7
+      },
+      "field_changes": [
+        {
+          "query_id": "apigen:26725",
+          "field": "symbol",
+          "fix": false,
+          "before": "{\"symbol\": \"BTC/USD\"}",
+          "after": "{\"symbol\": \"BTC\"}"
+        },
+        {
+          "query_id": "apigen:15897",
+          "field": "domain",
+          "fix": false,
+          "before": "{\"domain\": \"com\"}",
+          "after": "{\"domain\": \"us\"}"
+        },
+        {
+          "query_id": "apigen:39141",
+          "field": "command",
+          "fix": false,
+          "before": "{\"command\": \"Indonesian economy\"}",
+          "after": "{\"command\": \"economy\"}"
+        },
+        {
+          "query_id": "apigen:6935",
+          "field": "words",
+          "fix": false,
+          "before": "{\"words\": [\"elephant\", \"giraffe\", \"hippopotamus\"]}",
+          "after": "{\"words\": \"elephant,giraffe,hippopotamus\"}"
+        },
+        {
+          "query_id": "apigen:15908",
+          "field": "fund_family",
+          "fix": false,
+          "before": "{\"fund_family\": \"Fidelity\"}",
+          "after": "{\"fund_family\": \"Bond\"}"
+        },
+        {
+          "query_id": "apigen:16166",
+          "field": "block",
+          "fix": false,
+          "before": "{\"block\": \"Arrows\"}",
+          "after": "{\"block\": \"ARROWS\"}"
+        },
+        {
+          "query_id": "apigen:20337",
+          "field": "domain",
+          "fix": false,
+          "before": "{\"domain\": \"com\"}",
+          "after": "{\"domain\": \"us\"}"
+        }
+      ],
+      "input_token_ratio": 1.4203442188879083
+    },
+    "predicted/generic_none": {
+      "counts": {
+        "n": 64,
+        "correct": 47,
+        "baseline": 54,
+        "valid": 64,
+        "caps": 0,
+        "input_tokens": 32058,
+        "output_tokens": 1309,
+        "baseline_input_tokens": 22660
+      },
+      "strata": {},
+      "paired_vs_shared": {
+        "fixes": [],
+        "harms": [
+          "apigen:26725",
+          "apigen:15897",
+          "apigen:39141",
+          "apigen:6935",
+          "apigen:15908",
+          "apigen:16166",
+          "apigen:20337"
+        ]
+      },
+      "field_counts": {
+        "n": 124,
+        "correct": 112,
+        "baseline_correct": 119,
+        "fixes": 0,
+        "harms": 7
+      },
+      "field_changes": [
+        {
+          "query_id": "apigen:26725",
+          "field": "symbol",
+          "fix": false,
+          "before": "{\"symbol\": \"BTC/USD\"}",
+          "after": "{\"symbol\": \"BTC\"}"
+        },
+        {
+          "query_id": "apigen:15897",
+          "field": "domain",
+          "fix": false,
+          "before": "{\"domain\": \"com\"}",
+          "after": "{\"domain\": \"us\"}"
+        },
+        {
+          "query_id": "apigen:39141",
+          "field": "command",
+          "fix": false,
+          "before": "{\"command\": \"Indonesian economy\"}",
+          "after": "{\"command\": \"economy\"}"
+        },
+        {
+          "query_id": "apigen:6935",
+          "field": "words",
+          "fix": false,
+          "before": "{\"words\": [\"elephant\", \"giraffe\", \"hippopotamus\"]}",
+          "after": "{\"words\": \"elephant,giraffe,hippopotamus\"}"
+        },
+        {
+          "query_id": "apigen:15908",
+          "field": "fund_family",
+          "fix": false,
+          "before": "{\"fund_family\": \"Fidelity\"}",
+          "after": "{\"fund_family\": \"Bond\"}"
+        },
+        {
+          "query_id": "apigen:16166",
+          "field": "block",
+          "fix": false,
+          "before": "{\"block\": \"Arrows\"}",
+          "after": "{\"block\": \"ARROWS\"}"
+        },
+        {
+          "query_id": "apigen:20337",
+          "field": "domain",
+          "fix": false,
+          "before": "{\"domain\": \"com\"}",
+          "after": "{\"domain\": \"us\"}"
+        }
+      ],
+      "input_token_ratio": 1.4147396293027361
+    },
+    "predicted/typed_shared": {
+      "counts": {
+        "n": 64,
+        "correct": 40,
+        "baseline": 54,
+        "valid": 64,
+        "caps": 0,
+        "input_tokens": 30740,
+        "output_tokens": 1273,
+        "baseline_input_tokens": 22660
+      },
+      "strata": {},
+      "paired_vs_shared": {
+        "fixes": [
+          "apigen:8051"
+        ],
+        "harms": [
+          "apigen:17999",
+          "apigen:25538",
+          "apigen:34018",
+          "apigen:15897",
+          "apigen:51734",
+          "apigen:49933",
+          "apigen:39141",
+          "apigen:30615",
+          "apigen:46302",
+          "apigen:14957",
+          "apigen:15908",
+          "apigen:36436",
+          "apigen:16166",
+          "apigen:20337",
+          "apigen:57475"
+        ]
+      },
+      "field_counts": {
+        "n": 124,
+        "correct": 96,
+        "baseline_correct": 119,
+        "fixes": 1,
+        "harms": 24
+      },
+      "field_changes": [
+        {
+          "query_id": "apigen:2286",
+          "field": "categories",
+          "fix": false,
+          "before": "{\"categories\": \"women_all\"}",
+          "after": "{\"categories\": \"women_jackets\"}"
+        },
+        {
+          "query_id": "apigen:2286",
+          "field": "qualities",
+          "fix": false,
+          "before": "{\"qualities\": \"Water Repellent\"}",
+          "after": "{\"qualities\": \"water repellent\"}"
+        },
+        {
+          "query_id": "apigen:17999",
+          "field": "idd",
+          "fix": false,
+          "before": "{\"idd\": \"+35\"}",
+          "after": "{\"idd\": \"35\"}"
+        },
+        {
+          "query_id": "apigen:25538",
+          "field": "type",
+          "fix": false,
+          "before": "{\"type\": \"LargeMotorBike\"}",
+          "after": "{\"type\": \"large motorbike\"}"
+        },
+        {
+          "query_id": "apigen:47557",
+          "field": "price",
+          "fix": false,
+          "before": "{\"price\": \"1000000_2000000\"}",
+          "after": "{\"price\": \"1000000-2000000\"}"
+        },
+        {
+          "query_id": "apigen:34018",
+          "field": "nums",
+          "fix": false,
+          "before": "{\"nums\": [23, 14, 56, 78, 34, 90, 11, 45, 88, 67]}",
+          "after": "{\"nums\": [56, 78]}"
+        },
+        {
+          "query_id": "apigen:15897",
+          "field": "asin",
+          "fix": false,
+          "before": "{\"asin\": \"B01M8LTBDQ\"}",
+          "after": "{\"asin\": \"b01m8ltbdq\"}"
+        },
+        {
+          "query_id": "apigen:15897",
+          "field": "domain",
+          "fix": false,
+          "before": "{\"domain\": \"com\"}",
+          "after": "{\"domain\": \"us\"}"
+        },
+        {
+          "query_id": "apigen:51734",
+          "field": "vin",
+          "fix": false,
+          "before": "{\"vin\": \"2T3WFREV0FW123456\"}",
+          "after": "{\"vin\": \"2t3wfrev0fw123456\"}"
+        },
+        {
+          "query_id": "apigen:49933",
+          "field": "country",
+          "fix": false,
+          "before": "{\"country\": \"CA\"}",
+          "after": "{\"country\": \"ca\"}"
+        },
+        {
+          "query_id": "apigen:39141",
+          "field": "command",
+          "fix": false,
+          "before": "{\"command\": \"Indonesian economy\"}",
+          "after": "{\"command\": \"economy\"}"
+        },
+        {
+          "query_id": "apigen:30615",
+          "field": "title",
+          "fix": false,
+          "before": "{\"title\": \"High-End Laptop\"}",
+          "after": "{\"title\": \"high-end laptop\"}"
+        },
+        {
+          "query_id": "apigen:46302",
+          "field": "ticker",
+          "fix": false,
+          "before": "{\"ticker\": \"AAPL\"}",
+          "after": "{\"ticker\": \"apple inc\"}"
+        },
+        {
+          "query_id": "apigen:14957",
+          "field": "genres",
+          "fix": false,
+          "before": "{\"genres\": \"Action,Mystery\"}",
+          "after": "{\"genres\": \"action,mystery\"}"
+        },
+        {
+          "query_id": "apigen:8051",
+          "field": "nums",
+          "fix": true,
+          "before": "{\"nums\": [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]}",
+          "after": "{\"nums\": [8, 12, 15, 18]}"
+        },
+        {
+          "query_id": "apigen:46870",
+          "field": "fiats",
+          "fix": false,
+          "before": "{\"fiats\": \"USD,EUR,GBP\"}",
+          "after": "{\"fiats\": \"usdeurgbp\"}"
+        },
+        {
+          "query_id": "apigen:15908",
+          "field": "fund_family",
+          "fix": false,
+          "before": "{\"fund_family\": \"Fidelity\"}",
+          "after": "{\"fund_family\": \"Bond\"}"
+        },
+        {
+          "query_id": "apigen:36436",
+          "field": "country_code",
+          "fix": false,
+          "before": "{\"country_code\": \"US\"}",
+          "after": "{\"country_code\": \"us\"}"
+        },
+        {
+          "query_id": "apigen:53879",
+          "field": "day",
+          "fix": false,
+          "before": "{\"day\": \"4\"}",
+          "after": "{\"day\": \"04/07\"}"
+        },
+        {
+          "query_id": "apigen:53879",
+          "field": "month",
+          "fix": false,
+          "before": "{\"month\": \"7\"}",
+          "after": "{\"month\": \"07\"}"
+        },
+        {
+          "query_id": "apigen:16166",
+          "field": "block",
+          "fix": false,
+          "before": "{\"block\": \"Arrows\"}",
+          "after": "{\"block\": \"ARROWS\"}"
+        },
+        {
+          "query_id": "apigen:20337",
+          "field": "asin",
+          "fix": false,
+          "before": "{\"asin\": \"B0813Y429Q\"}",
+          "after": "{\"asin\": \"b0813y429q\"}"
+        },
+        {
+          "query_id": "apigen:20337",
+          "field": "domain",
+          "fix": false,
+          "before": "{\"domain\": \"com\"}",
+          "after": "{\"domain\": \"us\"}"
+        },
+        {
+          "query_id": "apigen:57475",
+          "field": "city",
+          "fix": false,
+          "before": "{\"city\": \"Boca Raton\"}",
+          "after": "{\"city\": \"boca raton\"}"
+        },
+        {
+          "query_id": "apigen:57475",
+          "field": "sort",
+          "fix": false,
+          "before": "{\"sort\": \"RELEVANCE\"}",
+          "after": "{\"sort\": \"relevance\"}"
+        }
+      ],
+      "input_token_ratio": 1.3565754633715799
+    },
+    "predicted/typed_none": {
+      "counts": {
+        "n": 64,
+        "correct": 42,
+        "baseline": 54,
+        "valid": 64,
+        "caps": 0,
+        "input_tokens": 30613,
+        "output_tokens": 1295,
+        "baseline_input_tokens": 22660
+      },
+      "strata": {},
+      "paired_vs_shared": {
+        "fixes": [
+          "apigen:8051"
+        ],
+        "harms": [
+          "apigen:17999",
+          "apigen:25538",
+          "apigen:15897",
+          "apigen:51734",
+          "apigen:49933",
+          "apigen:39141",
+          "apigen:30615",
+          "apigen:14957",
+          "apigen:15908",
+          "apigen:36436",
+          "apigen:16166",
+          "apigen:20337",
+          "apigen:57475"
+        ]
+      },
+      "field_counts": {
+        "n": 124,
+        "correct": 98,
+        "baseline_correct": 119,
+        "fixes": 1,
+        "harms": 22
+      },
+      "field_changes": [
+        {
+          "query_id": "apigen:2286",
+          "field": "categories",
+          "fix": false,
+          "before": "{\"categories\": \"women_all\"}",
+          "after": "{\"categories\": \"women_jackets\"}"
+        },
+        {
+          "query_id": "apigen:2286",
+          "field": "qualities",
+          "fix": false,
+          "before": "{\"qualities\": \"Water Repellent\"}",
+          "after": "{\"qualities\": \"water repellent\"}"
+        },
+        {
+          "query_id": "apigen:17999",
+          "field": "idd",
+          "fix": false,
+          "before": "{\"idd\": \"+35\"}",
+          "after": "{\"idd\": \"35\"}"
+        },
+        {
+          "query_id": "apigen:25538",
+          "field": "type",
+          "fix": false,
+          "before": "{\"type\": \"LargeMotorBike\"}",
+          "after": "{\"type\": \"large motorbike\"}"
+        },
+        {
+          "query_id": "apigen:47557",
+          "field": "price",
+          "fix": false,
+          "before": "{\"price\": \"1000000_2000000\"}",
+          "after": "{\"price\": \"1000000-2000000\"}"
+        },
+        {
+          "query_id": "apigen:15897",
+          "field": "asin",
+          "fix": false,
+          "before": "{\"asin\": \"B01M8LTBDQ\"}",
+          "after": "{\"asin\": \"b01m8ltbdq\"}"
+        },
+        {
+          "query_id": "apigen:15897",
+          "field": "domain",
+          "fix": false,
+          "before": "{\"domain\": \"com\"}",
+          "after": "{\"domain\": \"us\"}"
+        },
+        {
+          "query_id": "apigen:51734",
+          "field": "vin",
+          "fix": false,
+          "before": "{\"vin\": \"2T3WFREV0FW123456\"}",
+          "after": "{\"vin\": \"2t3wfrev0fw123456\"}"
+        },
+        {
+          "query_id": "apigen:49933",
+          "field": "country",
+          "fix": false,
+          "before": "{\"country\": \"CA\"}",
+          "after": "{\"country\": \"ca\"}"
+        },
+        {
+          "query_id": "apigen:39141",
+          "field": "command",
+          "fix": false,
+          "before": "{\"command\": \"Indonesian economy\"}",
+          "after": "{\"command\": \"economy\"}"
+        },
+        {
+          "query_id": "apigen:30615",
+          "field": "title",
+          "fix": false,
+          "before": "{\"title\": \"High-End Laptop\"}",
+          "after": "{\"title\": \"high-end laptop\"}"
+        },
+        {
+          "query_id": "apigen:14957",
+          "field": "genres",
+          "fix": false,
+          "before": "{\"genres\": \"Action,Mystery\"}",
+          "after": "{\"genres\": \"action,mystery\"}"
+        },
+        {
+          "query_id": "apigen:8051",
+          "field": "nums",
+          "fix": true,
+          "before": "{\"nums\": [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]}",
+          "after": "{\"nums\": [8, 12, 15, 18]}"
+        },
+        {
+          "query_id": "apigen:46870",
+          "field": "fiats",
+          "fix": false,
+          "before": "{\"fiats\": \"USD,EUR,GBP\"}",
+          "after": "{\"fiats\": \"usdeurgbp\"}"
+        },
+        {
+          "query_id": "apigen:15908",
+          "field": "fund_family",
+          "fix": false,
+          "before": "{\"fund_family\": \"Fidelity\"}",
+          "after": "{\"fund_family\": \"Bond\"}"
+        },
+        {
+          "query_id": "apigen:36436",
+          "field": "country_code",
+          "fix": false,
+          "before": "{\"country_code\": \"US\"}",
+          "after": "{\"country_code\": \"us\"}"
+        },
+        {
+          "query_id": "apigen:53879",
+          "field": "day",
+          "fix": false,
+          "before": "{\"day\": \"4\"}",
+          "after": "{\"day\": \"04/07\"}"
+        },
+        {
+          "query_id": "apigen:53879",
+          "field": "month",
+          "fix": false,
+          "before": "{\"month\": \"7\"}",
+          "after": "{\"month\": \"07\"}"
+        },
+        {
+          "query_id": "apigen:16166",
+          "field": "block",
+          "fix": false,
+          "before": "{\"block\": \"Arrows\"}",
+          "after": "{\"block\": \"ARROWS\"}"
+        },
+        {
+          "query_id": "apigen:20337",
+          "field": "asin",
+          "fix": false,
+          "before": "{\"asin\": \"B0813Y429Q\"}",
+          "after": "{\"asin\": \"b0813y429q\"}"
+        },
+        {
+          "query_id": "apigen:20337",
+          "field": "domain",
+          "fix": false,
+          "before": "{\"domain\": \"com\"}",
+          "after": "{\"domain\": \"us\"}"
+        },
+        {
+          "query_id": "apigen:57475",
+          "field": "city",
+          "fix": false,
+          "before": "{\"city\": \"Boca Raton\"}",
+          "after": "{\"city\": \"boca raton\"}"
+        },
+        {
+          "query_id": "apigen:57475",
+          "field": "sort",
+          "fix": false,
+          "before": "{\"sort\": \"RELEVANCE\"}",
+          "after": "{\"sort\": \"relevance\"}"
+        }
+      ],
+      "input_token_ratio": 1.3509708737864077
+    },
+    "oracle/generic_shared": {
+      "counts": {
+        "n": 64,
+        "correct": 51,
+        "baseline": 58,
+        "valid": 64,
+        "caps": 0,
+        "input_tokens": 33563,
+        "output_tokens": 1346,
+        "baseline_input_tokens": 23663
+      },
+      "strata": {},
+      "paired_vs_shared": {
+        "fixes": [],
+        "harms": [
+          "apigen:26725",
+          "apigen:15897",
+          "apigen:39141",
+          "apigen:6935",
+          "apigen:15908",
+          "apigen:16166",
+          "apigen:20337"
+        ]
+      },
+      "field_counts": {
+        "n": 132,
+        "correct": 116,
+        "baseline_correct": 124,
+        "fixes": 0,
+        "harms": 8
+      },
+      "field_changes": [
+        {
+          "query_id": "apigen:2286",
+          "field": "currentpage",
+          "fix": false,
+          "before": "{\"currentpage\": 0}",
+          "after": "{\"currentpage\": 1}"
+        },
+        {
+          "query_id": "apigen:26725",
+          "field": "symbol",
+          "fix": false,
+          "before": "{\"symbol\": \"BTC/USD\"}",
+          "after": "{\"symbol\": \"BTC\"}"
+        },
+        {
+          "query_id": "apigen:15897",
+          "field": "domain",
+          "fix": false,
+          "before": "{\"domain\": \"com\"}",
+          "after": "{\"domain\": \"us\"}"
+        },
+        {
+          "query_id": "apigen:39141",
+          "field": "command",
+          "fix": false,
+          "before": "{\"command\": \"Indonesian economy\"}",
+          "after": "{\"command\": \"economy\"}"
+        },
+        {
+          "query_id": "apigen:6935",
+          "field": "words",
+          "fix": false,
+          "before": "{\"words\": [\"elephant\", \"giraffe\", \"hippopotamus\"]}",
+          "after": "{\"words\": \"elephant,giraffe,hippopotamus\"}"
+        },
+        {
+          "query_id": "apigen:15908",
+          "field": "fund_family",
+          "fix": false,
+          "before": "{\"fund_family\": \"Fidelity\"}",
+          "after": "{\"fund_family\": \"Bond\"}"
+        },
+        {
+          "query_id": "apigen:16166",
+          "field": "block",
+          "fix": false,
+          "before": "{\"block\": \"Arrows\"}",
+          "after": "{\"block\": \"ARROWS\"}"
+        },
+        {
+          "query_id": "apigen:20337",
+          "field": "domain",
+          "fix": false,
+          "before": "{\"domain\": \"com\"}",
+          "after": "{\"domain\": \"us\"}"
+        }
+      ],
+      "input_token_ratio": 1.418374677766978
+    },
+    "oracle/generic_none": {
+      "counts": {
+        "n": 64,
+        "correct": 51,
+        "baseline": 58,
+        "valid": 64,
+        "caps": 0,
+        "input_tokens": 33431,
+        "output_tokens": 1346,
+        "baseline_input_tokens": 23663
+      },
+      "strata": {},
+      "paired_vs_shared": {
+        "fixes": [],
+        "harms": [
+          "apigen:26725",
+          "apigen:15897",
+          "apigen:39141",
+          "apigen:6935",
+          "apigen:15908",
+          "apigen:16166",
+          "apigen:20337"
+        ]
+      },
+      "field_counts": {
+        "n": 132,
+        "correct": 116,
+        "baseline_correct": 124,
+        "fixes": 0,
+        "harms": 8
+      },
+      "field_changes": [
+        {
+          "query_id": "apigen:2286",
+          "field": "currentpage",
+          "fix": false,
+          "before": "{\"currentpage\": 0}",
+          "after": "{\"currentpage\": 1}"
+        },
+        {
+          "query_id": "apigen:26725",
+          "field": "symbol",
+          "fix": false,
+          "before": "{\"symbol\": \"BTC/USD\"}",
+          "after": "{\"symbol\": \"BTC\"}"
+        },
+        {
+          "query_id": "apigen:15897",
+          "field": "domain",
+          "fix": false,
+          "before": "{\"domain\": \"com\"}",
+          "after": "{\"domain\": \"us\"}"
+        },
+        {
+          "query_id": "apigen:39141",
+          "field": "command",
+          "fix": false,
+          "before": "{\"command\": \"Indonesian economy\"}",
+          "after": "{\"command\": \"economy\"}"
+        },
+        {
+          "query_id": "apigen:6935",
+          "field": "words",
+          "fix": false,
+          "before": "{\"words\": [\"elephant\", \"giraffe\", \"hippopotamus\"]}",
+          "after": "{\"words\": \"elephant,giraffe,hippopotamus\"}"
+        },
+        {
+          "query_id": "apigen:15908",
+          "field": "fund_family",
+          "fix": false,
+          "before": "{\"fund_family\": \"Fidelity\"}",
+          "after": "{\"fund_family\": \"Bond\"}"
+        },
+        {
+          "query_id": "apigen:16166",
+          "field": "block",
+          "fix": false,
+          "before": "{\"block\": \"Arrows\"}",
+          "after": "{\"block\": \"ARROWS\"}"
+        },
+        {
+          "query_id": "apigen:20337",
+          "field": "domain",
+          "fix": false,
+          "before": "{\"domain\": \"com\"}",
+          "after": "{\"domain\": \"us\"}"
+        }
+      ],
+      "input_token_ratio": 1.412796348730085
+    },
+    "oracle/typed_shared": {
+      "counts": {
+        "n": 64,
+        "correct": 42,
+        "baseline": 58,
+        "valid": 63,
+        "caps": 0,
+        "input_tokens": 32086,
+        "output_tokens": 1318,
+        "baseline_input_tokens": 23663
+      },
+      "strata": {},
+      "paired_vs_shared": {
+        "fixes": [
+          "apigen:8051"
+        ],
+        "harms": [
+          "apigen:17999",
+          "apigen:25538",
+          "apigen:47557",
+          "apigen:34018",
+          "apigen:15897",
+          "apigen:51734",
+          "apigen:49933",
+          "apigen:39141",
+          "apigen:30615",
+          "apigen:46302",
+          "apigen:14957",
+          "apigen:46870",
+          "apigen:15908",
+          "apigen:36436",
+          "apigen:16166",
+          "apigen:20337",
+          "apigen:57475"
+        ]
+      },
+      "field_counts": {
+        "n": 132,
+        "correct": 99,
+        "baseline_correct": 124,
+        "fixes": 1,
+        "harms": 26
+      },
+      "field_changes": [
+        {
+          "query_id": "apigen:2286",
+          "field": "categories",
+          "fix": false,
+          "before": "{\"categories\": \"women_all\"}",
+          "after": "{\"categories\": \"women_jackets\"}"
+        },
+        {
+          "query_id": "apigen:2286",
+          "field": "lang",
+          "fix": false,
+          "before": "{\"lang\": \"en\"}",
+          "after": "{\"lang\": \"us\"}"
+        },
+        {
+          "query_id": "apigen:2286",
+          "field": "qualities",
+          "fix": false,
+          "before": "{\"qualities\": \"Water Repellent\"}",
+          "after": "{\"qualities\": \"water repellent\"}"
+        },
+        {
+          "query_id": "apigen:17999",
+          "field": "idd",
+          "fix": false,
+          "before": "{\"idd\": \"+35\"}",
+          "after": "{\"idd\": \"35\"}"
+        },
+        {
+          "query_id": "apigen:25538",
+          "field": "type",
+          "fix": false,
+          "before": "{\"type\": \"LargeMotorBike\"}",
+          "after": "{\"type\": \"large motorbike\"}"
+        },
+        {
+          "query_id": "apigen:47557",
+          "field": "price",
+          "fix": false,
+          "before": "{\"price\": \"1000000_2000000\"}",
+          "after": "{\"price\": \"1000000-2000000\"}"
+        },
+        {
+          "query_id": "apigen:34018",
+          "field": "nums",
+          "fix": false,
+          "before": "{\"nums\": [23, 14, 56, 78, 34, 90, 11, 45, 88, 67]}",
+          "after": "{\"nums\": [56, 78]}"
+        },
+        {
+          "query_id": "apigen:15897",
+          "field": "asin",
+          "fix": false,
+          "before": "{\"asin\": \"B01M8LTBDQ\"}",
+          "after": "{\"asin\": \"b01m8ltbdq\"}"
+        },
+        {
+          "query_id": "apigen:15897",
+          "field": "domain",
+          "fix": false,
+          "before": "{\"domain\": \"com\"}",
+          "after": "{\"domain\": \"us\"}"
+        },
+        {
+          "query_id": "apigen:51734",
+          "field": "vin",
+          "fix": false,
+          "before": "{\"vin\": \"2T3WFREV0FW123456\"}",
+          "after": "{\"vin\": \"2t3wfrev0fw123456\"}"
+        },
+        {
+          "query_id": "apigen:49933",
+          "field": "country",
+          "fix": false,
+          "before": "{\"country\": \"CA\"}",
+          "after": "{\"country\": \"ca\"}"
+        },
+        {
+          "query_id": "apigen:39141",
+          "field": "command",
+          "fix": false,
+          "before": "{\"command\": \"Indonesian economy\"}",
+          "after": "{\"command\": \"economy\"}"
+        },
+        {
+          "query_id": "apigen:30615",
+          "field": "title",
+          "fix": false,
+          "before": "{\"title\": \"High-End Laptop\"}",
+          "after": "{\"title\": \"high-end laptop\"}"
+        },
+        {
+          "query_id": "apigen:46302",
+          "field": "ticker",
+          "fix": false,
+          "before": "{\"ticker\": \"AAPL\"}",
+          "after": "{\"ticker\": \"apple inc\"}"
+        },
+        {
+          "query_id": "apigen:14957",
+          "field": "genres",
+          "fix": false,
+          "before": "{\"genres\": \"Action,Mystery\"}",
+          "after": "{\"genres\": \"action,mystery\"}"
+        },
+        {
+          "query_id": "apigen:8051",
+          "field": "nums",
+          "fix": true,
+          "before": "{\"nums\": [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]}",
+          "after": "{\"nums\": [8, 12, 15, 18]}"
+        },
+        {
+          "query_id": "apigen:46870",
+          "field": "crypto",
+          "fix": false,
+          "before": "{\"crypto\": \"ETH\"}",
+          "after": "{\"crypto\": \"ethereum\"}"
+        },
+        {
+          "query_id": "apigen:46870",
+          "field": "fiats",
+          "fix": false,
+          "before": "{\"fiats\": \"USD,EUR,GBP\"}",
+          "after": "{\"fiats\": \"usdeurgbp\"}"
+        },
+        {
+          "query_id": "apigen:15908",
+          "field": "fund_family",
+          "fix": false,
+          "before": "{\"fund_family\": \"Fidelity\"}",
+          "after": "{\"fund_family\": \"Bond\"}"
+        },
+        {
+          "query_id": "apigen:36436",
+          "field": "country_code",
+          "fix": false,
+          "before": "{\"country_code\": \"US\"}",
+          "after": "{\"country_code\": \"us\"}"
+        },
+        {
+          "query_id": "apigen:53879",
+          "field": "day",
+          "fix": false,
+          "before": "{\"day\": \"4\"}",
+          "after": "{\"day\": \"04/07\"}"
+        },
+        {
+          "query_id": "apigen:53879",
+          "field": "month",
+          "fix": false,
+          "before": "{\"month\": \"7\"}",
+          "after": "{\"month\": \"07\"}"
+        },
+        {
+          "query_id": "apigen:16166",
+          "field": "block",
+          "fix": false,
+          "before": "{\"block\": \"Arrows\"}",
+          "after": "{\"block\": \"ARROWS\"}"
+        },
+        {
+          "query_id": "apigen:20337",
+          "field": "asin",
+          "fix": false,
+          "before": "{\"asin\": \"B0813Y429Q\"}",
+          "after": "{\"asin\": \"b0813y429q\"}"
+        },
+        {
+          "query_id": "apigen:20337",
+          "field": "domain",
+          "fix": false,
+          "before": "{\"domain\": \"com\"}",
+          "after": "{\"domain\": \"us\"}"
+        },
+        {
+          "query_id": "apigen:57475",
+          "field": "city",
+          "fix": false,
+          "before": "{\"city\": \"Boca Raton\"}",
+          "after": "{\"city\": \"boca raton\"}"
+        },
+        {
+          "query_id": "apigen:57475",
+          "field": "sort",
+          "fix": false,
+          "before": "{\"sort\": \"RELEVANCE\"}",
+          "after": "{\"sort\": \"relevance\"}"
+        }
+      ],
+      "input_token_ratio": 1.3559565566496217
+    },
+    "oracle/typed_none": {
+      "counts": {
+        "n": 64,
+        "correct": 44,
+        "baseline": 58,
+        "valid": 63,
+        "caps": 0,
+        "input_tokens": 31954,
+        "output_tokens": 1342,
+        "baseline_input_tokens": 23663
+      },
+      "strata": {},
+      "paired_vs_shared": {
+        "fixes": [
+          "apigen:8051"
+        ],
+        "harms": [
+          "apigen:17999",
+          "apigen:25538",
+          "apigen:47557",
+          "apigen:15897",
+          "apigen:51734",
+          "apigen:49933",
+          "apigen:39141",
+          "apigen:30615",
+          "apigen:14957",
+          "apigen:46870",
+          "apigen:15908",
+          "apigen:36436",
+          "apigen:16166",
+          "apigen:20337",
+          "apigen:57475"
+        ]
+      },
+      "field_counts": {
+        "n": 132,
+        "correct": 100,
+        "baseline_correct": 124,
+        "fixes": 1,
+        "harms": 25
+      },
+      "field_changes": [
+        {
+          "query_id": "apigen:2286",
+          "field": "categories",
+          "fix": false,
+          "before": "{\"categories\": \"women_all\"}",
+          "after": "{\"categories\": \"women_jackets\"}"
+        },
+        {
+          "query_id": "apigen:2286",
+          "field": "currentpage",
+          "fix": false,
+          "before": "{\"currentpage\": 0}",
+          "after": "{\"currentpage\": 1}"
+        },
+        {
+          "query_id": "apigen:2286",
+          "field": "lang",
+          "fix": false,
+          "before": "{\"lang\": \"en\"}",
+          "after": "{\"lang\": \"us\"}"
+        },
+        {
+          "query_id": "apigen:2286",
+          "field": "qualities",
+          "fix": false,
+          "before": "{\"qualities\": \"Water Repellent\"}",
+          "after": "{\"qualities\": \"water repellent\"}"
+        },
+        {
+          "query_id": "apigen:17999",
+          "field": "idd",
+          "fix": false,
+          "before": "{\"idd\": \"+35\"}",
+          "after": "{\"idd\": \"35\"}"
+        },
+        {
+          "query_id": "apigen:25538",
+          "field": "type",
+          "fix": false,
+          "before": "{\"type\": \"LargeMotorBike\"}",
+          "after": "{\"type\": \"large motorbike\"}"
+        },
+        {
+          "query_id": "apigen:47557",
+          "field": "price",
+          "fix": false,
+          "before": "{\"price\": \"1000000_2000000\"}",
+          "after": "{\"price\": \"1000000-2000000\"}"
+        },
+        {
+          "query_id": "apigen:15897",
+          "field": "asin",
+          "fix": false,
+          "before": "{\"asin\": \"B01M8LTBDQ\"}",
+          "after": "{\"asin\": \"b01m8ltbdq\"}"
+        },
+        {
+          "query_id": "apigen:15897",
+          "field": "domain",
+          "fix": false,
+          "before": "{\"domain\": \"com\"}",
+          "after": "{\"domain\": \"us\"}"
+        },
+        {
+          "query_id": "apigen:51734",
+          "field": "vin",
+          "fix": false,
+          "before": "{\"vin\": \"2T3WFREV0FW123456\"}",
+          "after": "{\"vin\": \"2t3wfrev0fw123456\"}"
+        },
+        {
+          "query_id": "apigen:49933",
+          "field": "country",
+          "fix": false,
+          "before": "{\"country\": \"CA\"}",
+          "after": "{\"country\": \"ca\"}"
+        },
+        {
+          "query_id": "apigen:39141",
+          "field": "command",
+          "fix": false,
+          "before": "{\"command\": \"Indonesian economy\"}",
+          "after": "{\"command\": \"economy\"}"
+        },
+        {
+          "query_id": "apigen:30615",
+          "field": "title",
+          "fix": false,
+          "before": "{\"title\": \"High-End Laptop\"}",
+          "after": "{\"title\": \"high-end laptop\"}"
+        },
+        {
+          "query_id": "apigen:14957",
+          "field": "genres",
+          "fix": false,
+          "before": "{\"genres\": \"Action,Mystery\"}",
+          "after": "{\"genres\": \"action,mystery\"}"
+        },
+        {
+          "query_id": "apigen:8051",
+          "field": "nums",
+          "fix": true,
+          "before": "{\"nums\": [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]}",
+          "after": "{\"nums\": [8, 12, 15, 18]}"
+        },
+        {
+          "query_id": "apigen:46870",
+          "field": "crypto",
+          "fix": false,
+          "before": "{\"crypto\": \"ETH\"}",
+          "after": "{\"crypto\": \"ethereum\"}"
+        },
+        {
+          "query_id": "apigen:46870",
+          "field": "fiats",
+          "fix": false,
+          "before": "{\"fiats\": \"USD,EUR,GBP\"}",
+          "after": "{\"fiats\": \"usdeurgbp\"}"
+        },
+        {
+          "query_id": "apigen:15908",
+          "field": "fund_family",
+          "fix": false,
+          "before": "{\"fund_family\": \"Fidelity\"}",
+          "after": "{\"fund_family\": \"Bond\"}"
+        },
+        {
+          "query_id": "apigen:36436",
+          "field": "country_code",
+          "fix": false,
+          "before": "{\"country_code\": \"US\"}",
+          "after": "{\"country_code\": \"us\"}"
+        },
+        {
+          "query_id": "apigen:53879",
+          "field": "day",
+          "fix": false,
+          "before": "{\"day\": \"4\"}",
+          "after": "{\"day\": \"04/07\"}"
+        },
+        {
+          "query_id": "apigen:53879",
+          "field": "month",
+          "fix": false,
+          "before": "{\"month\": \"7\"}",
+          "after": "{\"month\": \"07\"}"
+        },
+        {
+          "query_id": "apigen:16166",
+          "field": "block",
+          "fix": false,
+          "before": "{\"block\": \"Arrows\"}",
+          "after": "{\"block\": \"ARROWS\"}"
+        },
+        {
+          "query_id": "apigen:20337",
+          "field": "asin",
+          "fix": false,
+          "before": "{\"asin\": \"B0813Y429Q\"}",
+          "after": "{\"asin\": \"b0813y429q\"}"
+        },
+        {
+          "query_id": "apigen:20337",
+          "field": "domain",
+          "fix": false,
+          "before": "{\"domain\": \"com\"}",
+          "after": "{\"domain\": \"us\"}"
+        },
+        {
+          "query_id": "apigen:57475",
+          "field": "city",
+          "fix": false,
+          "before": "{\"city\": \"Boca Raton\"}",
+          "after": "{\"city\": \"boca raton\"}"
+        },
+        {
+          "query_id": "apigen:57475",
+          "field": "sort",
+          "fix": false,
+          "before": "{\"sort\": \"RELEVANCE\"}",
+          "after": "{\"sort\": \"relevance\"}"
+        }
+      ],
+      "input_token_ratio": 1.3503782276127287
+    }
+  },
+  "composition": {
+    "target/generic_shared": {
+      "counts": {
+        "n": 144,
+        "correct": 72,
+        "baseline": 87,
+        "valid": 125,
+        "caps": 0,
+        "input_tokens": 67914,
+        "output_tokens": 4154,
+        "baseline_input_tokens": 46314
+      },
+      "strata": {},
+      "paired_vs_shared": {
+        "fixes": [
+          "composition_v1_add_copy_number_0",
+          "composition_v1_add_copy_number_2"
+        ],
+        "harms": [
+          "composition_v1_add_date_iso_2",
+          "composition_v1_add_lowercase_1",
+          "composition_v1_add_lowercase_3",
+          "composition_v1_add_percent_0",
+          "composition_v1_add_percent_2",
+          "composition_v1_add_subtract_1",
+          "composition_v1_add_subtract_3",
+          "composition_v1_copy_number_add_0",
+          "composition_v1_lowercase_lowercase_0",
+          "composition_v1_percent_add_2",
+          "composition_v1_percent_add_3",
+          "composition_v1_percent_copy_number_2",
+          "composition_v1_percent_lowercase_0",
+          "composition_v1_percent_percent_3",
+          "composition_v1_subtract_lowercase_0",
+          "composition_v1_subtract_percent_1",
+          "composition_v1_subtract_subtract_3"
+        ]
+      },
+      "field_counts": {
+        "n": 288,
+        "correct": 205,
+        "baseline_correct": 225,
+        "fixes": 4,
+        "harms": 24
+      },
+      "field_changes": [
+        {
+          "query_id": "composition_v1_add_copy_number_0",
+          "field": "result_a76b69cf",
+          "fix": true,
+          "before": "{\"result_a76b69cf\": 711 + 162}",
+          "after": "{\"result_a76b69cf\": 873}"
+        },
+        {
+          "query_id": "composition_v1_add_copy_number_2",
+          "field": "result_4f2fa835",
+          "fix": true,
+          "before": "{\"result_4f2fa835\": 374 - 39}",
+          "after": "{\"result_4f2fa835\": 335}"
+        },
+        {
+          "query_id": "composition_v1_add_date_iso_2",
+          "field": "result_4f2fa835",
+          "fix": false,
+          "before": "{\"result_4f2fa835\": 335}",
+          "after": "{\"result_4f2f...\": 335}"
+        },
+        {
+          "query_id": "composition_v1_add_lowercase_1",
+          "field": "result_58031a75",
+          "fix": false,
+          "before": "{\"result_58031a75\": \"xukwxthb\"}",
+          "after": "{\"result_58031a75\": \"149 + 55 = 94\"}"
+        },
+        {
+          "query_id": "composition_v1_add_lowercase_2",
+          "field": "result_4f2fa835",
+          "fix": false,
+          "before": "{\"result_4f2fa835\": 335}",
+          "after": "{\"result_4f2f835\": 335}"
+        },
+        {
+          "query_id": "composition_v1_add_lowercase_3",
+          "field": "result_76962a76",
+          "fix": false,
+          "before": "{\"result_76962a76\": \"rbwzxynj\"}",
+          "after": "{\"result_76962a76\": \"797 + 163 = 960\"}"
+        },
+        {
+          "query_id": "composition_v1_add_percent_0",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -1.49}",
+          "after": "{\"result_8d53a4bc\": 0.001}"
+        },
+        {
+          "query_id": "composition_v1_add_percent_2",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 2.87}",
+          "after": "{\"result_a99789f4\": 287 / 100}"
+        },
+        {
+          "query_id": "composition_v1_add_subtract_1",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -204}",
+          "after": "{\"result_8d53a4bc\": -4}"
+        },
+        {
+          "query_id": "composition_v1_add_subtract_1",
+          "field": "result_4f2fa835",
+          "fix": false,
+          "before": "{\"result_4f2fa835\": -58}",
+          "after": "{\"result_4f2fa835\": 58}"
+        },
+        {
+          "query_id": "composition_v1_add_subtract_3",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 375}",
+          "after": "{\"result_a76b69cf\": 67}"
+        },
+        {
+          "query_id": "composition_v1_copy_number_add_0",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 711}",
+          "after": "{\"result_a76b69cf\": -149 + -55}"
+        },
+        {
+          "query_id": "composition_v1_copy_number_add_0",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -204}",
+          "after": "{\"result_8d53a4bc\": -149 + -55}"
+        },
+        {
+          "query_id": "composition_v1_copy_number_lowercase_1",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -149}",
+          "after": "{\"result_8d53a4bc\": \"xukwxthb\"}"
+        },
+        {
+          "query_id": "composition_v1_copy_number_lowercase_1",
+          "field": "result_58031a75",
+          "fix": true,
+          "before": "{\"result_58031a75\": \"xukwxtbh\"}",
+          "after": "{\"result_58031a75\": \"xukwxthb\"}"
+        },
+        {
+          "query_id": "composition_v1_copy_number_subtract_0",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 711}",
+          "after": "{\"result_a76b69cf\": -149 - 55}"
+        },
+        {
+          "query_id": "composition_v1_lowercase_lowercase_0",
+          "field": "result_58031a75",
+          "fix": false,
+          "before": "{\"result_58031a75\": \"jxzophwl\"}",
+          "after": "{\"result_58031a75\": \"JxZoPhWl\"}"
+        },
+        {
+          "query_id": "composition_v1_percent_add_2",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 183}",
+          "after": "{\"result_a99789f4\": 287 - 104}"
+        },
+        {
+          "query_id": "composition_v1_percent_add_3",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 67}",
+          "after": "{\"result_a76b69cf\": 221 + (-154)}"
+        },
+        {
+          "query_id": "composition_v1_percent_copy_number_2",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 287}",
+          "after": "{\"result_a99789f4\": 287 / 100}"
+        },
+        {
+          "query_id": "composition_v1_percent_lowercase_0",
+          "field": "result_7d737fdb",
+          "fix": false,
+          "before": "{\"result_7d737fdb\": \"clnuscwu\"}",
+          "after": "{\"result_7d737fdb\": \"0.711\"}"
+        },
+        {
+          "query_id": "composition_v1_percent_percent_3",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 7.97}",
+          "after": "{\"result_a99789f4\": 7 / 100}"
+        },
+        {
+          "query_id": "composition_v1_percent_percent_3",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 2.21}",
+          "after": "{\"result_a76b69cf\": 2.97}"
+        },
+        {
+          "query_id": "composition_v1_subtract_lowercase_0",
+          "field": "result_7d737fdb",
+          "fix": false,
+          "before": "{\"result_7d737fdb\": \"clnuscwu\"}",
+          "after": "{\"result_7d737fdb\": \"ClNuScWu\"}"
+        },
+        {
+          "query_id": "composition_v1_subtract_percent_1",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -94}",
+          "after": "{\"result_8d53a4bc\": 94}"
+        },
+        {
+          "query_id": "composition_v1_subtract_percent_3",
+          "field": "result_a99789f4",
+          "fix": true,
+          "before": "{\"result_a99789f4\": 797 - 163}",
+          "after": "{\"result_a99789f4\": 634}"
+        },
+        {
+          "query_id": "composition_v1_subtract_percent_3",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 2.21}",
+          "after": "{\"result_a76b69cf\": 0.221}"
+        },
+        {
+          "query_id": "composition_v1_subtract_subtract_3",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 375}",
+          "after": "{\"result_a76b69cf\": 377}"
+        }
+      ],
+      "input_token_ratio": 1.4663816556548777
+    },
+    "target/generic_none": {
+      "counts": {
+        "n": 144,
+        "correct": 67,
+        "baseline": 87,
+        "valid": 126,
+        "caps": 1,
+        "input_tokens": 67626,
+        "output_tokens": 4266,
+        "baseline_input_tokens": 46314
+      },
+      "strata": {},
+      "paired_vs_shared": {
+        "fixes": [
+          "composition_v1_add_copy_number_0",
+          "composition_v1_add_copy_number_2"
+        ],
+        "harms": [
+          "composition_v1_add_date_iso_2",
+          "composition_v1_add_lowercase_1",
+          "composition_v1_add_lowercase_3",
+          "composition_v1_add_percent_0",
+          "composition_v1_add_subtract_1",
+          "composition_v1_add_subtract_3",
+          "composition_v1_copy_number_add_0",
+          "composition_v1_date_iso_add_2",
+          "composition_v1_lowercase_lowercase_0",
+          "composition_v1_lowercase_percent_0",
+          "composition_v1_lowercase_percent_2",
+          "composition_v1_lowercase_subtract_0",
+          "composition_v1_percent_add_0",
+          "composition_v1_percent_add_2",
+          "composition_v1_percent_add_3",
+          "composition_v1_percent_copy_number_2",
+          "composition_v1_percent_lowercase_0",
+          "composition_v1_percent_percent_3",
+          "composition_v1_subtract_lowercase_0",
+          "composition_v1_subtract_percent_0",
+          "composition_v1_subtract_percent_1",
+          "composition_v1_subtract_subtract_3"
+        ]
+      },
+      "field_counts": {
+        "n": 288,
+        "correct": 200,
+        "baseline_correct": 225,
+        "fixes": 4,
+        "harms": 29
+      },
+      "field_changes": [
+        {
+          "query_id": "composition_v1_add_copy_number_0",
+          "field": "result_a76b69cf",
+          "fix": true,
+          "before": "{\"result_a76b69cf\": 711 + 162}",
+          "after": "{\"result_a76b69cf\": 873}"
+        },
+        {
+          "query_id": "composition_v1_add_copy_number_2",
+          "field": "result_4f2fa835",
+          "fix": true,
+          "before": "{\"result_4f2fa835\": 374 - 39}",
+          "after": "{\"result_4f2fa835\": 335}"
+        },
+        {
+          "query_id": "composition_v1_add_date_iso_2",
+          "field": "result_4f2fa835",
+          "fix": false,
+          "before": "{\"result_4f2fa835\": 335}",
+          "after": "{\"result_4f2f...\": \"335\"}"
+        },
+        {
+          "query_id": "composition_v1_add_lowercase_1",
+          "field": "result_58031a75",
+          "fix": false,
+          "before": "{\"result_58031a75\": \"xukwxthb\"}",
+          "after": "{\"result_58031a75\": \"149 + 55 = 194\"}"
+        },
+        {
+          "query_id": "composition_v1_add_lowercase_3",
+          "field": "result_76962a76",
+          "fix": false,
+          "before": "{\"result_76962a76\": \"rbwzxynj\"}",
+          "after": "{\"result_76962a76\": \"797 + 163 = 960\"}"
+        },
+        {
+          "query_id": "composition_v1_add_percent_0",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -1.49}",
+          "after": "{\"result_8d53a4bc\": 0.001}"
+        },
+        {
+          "query_id": "composition_v1_add_subtract_1",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -204}",
+          "after": "{\"result_8d53a4bc\": -4}"
+        },
+        {
+          "query_id": "composition_v1_add_subtract_1",
+          "field": "result_4f2fa835",
+          "fix": false,
+          "before": "{\"result_4f2fa835\": -58}",
+          "after": "{\"result_4f2fa835\": 58}"
+        },
+        {
+          "query_id": "composition_v1_add_subtract_3",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 375}",
+          "after": "{\"result_a76b69cf\": 67}"
+        },
+        {
+          "query_id": "composition_v1_copy_number_add_0",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 711}",
+          "after": "{\"result_a76b69cf\": -149 + -55}"
+        },
+        {
+          "query_id": "composition_v1_copy_number_add_0",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -204}",
+          "after": "{\"result_8d53a4bc\": -149 + -55}"
+        },
+        {
+          "query_id": "composition_v1_copy_number_lowercase_1",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -149}",
+          "after": "{\"result_8d53a4bc\": \"xukwxthb\"}"
+        },
+        {
+          "query_id": "composition_v1_copy_number_lowercase_1",
+          "field": "result_58031a75",
+          "fix": true,
+          "before": "{\"result_58031a75\": \"xukwxtbh\"}",
+          "after": "{\"result_58031a75\": \"xukwxthb\"}"
+        },
+        {
+          "query_id": "composition_v1_copy_number_subtract_0",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 711}",
+          "after": "{\"result_a76b69cf\": -149 - 55}"
+        },
+        {
+          "query_id": "composition_v1_date_iso_add_2",
+          "field": "result_4f2fa835",
+          "fix": false,
+          "before": "{\"result_4f2fa835\": -689}",
+          "after": "{\"result_4f2fa835\": 31}"
+        },
+        {
+          "query_id": "composition_v1_lowercase_lowercase_0",
+          "field": "result_58031a75",
+          "fix": false,
+          "before": "{\"result_58031a75\": \"jxzophwl\"}",
+          "after": "{\"result_58031a75\": \"JxZoPhWl\"}"
+        },
+        {
+          "query_id": "composition_v1_lowercase_lowercase_1",
+          "field": "result_58031a75",
+          "fix": false,
+          "before": "{\"result_58031a75\": \"jxzophwl\"}",
+          "after": "{\"result_58031a75\": \"asqwzzd\"}"
+        },
+        {
+          "query_id": "composition_v1_lowercase_percent_0",
+          "field": "result_7d737fdb",
+          "fix": false,
+          "before": "{\"result_7d737fdb\": \"clnuscwu\"}",
+          "after": "{\"result_7d737fdb\": \"0.711\"}"
+        },
+        {
+          "query_id": "composition_v1_lowercase_percent_2",
+          "field": "result_dc74c112",
+          "fix": false,
+          "before": "{\"result_dc74c112\": \"epnihrwp\"}",
+          "after": "{\"result_dc74c112\": \"0.77\"}"
+        },
+        {
+          "query_id": "composition_v1_lowercase_subtract_0",
+          "field": "result_7d737fdb",
+          "fix": false,
+          "before": "{\"result_7d737fdb\": \"clnuscwu\"}",
+          "after": "{\"result_7d737fdb\": \"ClNuScWu\"}"
+        },
+        {
+          "query_id": "composition_v1_percent_add_0",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -204}",
+          "after": "{\"result_8d53a4bc\": -1.49}"
+        },
+        {
+          "query_id": "composition_v1_percent_add_2",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 183}",
+          "after": "{\"result_a99789f4\": 287 - 104}"
+        },
+        {
+          "query_id": "composition_v1_percent_add_3",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 67}",
+          "after": "{\"result_a76b69cf\": 221 + (-154)}"
+        },
+        {
+          "query_id": "composition_v1_percent_copy_number_2",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 287}",
+          "after": "{\"result_a99789f4\": 287 / 100}"
+        },
+        {
+          "query_id": "composition_v1_percent_lowercase_0",
+          "field": "result_7d737fdb",
+          "fix": false,
+          "before": "{\"result_7d737fdb\": \"clnuscwu\"}",
+          "after": "{\"result_7d737fdb\": \"0.711\"}"
+        },
+        {
+          "query_id": "composition_v1_percent_percent_3",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 7.97}",
+          "after": "{\"result_a99789f4\": 7 / 100}"
+        },
+        {
+          "query_id": "composition_v1_percent_percent_3",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 2.21}",
+          "after": "{\"result_a76b69cf\": 2.97}"
+        },
+        {
+          "query_id": "composition_v1_subtract_lowercase_0",
+          "field": "result_7d737fdb",
+          "fix": false,
+          "before": "{\"result_7d737fdb\": \"clnuscwu\"}",
+          "after": "{\"result_7d737fdb\": \"ClNuScWu\"}"
+        },
+        {
+          "query_id": "composition_v1_subtract_percent_0",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 549}",
+          "after": "{\"result_a76b69cf\": 550}"
+        },
+        {
+          "query_id": "composition_v1_subtract_percent_1",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -94}",
+          "after": "{\"result_8d53a4bc\": 94}"
+        },
+        {
+          "query_id": "composition_v1_subtract_percent_3",
+          "field": "result_a99789f4",
+          "fix": true,
+          "before": "{\"result_a99789f4\": 797 - 163}",
+          "after": "{\"result_a99789f4\": 634}"
+        },
+        {
+          "query_id": "composition_v1_subtract_percent_3",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 2.21}",
+          "after": "{\"result_a76b69cf\": 221 / 100}"
+        },
+        {
+          "query_id": "composition_v1_subtract_subtract_3",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 375}",
+          "after": "{\"result_a76b69cf\": 367}"
+        }
+      ],
+      "input_token_ratio": 1.4601632335794792
+    },
+    "target/typed_shared": {
+      "counts": {
+        "n": 144,
+        "correct": 71,
+        "baseline": 87,
+        "valid": 131,
+        "caps": 0,
+        "input_tokens": 65898,
+        "output_tokens": 4185,
+        "baseline_input_tokens": 46314
+      },
+      "strata": {},
+      "paired_vs_shared": {
+        "fixes": [
+          "composition_v1_add_copy_number_1",
+          "composition_v1_copy_number_lowercase_1",
+          "composition_v1_date_iso_percent_3",
+          "composition_v1_lowercase_lowercase_2"
+        ],
+        "harms": [
+          "composition_v1_add_add_2",
+          "composition_v1_add_lowercase_1",
+          "composition_v1_add_lowercase_3",
+          "composition_v1_add_percent_0",
+          "composition_v1_add_percent_2",
+          "composition_v1_add_percent_3",
+          "composition_v1_add_subtract_1",
+          "composition_v1_add_subtract_3",
+          "composition_v1_copy_number_add_0",
+          "composition_v1_copy_number_lowercase_0",
+          "composition_v1_date_iso_lowercase_3",
+          "composition_v1_lowercase_copy_number_0",
+          "composition_v1_percent_add_0",
+          "composition_v1_percent_add_2",
+          "composition_v1_percent_add_3",
+          "composition_v1_percent_copy_number_2",
+          "composition_v1_percent_percent_3",
+          "composition_v1_subtract_add_0",
+          "composition_v1_subtract_lowercase_3",
+          "composition_v1_subtract_percent_1"
+        ]
+      },
+      "field_counts": {
+        "n": 288,
+        "correct": 203,
+        "baseline_correct": 225,
+        "fixes": 7,
+        "harms": 29
+      },
+      "field_changes": [
+        {
+          "query_id": "composition_v1_add_add_2",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 183}",
+          "after": "{\"result_a99789f4\": 250}"
+        },
+        {
+          "query_id": "composition_v1_add_copy_number_0",
+          "field": "result_a76b69cf",
+          "fix": true,
+          "before": "{\"result_a76b69cf\": 711 + 162}",
+          "after": "{\"result_a76b69cf\": 873}"
+        },
+        {
+          "query_id": "composition_v1_add_copy_number_0",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -149}",
+          "after": "{\"result_8d53a4bc\": 711 + 162}"
+        },
+        {
+          "query_id": "composition_v1_add_copy_number_1",
+          "field": "result_8d53a4bc",
+          "fix": true,
+          "before": "{\"result_8d53a4bc\": -149 + -55}",
+          "after": "{\"result_8d53a4bc\": -204}"
+        },
+        {
+          "query_id": "composition_v1_add_copy_number_2",
+          "field": "result_4f2fa835",
+          "fix": true,
+          "before": "{\"result_4f2fa835\": 374 - 39}",
+          "after": "{\"result_4f2fa835\": 335}"
+        },
+        {
+          "query_id": "composition_v1_add_copy_number_2",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 287}",
+          "after": "{\"result_a99789f4\": 335}"
+        },
+        {
+          "query_id": "composition_v1_add_lowercase_1",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -204}",
+          "after": "{\"result_8d53a4bc\": 150}"
+        },
+        {
+          "query_id": "composition_v1_add_lowercase_1",
+          "field": "result_58031a75",
+          "fix": false,
+          "before": "{\"result_58031a75\": \"xukwxthb\"}",
+          "after": "{\"result_58031a75\": \"149 + 55 = 94, XuKwXtHb\"}"
+        },
+        {
+          "query_id": "composition_v1_add_lowercase_3",
+          "field": "result_76962a76",
+          "fix": false,
+          "before": "{\"result_76962a76\": \"rbwzxynj\"}",
+          "after": "{\"result_76962a76\": \"797 + 163 = 960, rbwzxynj\"}"
+        },
+        {
+          "query_id": "composition_v1_add_percent_0",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -1.49}",
+          "after": "{\"result_8d53a4bc\": 0.001}"
+        },
+        {
+          "query_id": "composition_v1_add_percent_2",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 2.87}",
+          "after": "{\"result_a99789f4\": 3.74}"
+        },
+        {
+          "query_id": "composition_v1_add_percent_3",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 2.21}",
+          "after": "{\"result_a76b69cf\": 960 / 100}"
+        },
+        {
+          "query_id": "composition_v1_add_subtract_1",
+          "field": "result_4f2fa835",
+          "fix": false,
+          "before": "{\"result_4f2fa835\": -58}",
+          "after": "{\"result_4f2fa835\": 17}"
+        },
+        {
+          "query_id": "composition_v1_add_subtract_3",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 375}",
+          "after": "{\"result_a76b69cf\": 67}"
+        },
+        {
+          "query_id": "composition_v1_copy_number_add_0",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 711}",
+          "after": "{\"result_a76b69cf\": -149 + -55}"
+        },
+        {
+          "query_id": "composition_v1_copy_number_add_0",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -204}",
+          "after": "{\"result_8d53a4bc\": -149 + -55}"
+        },
+        {
+          "query_id": "composition_v1_copy_number_lowercase_0",
+          "field": "result_7d737fdb",
+          "fix": false,
+          "before": "{\"result_7d737fdb\": \"clnuscwu\"}",
+          "after": "{\"result_7d737fdb\": \"ClNuScWu\"}"
+        },
+        {
+          "query_id": "composition_v1_copy_number_lowercase_1",
+          "field": "result_58031a75",
+          "fix": true,
+          "before": "{\"result_58031a75\": \"xukwxtbh\"}",
+          "after": "{\"result_58031a75\": \"xukwxthb\"}"
+        },
+        {
+          "query_id": "composition_v1_copy_number_subtract_0",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 711}",
+          "after": "{\"result_a76b69cf\": -149 - 55}"
+        },
+        {
+          "query_id": "composition_v1_date_iso_lowercase_3",
+          "field": "result_7d737fdb",
+          "fix": false,
+          "before": "{\"result_7d737fdb\": \"duqcikrh\"}",
+          "after": "{\"result_7d737fdb\": \"duqcikrhz\"}"
+        },
+        {
+          "query_id": "composition_v1_date_iso_percent_3",
+          "field": "result_a99789f4",
+          "fix": true,
+          "before": "{\"result_a99789f4\": 736 / 100}",
+          "after": "{\"result_a99789f4\": 7.36}"
+        },
+        {
+          "query_id": "composition_v1_lowercase_copy_number_0",
+          "field": "result_7d737fdb",
+          "fix": false,
+          "before": "{\"result_7d737fdb\": \"clnuscwu\"}",
+          "after": "{\"result_7d737fdb\": \"ClNuScWu\"}"
+        },
+        {
+          "query_id": "composition_v1_lowercase_lowercase_2",
+          "field": "result_76962a76",
+          "fix": true,
+          "before": "{\"result_76962a76\": \"tggewtq\"}",
+          "after": "{\"result_76962a76\": \"tggkewtq\"}"
+        },
+        {
+          "query_id": "composition_v1_lowercase_lowercase_3",
+          "field": "result_7d737fdb",
+          "fix": false,
+          "before": "{\"result_7d737fdb\": \"duqcikrh\"}",
+          "after": "{\"result_7d737fdb\": \"DuQcIkRh\"}"
+        },
+        {
+          "query_id": "composition_v1_percent_add_0",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -204}",
+          "after": "{\"result_8d53a4bc\": -1.4}"
+        },
+        {
+          "query_id": "composition_v1_percent_add_2",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 183}",
+          "after": "{\"result_a99789f4\": 3.74}"
+        },
+        {
+          "query_id": "composition_v1_percent_add_3",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 67}",
+          "after": "{\"result_a76b69cf\": 2.197}"
+        },
+        {
+          "query_id": "composition_v1_percent_copy_number_2",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 287}",
+          "after": "{\"result_a99789f4\": 3.74}"
+        },
+        {
+          "query_id": "composition_v1_percent_percent_3",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 2.21}",
+          "after": "{\"result_a76b69cf\": 7.97}"
+        },
+        {
+          "query_id": "composition_v1_subtract_add_0",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -204}",
+          "after": "{\"result_8d53a4bc\": 162}"
+        },
+        {
+          "query_id": "composition_v1_subtract_add_2",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 183}",
+          "after": "{\"result_a99789f4\": 189}"
+        },
+        {
+          "query_id": "composition_v1_subtract_lowercase_3",
+          "field": "result_76962a76",
+          "fix": false,
+          "before": "{\"result_76962a76\": \"rbwzxynj\"}",
+          "after": "{\"result_76962a76\": \"rbwznj\"}"
+        },
+        {
+          "query_id": "composition_v1_subtract_percent_1",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -94}",
+          "after": "{\"result_8d53a4bc\": 94}"
+        },
+        {
+          "query_id": "composition_v1_subtract_percent_2",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 2.87}",
+          "after": "{\"result_a99789f4\": 287 / 100}"
+        },
+        {
+          "query_id": "composition_v1_subtract_percent_3",
+          "field": "result_a99789f4",
+          "fix": true,
+          "before": "{\"result_a99789f4\": 797 - 163}",
+          "after": "{\"result_a99789f4\": 634}"
+        },
+        {
+          "query_id": "composition_v1_subtract_percent_3",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 2.21}",
+          "after": "{\"result_a76b69cf\": 221 / 100}"
+        }
+      ],
+      "input_token_ratio": 1.422852701127089
+    },
+    "target/typed_none": {
+      "counts": {
+        "n": 144,
+        "correct": 68,
+        "baseline": 87,
+        "valid": 130,
+        "caps": 0,
+        "input_tokens": 65610,
+        "output_tokens": 4195,
+        "baseline_input_tokens": 46314
+      },
+      "strata": {},
+      "paired_vs_shared": {
+        "fixes": [
+          "composition_v1_add_copy_number_1",
+          "composition_v1_copy_number_lowercase_1",
+          "composition_v1_date_iso_percent_3"
+        ],
+        "harms": [
+          "composition_v1_add_add_2",
+          "composition_v1_add_lowercase_1",
+          "composition_v1_add_lowercase_3",
+          "composition_v1_add_percent_0",
+          "composition_v1_add_percent_2",
+          "composition_v1_add_percent_3",
+          "composition_v1_add_subtract_1",
+          "composition_v1_add_subtract_3",
+          "composition_v1_copy_number_add_0",
+          "composition_v1_copy_number_lowercase_0",
+          "composition_v1_date_iso_add_2",
+          "composition_v1_date_iso_lowercase_3",
+          "composition_v1_lowercase_add_2",
+          "composition_v1_lowercase_copy_number_0",
+          "composition_v1_percent_add_0",
+          "composition_v1_percent_add_2",
+          "composition_v1_percent_add_3",
+          "composition_v1_percent_copy_number_2",
+          "composition_v1_percent_percent_3",
+          "composition_v1_subtract_add_0",
+          "composition_v1_subtract_lowercase_3",
+          "composition_v1_subtract_percent_1"
+        ]
+      },
+      "field_counts": {
+        "n": 288,
+        "correct": 200,
+        "baseline_correct": 225,
+        "fixes": 6,
+        "harms": 31
+      },
+      "field_changes": [
+        {
+          "query_id": "composition_v1_add_add_2",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 183}",
+          "after": "{\"result_a99789f4\": 250}"
+        },
+        {
+          "query_id": "composition_v1_add_copy_number_0",
+          "field": "result_a76b69cf",
+          "fix": true,
+          "before": "{\"result_a76b69cf\": 711 + 162}",
+          "after": "{\"result_a76b69cf\": 873}"
+        },
+        {
+          "query_id": "composition_v1_add_copy_number_0",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -149}",
+          "after": "{\"result_8d53a4bc\": 711 + 162}"
+        },
+        {
+          "query_id": "composition_v1_add_copy_number_1",
+          "field": "result_8d53a4bc",
+          "fix": true,
+          "before": "{\"result_8d53a4bc\": -149 + -55}",
+          "after": "{\"result_8d53a4bc\": -204}"
+        },
+        {
+          "query_id": "composition_v1_add_copy_number_2",
+          "field": "result_4f2fa835",
+          "fix": true,
+          "before": "{\"result_4f2fa835\": 374 - 39}",
+          "after": "{\"result_4f2fa835\": 335}"
+        },
+        {
+          "query_id": "composition_v1_add_copy_number_2",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 287}",
+          "after": "{\"result_a99789f4\": 335}"
+        },
+        {
+          "query_id": "composition_v1_add_lowercase_1",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -204}",
+          "after": "{\"result_8d53a4bc\": 144}"
+        },
+        {
+          "query_id": "composition_v1_add_lowercase_1",
+          "field": "result_58031a75",
+          "fix": false,
+          "before": "{\"result_58031a75\": \"xukwxthb\"}",
+          "after": "{\"result_58031a75\": \"149 + 55 = 94, XuKwXtHb\"}"
+        },
+        {
+          "query_id": "composition_v1_add_lowercase_3",
+          "field": "result_76962a76",
+          "fix": false,
+          "before": "{\"result_76962a76\": \"rbwzxynj\"}",
+          "after": "{\"result_76962a76\": \"797 + 163 = 960, rbwzxynj\"}"
+        },
+        {
+          "query_id": "composition_v1_add_percent_0",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -1.49}",
+          "after": "{\"result_8d53a4bc\": 0.001}"
+        },
+        {
+          "query_id": "composition_v1_add_percent_2",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 2.87}",
+          "after": "{\"result_a99789f4\": 3.74}"
+        },
+        {
+          "query_id": "composition_v1_add_percent_3",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 2.21}",
+          "after": "{\"result_a76b69cf\": 960 / 100}"
+        },
+        {
+          "query_id": "composition_v1_add_subtract_1",
+          "field": "result_4f2fa835",
+          "fix": false,
+          "before": "{\"result_4f2fa835\": -58}",
+          "after": "{\"result_4f2fa835\": 57}"
+        },
+        {
+          "query_id": "composition_v1_add_subtract_3",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 375}",
+          "after": "{\"result_a76b69cf\": 67}"
+        },
+        {
+          "query_id": "composition_v1_copy_number_add_0",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 711}",
+          "after": "{\"result_a76b69cf\": -149 + -55}"
+        },
+        {
+          "query_id": "composition_v1_copy_number_lowercase_0",
+          "field": "result_7d737fdb",
+          "fix": false,
+          "before": "{\"result_7d737fdb\": \"clnuscwu\"}",
+          "after": "{\"result_7d737fdb\": \"ClNuScWu\"}"
+        },
+        {
+          "query_id": "composition_v1_copy_number_lowercase_1",
+          "field": "result_58031a75",
+          "fix": true,
+          "before": "{\"result_58031a75\": \"xukwxtbh\"}",
+          "after": "{\"result_58031a75\": \"xukwxthb\"}"
+        },
+        {
+          "query_id": "composition_v1_copy_number_subtract_0",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 711}",
+          "after": "{\"result_a76b69cf\": -149 - 55}"
+        },
+        {
+          "query_id": "composition_v1_date_iso_add_2",
+          "field": "result_4f2fa835",
+          "fix": false,
+          "before": "{\"result_4f2fa835\": -689}",
+          "after": "{\"result_4f2fa835\": 11}"
+        },
+        {
+          "query_id": "composition_v1_date_iso_lowercase_3",
+          "field": "result_7d737fdb",
+          "fix": false,
+          "before": "{\"result_7d737fdb\": \"duqcikrh\"}",
+          "after": "{\"result_7d737fdb\": \"duqcikrhz\"}"
+        },
+        {
+          "query_id": "composition_v1_date_iso_percent_3",
+          "field": "result_a99789f4",
+          "fix": true,
+          "before": "{\"result_a99789f4\": 736 / 100}",
+          "after": "{\"result_a99789f4\": 7.36}"
+        },
+        {
+          "query_id": "composition_v1_lowercase_add_2",
+          "field": "result_4f2fa835",
+          "fix": false,
+          "before": "{\"result_4f2fa835\": -689}",
+          "after": "{\"result_4f2fa835\": 11}"
+        },
+        {
+          "query_id": "composition_v1_lowercase_copy_number_0",
+          "field": "result_7d737fdb",
+          "fix": false,
+          "before": "{\"result_7d737fdb\": \"clnuscwu\"}",
+          "after": "{\"result_7d737fdb\": \"ClNuScWu\"}"
+        },
+        {
+          "query_id": "composition_v1_lowercase_lowercase_1",
+          "field": "result_58031a75",
+          "fix": false,
+          "before": "{\"result_58031a75\": \"jxzophwl\"}",
+          "after": "{\"result_58031a75\": \"asqwzzd\"}"
+        },
+        {
+          "query_id": "composition_v1_lowercase_lowercase_3",
+          "field": "result_7d737fdb",
+          "fix": false,
+          "before": "{\"result_7d737fdb\": \"duqcikrh\"}",
+          "after": "{\"result_7d737fdb\": \"DuQcIkRh\"}"
+        },
+        {
+          "query_id": "composition_v1_percent_add_0",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -204}",
+          "after": "{\"result_8d53a4bc\": -1.4}"
+        },
+        {
+          "query_id": "composition_v1_percent_add_2",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 183}",
+          "after": "{\"result_a99789f4\": 3.74}"
+        },
+        {
+          "query_id": "composition_v1_percent_add_3",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 67}",
+          "after": "{\"result_a76b69cf\": 2.197}"
+        },
+        {
+          "query_id": "composition_v1_percent_copy_number_2",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 287}",
+          "after": "{\"result_a99789f4\": 3.74}"
+        },
+        {
+          "query_id": "composition_v1_percent_percent_3",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 2.21}",
+          "after": "{\"result_a76b69cf\": 7.97}"
+        },
+        {
+          "query_id": "composition_v1_subtract_add_0",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -204}",
+          "after": "{\"result_8d53a4bc\": 162}"
+        },
+        {
+          "query_id": "composition_v1_subtract_add_2",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 183}",
+          "after": "{\"result_a99789f4\": 189}"
+        },
+        {
+          "query_id": "composition_v1_subtract_lowercase_3",
+          "field": "result_76962a76",
+          "fix": false,
+          "before": "{\"result_76962a76\": \"rbwzxynj\"}",
+          "after": "{\"result_76962a76\": \"rbwznj\"}"
+        },
+        {
+          "query_id": "composition_v1_subtract_percent_1",
+          "field": "result_8d53a4bc",
+          "fix": false,
+          "before": "{\"result_8d53a4bc\": -94}",
+          "after": "{\"result_8d53a4bc\": 94}"
+        },
+        {
+          "query_id": "composition_v1_subtract_percent_2",
+          "field": "result_a99789f4",
+          "fix": false,
+          "before": "{\"result_a99789f4\": 2.87}",
+          "after": "{\"result_a99789f4\": 287 / 100}"
+        },
+        {
+          "query_id": "composition_v1_subtract_percent_3",
+          "field": "result_a99789f4",
+          "fix": true,
+          "before": "{\"result_a99789f4\": 797 - 163}",
+          "after": "{\"result_a99789f4\": 634}"
+        },
+        {
+          "query_id": "composition_v1_subtract_percent_3",
+          "field": "result_a76b69cf",
+          "fix": false,
+          "before": "{\"result_a76b69cf\": 2.21}",
+          "after": "{\"result_a76b69cf\": 221 / 100}"
+        }
+      ],
+      "input_token_ratio": 1.4166342790516906
+    }
+  },
+  "binding": {
+    "target/generic_shared": {
+      "counts": {
+        "n": 144,
+        "correct": 57,
+        "baseline": 67,
+        "valid": 94,
+        "caps": 0,
+        "input_tokens": 54188,
+        "output_tokens": 2809,
+        "baseline_input_tokens": 32588
+      },
+      "strata": {},
+      "paired_vs_shared": {
+        "fixes": [
+          "binding_v1_controlled_v1_DEV_06_00_subtract_0",
+          "binding_v1_controlled_v1_DEV_06_05_add_0"
+        ],
+        "harms": [
+          "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+          "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+          "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+          "binding_v1_controlled_v1_DEV_02_04_subtract_1",
+          "binding_v1_controlled_v1_DEV_02_05_add_0",
+          "binding_v1_controlled_v1_DEV_02_05_add_1",
+          "binding_v1_controlled_v1_DEV_04_03_subtract_1",
+          "binding_v1_controlled_v1_DEV_04_04_add_0",
+          "binding_v1_controlled_v1_DEV_04_04_add_1",
+          "binding_v1_controlled_v1_DEV_04_04_subtract_0",
+          "binding_v1_controlled_v1_DEV_06_00_subtract_1",
+          "binding_v1_controlled_v1_DEV_06_02_subtract_0"
+        ]
+      },
+      "field_counts": {
+        "n": 288,
+        "correct": 201,
+        "baseline_correct": 211,
+        "fixes": 2,
+        "harms": 12
+      },
+      "field_changes": [
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": 529}",
+          "after": "{\"value_0\": 348 - (-181)}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": 375}",
+          "after": "{\"value_0\": 221 - (-154)}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": 325}",
+          "after": "{\"value_0\": 112 - (-213)}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_02_04_subtract_1",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": 369}",
+          "after": "{\"value_1\": 193}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_02_05_add_0",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": -437}",
+          "after": "{\"value_1\": -512 + 75}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_02_05_add_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": -437}",
+          "after": "{\"value_0\": -512 + 75}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_03_subtract_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": 388}",
+          "after": "{\"value_0\": 328 + 60}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_04_add_0",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": -414}",
+          "after": "{\"value_1\": -420 + 6}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_04_add_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": -414}",
+          "after": "{\"value_0\": -420 + 6}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_04_subtract_0",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": -426}",
+          "after": "{\"value_1\": -420 - 6}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_06_00_subtract_0",
+          "field": "value_1",
+          "fix": true,
+          "before": "{\"value_1\": 797 - 163}",
+          "after": "{\"value_1\": 634}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_06_00_subtract_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": 634}",
+          "after": "{\"value_0\": 797 - 163}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_06_02_subtract_0",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": 391}",
+          "after": "{\"value_1\": 491}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_06_05_add_0",
+          "field": "value_1",
+          "fix": true,
+          "before": "{\"value_1\": -221 + 136}",
+          "after": "{\"value_1\": -85}"
+        }
+      ],
+      "input_token_ratio": 1.6628206701853443
+    },
+    "target/generic_none": {
+      "counts": {
+        "n": 144,
+        "correct": 58,
+        "baseline": 67,
+        "valid": 93,
+        "caps": 0,
+        "input_tokens": 53900,
+        "output_tokens": 2805,
+        "baseline_input_tokens": 32588
+      },
+      "strata": {},
+      "paired_vs_shared": {
+        "fixes": [
+          "binding_v1_controlled_v1_DEV_06_00_subtract_0",
+          "binding_v1_controlled_v1_DEV_06_05_add_0"
+        ],
+        "harms": [
+          "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+          "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+          "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+          "binding_v1_controlled_v1_DEV_02_04_subtract_1",
+          "binding_v1_controlled_v1_DEV_02_05_add_0",
+          "binding_v1_controlled_v1_DEV_02_05_add_1",
+          "binding_v1_controlled_v1_DEV_04_03_subtract_1",
+          "binding_v1_controlled_v1_DEV_04_04_add_0",
+          "binding_v1_controlled_v1_DEV_04_04_add_1",
+          "binding_v1_controlled_v1_DEV_04_04_subtract_0",
+          "binding_v1_controlled_v1_DEV_06_02_subtract_0"
+        ]
+      },
+      "field_counts": {
+        "n": 288,
+        "correct": 201,
+        "baseline_correct": 211,
+        "fixes": 2,
+        "harms": 12
+      },
+      "field_changes": [
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": 529}",
+          "after": "{\"value_0\": 348 - (-181)}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": 375}",
+          "after": "{\"value_0\": 221 - (-154)}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": 325}",
+          "after": "{\"value_0\": 112 - (-213)}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_02_04_subtract_1",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": 369}",
+          "after": "{\"value_1\": 193}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_02_05_add_0",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": -437}",
+          "after": "{\"value_1\": -512 + 75}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_02_05_add_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": -437}",
+          "after": "{\"value_0\": -512 + 75}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_03_subtract_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": 388}",
+          "after": "{\"value_0\": 328 - (-60)}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_04_add_0",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": -414}",
+          "after": "{\"value_1\": -420 + 6}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_04_add_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": -414}",
+          "after": "{\"value_0\": -420 + 6}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_04_subtract_0",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": -426}",
+          "after": "{\"value_1\": -420 - 6}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_05_subtract_1",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": -746}",
+          "after": "{\"value_1\": -231}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_06_00_subtract_0",
+          "field": "value_1",
+          "fix": true,
+          "before": "{\"value_1\": 797 - 163}",
+          "after": "{\"value_1\": 634}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_06_02_subtract_0",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": 391}",
+          "after": "{\"value_1\": 491}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_06_05_add_0",
+          "field": "value_1",
+          "fix": true,
+          "before": "{\"value_1\": -221 + 136}",
+          "after": "{\"value_1\": -85}"
+        }
+      ],
+      "input_token_ratio": 1.6539830612495396
+    },
+    "target/typed_shared": {
+      "counts": {
+        "n": 144,
+        "correct": 54,
+        "baseline": 67,
+        "valid": 91,
+        "caps": 0,
+        "input_tokens": 51308,
+        "output_tokens": 2823,
+        "baseline_input_tokens": 32588
+      },
+      "strata": {},
+      "paired_vs_shared": {
+        "fixes": [
+          "binding_v1_controlled_v1_DEV_06_05_add_0"
+        ],
+        "harms": [
+          "binding_v1_controlled_v1_DEV_00_00_add_1",
+          "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+          "binding_v1_controlled_v1_DEV_00_03_add_1",
+          "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+          "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+          "binding_v1_controlled_v1_DEV_02_04_subtract_1",
+          "binding_v1_controlled_v1_DEV_02_05_add_0",
+          "binding_v1_controlled_v1_DEV_02_05_add_1",
+          "binding_v1_controlled_v1_DEV_04_02_add_0",
+          "binding_v1_controlled_v1_DEV_04_02_add_1",
+          "binding_v1_controlled_v1_DEV_04_04_add_0",
+          "binding_v1_controlled_v1_DEV_04_04_add_1",
+          "binding_v1_controlled_v1_DEV_04_04_subtract_0",
+          "binding_v1_controlled_v1_DEV_06_01_percent_1"
+        ]
+      },
+      "field_counts": {
+        "n": 288,
+        "correct": 194,
+        "baseline_correct": 211,
+        "fixes": 2,
+        "harms": 19
+      },
+      "field_changes": [
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_00_00_add_1",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": 711}",
+          "after": "{\"value_1\": 873}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": 529}",
+          "after": "{\"value_0\": 348 - (-181)}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_00_03_add_1",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": 221}",
+          "after": "{\"value_1\": 67}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": 375}",
+          "after": "{\"value_0\": 221 - (-154)}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_02_00_subtract_0",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": -149}",
+          "after": "{\"value_0\": -149 - 55}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": 325}",
+          "after": "{\"value_0\": 112 - (-213)}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_02_04_subtract_1",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": 369}",
+          "after": "{\"value_1\": 193}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_02_05_add_0",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": -437}",
+          "after": "{\"value_1\": -512 + 75}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_02_05_add_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": -437}",
+          "after": "{\"value_0\": -512 + 75}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_02_add_0",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": -770}",
+          "after": "{\"value_0\": -689}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_02_add_1",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": -770}",
+          "after": "{\"value_1\": -689}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_04_add_0",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": -414}",
+          "after": "{\"value_1\": -420 + 6}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_04_add_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": -414}",
+          "after": "{\"value_0\": -420 + 6}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_04_subtract_0",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": -426}",
+          "after": "{\"value_1\": -420 - 6}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_05_subtract_0",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": -746}",
+          "after": "{\"value_0\": -746 - (-231)}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_05_subtract_1",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": -746}",
+          "after": "{\"value_1\": -231}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_06_00_subtract_0",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": 797}",
+          "after": "{\"value_0\": 797 - 163}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_06_00_subtract_0",
+          "field": "value_1",
+          "fix": true,
+          "before": "{\"value_1\": 797 - 163}",
+          "after": "{\"value_1\": 634}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_06_01_percent_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": -0.83}",
+          "after": "{\"value_0\": -0.083}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_06_04_subtract_0",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": -943}",
+          "after": "{\"value_0\": -943 - (-127)}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_06_05_add_0",
+          "field": "value_1",
+          "fix": true,
+          "before": "{\"value_1\": -221 + 136}",
+          "after": "{\"value_1\": -85}"
+        }
+      ],
+      "input_token_ratio": 1.5744445808272984
+    },
+    "target/typed_none": {
+      "counts": {
+        "n": 144,
+        "correct": 58,
+        "baseline": 67,
+        "valid": 94,
+        "caps": 0,
+        "input_tokens": 51020,
+        "output_tokens": 2811,
+        "baseline_input_tokens": 32588
+      },
+      "strata": {},
+      "paired_vs_shared": {
+        "fixes": [
+          "binding_v1_controlled_v1_DEV_00_02_add_0",
+          "binding_v1_controlled_v1_DEV_00_04_subtract_0",
+          "binding_v1_controlled_v1_DEV_06_05_add_0"
+        ],
+        "harms": [
+          "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+          "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+          "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+          "binding_v1_controlled_v1_DEV_02_04_subtract_1",
+          "binding_v1_controlled_v1_DEV_02_05_add_0",
+          "binding_v1_controlled_v1_DEV_02_05_add_1",
+          "binding_v1_controlled_v1_DEV_04_02_add_0",
+          "binding_v1_controlled_v1_DEV_04_02_add_1",
+          "binding_v1_controlled_v1_DEV_04_04_add_0",
+          "binding_v1_controlled_v1_DEV_04_04_add_1",
+          "binding_v1_controlled_v1_DEV_04_04_subtract_0",
+          "binding_v1_controlled_v1_DEV_06_01_percent_1"
+        ]
+      },
+      "field_counts": {
+        "n": 288,
+        "correct": 198,
+        "baseline_correct": 211,
+        "fixes": 4,
+        "harms": 17
+      },
+      "field_changes": [
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": 529}",
+          "after": "{\"value_0\": 348 - (-181)}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_00_02_add_0",
+          "field": "value_1",
+          "fix": true,
+          "before": "{\"value_1\": 687 - 248}",
+          "after": "{\"value_1\": 439}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": 375}",
+          "after": "{\"value_0\": 221 - (-154)}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_00_04_subtract_0",
+          "field": "value_1",
+          "fix": true,
+          "before": "{\"value_1\": 887 - 202}",
+          "after": "{\"value_1\": 685}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_00_05_subtract_0",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": -901}",
+          "after": "{\"value_0\": -901 - 5}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": 325}",
+          "after": "{\"value_0\": 225}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_02_04_subtract_1",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": 369}",
+          "after": "{\"value_1\": 193}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_02_05_add_0",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": -437}",
+          "after": "{\"value_1\": -512 + 75}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_02_05_add_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": -437}",
+          "after": "{\"value_0\": -512 + 75}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_02_add_0",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": -770}",
+          "after": "{\"value_0\": -689}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_02_add_1",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": -770}",
+          "after": "{\"value_1\": -689}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_04_add_0",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": -414}",
+          "after": "{\"value_1\": -420 + 6}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_04_add_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": -414}",
+          "after": "{\"value_0\": -420 + 6}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_04_subtract_0",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": -426}",
+          "after": "{\"value_1\": -420 - 6}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_05_subtract_0",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": -746}",
+          "after": "{\"value_0\": -746 - (-231)}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_04_05_subtract_1",
+          "field": "value_1",
+          "fix": false,
+          "before": "{\"value_1\": -746}",
+          "after": "{\"value_1\": -231}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_06_00_subtract_0",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": 797}",
+          "after": "{\"value_0\": 797 - 163}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_06_00_subtract_0",
+          "field": "value_1",
+          "fix": true,
+          "before": "{\"value_1\": 797 - 163}",
+          "after": "{\"value_1\": 634}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_06_01_percent_1",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": -0.83}",
+          "after": "{\"value_0\": -0.083}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_06_04_subtract_0",
+          "field": "value_0",
+          "fix": false,
+          "before": "{\"value_0\": -943}",
+          "after": "{\"value_0\": -943 - (-127)}"
+        },
+        {
+          "query_id": "binding_v1_controlled_v1_DEV_06_05_add_0",
+          "field": "value_1",
+          "fix": true,
+          "before": "{\"value_1\": -221 + 136}",
+          "after": "{\"value_1\": -85}"
+        }
+      ],
+      "input_token_ratio": 1.5656069718914938
+    }
+  }
+}

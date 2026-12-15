@@ -1,0 +1,142 @@
+{
+  "code": {
+    "encoding.py": "81b310e145a13c623e0927a805ec2315151c31f35edf9d7e4a8130ea99f6c2ba",
+    "io.py": "ed5d1d98b06e1248163893a787fd746695d4ff9d8898150479e827114abdd21c",
+    "material.py": "c546631c2bbb737a022c4136122cfe39eadcfb5a29e44ff5356f0ea6423e2c9f",
+    "prefix.py": "dc44358cf30252553e2475d4295a8c068e503174bdd2810ace5ca79ee44236a8",
+    "schema.py": "2e71563eedc1fa71a7417fd8ecb7d8365a6714ffe150adc86ac85b469df93153"
+  },
+  "manifest": "1686ac05638b41fb550747df857e3496df88d521cc6cb353261affc9a5f8e34e",
+  "orders": {
+    "Augmented": {
+      "20261213": {
+        "max_padded": 1209,
+        "order_sha": "911c664cbdf7960c7f3c05e2a44a17dc5fb3ee0b8d8a31e7a95100687f6a8de8",
+        "padded_tokens": 25854905,
+        "updates": 8058
+      },
+      "20261214": {
+        "max_padded": 1352,
+        "order_sha": "813687c7543bb8a6c972b27804e3a3aee0ac0e06eadf48a3b60741c11b6e47af",
+        "padded_tokens": 25870995,
+        "updates": 8058
+      },
+      "20261215": {
+        "max_padded": 1339,
+        "order_sha": "392ff71e7cb230ccd1d90c59de5455f5bb67ca99aaed2022f67be1b89ca46799",
+        "padded_tokens": 25868588,
+        "updates": 8058
+      },
+      "20261216": {
+        "max_padded": 1317,
+        "order_sha": "8768e05dbafedee7a7f538bfd1726acebbef590eaa63e560646c9010a1ca936b",
+        "padded_tokens": 25861406,
+        "updates": 8058
+      },
+      "20261217": {
+        "max_padded": 1232,
+        "order_sha": "8446c0f3cac526f42118427577b3d6f487c24bd51c2995c043a3e85b3617c1e1",
+        "padded_tokens": 25868055,
+        "updates": 8058
+      }
+    },
+    "Natural": {
+      "20261213": {
+        "max_padded": 1209,
+        "order_sha": "bc7a49d91efec3fb7ab197dbe1ca6f27c9ee350a502521e351adf58db903616b",
+        "padded_tokens": 8636532,
+        "updates": 4058
+      },
+      "20261214": {
+        "max_padded": 1263,
+        "order_sha": "6ae36bc63cff89e7ed0c6c8d5eff32a41015772c9004e8ba412e9f519397afe2",
+        "padded_tokens": 8641677,
+        "updates": 4058
+      },
+      "20261215": {
+        "max_padded": 1313,
+        "order_sha": "77ec1403740ef90faf0e75371b064f6cfb8d959ae488fd1e769777afdfe82214",
+        "padded_tokens": 8652982,
+        "updates": 4058
+      },
+      "20261216": {
+        "max_padded": 1227,
+        "order_sha": "48f371cf1aa675d3e8e909b09d0791ab6e108319e4157928314aa38d2e16f77e",
+        "padded_tokens": 8651677,
+        "updates": 4058
+      },
+      "20261217": {
+        "max_padded": 1249,
+        "order_sha": "875bc15712a849c164ea9e35bc364afdae35efb0d682403ff095b88e05d47cc5",
+        "padded_tokens": 8647609,
+        "updates": 4058
+      }
+    }
+  },
+  "permutation": {
+    "Augmented": {
+      "1": {
+        "changed": 18210,
+        "groups": 13895,
+        "offset": 28948,
+        "total": 33154
+      },
+      "2": {
+        "changed": 872,
+        "groups": 1763,
+        "offset": 596,
+        "total": 1763
+      },
+      "3": {
+        "changed": 0,
+        "groups": 100,
+        "offset": 11,
+        "total": 100
+      }
+    },
+    "Natural": {
+      "1": {
+        "changed": 1363,
+        "groups": 1495,
+        "offset": 6813,
+        "total": 14065
+      },
+      "2": {
+        "changed": 0,
+        "groups": 3,
+        "offset": 2,
+        "total": 3
+      }
+    }
+  },
+  "script": "12221d3d7dd4d381fcbe02baeb914bfe06472275a02e23950d8dc1a78626ba59",
+  "sources": {
+    "data/TOOLOPEX_V2/v1/natural_v2/TRAIN/examples.jsonl": "c8dc00131d12dadc4a40235adc268d43ceca3624d0817a467e7bfbd7036e31f3",
+    "data/TOOLOPEX_V2/v1/natural_v2/TRAIN/lineage.jsonl": "f147156cfaa410725d567ba549e453f6ef1f036ed530a349343eaf93f80d892a",
+    "data/TOOLOPEX_V2/v1/natural_v2/TRAIN/operations.jsonl": "9e1881ac39101611ccfde680da8e8cc8b985ce450f4db8b5b80c9546a295f12f",
+    "data/TOOLOPEX_V2/v1/synthetic/TRAIN/examples.jsonl": "856594bd1ecd4dbbbbfc696da67a0f309faae7722f1dbeaa713d13df276f577a",
+    "data/TOOLOPEX_V2/v1/synthetic/TRAIN/lineage.jsonl": "b4983f4998daf0cd8290c351fe8ec0db126d8d838674eb82eefc6f757180a1ce",
+    "data/TOOLOPEX_V2/v1/synthetic/TRAIN/operations.jsonl": "0de422b0df029b368b9fa8378a465c1f5d18fbec0ce4c7bb4f0fb21bf1719625"
+  },
+  "stats": {
+    "native": {
+      "active": 14068,
+      "answer": 308971,
+      "prompt": 3579077,
+      "rows": 16225,
+      "rows_labeled": 9422,
+      "rows_no_site": 271,
+      "sites": 175998,
+      "unknown": 29659
+    },
+    "synthetic": {
+      "active": 20949,
+      "answer": 196017,
+      "prompt": 8183882,
+      "rows": 16000,
+      "rows_labeled": 16000,
+      "rows_no_site": 0,
+      "sites": 109452
+    }
+  }
+}

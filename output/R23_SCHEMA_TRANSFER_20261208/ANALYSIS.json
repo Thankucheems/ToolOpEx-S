@@ -1,0 +1,2879 @@
+{
+  "models": {
+    "pair_semantic_20261208": {
+      "planned": {
+        "counts": {
+          "n": 84,
+          "correct": 84,
+          "structural": 84,
+          "caps": 0
+        },
+        "operations": {
+          "copy_number": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "add": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "subtract": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "date_iso": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "lowercase": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "percent": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "families": {
+          "engines": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "fetch_by_type_and_region": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "get_all_advisories": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "getrandomword": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "birthday": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_draw_result": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "results_by_date": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "v1_covid19": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_channels": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "keyword_search_at_coordinate_point": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "retrieve_data": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "video_search": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "bacterial_growth": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "schema_size": {
+          "six_plus": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "two_to_five": {
+            "n": 60,
+            "correct": 60,
+            "structural": 60,
+            "caps": 0
+          },
+          "one": {
+            "n": 8,
+            "correct": 8,
+            "structural": 8,
+            "caps": 0
+          }
+        },
+        "paired_vs_shared": {
+          "fixes": [
+            "schema_transfer_v1_engines_subtract_3",
+            "schema_transfer_v1_getrandomword_subtract_1",
+            "schema_transfer_v1_get_channels_lowercase_0",
+            "schema_transfer_v1_get_channels_lowercase_1",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_0",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_3",
+            "schema_transfer_v1_retrieve_data_lowercase_0",
+            "schema_transfer_v1_retrieve_data_lowercase_1",
+            "schema_transfer_v1_retrieve_data_lowercase_3",
+            "schema_transfer_v1_video_search_lowercase_0",
+            "schema_transfer_v1_video_search_lowercase_3"
+          ],
+          "harms": []
+        }
+      },
+      "type_route": {
+        "counts": {
+          "n": 84,
+          "correct": 84,
+          "structural": 84,
+          "caps": 0
+        },
+        "operations": {
+          "copy_number": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "add": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "subtract": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "date_iso": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "lowercase": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "percent": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "families": {
+          "engines": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "fetch_by_type_and_region": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "get_all_advisories": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "getrandomword": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "birthday": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_draw_result": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "results_by_date": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "v1_covid19": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_channels": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "keyword_search_at_coordinate_point": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "retrieve_data": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "video_search": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "bacterial_growth": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "schema_size": {
+          "six_plus": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "two_to_five": {
+            "n": 60,
+            "correct": 60,
+            "structural": 60,
+            "caps": 0
+          },
+          "one": {
+            "n": 8,
+            "correct": 8,
+            "structural": 8,
+            "caps": 0
+          }
+        },
+        "paired_vs_shared": {
+          "fixes": [
+            "schema_transfer_v1_engines_subtract_3",
+            "schema_transfer_v1_getrandomword_subtract_1",
+            "schema_transfer_v1_get_channels_lowercase_0",
+            "schema_transfer_v1_get_channels_lowercase_1",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_0",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_3",
+            "schema_transfer_v1_retrieve_data_lowercase_0",
+            "schema_transfer_v1_retrieve_data_lowercase_1",
+            "schema_transfer_v1_retrieve_data_lowercase_3",
+            "schema_transfer_v1_video_search_lowercase_0",
+            "schema_transfer_v1_video_search_lowercase_3"
+          ],
+          "harms": []
+        }
+      },
+      "shared": {
+        "counts": {
+          "n": 84,
+          "correct": 73,
+          "structural": 82,
+          "caps": 0
+        },
+        "operations": {
+          "copy_number": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "add": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "subtract": {
+            "n": 16,
+            "correct": 14,
+            "structural": 14,
+            "caps": 0
+          },
+          "date_iso": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "lowercase": {
+            "n": 16,
+            "correct": 7,
+            "structural": 16,
+            "caps": 0
+          },
+          "percent": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "families": {
+          "engines": {
+            "n": 12,
+            "correct": 11,
+            "structural": 11,
+            "caps": 0
+          },
+          "fetch_by_type_and_region": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "get_all_advisories": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "getrandomword": {
+            "n": 12,
+            "correct": 11,
+            "structural": 11,
+            "caps": 0
+          },
+          "birthday": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_draw_result": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "results_by_date": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "v1_covid19": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_channels": {
+            "n": 4,
+            "correct": 2,
+            "structural": 4,
+            "caps": 0
+          },
+          "keyword_search_at_coordinate_point": {
+            "n": 4,
+            "correct": 2,
+            "structural": 4,
+            "caps": 0
+          },
+          "retrieve_data": {
+            "n": 4,
+            "correct": 1,
+            "structural": 4,
+            "caps": 0
+          },
+          "video_search": {
+            "n": 4,
+            "correct": 2,
+            "structural": 4,
+            "caps": 0
+          },
+          "bacterial_growth": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "schema_size": {
+          "six_plus": {
+            "n": 16,
+            "correct": 13,
+            "structural": 15,
+            "caps": 0
+          },
+          "two_to_five": {
+            "n": 60,
+            "correct": 52,
+            "structural": 59,
+            "caps": 0
+          },
+          "one": {
+            "n": 8,
+            "correct": 8,
+            "structural": 8,
+            "caps": 0
+          }
+        },
+        "paired_vs_shared": {
+          "fixes": [],
+          "harms": []
+        }
+      },
+      "no_prefix": {
+        "counts": {
+          "n": 84,
+          "correct": 75,
+          "structural": 84,
+          "caps": 0
+        },
+        "operations": {
+          "copy_number": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "add": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "subtract": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "date_iso": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "lowercase": {
+            "n": 16,
+            "correct": 7,
+            "structural": 16,
+            "caps": 0
+          },
+          "percent": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "families": {
+          "engines": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "fetch_by_type_and_region": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "get_all_advisories": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "getrandomword": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "birthday": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_draw_result": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "results_by_date": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "v1_covid19": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_channels": {
+            "n": 4,
+            "correct": 2,
+            "structural": 4,
+            "caps": 0
+          },
+          "keyword_search_at_coordinate_point": {
+            "n": 4,
+            "correct": 2,
+            "structural": 4,
+            "caps": 0
+          },
+          "retrieve_data": {
+            "n": 4,
+            "correct": 1,
+            "structural": 4,
+            "caps": 0
+          },
+          "video_search": {
+            "n": 4,
+            "correct": 2,
+            "structural": 4,
+            "caps": 0
+          },
+          "bacterial_growth": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "schema_size": {
+          "six_plus": {
+            "n": 16,
+            "correct": 14,
+            "structural": 16,
+            "caps": 0
+          },
+          "two_to_five": {
+            "n": 60,
+            "correct": 53,
+            "structural": 60,
+            "caps": 0
+          },
+          "one": {
+            "n": 8,
+            "correct": 8,
+            "structural": 8,
+            "caps": 0
+          }
+        },
+        "paired_vs_shared": {
+          "fixes": [
+            "schema_transfer_v1_engines_subtract_3",
+            "schema_transfer_v1_getrandomword_subtract_1"
+          ],
+          "harms": []
+        }
+      }
+    },
+    "pair_semantic_20261209": {
+      "planned": {
+        "counts": {
+          "n": 84,
+          "correct": 83,
+          "structural": 84,
+          "caps": 0
+        },
+        "operations": {
+          "copy_number": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "add": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "subtract": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "date_iso": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "lowercase": {
+            "n": 16,
+            "correct": 15,
+            "structural": 16,
+            "caps": 0
+          },
+          "percent": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "families": {
+          "engines": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "fetch_by_type_and_region": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "get_all_advisories": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "getrandomword": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "birthday": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_draw_result": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "results_by_date": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "v1_covid19": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_channels": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "keyword_search_at_coordinate_point": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "retrieve_data": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "video_search": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "bacterial_growth": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "schema_size": {
+          "six_plus": {
+            "n": 16,
+            "correct": 15,
+            "structural": 16,
+            "caps": 0
+          },
+          "two_to_five": {
+            "n": 60,
+            "correct": 60,
+            "structural": 60,
+            "caps": 0
+          },
+          "one": {
+            "n": 8,
+            "correct": 8,
+            "structural": 8,
+            "caps": 0
+          }
+        },
+        "paired_vs_shared": {
+          "fixes": [
+            "schema_transfer_v1_engines_subtract_3",
+            "schema_transfer_v1_getrandomword_subtract_1",
+            "schema_transfer_v1_get_channels_lowercase_0",
+            "schema_transfer_v1_get_channels_lowercase_1",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_0",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_3",
+            "schema_transfer_v1_retrieve_data_lowercase_0",
+            "schema_transfer_v1_retrieve_data_lowercase_1",
+            "schema_transfer_v1_retrieve_data_lowercase_3",
+            "schema_transfer_v1_video_search_lowercase_0"
+          ],
+          "harms": []
+        }
+      },
+      "type_route": {
+        "counts": {
+          "n": 84,
+          "correct": 83,
+          "structural": 84,
+          "caps": 0
+        },
+        "operations": {
+          "copy_number": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "add": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "subtract": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "date_iso": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "lowercase": {
+            "n": 16,
+            "correct": 15,
+            "structural": 16,
+            "caps": 0
+          },
+          "percent": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "families": {
+          "engines": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "fetch_by_type_and_region": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "get_all_advisories": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "getrandomword": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "birthday": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_draw_result": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "results_by_date": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "v1_covid19": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_channels": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "keyword_search_at_coordinate_point": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "retrieve_data": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "video_search": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "bacterial_growth": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "schema_size": {
+          "six_plus": {
+            "n": 16,
+            "correct": 15,
+            "structural": 16,
+            "caps": 0
+          },
+          "two_to_five": {
+            "n": 60,
+            "correct": 60,
+            "structural": 60,
+            "caps": 0
+          },
+          "one": {
+            "n": 8,
+            "correct": 8,
+            "structural": 8,
+            "caps": 0
+          }
+        },
+        "paired_vs_shared": {
+          "fixes": [
+            "schema_transfer_v1_engines_subtract_3",
+            "schema_transfer_v1_getrandomword_subtract_1",
+            "schema_transfer_v1_get_channels_lowercase_0",
+            "schema_transfer_v1_get_channels_lowercase_1",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_0",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_3",
+            "schema_transfer_v1_retrieve_data_lowercase_0",
+            "schema_transfer_v1_retrieve_data_lowercase_1",
+            "schema_transfer_v1_retrieve_data_lowercase_3",
+            "schema_transfer_v1_video_search_lowercase_0"
+          ],
+          "harms": []
+        }
+      }
+    },
+    "pair_semantic_20261210": {
+      "planned": {
+        "counts": {
+          "n": 84,
+          "correct": 82,
+          "structural": 84,
+          "caps": 0
+        },
+        "operations": {
+          "copy_number": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "add": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "subtract": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "date_iso": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "lowercase": {
+            "n": 16,
+            "correct": 14,
+            "structural": 16,
+            "caps": 0
+          },
+          "percent": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "families": {
+          "engines": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "fetch_by_type_and_region": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "get_all_advisories": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "getrandomword": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "birthday": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_draw_result": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "results_by_date": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "v1_covid19": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_channels": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "keyword_search_at_coordinate_point": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "retrieve_data": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "video_search": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "bacterial_growth": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "schema_size": {
+          "six_plus": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "two_to_five": {
+            "n": 60,
+            "correct": 58,
+            "structural": 60,
+            "caps": 0
+          },
+          "one": {
+            "n": 8,
+            "correct": 8,
+            "structural": 8,
+            "caps": 0
+          }
+        },
+        "paired_vs_shared": {
+          "fixes": [
+            "schema_transfer_v1_engines_subtract_3",
+            "schema_transfer_v1_getrandomword_subtract_1",
+            "schema_transfer_v1_get_channels_lowercase_0",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_0",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_3",
+            "schema_transfer_v1_retrieve_data_lowercase_0",
+            "schema_transfer_v1_retrieve_data_lowercase_1",
+            "schema_transfer_v1_video_search_lowercase_0",
+            "schema_transfer_v1_video_search_lowercase_3"
+          ],
+          "harms": []
+        }
+      },
+      "type_route": {
+        "counts": {
+          "n": 84,
+          "correct": 82,
+          "structural": 84,
+          "caps": 0
+        },
+        "operations": {
+          "copy_number": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "add": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "subtract": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "date_iso": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "lowercase": {
+            "n": 16,
+            "correct": 14,
+            "structural": 16,
+            "caps": 0
+          },
+          "percent": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "families": {
+          "engines": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "fetch_by_type_and_region": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "get_all_advisories": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "getrandomword": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "birthday": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_draw_result": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "results_by_date": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "v1_covid19": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_channels": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "keyword_search_at_coordinate_point": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "retrieve_data": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "video_search": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "bacterial_growth": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "schema_size": {
+          "six_plus": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "two_to_five": {
+            "n": 60,
+            "correct": 58,
+            "structural": 60,
+            "caps": 0
+          },
+          "one": {
+            "n": 8,
+            "correct": 8,
+            "structural": 8,
+            "caps": 0
+          }
+        },
+        "paired_vs_shared": {
+          "fixes": [
+            "schema_transfer_v1_engines_subtract_3",
+            "schema_transfer_v1_getrandomword_subtract_1",
+            "schema_transfer_v1_get_channels_lowercase_0",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_0",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_3",
+            "schema_transfer_v1_retrieve_data_lowercase_0",
+            "schema_transfer_v1_retrieve_data_lowercase_1",
+            "schema_transfer_v1_video_search_lowercase_0",
+            "schema_transfer_v1_video_search_lowercase_3"
+          ],
+          "harms": []
+        }
+      }
+    },
+    "pair_shared_20261208": {
+      "planned": {
+        "counts": {
+          "n": 84,
+          "correct": 76,
+          "structural": 84,
+          "caps": 0
+        },
+        "operations": {
+          "copy_number": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "add": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "subtract": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "date_iso": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "lowercase": {
+            "n": 16,
+            "correct": 9,
+            "structural": 16,
+            "caps": 0
+          },
+          "percent": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "families": {
+          "engines": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "fetch_by_type_and_region": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "get_all_advisories": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "getrandomword": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "birthday": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_draw_result": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "results_by_date": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "v1_covid19": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_channels": {
+            "n": 4,
+            "correct": 2,
+            "structural": 4,
+            "caps": 0
+          },
+          "keyword_search_at_coordinate_point": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "retrieve_data": {
+            "n": 4,
+            "correct": 2,
+            "structural": 4,
+            "caps": 0
+          },
+          "video_search": {
+            "n": 4,
+            "correct": 2,
+            "structural": 4,
+            "caps": 0
+          },
+          "bacterial_growth": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "schema_size": {
+          "six_plus": {
+            "n": 16,
+            "correct": 14,
+            "structural": 16,
+            "caps": 0
+          },
+          "two_to_five": {
+            "n": 60,
+            "correct": 54,
+            "structural": 60,
+            "caps": 0
+          },
+          "one": {
+            "n": 8,
+            "correct": 8,
+            "structural": 8,
+            "caps": 0
+          }
+        },
+        "paired_vs_shared": {
+          "fixes": [
+            "schema_transfer_v1_engines_subtract_3",
+            "schema_transfer_v1_getrandomword_subtract_1",
+            "schema_transfer_v1_get_channels_lowercase_0",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_0",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_3",
+            "schema_transfer_v1_retrieve_data_lowercase_0",
+            "schema_transfer_v1_video_search_lowercase_0"
+          ],
+          "harms": [
+            "schema_transfer_v1_get_channels_lowercase_3",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_1",
+            "schema_transfer_v1_video_search_lowercase_1",
+            "schema_transfer_v1_bacterial_growth_percent_0"
+          ]
+        }
+      }
+    },
+    "pair_shared_20261209": {
+      "planned": {
+        "counts": {
+          "n": 84,
+          "correct": 80,
+          "structural": 84,
+          "caps": 0
+        },
+        "operations": {
+          "copy_number": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "add": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "subtract": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "date_iso": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "lowercase": {
+            "n": 16,
+            "correct": 12,
+            "structural": 16,
+            "caps": 0
+          },
+          "percent": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "families": {
+          "engines": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "fetch_by_type_and_region": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "get_all_advisories": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "getrandomword": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "birthday": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_draw_result": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "results_by_date": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "v1_covid19": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_channels": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "keyword_search_at_coordinate_point": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "retrieve_data": {
+            "n": 4,
+            "correct": 2,
+            "structural": 4,
+            "caps": 0
+          },
+          "video_search": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "bacterial_growth": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "schema_size": {
+          "six_plus": {
+            "n": 16,
+            "correct": 15,
+            "structural": 16,
+            "caps": 0
+          },
+          "two_to_five": {
+            "n": 60,
+            "correct": 57,
+            "structural": 60,
+            "caps": 0
+          },
+          "one": {
+            "n": 8,
+            "correct": 8,
+            "structural": 8,
+            "caps": 0
+          }
+        },
+        "paired_vs_shared": {
+          "fixes": [
+            "schema_transfer_v1_engines_subtract_3",
+            "schema_transfer_v1_getrandomword_subtract_1",
+            "schema_transfer_v1_get_channels_lowercase_0",
+            "schema_transfer_v1_get_channels_lowercase_1",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_0",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_3",
+            "schema_transfer_v1_retrieve_data_lowercase_0",
+            "schema_transfer_v1_video_search_lowercase_0"
+          ],
+          "harms": [
+            "schema_transfer_v1_get_channels_lowercase_3"
+          ]
+        }
+      }
+    },
+    "pair_shared_20261210": {
+      "planned": {
+        "counts": {
+          "n": 84,
+          "correct": 75,
+          "structural": 84,
+          "caps": 0
+        },
+        "operations": {
+          "copy_number": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "add": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "subtract": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "date_iso": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "lowercase": {
+            "n": 16,
+            "correct": 7,
+            "structural": 16,
+            "caps": 0
+          },
+          "percent": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "families": {
+          "engines": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "fetch_by_type_and_region": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "get_all_advisories": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "getrandomword": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "birthday": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_draw_result": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "results_by_date": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "v1_covid19": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_channels": {
+            "n": 4,
+            "correct": 2,
+            "structural": 4,
+            "caps": 0
+          },
+          "keyword_search_at_coordinate_point": {
+            "n": 4,
+            "correct": 2,
+            "structural": 4,
+            "caps": 0
+          },
+          "retrieve_data": {
+            "n": 4,
+            "correct": 1,
+            "structural": 4,
+            "caps": 0
+          },
+          "video_search": {
+            "n": 4,
+            "correct": 2,
+            "structural": 4,
+            "caps": 0
+          },
+          "bacterial_growth": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "schema_size": {
+          "six_plus": {
+            "n": 16,
+            "correct": 14,
+            "structural": 16,
+            "caps": 0
+          },
+          "two_to_five": {
+            "n": 60,
+            "correct": 53,
+            "structural": 60,
+            "caps": 0
+          },
+          "one": {
+            "n": 8,
+            "correct": 8,
+            "structural": 8,
+            "caps": 0
+          }
+        },
+        "paired_vs_shared": {
+          "fixes": [
+            "schema_transfer_v1_engines_subtract_3",
+            "schema_transfer_v1_getrandomword_subtract_1",
+            "schema_transfer_v1_get_channels_lowercase_0",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_0",
+            "schema_transfer_v1_retrieve_data_lowercase_0",
+            "schema_transfer_v1_video_search_lowercase_0"
+          ],
+          "harms": [
+            "schema_transfer_v1_get_channels_lowercase_3",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_2",
+            "schema_transfer_v1_retrieve_data_lowercase_2",
+            "schema_transfer_v1_video_search_lowercase_1"
+          ]
+        }
+      }
+    },
+    "pair_type_20261208": {
+      "planned": {
+        "counts": {
+          "n": 84,
+          "correct": 80,
+          "structural": 84,
+          "caps": 0
+        },
+        "operations": {
+          "copy_number": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "add": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "subtract": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "date_iso": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "lowercase": {
+            "n": 16,
+            "correct": 12,
+            "structural": 16,
+            "caps": 0
+          },
+          "percent": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "families": {
+          "engines": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "fetch_by_type_and_region": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "get_all_advisories": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "getrandomword": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "birthday": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_draw_result": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "results_by_date": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "v1_covid19": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_channels": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "keyword_search_at_coordinate_point": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "retrieve_data": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "video_search": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "bacterial_growth": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "schema_size": {
+          "six_plus": {
+            "n": 16,
+            "correct": 15,
+            "structural": 16,
+            "caps": 0
+          },
+          "two_to_five": {
+            "n": 60,
+            "correct": 57,
+            "structural": 60,
+            "caps": 0
+          },
+          "one": {
+            "n": 8,
+            "correct": 8,
+            "structural": 8,
+            "caps": 0
+          }
+        },
+        "paired_vs_shared": {
+          "fixes": [
+            "schema_transfer_v1_engines_subtract_3",
+            "schema_transfer_v1_getrandomword_subtract_1",
+            "schema_transfer_v1_get_channels_lowercase_0",
+            "schema_transfer_v1_get_channels_lowercase_1",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_0",
+            "schema_transfer_v1_retrieve_data_lowercase_0",
+            "schema_transfer_v1_retrieve_data_lowercase_1",
+            "schema_transfer_v1_video_search_lowercase_0"
+          ],
+          "harms": [
+            "schema_transfer_v1_get_channels_lowercase_3"
+          ]
+        }
+      }
+    },
+    "pair_type_20261209": {
+      "planned": {
+        "counts": {
+          "n": 84,
+          "correct": 80,
+          "structural": 84,
+          "caps": 0
+        },
+        "operations": {
+          "copy_number": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "add": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "subtract": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "date_iso": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "lowercase": {
+            "n": 16,
+            "correct": 12,
+            "structural": 16,
+            "caps": 0
+          },
+          "percent": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "families": {
+          "engines": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "fetch_by_type_and_region": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "get_all_advisories": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "getrandomword": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "birthday": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_draw_result": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "results_by_date": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "v1_covid19": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_channels": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "keyword_search_at_coordinate_point": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "retrieve_data": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "video_search": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "bacterial_growth": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "schema_size": {
+          "six_plus": {
+            "n": 16,
+            "correct": 15,
+            "structural": 16,
+            "caps": 0
+          },
+          "two_to_five": {
+            "n": 60,
+            "correct": 57,
+            "structural": 60,
+            "caps": 0
+          },
+          "one": {
+            "n": 8,
+            "correct": 8,
+            "structural": 8,
+            "caps": 0
+          }
+        },
+        "paired_vs_shared": {
+          "fixes": [
+            "schema_transfer_v1_engines_subtract_3",
+            "schema_transfer_v1_getrandomword_subtract_1",
+            "schema_transfer_v1_get_channels_lowercase_0",
+            "schema_transfer_v1_get_channels_lowercase_1",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_0",
+            "schema_transfer_v1_retrieve_data_lowercase_0",
+            "schema_transfer_v1_retrieve_data_lowercase_1",
+            "schema_transfer_v1_video_search_lowercase_0"
+          ],
+          "harms": [
+            "schema_transfer_v1_get_channels_lowercase_3"
+          ]
+        }
+      }
+    },
+    "pair_type_20261210": {
+      "planned": {
+        "counts": {
+          "n": 84,
+          "correct": 78,
+          "structural": 84,
+          "caps": 0
+        },
+        "operations": {
+          "copy_number": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "add": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "subtract": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "date_iso": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "lowercase": {
+            "n": 16,
+            "correct": 10,
+            "structural": 16,
+            "caps": 0
+          },
+          "percent": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "families": {
+          "engines": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "fetch_by_type_and_region": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "get_all_advisories": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "getrandomword": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "birthday": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_draw_result": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "results_by_date": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "v1_covid19": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_channels": {
+            "n": 4,
+            "correct": 2,
+            "structural": 4,
+            "caps": 0
+          },
+          "keyword_search_at_coordinate_point": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "retrieve_data": {
+            "n": 4,
+            "correct": 2,
+            "structural": 4,
+            "caps": 0
+          },
+          "video_search": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "bacterial_growth": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "schema_size": {
+          "six_plus": {
+            "n": 16,
+            "correct": 15,
+            "structural": 16,
+            "caps": 0
+          },
+          "two_to_five": {
+            "n": 60,
+            "correct": 55,
+            "structural": 60,
+            "caps": 0
+          },
+          "one": {
+            "n": 8,
+            "correct": 8,
+            "structural": 8,
+            "caps": 0
+          }
+        },
+        "paired_vs_shared": {
+          "fixes": [
+            "schema_transfer_v1_engines_subtract_3",
+            "schema_transfer_v1_getrandomword_subtract_1",
+            "schema_transfer_v1_get_channels_lowercase_1",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_0",
+            "schema_transfer_v1_retrieve_data_lowercase_1",
+            "schema_transfer_v1_video_search_lowercase_0"
+          ],
+          "harms": [
+            "schema_transfer_v1_get_channels_lowercase_3"
+          ]
+        }
+      }
+    },
+    "joint_shared_20261208": {
+      "planned": {
+        "counts": {
+          "n": 84,
+          "correct": 76,
+          "structural": 84,
+          "caps": 0
+        },
+        "operations": {
+          "copy_number": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "add": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "subtract": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "date_iso": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "lowercase": {
+            "n": 16,
+            "correct": 8,
+            "structural": 16,
+            "caps": 0
+          },
+          "percent": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "families": {
+          "engines": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "fetch_by_type_and_region": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "get_all_advisories": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "getrandomword": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "birthday": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_draw_result": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "results_by_date": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "v1_covid19": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_channels": {
+            "n": 4,
+            "correct": 2,
+            "structural": 4,
+            "caps": 0
+          },
+          "keyword_search_at_coordinate_point": {
+            "n": 4,
+            "correct": 2,
+            "structural": 4,
+            "caps": 0
+          },
+          "retrieve_data": {
+            "n": 4,
+            "correct": 2,
+            "structural": 4,
+            "caps": 0
+          },
+          "video_search": {
+            "n": 4,
+            "correct": 2,
+            "structural": 4,
+            "caps": 0
+          },
+          "bacterial_growth": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "schema_size": {
+          "six_plus": {
+            "n": 16,
+            "correct": 14,
+            "structural": 16,
+            "caps": 0
+          },
+          "two_to_five": {
+            "n": 60,
+            "correct": 54,
+            "structural": 60,
+            "caps": 0
+          },
+          "one": {
+            "n": 8,
+            "correct": 8,
+            "structural": 8,
+            "caps": 0
+          }
+        },
+        "paired_vs_shared": {
+          "fixes": [
+            "schema_transfer_v1_engines_subtract_3",
+            "schema_transfer_v1_getrandomword_subtract_1",
+            "schema_transfer_v1_get_channels_lowercase_0",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_0",
+            "schema_transfer_v1_retrieve_data_lowercase_0",
+            "schema_transfer_v1_video_search_lowercase_0"
+          ],
+          "harms": [
+            "schema_transfer_v1_get_channels_lowercase_3",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_1",
+            "schema_transfer_v1_video_search_lowercase_1"
+          ]
+        }
+      }
+    },
+    "joint_shared_20261209": {
+      "planned": {
+        "counts": {
+          "n": 84,
+          "correct": 80,
+          "structural": 84,
+          "caps": 0
+        },
+        "operations": {
+          "copy_number": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "add": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "subtract": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "date_iso": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "lowercase": {
+            "n": 16,
+            "correct": 12,
+            "structural": 16,
+            "caps": 0
+          },
+          "percent": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "families": {
+          "engines": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "fetch_by_type_and_region": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "get_all_advisories": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "getrandomword": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "birthday": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_draw_result": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "results_by_date": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "v1_covid19": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_channels": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "keyword_search_at_coordinate_point": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "retrieve_data": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "video_search": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "bacterial_growth": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "schema_size": {
+          "six_plus": {
+            "n": 16,
+            "correct": 15,
+            "structural": 16,
+            "caps": 0
+          },
+          "two_to_five": {
+            "n": 60,
+            "correct": 57,
+            "structural": 60,
+            "caps": 0
+          },
+          "one": {
+            "n": 8,
+            "correct": 8,
+            "structural": 8,
+            "caps": 0
+          }
+        },
+        "paired_vs_shared": {
+          "fixes": [
+            "schema_transfer_v1_engines_subtract_3",
+            "schema_transfer_v1_getrandomword_subtract_1",
+            "schema_transfer_v1_get_channels_lowercase_0",
+            "schema_transfer_v1_get_channels_lowercase_1",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_0",
+            "schema_transfer_v1_retrieve_data_lowercase_0",
+            "schema_transfer_v1_retrieve_data_lowercase_1",
+            "schema_transfer_v1_video_search_lowercase_0"
+          ],
+          "harms": [
+            "schema_transfer_v1_get_channels_lowercase_3"
+          ]
+        }
+      }
+    },
+    "joint_shared_20261210": {
+      "planned": {
+        "counts": {
+          "n": 84,
+          "correct": 80,
+          "structural": 84,
+          "caps": 0
+        },
+        "operations": {
+          "copy_number": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "add": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "subtract": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "date_iso": {
+            "n": 16,
+            "correct": 16,
+            "structural": 16,
+            "caps": 0
+          },
+          "lowercase": {
+            "n": 16,
+            "correct": 12,
+            "structural": 16,
+            "caps": 0
+          },
+          "percent": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "families": {
+          "engines": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "fetch_by_type_and_region": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "get_all_advisories": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "getrandomword": {
+            "n": 12,
+            "correct": 12,
+            "structural": 12,
+            "caps": 0
+          },
+          "birthday": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_draw_result": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "results_by_date": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "v1_covid19": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          },
+          "get_channels": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "keyword_search_at_coordinate_point": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "retrieve_data": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "video_search": {
+            "n": 4,
+            "correct": 3,
+            "structural": 4,
+            "caps": 0
+          },
+          "bacterial_growth": {
+            "n": 4,
+            "correct": 4,
+            "structural": 4,
+            "caps": 0
+          }
+        },
+        "schema_size": {
+          "six_plus": {
+            "n": 16,
+            "correct": 15,
+            "structural": 16,
+            "caps": 0
+          },
+          "two_to_five": {
+            "n": 60,
+            "correct": 57,
+            "structural": 60,
+            "caps": 0
+          },
+          "one": {
+            "n": 8,
+            "correct": 8,
+            "structural": 8,
+            "caps": 0
+          }
+        },
+        "paired_vs_shared": {
+          "fixes": [
+            "schema_transfer_v1_engines_subtract_3",
+            "schema_transfer_v1_getrandomword_subtract_1",
+            "schema_transfer_v1_get_channels_lowercase_0",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_0",
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_3",
+            "schema_transfer_v1_retrieve_data_lowercase_0",
+            "schema_transfer_v1_retrieve_data_lowercase_3",
+            "schema_transfer_v1_video_search_lowercase_0",
+            "schema_transfer_v1_video_search_lowercase_3"
+          ],
+          "harms": [
+            "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_1",
+            "schema_transfer_v1_video_search_lowercase_1"
+          ]
+        }
+      }
+    }
+  },
+  "paired": {
+    "pair_semantic_20261208/planned_vs_pair_shared": {
+      "fixes": [
+        "schema_transfer_v1_get_channels_lowercase_1",
+        "schema_transfer_v1_get_channels_lowercase_3",
+        "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_1",
+        "schema_transfer_v1_retrieve_data_lowercase_1",
+        "schema_transfer_v1_retrieve_data_lowercase_3",
+        "schema_transfer_v1_video_search_lowercase_1",
+        "schema_transfer_v1_video_search_lowercase_3",
+        "schema_transfer_v1_bacterial_growth_percent_0"
+      ],
+      "harms": []
+    },
+    "pair_semantic_20261208/type_route_vs_pair_shared": {
+      "fixes": [
+        "schema_transfer_v1_get_channels_lowercase_1",
+        "schema_transfer_v1_get_channels_lowercase_3",
+        "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_1",
+        "schema_transfer_v1_retrieve_data_lowercase_1",
+        "schema_transfer_v1_retrieve_data_lowercase_3",
+        "schema_transfer_v1_video_search_lowercase_1",
+        "schema_transfer_v1_video_search_lowercase_3",
+        "schema_transfer_v1_bacterial_growth_percent_0"
+      ],
+      "harms": []
+    },
+    "pair_type_20261208/planned_vs_pair_shared": {
+      "fixes": [
+        "schema_transfer_v1_get_channels_lowercase_1",
+        "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_1",
+        "schema_transfer_v1_retrieve_data_lowercase_1",
+        "schema_transfer_v1_video_search_lowercase_1",
+        "schema_transfer_v1_bacterial_growth_percent_0"
+      ],
+      "harms": [
+        "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_3"
+      ]
+    },
+    "pair_vs_joint_shared/20261208": {
+      "fixes": [
+        "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_3"
+      ],
+      "harms": [
+        "schema_transfer_v1_bacterial_growth_percent_0"
+      ]
+    },
+    "pair_semantic_20261209/planned_vs_pair_shared": {
+      "fixes": [
+        "schema_transfer_v1_get_channels_lowercase_3",
+        "schema_transfer_v1_retrieve_data_lowercase_1",
+        "schema_transfer_v1_retrieve_data_lowercase_3"
+      ],
+      "harms": []
+    },
+    "pair_semantic_20261209/type_route_vs_pair_shared": {
+      "fixes": [
+        "schema_transfer_v1_get_channels_lowercase_3",
+        "schema_transfer_v1_retrieve_data_lowercase_1",
+        "schema_transfer_v1_retrieve_data_lowercase_3"
+      ],
+      "harms": []
+    },
+    "pair_type_20261209/planned_vs_pair_shared": {
+      "fixes": [
+        "schema_transfer_v1_retrieve_data_lowercase_1"
+      ],
+      "harms": [
+        "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_3"
+      ]
+    },
+    "pair_vs_joint_shared/20261209": {
+      "fixes": [
+        "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_3"
+      ],
+      "harms": [
+        "schema_transfer_v1_retrieve_data_lowercase_1"
+      ]
+    },
+    "pair_semantic_20261210/planned_vs_pair_shared": {
+      "fixes": [
+        "schema_transfer_v1_get_channels_lowercase_3",
+        "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_2",
+        "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_3",
+        "schema_transfer_v1_retrieve_data_lowercase_1",
+        "schema_transfer_v1_retrieve_data_lowercase_2",
+        "schema_transfer_v1_video_search_lowercase_1",
+        "schema_transfer_v1_video_search_lowercase_3"
+      ],
+      "harms": []
+    },
+    "pair_semantic_20261210/type_route_vs_pair_shared": {
+      "fixes": [
+        "schema_transfer_v1_get_channels_lowercase_3",
+        "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_2",
+        "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_3",
+        "schema_transfer_v1_retrieve_data_lowercase_1",
+        "schema_transfer_v1_retrieve_data_lowercase_2",
+        "schema_transfer_v1_video_search_lowercase_1",
+        "schema_transfer_v1_video_search_lowercase_3"
+      ],
+      "harms": []
+    },
+    "pair_type_20261210/planned_vs_pair_shared": {
+      "fixes": [
+        "schema_transfer_v1_get_channels_lowercase_1",
+        "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_2",
+        "schema_transfer_v1_retrieve_data_lowercase_1",
+        "schema_transfer_v1_retrieve_data_lowercase_2",
+        "schema_transfer_v1_video_search_lowercase_1"
+      ],
+      "harms": [
+        "schema_transfer_v1_get_channels_lowercase_0",
+        "schema_transfer_v1_retrieve_data_lowercase_0"
+      ]
+    },
+    "pair_vs_joint_shared/20261210": {
+      "fixes": [
+        "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_1"
+      ],
+      "harms": [
+        "schema_transfer_v1_get_channels_lowercase_3",
+        "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_2",
+        "schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_3",
+        "schema_transfer_v1_retrieve_data_lowercase_2",
+        "schema_transfer_v1_retrieve_data_lowercase_3",
+        "schema_transfer_v1_video_search_lowercase_3"
+      ]
+    }
+  }
+}

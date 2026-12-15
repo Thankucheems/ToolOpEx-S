@@ -1,0 +1,11 @@
+{
+  "experts": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R4_GROUPING_20261208/shuffled/checkpoint_432.pt",
+  "expert_sha256": "402cd3455daf1db4f1c9d7fbc5b90c5c6d6ff579ae584df2c9fb40ead29202a2",
+  "base": "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+  "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+  "input": "evidence",
+  "grouping": "shuffled",
+  "trainable_parameters": 0,
+  "device": "0",
+  "data_sha256": "ee262c3ca1b903304a800b7a8c052c82ff8182929a78ca84a01709cfcf7df001"
+}

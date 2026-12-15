@@ -1,0 +1,13 @@
+{
+  "files": {
+    "examples": "f51b6f2dd1e9e44864092db5ec0a9c6714f7867a9b7999bf5d17174d34c6b5c1",
+    "labels": "5e7277bc378b366f249ff4d0409b74de3e8c6774566c9e625bd78a425b2981c3",
+    "lineage": "4165ced6a5a6f01c26b734cdfcec6ed2fa07c49447893116260c07fe967a3f77"
+  },
+  "partition": "ANALYSIS",
+  "plan": "87904e69ae31e3aeb06ad2594f898612a2ba508bc234f4ba36e35d01952112aa",
+  "program": "ba3264404623402c730bb0e70bb966e078a00c4e5f5b2b9517fd613b8ad8979b",
+  "review": "0006625cb8d570fa10dc710f2142b00a2434f14373f4247cb508027947d040e4",
+  "rows": 760,
+  "sealed_until_freeze": false
+}

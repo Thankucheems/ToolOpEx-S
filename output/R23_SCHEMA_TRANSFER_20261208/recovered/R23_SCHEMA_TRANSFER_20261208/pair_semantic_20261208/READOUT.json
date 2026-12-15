@@ -1,0 +1,230 @@
+{
+  "counts": {
+    "planned": {
+      "n": 84,
+      "raw": 84,
+      "semantic": 84,
+      "structural": 84,
+      "valid": 84,
+      "caps": 0
+    },
+    "planned/copy_number": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "type_route": {
+      "n": 84,
+      "raw": 84,
+      "semantic": 84,
+      "structural": 84,
+      "valid": 84,
+      "caps": 0
+    },
+    "type_route/copy_number": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "shared": {
+      "n": 84,
+      "raw": 73,
+      "semantic": 73,
+      "structural": 82,
+      "valid": 82,
+      "caps": 0
+    },
+    "shared/copy_number": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "no_prefix": {
+      "n": 84,
+      "raw": 75,
+      "semantic": 75,
+      "structural": 84,
+      "valid": 84,
+      "caps": 0
+    },
+    "no_prefix/copy_number": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "planned/add": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "type_route/add": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "shared/add": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "no_prefix/add": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "planned/subtract": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "type_route/subtract": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "shared/subtract": {
+      "n": 16,
+      "raw": 14,
+      "semantic": 14,
+      "structural": 14,
+      "valid": 14,
+      "caps": 0
+    },
+    "no_prefix/subtract": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "planned/date_iso": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "type_route/date_iso": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "shared/date_iso": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "no_prefix/date_iso": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "planned/lowercase": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "type_route/lowercase": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "shared/lowercase": {
+      "n": 16,
+      "raw": 7,
+      "semantic": 7,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "no_prefix/lowercase": {
+      "n": 16,
+      "raw": 7,
+      "semantic": 7,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "planned/percent": {
+      "n": 4,
+      "raw": 4,
+      "semantic": 4,
+      "structural": 4,
+      "valid": 4,
+      "caps": 0
+    },
+    "type_route/percent": {
+      "n": 4,
+      "raw": 4,
+      "semantic": 4,
+      "structural": 4,
+      "valid": 4,
+      "caps": 0
+    },
+    "shared/percent": {
+      "n": 4,
+      "raw": 4,
+      "semantic": 4,
+      "structural": 4,
+      "valid": 4,
+      "caps": 0
+    },
+    "no_prefix/percent": {
+      "n": 4,
+      "raw": 4,
+      "semantic": 4,
+      "structural": 4,
+      "valid": 4,
+      "caps": 0
+    }
+  },
+  "seconds": 75.43742454890162,
+  "peak_reserved_gib": 6.349609375
+}

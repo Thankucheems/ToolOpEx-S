@@ -1,0 +1,42 @@
+{
+  "by_batch": {
+    "1": {
+      "ambiguity": 4,
+      "total": 40
+    },
+    "2": {
+      "total": 40
+    },
+    "3": {
+      "ambiguity": 2,
+      "total": 40
+    },
+    "4": {
+      "ambiguity": 2,
+      "total": 40
+    },
+    "5": {
+      "total": 40
+    },
+    "6": {
+      "total": 40
+    },
+    "7": {
+      "ambiguity": 12,
+      "total": 40
+    },
+    "8": {
+      "total": 40
+    },
+    "9": {
+      "total": 40
+    },
+    "10": {
+      "possible_leak": 1,
+      "total": 40
+    }
+  },
+  "duplicates": [],
+  "flags": 21,
+  "rows": 400
+}

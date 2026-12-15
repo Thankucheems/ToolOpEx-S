@@ -1,0 +1,33 @@
+You are writing English requests for a given tool that edits a handover slip for a current job. Independent evaluation corpus. It only writes requested fields. It performs no calculations, conversions or lookups. Use business terms, never API parameter names. It has exactly these optional fields: reference, contact name, printed caption (text, use just a formatted amount for prices or lengths), numeric entry (number), read access (owner alone, staff only or everyone, expressed by codes in tool description), email notification to the contact (on or off), date (text in requested notation) and ordered itemized charges (each has a line identifier and cost). Match these roles precisely. No extra requests. Vary phrasing, length and order naturally, including indirect instructions when clear. Stay within your assigned register. No semicolons. Sentence case. Quote source strings with plain double quotes. End with punctuation.
+Write a UTF-8 TSV with one line per pattern: kind, literal TAB then English template, no header/comments. TWO genuinely different variants per kind, both equally specific. Each must contain precisely the brace slots listed, at least once each (plus optional {job} anywhere). Do not fill these in. {job} is a singular common noun phrase such as 'gallery installation', use 'this {job}' or 'the {job}'. Each pattern may stand alone or be combined with others in a multi-field request. Never say other fields should be omitted, except explicitly in omit. Never assume any action besides updates. All factual inputs must be visible. No arithmetic examples or computed answers, no internal labels. Short contextual sections may be concatenated elsewhere.
+For the kinds marked PAIR use exactly one [[first phrase|second phrase]] inside each variant, filling in appropriate English, so that changing that phrase alone changes the request as described. Put no punctuation inside alternatives unless identical on both sides. Keep both choices similar in length and natural. Do not place facts exclusively inside the alternatives. Roles {left} and {right} are singular nouns and {a} and {b} are their names respectively. Use each role slot again inside the choice where specified. For the kinds marked SOLO never include choices. All brace names below are literal.
+
+PAIR amount {x} original charge and {y} partial refund. Put the amount [[after|before]] refund into numeric entry.
+PAIR letter {tag} mixed reference and {casing} word uppercase or lowercase. Mention the available conversion in common part, set reference to [[converted|verbatim]] form.
+PAIR day {when} quoted human date and {fmt} target notation. Both visible in both variants. Put [[converted|original]] text into date field.
+PAIR percent {pct}% rate (supply %). Numeric entry [[as fraction of one|as number of points out of 100]]. No examples.
+PAIR notify {job} email notification to contact explicitly set [[on|off]], include the current job. No generic "leave off" which might mean do not update.
+PAIR role {left} {a} {right} {b} designate exact name of [[{left}|{right}]] as contact. No other fields.
+PAIR direction {x} first measurement value and {y} second measurement value, both plain numbers, numeric entry to be signed change [[second minus first|first minus second]]. Avoid "difference" alone. Use no literal quote marks around numbers.
+PAIR swap {left} {a} {right} {b} contact and caption BOTH get names, in [[that role order|reversed role order]]. State exact roles for each in the alternatives. Same word bag.
+PAIR omit {tag} {a} always copy quoted reference, mention {a} as a suggested contact, [[enter that contact name|leave existing contact unchanged]].
+SOLO exact {tag} {old} two quoted identifiers. {tag} is current reference to save verbatim, {old} obsolete.
+SOLO raw {x} {y} numeric entry should show requested count {x}, with {y} a count for another job.
+SOLO verbatim {text} quoted complete caption, preserve entire string.
+SOLO owner {job} read access only to owner.
+SOLO staff {job} read access to staff only.
+SOLO public {job} read access to anyone.
+SOLO total {x} {y} numeric entry total of two independent charges.
+SOLO product {x} {y} numeric entry total cost for {y} units at {x} each.
+SOLO length {measure} noun such as 'mounting rail', length {x} cm expressed in meters for numeric entry.
+SOLO floor {x} fee subject to {y} minimum charge, put final charge into numeric entry (either larger).
+SOLO join {tag} {old} {sep} reference made from both quoted codes in given order (tag first) with exact one quoted separator between, no spaces.
+SOLO fixed {x} fee shown as printed caption with exactly two places after decimal point, bare number only.
+SOLO detail {tag} {old} {x} {y} {z} update itemized charges with two entries in that order. Quoted line id {tag} costs combined fees {x} and {y}. Quoted line id {old} costs {z} unchanged.
+SOLO contactcase {left} {a} {right} {b} {casing} use name of {left} as contact, in {casing}. Mention role twice. Keep full name.
+SOLO price {x} {y} printed caption shows total of charges {x} and {y} as bare number with exactly two places after decimal point.
+PAIR units {x} per unit and {y} discount, {z} units. Printed caption shows total cost applying discount [[per unit|once to entire bill]]. Bare number exactly two decimal places.
+PAIR caps {tag} {old} {sep} printed caption joins the two quoted codes (tag first) with the one quoted separator and no spaces. Capitalize [[first code only|both codes]] in full uppercase. Other letters preserved.
+
+Register for your partition: Staff handoff logs, economical professional English. Vary order, use ordinary vocabulary and occasional compact fragments.
+Write 26 kinds, two variants each, 52 lines in all.

@@ -1,0 +1,71 @@
+{
+  "run_id": "R4_GROUPING_20261208",
+  "pid": 1082855,
+  "start_ticks": "247258403",
+  "uid": 1007,
+  "exit_code": 0,
+  "error": null,
+  "jobs": [
+    {
+      "name": "shared",
+      "pid": 1082872,
+      "start_ticks": "247258410",
+      "uid": 1007,
+      "gpu_index": "1",
+      "gpu_uuid": "GPU_c17092ac6f",
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-m",
+        "opex.train_controlled",
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/controlled_ops_v1_0ff9a2a112d2",
+        "--input",
+        "evidence",
+        "--eval-limit",
+        "144",
+        "--grouping",
+        "shared",
+        "--log-shared-ce",
+        "--out",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R4_GROUPING_20261208/shared"
+      ],
+      "run_id": "R4_GROUPING_20261208",
+      "exit_code": 0
+    },
+    {
+      "name": "shuffled",
+      "pid": 1082871,
+      "start_ticks": "247258410",
+      "uid": 1007,
+      "gpu_index": "0",
+      "gpu_uuid": "GPU_94aca70534",
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-m",
+        "opex.train_controlled",
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/controlled_ops_v1_0ff9a2a112d2",
+        "--input",
+        "evidence",
+        "--eval-limit",
+        "144",
+        "--grouping",
+        "shuffled",
+        "--log-shared-ce",
+        "--out",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R4_GROUPING_20261208/shuffled"
+      ],
+      "run_id": "R4_GROUPING_20261208",
+      "exit_code": 0
+    }
+  ],
+  "finished_at": 1796662649.6490505
+}

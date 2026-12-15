@@ -1,0 +1,84 @@
+{
+  "actual_lr": "273a56667791d24c6fb97fe1fe59e92aa440d52d7692032e919ce72ffbd63cc0",
+  "arm": "B2",
+  "calib": {
+    "counts": {
+      "Atomic": {
+        "correct": 153,
+        "n": 160
+      },
+      "Binding": {
+        "correct": 48,
+        "n": 80
+      },
+      "Composition": {
+        "correct": 29,
+        "n": 120
+      },
+      "Counterfactual": {
+        "correct": 124,
+        "n": 160
+      },
+      "Identity": {
+        "correct": 154,
+        "n": 160
+      },
+      "Mixed": {
+        "correct": 13,
+        "n": 80
+      },
+      "Native": {
+        "correct": 825,
+        "n": 942
+      }
+    },
+    "exact": "134935/180864",
+    "score": 0.7460578113941967
+  },
+  "ce": [
+    0.6587460422888398,
+    0.025166170603988576
+  ],
+  "chain": [
+    {
+      "end": 8058,
+      "run": "V2_P8_AUG_004",
+      "start": 0
+    }
+  ],
+  "final": "5237711ce5508e70809cf2dd8e5b063d0e2775a28744823232f71bfa56513712",
+  "identical_replay": [],
+  "init": "45befc2a56b2cc366902f79eae34d23210e0f704d298e76dc91b947d36c27035",
+  "last_seconds": 27396.61069417093,
+  "lr": 3e-05,
+  "parameters": {
+    "A": 2097152,
+    "B": 786432,
+    "qv": 2293760
+  },
+  "peak": {
+    "allocated": 17738.28564453125,
+    "reserved": 23436.0
+  },
+  "qv": "40c0f747fd7f6b887ee2b23dedfb1deb86429fea223a815987ba77d6fe5dd4c7",
+  "receipt": {
+    "native": "343e6ec2902d6e1d9dd6984f456de4e910b2c57186a834a0aa1c7af00b43ed6d",
+    "synthetic": "b9c7663e10d1d990da83d087f93b8aa495c86b480e80a36b92674c5c48c3e777"
+  },
+  "recipe": "Augmented",
+  "registration": "a74ff6047166de859b42d365c8ea50f351a9e7b15d8712b3d0845d0d1c1cd0d9",
+  "seed": 20261213,
+  "totals": {
+    "answer_tokens": 1009976,
+    "padded_tokens": 25214052,
+    "prompt_tokens": 23525918,
+    "seconds": 26762.184710389003
+  },
+  "updates": 8058,
+  "weights": {
+    "adapter/README.md": "761b637773c4dbf37c20857935f0b16da9f20b2c5f796c81880ca4f96445929d",
+    "adapter/adapter_config.json": "86fa560de2c2763819d9ffcb545baad37a530f03f5859ac016e99eb42df4a93d",
+    "adapter/adapter_model.safetensors": "aa6c173c663f9bc98574431b77804a09e3a68a98a7377174adbe5b1b0f18c85f",
+    "extra.pt": "4d5e968670aa06add933b7baadbd0a13b683dd54f8d1af2122b11c006a52d435"
+  }
+}

@@ -1,0 +1,54 @@
+amount	The original charge was {x}, with a partial refund of {y}. Please put the amount [[after|before]] the refund in the numeric entry.
+amount	Could you update the numeric entry to the charge [[after|before]] the partial refund? The original charge is {x} and the refund is {y}.
+letter	The mixed reference is "{tag}", and conversion to {casing} is available. Please save its [[converted|verbatim]] form as the reference.
+letter	For the reference "{tag}", you can convert it to {casing}. Would you save the [[converted|verbatim]] version as the reference?
+day	The date is "{when}", with {fmt} as the requested notation. Please enter the [[converted|original]] text in the date field.
+day	Could the date field contain the [[converted|original]] text for "{when}"? The target notation is {fmt}.
+percent	Our agreed rate is {pct}%. Please put it in the numeric entry [[as a fraction of one|as a number of points out of 100]].
+percent	For the {pct}% rate, could you set the numeric entry [[to the fraction of one|to the number of points out of 100]]?
+notify	For this {job}, please turn email notification to the contact [[on|off]].
+notify	Could you set the email notification to the contact [[on|off]] for the {job}?
+role	The {left} is {a} and the {right} is {b}. Please use the exact name of the [[{left}|{right}]] as the contact.
+role	Our {left} is {a}, while our {right} is {b}. Could the contact be the exact name of the [[{left}|{right}]]?
+direction	The first measurement is {x} and the second is {y}. Please put the signed change [[second minus first|first minus second]] in the numeric entry.
+direction	Could you set the numeric entry to the signed change [[second minus first|first minus second]]? The first measurement is {x} and the second is {y}.
+swap	The {left} is {a} and the {right} is {b}. Please use the exact name of the [[{left} as contact and the {right} as caption|{right} as contact and the {left} as caption]].
+swap	Our {left} is {a}, and our {right} is {b}. Could you set the exact name of the [[{left} as contact and the {right} as caption|{right} as contact and the {left} as caption]]?
+omit	Please copy "{tag}" as the reference. I suggest {a} as the contact, so [[enter that contact name|leave the existing contact unchanged]].
+omit	For the reference, use "{tag}" exactly. The suggested contact is {a}. Please [[enter that contact name|leave the existing contact unchanged]].
+exact	Please save "{tag}" verbatim as the reference. "{old}" is obsolete.
+exact	The old identifier "{old}" is obsolete. Could you save "{tag}" exactly as the reference?
+raw	Please enter the requested count {x} in the numeric entry. The count {y} belongs to another job.
+raw	The other job has a count of {y}. For this one, could you set the numeric entry to the requested count {x}?
+verbatim	Please preserve the complete caption "{text}" exactly as printed.
+verbatim	Could you set the printed caption to the entire string "{text}" without changing it?
+owner	Please restrict read access for this {job} to the owner alone.
+owner	For the {job}, could you make read access available only to the owner?
+staff	Please set read access for this {job} to staff only.
+staff	For the {job}, could you restrict read access to staff only?
+public	Please make read access for this {job} available to everyone.
+public	Could anyone have read access to the {job}? Please update the access setting accordingly.
+total	Please put the total of the two independent charges {x} and {y} in the numeric entry.
+total	The charges {x} and {y} are separate. Could you enter their combined total in the numeric entry?
+product	Please put the total cost of {y} units at {x} each in the numeric entry.
+product	For {y} units priced at {x} per unit, could you enter the total cost in the numeric entry?
+length	The {measure} is {x} cm long. Please enter its length in meters in the numeric entry.
+length	Could you put the length of the {measure} in meters in the numeric entry? It measures {x} cm.
+floor	The fee is {x}, subject to a minimum charge of {y}. Please put the final charge, whichever is larger, in the numeric entry.
+floor	Could the numeric entry show the final charge? The fee is {x}, the minimum is {y}, and the larger amount applies.
+join	Please make the reference from "{tag}" followed by "{old}", with exactly one "{sep}" between them and no spaces.
+join	For the reference, join "{tag}" and then "{old}" using exactly one "{sep}" between the codes, without spaces.
+fixed	Please show the fee {x} as the printed caption, as a bare number with exactly two decimal places.
+fixed	Could the printed caption be the fee {x} as a bare number with exactly two places after the decimal point?
+detail	Please update the itemized charges in this order: line "{tag}" for the combined fees {x} and {y}, then line "{old}" for {z} unchanged.
+detail	For the itemized charges, enter line "{tag}" first at the total of fees {x} and {y}, followed by line "{old}" at {z} unchanged.
+contactcase	The {left} is {a} and the {right} is {b}. Please use the {left}’s full name as the contact, in {casing}.
+contactcase	Our {left} is {a} and our {right} is {b}. Could you set the contact to the full name of the {left}, in {casing}?
+price	Please show the total of charges {x} and {y} in the printed caption as a bare number with exactly two decimal places.
+price	The charges are {x} and {y}. Could the printed caption show their total as a bare number with exactly two places after the decimal point?
+trim	The {measure} was originally {x} meters long. Reduce it by {y} [[meters|centimeters]] and show the remaining length in centimeters as a bare number with exactly two decimal places in the printed caption.
+trim	Please set the printed caption to the remaining length of the {measure} in centimeters, as a bare number with exactly two decimal places. Its original length is {x} meters, reduced by {y} [[meters|centimeters]].
+audience	The intended audience is {intent}, and the alternative access code is "{word}". Please make the printed caption [[the tool’s read access code for that intent|the supplied alternative access code]] followed by a slash and "{tag}", with no spaces.
+audience	For the printed caption, use [[the tool’s read access code for that intent|the supplied alternative access code]], then a slash and "{tag}" with no spaces. The intended audience is {intent}, and the alternative access code is "{word}".
+lower	Please make the printed caption from "{tag}" followed by "{old}", with exactly one "{sep}" between them and no spaces. Lowercase [[both codes|the first code alone]] fully and leave the rest intact.
+lower	For the printed caption, join "{tag}" and then "{old}" with exactly one "{sep}" and no spaces. Please lowercase [[both codes|the first code alone]] fully, leaving the rest intact.

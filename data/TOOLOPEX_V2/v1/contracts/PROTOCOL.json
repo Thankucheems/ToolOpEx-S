@@ -1,0 +1,190 @@
+{
+  "version": "v2-phase1.1",
+  "authority": "docs/TOOLOPEX_V2_PHASE1_PROTOCOL_ZH.md",
+  "scope": "one given tool, one continuous full arguments object, no online value execution",
+  "model_evidence": "output/V2_P0_20261213/ENV_SYSTEM.json",
+  "model": "Llama-3.2-3B-Instruct",
+  "weights": "frozen",
+  "template": {
+    "chat": "model default",
+    "date_string": "13 Dec 2026",
+    "roles": [
+      "user"
+    ],
+    "generation_prompt": true,
+    "loss": "mean answer CE including EOS per sample, then mean of samples",
+    "json": "UTF-8, sorted keys, no ASCII escapes, one space after colon and comma",
+    "eos": 128009,
+    "stop": [
+      128001,
+      128008,
+      128009
+    ],
+    "max_new_tokens": 512,
+    "max_train_tokens": 4096,
+    "overflow": "quarantine without truncation; report counts",
+    "decode": "greedy single sequence; constrained primary and unconstrained secondary for each arm"
+  },
+  "structure": {
+    "coverage": "JSON object, recursive arrays, named keys, required if explicit, strict enum and type when supported, duplicate keys forbidden",
+    "unknown": "unknown required stays unknown; unsupported type is syntax-only for that subtree; contradictory optional default disables equivalence, not an instruction to fill",
+    "excluded": [
+      "external references",
+      "conditional schema",
+      "patternProperties",
+      "arbitrary unions",
+      "callables",
+      "sets",
+      "tuple typing"
+    ],
+    "failures": "no retry, no postprocessing, count all failures in denominator; record unsupported constraints"
+  },
+  "arms": {
+    "B0": "standard PEFT only",
+    "B1": {
+      "down_rank": 16
+    },
+    "B2": {
+      "down_rank": 32
+    },
+    "E": "predicted with trusted auxiliary",
+    "I": "predicted without operation file",
+    "R": "random uniform two distinct equal weights",
+    "H": "E with group-level permutation in TRAIN only, preserve coverage and cardinality",
+    "B1_Aux": "B1 + classifier, no branch selection"
+  },
+  "common": {
+    "targets": [
+      "q_proj",
+      "v_proj"
+    ],
+    "rank": 8,
+    "alpha_over_rank": 2,
+    "dropout": 0,
+    "train_bias": false
+  },
+  "conditional": {
+    "layers_from_end": 8,
+    "target": "down_proj",
+    "mask": "consumed prefix before candidate only, scalar or array value position with known field; new key uses shared path",
+    "experts": 4,
+    "rank": 8,
+    "top_k": 2,
+    "router_width": 128,
+    "router_inputs": [
+      "normalized FFN input",
+      "same-layer prompt field mean",
+      "parser state"
+    ],
+    "router_dtype": "float32",
+    "ties": "lower index",
+    "execution": "renormalize selected weights; report actual compute",
+    "balance": 0.01,
+    "op_weight": 0.1,
+    "epsilon": 1e-8,
+    "op": "cross entropy of uniform trusted set vs mean pre-topk probability over field positions and layers; skip unknown or empty",
+    "balance_scope": "per effective batch across valid positions per layer, exclude empty layers"
+  },
+  "training": {
+    "recipes": [
+      "D1+D2+D3+D4",
+      "D1"
+    ],
+    "paired_seeds": [
+      20261213,
+      20261214,
+      20261215
+    ],
+    "confirmation_seeds": [
+      20261213,
+      20261214,
+      20261215,
+      20261216,
+      20261217
+    ],
+    "streams": [
+      "qv",
+      "down",
+      "router",
+      "shuffle",
+      "random_route",
+      "loader"
+    ],
+    "derive": "first 8 hex digits SHA256 of compact JSON [seed,stream]",
+    "lr": [
+      0.00003,
+      0.0001
+    ],
+    "optimizer": "AdamW",
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-8,
+    "weight_decay": 0.01,
+    "clip": 1,
+    "batch": 8,
+    "epochs": 2,
+    "warmup_fraction": 0.05,
+    "schedule": "linear warmup then cosine to zero; log actual LR",
+    "body": "bf16",
+    "adapters": "float32",
+    "deterministic": true,
+    "cublas": ":4096:8",
+    "anchor": "separate experiment freeze selected B0 including Q/V; same incremental schedule across arms"
+  },
+  "selection": {
+    "epoch": "final only",
+    "score": "0.5 natural micro + 0.5 synthetic panel macro of primary object accuracy, average paired three seeds per arm per recipe; ties choose lower LR",
+    "shared_lr_sensitivity": "report both candidates for E and I on DEV only",
+    "freeze": "no seed selection; freeze all five confirmation seeds at selected LR; independent confirmation and native TEST once after final freeze"
+  },
+  "scoring": {
+    "version": "opex-v2-object-1",
+    "primary": "complete raw constrained object, schema-valid per supported subset, recursive typed equality except numeric int/float mathematical equality and optional explicit unambiguous type-valid default omission only",
+    "forbid": [
+      "bool as number",
+      "coercion",
+      "substring extraction",
+      "unrequested key repair",
+      "empty/capped/extra prose",
+      "duplicate key",
+      "nonfinite"
+    ],
+    "secondary": [
+      "unconstrained",
+      "strict typed",
+      "json valid",
+      "schema valid",
+      "coverage",
+      "missing",
+      "extra",
+      "all gold fields",
+      "covered gold fields",
+      "pair both",
+      "cost"
+    ],
+    "bootstrap": {
+      "unit": "native family or synthetic connected source group",
+      "paired": true,
+      "replicates": 10000,
+      "seed": 20261213,
+      "percentile": [
+        2.5,
+        97.5
+      ],
+      "seeds_reported_separately": true
+    },
+    "mechanism": "matched prefixes then free decoding, ablate unnormalized and scale controls, matrix swaps with fixed gates, freeze implicit mapping on separate analysis groups"
+  },
+  "resources": {
+    "max_distinct_physical_gpus": 2,
+    "preferred": [
+      0,
+      1
+    ],
+    "lock": "SUPERVISOR.lock",
+    "startup_checks": 1,
+    "wait": "blocking exit receipt; identity check before reconnect"
+  }
+}

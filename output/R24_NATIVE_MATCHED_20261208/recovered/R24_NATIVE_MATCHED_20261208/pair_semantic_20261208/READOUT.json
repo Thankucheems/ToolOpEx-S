@@ -1,0 +1,32 @@
+{
+  "counts": {
+    "predicted/adapted": {
+      "n": 64,
+      "raw": 47,
+      "semantic": 48,
+      "p1_semantic": 48,
+      "valid": 64,
+      "correct_fields": 109,
+      "caps": 0,
+      "generated_fields": 127
+    },
+    "oracle/adapted": {
+      "n": 64,
+      "raw": 50,
+      "semantic": 50,
+      "p1_semantic": 50,
+      "valid": 64,
+      "correct_fields": 113,
+      "caps": 0,
+      "generated_fields": 132
+    }
+  },
+  "plan_counts": {
+    "n": 64,
+    "correct_predicted_keys": 57,
+    "missing": 8,
+    "extra": 3
+  },
+  "seconds": 40.397644058801234,
+  "peak_reserved_gib": 6.34765625
+}

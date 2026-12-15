@@ -1,0 +1,80 @@
+{
+  "run_id": "V2_P1_QUALIFY_02",
+  "pid": 1076840,
+  "start_ticks": "298774564",
+  "uid": 1007,
+  "exit_code": 1,
+  "error": "RuntimeError('Insufficient free memory: 2, GPU_d3f789c0c0, 20013')",
+  "jobs": [
+    {
+      "name": "B0",
+      "pid": 1076855,
+      "start_ticks": "298774573",
+      "uid": 1007,
+      "gpu_index": "2",
+      "gpu_uuid": "GPU_d3f789c0c0",
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-m",
+        "opex_v2.probe",
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B0",
+        "--qualification",
+        "--fp32",
+        "--out",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P1_QUALIFY_02/B0"
+      ],
+      "run_id": "V2_P1_QUALIFY_02",
+      "exit_code": 0
+    },
+    {
+      "name": "B1",
+      "pid": 1081865,
+      "start_ticks": "298779478",
+      "uid": 1007,
+      "gpu_index": "2",
+      "gpu_uuid": "GPU_d3f789c0c0",
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-m",
+        "opex_v2.probe",
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B1",
+        "--qualification",
+        "--fp32",
+        "--out",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P1_QUALIFY_02/B1"
+      ],
+      "run_id": "V2_P1_QUALIFY_02",
+      "exit_code": 0
+    },
+    {
+      "name": "B2",
+      "pid": 1086575,
+      "start_ticks": "298783631",
+      "uid": 1007,
+      "gpu_index": "2",
+      "gpu_uuid": "GPU_d3f789c0c0",
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-m",
+        "opex_v2.probe",
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B2",
+        "--qualification",
+        "--fp32",
+        "--out",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P1_QUALIFY_02/B2"
+      ],
+      "run_id": "V2_P1_QUALIFY_02",
+      "exit_code": 0
+    }
+  ],
+  "finished_at": 1797177126.3393512
+}

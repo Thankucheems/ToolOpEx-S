@@ -1,0 +1,69 @@
+{
+  "counts": {
+    "single/full": {
+      "n": 144,
+      "correct": 136,
+      "valid": 144
+    },
+    "single/mean": {
+      "n": 144,
+      "correct": 137,
+      "valid": 144
+    },
+    "single/centered": {
+      "n": 144,
+      "correct": 99,
+      "valid": 131
+    },
+    "single/shared": {
+      "n": 144,
+      "correct": 95,
+      "valid": 115
+    },
+    "composition/full": {
+      "n": 144,
+      "correct": 92,
+      "valid": 140
+    },
+    "composition/mean": {
+      "n": 144,
+      "correct": 94,
+      "valid": 141
+    },
+    "composition/centered": {
+      "n": 144,
+      "correct": 58,
+      "valid": 123
+    },
+    "composition/shared": {
+      "n": 144,
+      "correct": 77,
+      "valid": 118
+    }
+  },
+  "residual_stats": [
+    {
+      "bank": 0,
+      "n": 288,
+      "mean_energy": 252.14010969338406,
+      "average_total_energy": 252.7715987202173,
+      "centered_energy": 0.6314890268332363
+    },
+    {
+      "bank": 1,
+      "n": 864,
+      "mean_energy": 1125.2204231465462,
+      "average_total_energy": 1129.437679328459,
+      "centered_energy": 4.217256181912717
+    },
+    {
+      "bank": 2,
+      "n": 576,
+      "mean_energy": 1409.8566764137522,
+      "average_total_energy": 1417.9674795349106,
+      "centered_energy": 8.11080312115837
+    }
+  ],
+  "seconds": 663.0745329149067,
+  "peak_reserved_gib": 6.333984375
+}

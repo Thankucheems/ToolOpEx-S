@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "all_planned": {
+      "n": 144,
+      "correct": 90,
+      "valid": 138,
+      "field_correct": 226,
+      "field_structural": 282,
+      "output_tokens": 4197,
+      "input_tokens": 46602
+    },
+    "target_planned": {
+      "n": 144,
+      "correct": 117,
+      "valid": 135,
+      "field_correct": 258,
+      "field_structural": 279,
+      "output_tokens": 4101,
+      "input_tokens": 46314
+    },
+    "other_experts_off": {
+      "n": 144,
+      "correct": 92,
+      "valid": 117,
+      "field_correct": 231,
+      "field_structural": 261,
+      "output_tokens": 6847,
+      "input_tokens": 46602
+    }
+  },
+  "seconds": 381.06277504982427,
+  "peak_reserved_gib": 6.328125
+}

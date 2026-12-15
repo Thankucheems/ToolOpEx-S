@@ -1,0 +1,26 @@
+{
+  "name": "shared_binding",
+  "pid": 2561520,
+  "start_ticks": "248277769",
+  "uid": 1007,
+  "gpu_index": "0",
+  "gpu_uuid": "GPU_94aca70534",
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "-m",
+    "opex.field_local_probe",
+    "--model",
+    "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+    "--checkpoint",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+    "--experts",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R8_CONSTANT_20261208/shared/checkpoint_432.pt",
+    "--data",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/binding_v1_c750e5bb0f3e/DEV_BINDING.jsonl",
+    "--modes",
+    "all_planned,target_planned,other_experts_off",
+    "--out",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R12_LOCAL_CONTROLS_V2_20261208/shared_binding"
+  ],
+  "run_id": "R12_LOCAL_CONTROLS_V2_20261208"
+}

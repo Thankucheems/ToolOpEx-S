@@ -1,0 +1,108 @@
+{
+  "baseline": {},
+  "final": {},
+  "validation": [
+    {
+      "step": 216,
+      "scores": {
+        "planned": {
+          "n": 144,
+          "raw_typed_exact": 134,
+          "raw_semantic": 134,
+          "valid": 144
+        },
+        "planned/add": {
+          "n": 24,
+          "raw_typed_exact": 23,
+          "raw_semantic": 23,
+          "valid": 24
+        },
+        "planned/copy_number": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "planned/date_iso": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "planned/lowercase": {
+          "n": 24,
+          "raw_typed_exact": 18,
+          "raw_semantic": 18,
+          "valid": 24
+        },
+        "planned/percent": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "planned/subtract": {
+          "n": 24,
+          "raw_typed_exact": 21,
+          "raw_semantic": 21,
+          "valid": 24
+        }
+      }
+    },
+    {
+      "step": 432,
+      "scores": {
+        "planned": {
+          "n": 144,
+          "raw_typed_exact": 139,
+          "raw_semantic": 139,
+          "valid": 144
+        },
+        "planned/add": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "planned/copy_number": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "planned/date_iso": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "planned/lowercase": {
+          "n": 24,
+          "raw_typed_exact": 19,
+          "raw_semantic": 19,
+          "valid": 24
+        },
+        "planned/percent": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "planned/subtract": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        }
+      }
+    }
+  ],
+  "steps": 432,
+  "dev_evaluated": false,
+  "checkpoint_sha256": {
+    "checkpoint_216.pt": "619f9067e3379e1522c64a998e3be7e9859f355898381552c63652a030ce348b",
+    "checkpoint_432.pt": "7223d253bae8734e689530e20e50ece7ed85f66505bf474bb80f9178d18ce425"
+  },
+  "seconds": 379.7369886334054,
+  "peak_reserved_gib": 6.623046875
+}

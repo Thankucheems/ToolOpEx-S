@@ -1,0 +1,10 @@
+{
+  "argmax_mismatches": 0,
+  "arm": "B0",
+  "fixture_hash": "fdd686392f8de17b38234fb3d27a8cdf3dbbe26ae135828a9bcc1e0d40c7dfb6",
+  "max_rms": 0.04600746929645538,
+  "ordered_top2_changes": 0,
+  "peak_mib": 16488.0,
+  "probe_only": true,
+  "seconds": 25.056481347884983
+}

@@ -1,0 +1,87 @@
+{
+  "fixture": "fdd686392f8de17b38234fb3d27a8cdf3dbbe26ae135828a9bcc1e0d40c7dfb6",
+  "initial_ce": 0.6019963026046753,
+  "source": "04f03fd0d24b07db4735839aabe0aae313c8be4ceef8047d17682ca70b4f6957",
+  "summary": {
+    "B0": {
+      "NESTED_parity": {
+        "gate_max": 0,
+        "max_rms": 5.412478913058294e-06,
+        "n": 36
+      },
+      "parameters": 2293760,
+      "parity": {
+        "gate_max": 0,
+        "max_rms": 2.744467565207742e-06,
+        "n": 17
+      },
+      "peak_mib": 16338.0,
+      "run": "V2_P1_QUALIFY_02",
+      "seconds": 41.614045642782
+    },
+    "B1": {
+      "NESTED_parity": {
+        "gate_max": 0.0,
+        "max_rms": 6.1756140894431155e-06,
+        "n": 36
+      },
+      "parameters": 3735552,
+      "parity": {
+        "gate_max": 0.0,
+        "max_rms": 3.162464736305992e-06,
+        "n": 17
+      },
+      "peak_mib": 16376.0,
+      "run": "V2_P1_QUALIFY_02",
+      "seconds": 33.99265789799392
+    },
+    "B2": {
+      "NESTED_parity": {
+        "gate_max": 0.0,
+        "max_rms": 1.1751370038837194e-05,
+        "n": 36
+      },
+      "parameters": 5177344,
+      "parity": {
+        "gate_max": 0.0,
+        "max_rms": 2.6271709430147894e-06,
+        "n": 17
+      },
+      "peak_mib": 16396.0,
+      "run": "V2_P1_QUALIFY_02",
+      "seconds": 33.189058743882924
+    },
+    "E": {
+      "NESTED_parity": {
+        "gate_max": 1.7881393432617188e-07,
+        "max_rms": 6.8943645601393655e-06,
+        "n": 36
+      },
+      "parameters": 11490336,
+      "parity": {
+        "gate_max": 1.4901161193847656e-07,
+        "max_rms": 2.848428493962274e-06,
+        "n": 17
+      },
+      "peak_mib": 16438.0,
+      "run": "V2_P1_QUALIFY_03",
+      "seconds": 24.892796920146793
+    },
+    "I": {
+      "NESTED_parity": {
+        "gate_max": 4.76837158203125e-07,
+        "max_rms": 6.487783139164094e-06,
+        "n": 36
+      },
+      "parameters": 11490336,
+      "parity": {
+        "gate_max": 1.4901161193847656e-07,
+        "max_rms": 2.7405294531490654e-06,
+        "n": 17
+      },
+      "peak_mib": 16438.0,
+      "run": "V2_P1_QUALIFY_03",
+      "seconds": 25.023341602180153
+    }
+  }
+}

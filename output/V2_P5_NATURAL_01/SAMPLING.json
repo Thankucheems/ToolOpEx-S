@@ -1,0 +1,2222 @@
+{
+  "selected": {
+    "apigen:10041": [
+      {
+        "path": "/limit",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:101": [
+      {
+        "path": "/start",
+        "rule": "B"
+      }
+    ],
+    "apigen:10418": [
+      {
+        "path": "/annual_interest_rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:10512": [
+      {
+        "path": "/annual_interest_rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:10638": [
+      {
+        "path": "/start_year",
+        "rule": "decade boundary in declared range"
+      },
+      {
+        "path": "/end_year",
+        "rule": "decade boundary in declared range"
+      }
+    ],
+    "apigen:10642": [
+      {
+        "path": "/items/0",
+        "rule": "C"
+      }
+    ],
+    "apigen:11031": [
+      {
+        "path": "/mmsi",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:11112": [
+      {
+        "path": "/week",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:11296": [
+      {
+        "path": "/lang",
+        "rule": "B"
+      }
+    ],
+    "apigen:11423": [
+      {
+        "path": "/zipcode",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:11477": [
+      {
+        "path": "/zip",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:11486": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:11576": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:11676": [
+      {
+        "path": "/year",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:11943": [
+      {
+        "path": "/annual_interest_rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:12189": [
+      {
+        "path": "/ip",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:12212": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:13218": [
+      {
+        "path": "/date",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:13221": [
+      {
+        "path": "/date",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:13372": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:1354": [
+      {
+        "path": "/language",
+        "rule": "C"
+      }
+    ],
+    "apigen:13582": [
+      {
+        "path": "/query",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:14366": [
+      {
+        "path": "/spotify_url",
+        "rule": "C"
+      }
+    ],
+    "apigen:14755": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:1479": [
+      {
+        "path": "/is_id",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:14925": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:14986": [
+      {
+        "path": "/image",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:15048": [
+      {
+        "path": "/language",
+        "rule": "C"
+      }
+    ],
+    "apigen:15321": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:15551": [
+      {
+        "path": "/arr/1",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:1559": [
+      {
+        "path": "/zipcode",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:15627": [
+      {
+        "path": "/week",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:15787": [
+      {
+        "path": "/years",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:15915": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:15930": [
+      {
+        "path": "/quantities/2",
+        "rule": "C"
+      }
+    ],
+    "apigen:15942": [
+      {
+        "path": "/numbers/0",
+        "rule": "C"
+      }
+    ],
+    "apigen:16451": [
+      {
+        "path": "/date",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:1648": [
+      {
+        "path": "/date",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:16663": [
+      {
+        "path": "/function",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:16672": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:16955": [
+      {
+        "path": "/ids",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:17067": [
+      {
+        "path": "/zipcode",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:17177": [
+      {
+        "path": "/type",
+        "rule": "B"
+      }
+    ],
+    "apigen:17184": [
+      {
+        "path": "/function",
+        "rule": "C"
+      }
+    ],
+    "apigen:17339": [
+      {
+        "path": "/annual_interest_rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:17472": [
+      {
+        "path": "/name",
+        "rule": "B"
+      }
+    ],
+    "apigen:17647": [
+      {
+        "path": "/recipient_monthly_income",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:18334": [
+      {
+        "path": "/limit",
+        "rule": "B"
+      }
+    ],
+    "apigen:18555": [
+      {
+        "path": "/return_rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:1867": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:18731": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:18812": [
+      {
+        "path": "/version",
+        "rule": "B"
+      }
+    ],
+    "apigen:18889": [
+      {
+        "path": "/limit",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:18967": [
+      {
+        "path": "/device",
+        "rule": "B"
+      }
+    ],
+    "apigen:1899": [
+      {
+        "path": "/page_id",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:19101": [
+      {
+        "path": "/is_id",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:19185": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:19258": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:19328": [
+      {
+        "path": "/numbers/1",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:19443": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:19551": [
+      {
+        "path": "/format",
+        "rule": "B"
+      }
+    ],
+    "apigen:198": [
+      {
+        "path": "/domain",
+        "rule": "C"
+      }
+    ],
+    "apigen:19956": [
+      {
+        "path": "/video",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:20155": [
+      {
+        "path": "/date",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:20206": [
+      {
+        "path": "/date",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:20230": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:20524": [
+      {
+        "path": "/s",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:20579": [
+      {
+        "path": "/numbers/2",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:20900": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:21208": [
+      {
+        "path": "/point1/1",
+        "rule": "C"
+      }
+    ],
+    "apigen:21421": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:21655": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:21665": [
+      {
+        "path": "/nums/1",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:21768": [
+      {
+        "path": "/date",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:21837": [
+      {
+        "path": "/energy",
+        "rule": "B"
+      }
+    ],
+    "apigen:22477": [
+      {
+        "path": "/country",
+        "rule": "B"
+      }
+    ],
+    "apigen:22617": [
+      {
+        "path": "/gender",
+        "rule": "B"
+      }
+    ],
+    "apigen:22843": [
+      {
+        "path": "/start_year",
+        "rule": "decade boundary in declared range"
+      },
+      {
+        "path": "/end_year",
+        "rule": "decade boundary in declared range"
+      }
+    ],
+    "apigen:22879": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:23011": [
+      {
+        "path": "/date",
+        "rule": "month boundary to ISO"
+      }
+    ],
+    "apigen:23055": [
+      {
+        "path": "/date",
+        "rule": "month boundary to ISO"
+      }
+    ],
+    "apigen:23173": [
+      {
+        "path": "/annual_interest_rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:23199": [
+      {
+        "path": "/season",
+        "rule": "B"
+      }
+    ],
+    "apigen:23281": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:23353": [
+      {
+        "path": "/minheight",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:23647": [
+      {
+        "path": "/return_rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:23736": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:24384": [
+      {
+        "path": "/lst/3",
+        "rule": "B"
+      }
+    ],
+    "apigen:24395": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:24493": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:24716": [
+      {
+        "path": "/name",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:2486": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:24951": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:24979": [
+      {
+        "path": "/annual_addition",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:24998": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:2524": [
+      {
+        "path": "/rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:25351": [
+      {
+        "path": "/mot",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:25528": [
+      {
+        "path": "/lst/0",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:25903": [
+      {
+        "path": "/limit",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:25905": [
+      {
+        "path": "/query",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:25985": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:26029": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:26042": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:26068": [
+      {
+        "path": "/lst/4",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:26105": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:26262": [
+      {
+        "path": "/phrase1",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:263": [
+      {
+        "path": "/code",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:26965": [
+      {
+        "path": "/total_cards",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:27014": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:27027": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:27261": [
+      {
+        "path": "/output_format",
+        "rule": "C"
+      }
+    ],
+    "apigen:27264": [
+      {
+        "path": "/floor_numbers/1",
+        "rule": "C"
+      }
+    ],
+    "apigen:27371": [
+      {
+        "path": "/arr/4",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:27459": [
+      {
+        "path": "/total_dividend",
+        "rule": "B"
+      }
+    ],
+    "apigen:2760": [
+      {
+        "path": "/initial_velocity",
+        "rule": "B"
+      }
+    ],
+    "apigen:27600": [
+      {
+        "path": "/rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:27843": [
+      {
+        "path": "/intervals/1/0",
+        "rule": "C"
+      }
+    ],
+    "apigen:28107": [
+      {
+        "path": "/limit",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:28222": [
+      {
+        "path": "/count",
+        "rule": "B"
+      }
+    ],
+    "apigen:28481": [
+      {
+        "path": "/str1",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:29213": [
+      {
+        "path": "/identifier",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:29233": [
+      {
+        "path": "/max_population",
+        "rule": "B"
+      }
+    ],
+    "apigen:29407": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:29419": [
+      {
+        "path": "/zip",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:29545": [
+      {
+        "path": "/filetype",
+        "rule": "B"
+      }
+    ],
+    "apigen:29612": [
+      {
+        "path": "/filler",
+        "rule": "B"
+      }
+    ],
+    "apigen:29697": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:29703": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:29767": [
+      {
+        "path": "/date",
+        "rule": "C"
+      }
+    ],
+    "apigen:29874": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:2998": [
+      {
+        "path": "/week",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:30168": [
+      {
+        "path": "/is_id",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:30175": [
+      {
+        "path": "/birthdate",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:30310": [
+      {
+        "path": "/h",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:30422": [
+      {
+        "path": "/zipcode",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:30494": [
+      {
+        "path": "/lr",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:30544": [
+      {
+        "path": "/payor_monthly_income",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:30728": [
+      {
+        "path": "/num_draw",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:31021": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:31049": [
+      {
+        "path": "/size",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:31200": [
+      {
+        "path": "/return_rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:31574": [
+      {
+        "path": "/is_id",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:31914": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:32025": [
+      {
+        "path": "/synaptic_input_rate",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:32519": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:32642": [
+      {
+        "path": "/vector_a/0",
+        "rule": "B"
+      }
+    ],
+    "apigen:3312": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:33165": [
+      {
+        "path": "/is_id",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:33569": [
+      {
+        "path": "/domain",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:33785": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:33786": [
+      {
+        "path": "/num_years",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:33938": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:33971": [
+      {
+        "path": "/asin",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:33972": [
+      {
+        "path": "/is_id",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:3403": [
+      {
+        "path": "/size",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:34084": [
+      {
+        "path": "/fields",
+        "rule": "C"
+      }
+    ],
+    "apigen:34281": [
+      {
+        "path": "/list1/3",
+        "rule": "B"
+      }
+    ],
+    "apigen:34284": [
+      {
+        "path": "/matrix_b/1/1",
+        "rule": "C"
+      }
+    ],
+    "apigen:34383": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:3460": [
+      {
+        "path": "/num",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:34614": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:34734": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:34898": [
+      {
+        "path": "/is_id",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:35206": [
+      {
+        "path": "/locale",
+        "rule": "C"
+      }
+    ],
+    "apigen:35234": [
+      {
+        "path": "/annual_interest_rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:35410": [
+      {
+        "path": "/url",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:35515": [
+      {
+        "path": "/page",
+        "rule": "C"
+      }
+    ],
+    "apigen:35593": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:35651": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:35783": [
+      {
+        "path": "/data",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:359": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:35998": [
+      {
+        "path": "/activity",
+        "rule": "B"
+      }
+    ],
+    "apigen:36047": [
+      {
+        "path": "/sport_id",
+        "rule": "B"
+      }
+    ],
+    "apigen:36117": [
+      {
+        "path": "/scores/0",
+        "rule": "B"
+      }
+    ],
+    "apigen:364": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:36432": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:36634": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:36667": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:36919": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:37167": [
+      {
+        "path": "/numbers/1",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:37326": [
+      {
+        "path": "/date",
+        "rule": "month boundary to ISO"
+      }
+    ],
+    "apigen:37412": [
+      {
+        "path": "/zipcode",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:37419": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:37516": [
+      {
+        "path": "/nums/2",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:37584": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:37701": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:37710": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:37850": [
+      {
+        "path": "/lst/9",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:3795": [
+      {
+        "path": "/s",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:38023": [
+      {
+        "path": "/date",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:38215": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:38423": [
+      {
+        "path": "/synaptic_input_rate",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:38473": [
+      {
+        "path": "/start_x",
+        "rule": "B"
+      }
+    ],
+    "apigen:39135": [
+      {
+        "path": "/annual_interest_rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:39219": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:3928": [
+      {
+        "path": "/intervals/1/0",
+        "rule": "B"
+      }
+    ],
+    "apigen:3932": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:39611": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:40153": [
+      {
+        "path": "/numbers/8",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:40476": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:4094": [
+      {
+        "path": "/is_id",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:40975": [
+      {
+        "path": "/category",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:41013": [
+      {
+        "path": "/limit",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:41033": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:41118": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:41433": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:41453": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:41867": [
+      {
+        "path": "/lst/7",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:42254": [
+      {
+        "path": "/annual_interest_rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:42297": [
+      {
+        "path": "/nums/2",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:42988": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:42994": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:43235": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:43527": [
+      {
+        "path": "/date",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:43543": [
+      {
+        "path": "/radius",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:43711": [
+      {
+        "path": "/country",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:4373": [
+      {
+        "path": "/time",
+        "rule": "B"
+      }
+    ],
+    "apigen:44157": [
+      {
+        "path": "/week",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:44216": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:44297": [
+      {
+        "path": "/address",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:44435": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:44449": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:44518": [
+      {
+        "path": "/text",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:44555": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:44596": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:44718": [
+      {
+        "path": "/date",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:44737": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:44837": [
+      {
+        "path": "/nested_list/0/2/1",
+        "rule": "B"
+      }
+    ],
+    "apigen:44959": [
+      {
+        "path": "/date",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:45043": [
+      {
+        "path": "/data",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:45060": [
+      {
+        "path": "/return_rate",
+        "rule": "C"
+      }
+    ],
+    "apigen:45162": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:45226": [
+      {
+        "path": "/query",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:45524": [
+      {
+        "path": "/initial_velocity",
+        "rule": "B"
+      }
+    ],
+    "apigen:45938": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:45977": [
+      {
+        "path": "/n",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:46068": [
+      {
+        "path": "/vector_b/1",
+        "rule": "B"
+      }
+    ],
+    "apigen:46141": [
+      {
+        "path": "/rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:46231": [
+      {
+        "path": "/is_id",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:46367": [
+      {
+        "path": "/rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:46749": [
+      {
+        "path": "/vertices/2/1",
+        "rule": "C"
+      }
+    ],
+    "apigen:46964": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:47070": [
+      {
+        "path": "/email",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:4733": [
+      {
+        "path": "/date",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:47468": [
+      {
+        "path": "/comment_id",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:47525": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:47592": [
+      {
+        "path": "/point2/2",
+        "rule": "C"
+      }
+    ],
+    "apigen:47600": [
+      {
+        "path": "/recipe_id",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:47730": [
+      {
+        "path": "/aid",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:47783": [
+      {
+        "path": "/rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:47889": [
+      {
+        "path": "/ip",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:48135": [
+      {
+        "path": "/appid",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:48267": [
+      {
+        "path": "/inflation/8",
+        "rule": "C"
+      }
+    ],
+    "apigen:4842": [
+      {
+        "path": "/arr/2",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:48440": [
+      {
+        "path": "/intervals/1/0",
+        "rule": "C"
+      }
+    ],
+    "apigen:49094": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:4918": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:49456": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:49545": [
+      {
+        "path": "/intervals/2/0",
+        "rule": "C"
+      }
+    ],
+    "apigen:49709": [
+      {
+        "path": "/username",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:50089": [
+      {
+        "path": "/a",
+        "rule": "B"
+      }
+    ],
+    "apigen:5057": [
+      {
+        "path": "/area_sq_m",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:50681": [
+      {
+        "path": "/symbols",
+        "rule": "C"
+      }
+    ],
+    "apigen:51171": [
+      {
+        "path": "/date",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:51628": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:51658": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:51799": [
+      {
+        "path": "/url",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:51836": [
+      {
+        "path": "/nums/7",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:51975": [
+      {
+        "path": "/inflation/14",
+        "rule": "C"
+      }
+    ],
+    "apigen:52291": [
+      {
+        "path": "/sort",
+        "rule": "C"
+      }
+    ],
+    "apigen:5254": [
+      {
+        "path": "/numbers/4",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:52611": [
+      {
+        "path": "/is_id",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:52675": [
+      {
+        "path": "/lst/7",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:52704": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:53144": [
+      {
+        "path": "/end",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:53422": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:53459": [
+      {
+        "path": "/numbers/1",
+        "rule": "ordered list literal"
+      },
+      {
+        "path": "/numbers/5",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:53479": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:53583": [
+      {
+        "path": "/function",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:5359": [
+      {
+        "path": "/length_m",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:54085": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:54096": [
+      {
+        "path": "/date",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:54653": [
+      {
+        "path": "/start",
+        "rule": "C"
+      }
+    ],
+    "apigen:54680": [
+      {
+        "path": "/area_sq_m",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:54718": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:55244": [
+      {
+        "path": "/rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:55450": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:55680": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:55731": [
+      {
+        "path": "/age",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:55773": [
+      {
+        "path": "/recipient_monthly_income",
+        "rule": "B"
+      }
+    ],
+    "apigen:55821": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:55866": [
+      {
+        "path": "/nums/1",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:55915": [
+      {
+        "path": "/floor_numbers/2",
+        "rule": "C"
+      }
+    ],
+    "apigen:56016": [
+      {
+        "path": "/annual_interest_rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:56078": [
+      {
+        "path": "/annual_interest_rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:5643": [
+      {
+        "path": "/q",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:56641": [
+      {
+        "path": "/weight_lbs",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:56737": [
+      {
+        "path": "/rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:56764": [
+      {
+        "path": "/email",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:56892": [
+      {
+        "path": "/date",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:57008": [
+      {
+        "path": "/od",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:57192": [
+      {
+        "path": "/week",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:57328": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:57408": [
+      {
+        "path": "/symbol",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:57428": [
+      {
+        "path": "/notfound",
+        "rule": "B"
+      }
+    ],
+    "apigen:57541": [
+      {
+        "path": "/country",
+        "rule": "B"
+      }
+    ],
+    "apigen:57589": [
+      {
+        "path": "/loan_term_years",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:57653": [
+      {
+        "path": "/date",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:57843": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:57942": [
+      {
+        "path": "/numbers/3",
+        "rule": "C"
+      }
+    ],
+    "apigen:57993": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:58146": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:58326": [
+      {
+        "path": "/intervals/2/0",
+        "rule": "C"
+      }
+    ],
+    "apigen:58406": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:5856": [
+      {
+        "path": "/minute",
+        "rule": "B"
+      }
+    ],
+    "apigen:58616": [
+      {
+        "path": "/numbers/3",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:58748": [
+      {
+        "path": "/q",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:58877": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:5914": [
+      {
+        "path": "/voltage",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:59232": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:59337": [
+      {
+        "path": "/nums/7",
+        "rule": "B"
+      }
+    ],
+    "apigen:59657": [
+      {
+        "path": "/descending",
+        "rule": "order intent"
+      }
+    ],
+    "apigen:59779": [
+      {
+        "path": "/skip",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:59836": [
+      {
+        "path": "/is_id",
+        "rule": "literal quotation"
+      }
+    ],
+    "apigen:6074": [
+      {
+        "path": "/size",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:6415": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:6497": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:6546": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:6599": [
+      {
+        "path": null,
+        "rule": "quarantine"
+      }
+    ],
+    "apigen:6602": [
+      {
+        "path": "/floor_numbers/2",
+        "rule": "C"
+      }
+    ],
+    "apigen:6634": [
+      {
+        "path": "/numbers/1",
+        "rule": "C"
+      }
+    ],
+    "apigen:6658": [
+      {
+        "path": "/code",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:6717": [
+      {
+        "path": "/k",
+        "rule": "C"
+      }
+    ],
+    "apigen:6860": [
+      {
+        "path": "/lst/0",
+        "rule": "C"
+      }
+    ],
+    "apigen:6937": [
+      {
+        "path": "/length_m",
+        "rule": "C"
+      }
+    ],
+    "apigen:6951": [
+      {
+        "path": "/duration",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:7070": [
+      {
+        "path": "/numbers/1",
+        "rule": "ordered list literal"
+      }
+    ],
+    "apigen:7097": [
+      {
+        "path": "/sp",
+        "rule": "C"
+      }
+    ],
+    "apigen:7660": [
+      {
+        "path": "/od",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:7946": [
+      {
+        "path": "/annual_interest_rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:7983": [
+      {
+        "path": "/movie_id",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:8041": [
+      {
+        "path": "/rate",
+        "rule": "percentage to declared decimal"
+      }
+    ],
+    "apigen:809": [
+      {
+        "path": "/state_code",
+        "rule": "B"
+      }
+    ],
+    "apigen:8245": [
+      {
+        "path": "/date",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:83": [
+      {
+        "path": "/to",
+        "rule": "C"
+      }
+    ],
+    "apigen:8312": [
+      {
+        "path": "/include_humans",
+        "rule": "human exclusion"
+      }
+    ],
+    "apigen:8600": [
+      {
+        "path": "/count",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:8744": [
+      {
+        "path": "/start_date",
+        "rule": "C"
+      }
+    ],
+    "apigen:8757": [
+      {
+        "path": "/week",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:8856": [
+      {
+        "path": "/code",
+        "rule": "single identifier"
+      }
+    ],
+    "apigen:9097": [
+      {
+        "path": "/include_humans",
+        "rule": "human inclusion"
+      }
+    ],
+    "apigen:938": [
+      {
+        "path": "/fields",
+        "rule": "C"
+      }
+    ],
+    "apigen:9401": [
+      {
+        "path": "/birthdate",
+        "rule": "explicit calendar to ISO"
+      }
+    ],
+    "apigen:947": [
+      {
+        "path": "/co_uasg",
+        "rule": "literal and local role"
+      }
+    ],
+    "apigen:9520": [
+      {
+        "path": "/limit",
+        "rule": "B"
+      }
+    ],
+    "apigen:9585": [
+      {
+        "path": "/inflation/3",
+        "rule": "C"
+      }
+    ],
+    "apigen:9701": [
+      {
+        "path": "/city",
+        "rule": "B"
+      }
+    ],
+    "apigen:9819": [
+      {
+        "path": "/q",
+        "rule": "B"
+      }
+    ]
+  },
+  "strata": {
+    "B": {
+      "population": 19415,
+      "sampled": 40
+    },
+    "C": {
+      "population": 12464,
+      "sampled": 40
+    },
+    "decade boundary in declared range": {
+      "population": 4,
+      "sampled": 4
+    },
+    "explicit calendar to ISO": {
+      "population": 235,
+      "sampled": 22
+    },
+    "human exclusion": {
+      "population": 24,
+      "sampled": 22
+    },
+    "human inclusion": {
+      "population": 57,
+      "sampled": 22
+    },
+    "literal and local role": {
+      "population": 5104,
+      "sampled": 40
+    },
+    "literal quotation": {
+      "population": 6170,
+      "sampled": 40
+    },
+    "month boundary to ISO": {
+      "population": 3,
+      "sampled": 3
+    },
+    "order intent": {
+      "population": 85,
+      "sampled": 22
+    },
+    "ordered list literal": {
+      "population": 2275,
+      "sampled": 22
+    },
+    "percentage to declared decimal": {
+      "population": 339,
+      "sampled": 22
+    },
+    "quarantine": {
+      "population": 1078,
+      "sampled": 40
+    },
+    "single identifier": {
+      "population": 402,
+      "sampled": 22
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+  "data_sha256": "ee262c3ca1b903304a800b7a8c052c82ff8182929a78ca84a01709cfcf7df001",
+  "replay_sha256": "81a1394723ff92becbf05fcfae5ec6f4e0faf0f80fa55c8d1054c1d15c33ac9e",
+  "kind": "composition",
+  "device": "0",
+  "trainable_parameters": 0,
+  "instructions": {
+    "common": "Follow the request for this parameter and make only the changes it asks for. Return only the requested one-key JSON object.",
+    "numeric": "If this parameter requires arithmetic, finish the calculation before writing its value. Write a JSON numeric literal, never an unevaluated expression. If no calculation is requested for this parameter, retain the supplied number.",
+    "text": "Apply only the text transformation requested for this parameter. For lowercase conversion, change uppercase letters to lowercase while preserving every other character, including spaces, digits, and punctuation. For date conversion, use the requested date format. Otherwise retain the supplied text exactly.",
+    "generic": "Follow the request for this parameter and make only the changes it asks for. Return only the requested one-key JSON object. If a calculation or conversion is requested for this parameter, complete it before writing the value; otherwise preserve the supplied value. Numbers must be JSON numeric literals, never unevaluated expressions. For text transformations, preserve every character except those explicitly requested to change."
+  },
+  "input_contract": "Original schema/request/target only; no gold values or operation labels; fixed textual hints selected by target schema type"
+}

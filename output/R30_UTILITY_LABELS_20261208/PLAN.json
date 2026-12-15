@@ -1,0 +1,104 @@
+{
+  "root": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207",
+  "run_id": "R30_UTILITY_LABELS_20261208",
+  "gpus": [
+    "1",
+    "0"
+  ],
+  "minimum_free_mib": 16000,
+  "jobs": [
+    {
+      "name": "shared",
+      "gpu": "1",
+      "module": "opex.utility_labels",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--base-sha256",
+        "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_semantic_20261208/checkpoint_432.pt",
+        "--experts-sha256",
+        "3f841e9c32e96800b5d785d73743719728d55412114b81840f915db6c2405257",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/demand_scope_v2_6ab93238a808",
+        "--mode",
+        "shared",
+        "--pilot-reference",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R30_UTILITY_PILOT_20261208/shared/PREDICTIONS.jsonl"
+      ]
+    },
+    {
+      "name": "semantic_20261208",
+      "gpu": "0",
+      "module": "opex.utility_labels",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--base-sha256",
+        "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_semantic_20261208/checkpoint_432.pt",
+        "--experts-sha256",
+        "3f841e9c32e96800b5d785d73743719728d55412114b81840f915db6c2405257",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/demand_scope_v2_6ab93238a808",
+        "--mode",
+        "adapted",
+        "--pilot-reference",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R30_UTILITY_PILOT_20261208/semantic_20261208/PREDICTIONS.jsonl"
+      ]
+    },
+    {
+      "name": "semantic_20261209",
+      "gpu": "1",
+      "module": "opex.utility_labels",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--base-sha256",
+        "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_semantic_20261209/checkpoint_432.pt",
+        "--experts-sha256",
+        "a05ae6597ab19b594b7bba77d49705b0e075bd83bf6cec50e0eff0fed312cfed",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/demand_scope_v2_6ab93238a808",
+        "--mode",
+        "adapted",
+        "--pilot-reference",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R30_UTILITY_PILOT_20261208/semantic_20261209/PREDICTIONS.jsonl"
+      ]
+    },
+    {
+      "name": "semantic_20261210",
+      "gpu": "0",
+      "module": "opex.utility_labels",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--base-sha256",
+        "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_semantic_20261210/checkpoint_432.pt",
+        "--experts-sha256",
+        "b29d6429751bee8f9f71d74a6e03f8fe97bf8cef7b1c57c96ce4ee98dc116b7b",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/demand_scope_v2_6ab93238a808",
+        "--mode",
+        "adapted",
+        "--pilot-reference",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R30_UTILITY_PILOT_20261208/semantic_20261210/PREDICTIONS.jsonl"
+      ]
+    }
+  ],
+  "purpose": "Frozen shared and three semantic adapters generate strict utility supervision on TRAIN/CALIB only; no expert fitting or DEV/TEST reads"
+}

@@ -1,0 +1,118 @@
+{
+  "counts": {
+    "planned": {
+      "n": 84,
+      "raw": 83,
+      "semantic": 83,
+      "structural": 84,
+      "valid": 84,
+      "caps": 0
+    },
+    "planned/copy_number": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "type_route": {
+      "n": 84,
+      "raw": 83,
+      "semantic": 83,
+      "structural": 84,
+      "valid": 84,
+      "caps": 0
+    },
+    "type_route/copy_number": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "planned/add": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "type_route/add": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "planned/subtract": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "type_route/subtract": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "planned/date_iso": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "type_route/date_iso": {
+      "n": 16,
+      "raw": 16,
+      "semantic": 16,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "planned/lowercase": {
+      "n": 16,
+      "raw": 15,
+      "semantic": 15,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "type_route/lowercase": {
+      "n": 16,
+      "raw": 15,
+      "semantic": 15,
+      "structural": 16,
+      "valid": 16,
+      "caps": 0
+    },
+    "planned/percent": {
+      "n": 4,
+      "raw": 4,
+      "semantic": 4,
+      "structural": 4,
+      "valid": 4,
+      "caps": 0
+    },
+    "type_route/percent": {
+      "n": 4,
+      "raw": 4,
+      "semantic": 4,
+      "structural": 4,
+      "valid": 4,
+      "caps": 0
+    }
+  },
+  "seconds": 41.373596674762666,
+  "peak_reserved_gib": 6.349609375
+}

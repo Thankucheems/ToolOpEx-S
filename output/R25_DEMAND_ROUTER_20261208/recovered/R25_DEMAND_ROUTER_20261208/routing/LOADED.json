@@ -1,0 +1,137 @@
+{
+  "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+  "manifest": {
+    "version": "demand_scope_v1",
+    "revision": 1,
+    "sha256": {
+      "TRAIN.jsonl": "a0162d146f386725b712661b3cc9730aba46247e8c0ad5897c6df271593d7c13",
+      "CALIB.jsonl": "9191a603f4451207d26925d5b24dfa7cc8e7dc9391530569cf049fa44bb9251d",
+      "DEV.jsonl": "0dc0339d4221a874459b2a1e80d525a00b575781081ce255c2289bcbf0df96c5"
+    },
+    "source_sha256": {
+      "data/CONTROLLED_OPS_V1/TRAIN.jsonl": "12c7b547a0dadde9fb90153f50f374beb8685108792c8e33e8d2ecc29ae2fbf8",
+      "data/CONTROLLED_LOCAL_TRAIN_V1/TRAIN.jsonl": "31f8adac7b03dd3e9f18de658a794a95e9149b726613ccb10f53956e59683b91",
+      "data/CONTROLLED_OPS_V1/CALIB.jsonl": "ba964d3e0ed55a7583df0d08da5a5d09db3f2bb0c7000e8d7ed99d6b0f9fa510",
+      "data/CONTROLLED_LOCAL_TRAIN_V1/CALIB.jsonl": "64b78334d25b7625ac5bc461b2f00f005377ad7b723691bf70025c1214125239",
+      "data/CONTROLLED_OPS_V1/DEV.jsonl": "ace8cbbb9344d221d624a6e064f8937bde555c37186b556f11a561f51a7e5218"
+    },
+    "counts": {
+      "TRAIN": {
+        "n": 2304,
+        "classes": {
+          "0": 864,
+          "1": 864,
+          "2": 576
+        },
+        "subtypes": {
+          "copy_number": 288,
+          "add": 288,
+          "subtract": 288,
+          "percent": 288,
+          "date_iso": 288,
+          "lowercase": 288,
+          "text": 288,
+          "api_numeric": 288
+        },
+        "positions": {
+          "0": 1152,
+          "1": 1152
+        }
+      },
+      "CALIB": {
+        "n": 192,
+        "classes": {
+          "0": 72,
+          "1": 72,
+          "2": 48
+        },
+        "subtypes": {
+          "copy_number": 24,
+          "add": 24,
+          "subtract": 24,
+          "percent": 24,
+          "date_iso": 24,
+          "lowercase": 24,
+          "text": 24,
+          "api_numeric": 24
+        },
+        "positions": {
+          "1": 96,
+          "0": 96
+        }
+      },
+      "DEV": {
+        "n": 192,
+        "classes": {
+          "1": 72,
+          "2": 48,
+          "0": 72
+        },
+        "subtypes": {
+          "subtract": 24,
+          "percent": 24,
+          "add": 24,
+          "date_iso": 24,
+          "copy_number": 24,
+          "lowercase": 24,
+          "text": 24,
+          "api_numeric": 24
+        },
+        "positions": {
+          "0": 96,
+          "1": 96
+        }
+      }
+    },
+    "templates": {
+      "text": {
+        "TRAIN": [
+          "Search the catalog for {word} and return at most {limit} entries.",
+          "Find records matching {word}, limited to {limit} results.",
+          "Look up {word}; request {limit} matching items.",
+          "Retrieve up to {limit} entries for the search phrase {word}.",
+          "Please search for {word} with a result limit of {limit}.",
+          "I need {limit} search results for {word}."
+        ],
+        "CALIB": [
+          "Run a search using {word} as the query, with {limit} results maximum.",
+          "Show no more than {limit} records matching the phrase {word}."
+        ],
+        "DEV": [
+          "Request a catalog lookup of {word} capped at {limit} items.",
+          "Find at most {limit} catalog entries under the phrase {word}."
+        ]
+      },
+      "numeric": {
+        "TRAIN": [
+          "Ask the service to {action}.",
+          "Use the tool to {action}.",
+          "Call the calculator to {action}.",
+          "Have the API {action}.",
+          "Please invoke the service to {action}.",
+          "Request that the calculator {action}."
+        ],
+        "CALIB": [
+          "Send a tool request to {action}.",
+          "I want the service to {action}."
+        ],
+        "DEV": [
+          "Invoke the API so it will {action}.",
+          "Submit the two inputs to the calculator to {action}."
+        ]
+      }
+    },
+    "identity_policy": "All tool/field identifiers use the same label-independent hash style; preliminary V1 unused"
+  },
+  "device": "1",
+  "trainable_base_parameters": 0,
+  "sources": {
+    "schema_data": "5b6be301b46a2e5aa019e896c1c5d343ca62817e28472c6809fcb9f707f36598",
+    "composition_data": "ee262c3ca1b903304a800b7a8c052c82ff8182929a78ca84a01709cfcf7df001",
+    "binding_data": "dfb7f983d2ace6075ddb7bc30a400cb1e87bcd990fb15327f716c8bbf961be50",
+    "native_data": "4cfba35206875a1bb9b5896c9d4d0b755d3b3b1050d4edac9f3da26ff8a097d0",
+    "panel": "4716a1264dde2e3e6b412a41b97275fd4a128325bedcedda86883ede8387b069",
+    "reference": "5ceb035bc0d1005406cdb8db95affd4baa225cff096b6a4614261bf6be38eb69"
+  },
+  "input_contract": "feature_raw removes gold values/keys/labels; target field and full schema/request only; targets attached after extraction"
+}

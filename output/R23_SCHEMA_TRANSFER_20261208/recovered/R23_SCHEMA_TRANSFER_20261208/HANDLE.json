@@ -1,0 +1,10 @@
+{
+  "run_id": "R23_SCHEMA_TRANSFER_20261208",
+  "pid": 2843579,
+  "start_ticks": "250458531",
+  "uid": 1007,
+  "gpus": [
+    "1",
+    "0"
+  ]
+}

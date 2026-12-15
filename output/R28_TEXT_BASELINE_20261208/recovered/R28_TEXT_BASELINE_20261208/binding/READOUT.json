@@ -1,0 +1,38 @@
+{
+  "counts": {
+    "target/generic_shared": {
+      "n": 144,
+      "correct": 57,
+      "valid": 94,
+      "caps": 0,
+      "input_tokens": 54188,
+      "output_tokens": 2809
+    },
+    "target/generic_none": {
+      "n": 144,
+      "correct": 58,
+      "valid": 93,
+      "caps": 0,
+      "input_tokens": 53900,
+      "output_tokens": 2805
+    },
+    "target/typed_shared": {
+      "n": 144,
+      "correct": 54,
+      "valid": 91,
+      "caps": 0,
+      "input_tokens": 51308,
+      "output_tokens": 2823
+    },
+    "target/typed_none": {
+      "n": 144,
+      "correct": 58,
+      "valid": 94,
+      "caps": 0,
+      "input_tokens": 51020,
+      "output_tokens": 2811
+    }
+  },
+  "seconds": 308.96367646800354,
+  "peak_reserved_gib": 6.33203125
+}

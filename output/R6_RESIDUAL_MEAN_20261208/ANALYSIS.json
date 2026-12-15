@@ -1,0 +1,3006 @@
+{
+  "arms": {
+    "schema": {
+      "residual_stats": [
+        {
+          "bank": 0,
+          "n": 288,
+          "mean_energy": 252.14010969338406,
+          "average_total_energy": 252.7715987202173,
+          "centered_energy": 0.6314890268332363,
+          "mean_fraction_of_total_energy": 0.997501740583078
+        },
+        {
+          "bank": 1,
+          "n": 864,
+          "mean_energy": 1125.2204231465462,
+          "average_total_energy": 1129.437679328459,
+          "centered_energy": 4.217256181912717,
+          "mean_fraction_of_total_energy": 0.9962660567651505
+        },
+        {
+          "bank": 2,
+          "n": 576,
+          "mean_energy": 1409.8566764137522,
+          "average_total_energy": 1417.9674795349106,
+          "centered_energy": 8.11080312115837,
+          "mean_fraction_of_total_energy": 0.9942799794507144
+        }
+      ],
+      "datasets": {
+        "single": {
+          "counts": {
+            "full": {
+              "n": 144,
+              "correct": 136,
+              "valid": 144,
+              "correct_fields": 136
+            },
+            "mean": {
+              "n": 144,
+              "correct": 137,
+              "valid": 144,
+              "correct_fields": 137
+            },
+            "centered": {
+              "n": 144,
+              "correct": 99,
+              "valid": 131,
+              "correct_fields": 99
+            },
+            "shared": {
+              "n": 144,
+              "correct": 95,
+              "valid": 115,
+              "correct_fields": 95
+            }
+          },
+          "paired": {
+            "mean": {
+              "full": {
+                "fixes": {
+                  "n": 1,
+                  "query_ids": [
+                    "controlled_v1_DEV_07_00_lowercase"
+                  ]
+                },
+                "harms": {
+                  "n": 0,
+                  "query_ids": []
+                },
+                "changed_text": {
+                  "n": 2,
+                  "query_ids": [
+                    "controlled_v1_DEV_07_00_lowercase",
+                    "controlled_v1_DEV_07_01_lowercase"
+                  ]
+                }
+              },
+              "shared": {
+                "fixes": {
+                  "n": 43,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_01_percent",
+                    "controlled_v1_DEV_00_03_percent",
+                    "controlled_v1_DEV_00_03_subtract",
+                    "controlled_v1_DEV_00_05_percent",
+                    "controlled_v1_DEV_00_05_subtract",
+                    "controlled_v1_DEV_01_00_lowercase",
+                    "controlled_v1_DEV_01_01_lowercase",
+                    "controlled_v1_DEV_01_02_lowercase",
+                    "controlled_v1_DEV_01_04_lowercase",
+                    "controlled_v1_DEV_02_00_subtract",
+                    "controlled_v1_DEV_02_01_add",
+                    "controlled_v1_DEV_02_01_percent",
+                    "controlled_v1_DEV_02_03_percent",
+                    "controlled_v1_DEV_02_03_subtract",
+                    "controlled_v1_DEV_02_04_percent",
+                    "controlled_v1_DEV_02_05_percent",
+                    "controlled_v1_DEV_02_05_subtract",
+                    "controlled_v1_DEV_03_03_lowercase",
+                    "controlled_v1_DEV_04_00_subtract",
+                    "controlled_v1_DEV_04_01_percent",
+                    "controlled_v1_DEV_04_01_subtract",
+                    "controlled_v1_DEV_04_02_subtract",
+                    "controlled_v1_DEV_04_03_percent",
+                    "controlled_v1_DEV_04_03_subtract",
+                    "controlled_v1_DEV_04_04_add",
+                    "controlled_v1_DEV_04_04_subtract",
+                    "controlled_v1_DEV_04_05_percent",
+                    "controlled_v1_DEV_04_05_subtract",
+                    "controlled_v1_DEV_05_00_lowercase",
+                    "controlled_v1_DEV_05_01_lowercase",
+                    "controlled_v1_DEV_05_02_lowercase",
+                    "controlled_v1_DEV_05_04_lowercase",
+                    "controlled_v1_DEV_06_01_percent",
+                    "controlled_v1_DEV_06_02_add",
+                    "controlled_v1_DEV_06_03_percent",
+                    "controlled_v1_DEV_06_03_subtract",
+                    "controlled_v1_DEV_06_04_subtract",
+                    "controlled_v1_DEV_06_05_percent",
+                    "controlled_v1_DEV_06_05_subtract",
+                    "controlled_v1_DEV_07_00_lowercase",
+                    "controlled_v1_DEV_07_02_lowercase",
+                    "controlled_v1_DEV_07_03_lowercase",
+                    "controlled_v1_DEV_07_04_lowercase"
+                  ]
+                },
+                "harms": {
+                  "n": 1,
+                  "query_ids": [
+                    "controlled_v1_DEV_07_05_lowercase"
+                  ]
+                },
+                "changed_text": {
+                  "n": 49,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_01_percent",
+                    "controlled_v1_DEV_00_03_percent",
+                    "controlled_v1_DEV_00_03_subtract",
+                    "controlled_v1_DEV_00_05_percent",
+                    "controlled_v1_DEV_00_05_subtract",
+                    "controlled_v1_DEV_01_00_lowercase",
+                    "controlled_v1_DEV_01_01_lowercase",
+                    "controlled_v1_DEV_01_02_lowercase",
+                    "controlled_v1_DEV_01_04_lowercase",
+                    "controlled_v1_DEV_01_05_lowercase",
+                    "controlled_v1_DEV_02_00_subtract",
+                    "controlled_v1_DEV_02_01_add",
+                    "controlled_v1_DEV_02_01_percent",
+                    "controlled_v1_DEV_02_01_subtract",
+                    "controlled_v1_DEV_02_03_percent",
+                    "controlled_v1_DEV_02_03_subtract",
+                    "controlled_v1_DEV_02_04_percent",
+                    "controlled_v1_DEV_02_05_percent",
+                    "controlled_v1_DEV_02_05_subtract",
+                    "controlled_v1_DEV_03_01_lowercase",
+                    "controlled_v1_DEV_03_03_lowercase",
+                    "controlled_v1_DEV_04_00_subtract",
+                    "controlled_v1_DEV_04_01_percent",
+                    "controlled_v1_DEV_04_01_subtract",
+                    "controlled_v1_DEV_04_02_subtract",
+                    "controlled_v1_DEV_04_03_percent",
+                    "controlled_v1_DEV_04_03_subtract",
+                    "controlled_v1_DEV_04_04_add",
+                    "controlled_v1_DEV_04_04_subtract",
+                    "controlled_v1_DEV_04_05_percent",
+                    "controlled_v1_DEV_04_05_subtract",
+                    "controlled_v1_DEV_05_00_lowercase",
+                    "controlled_v1_DEV_05_01_lowercase",
+                    "controlled_v1_DEV_05_02_lowercase",
+                    "controlled_v1_DEV_05_04_lowercase",
+                    "controlled_v1_DEV_06_01_percent",
+                    "controlled_v1_DEV_06_01_subtract",
+                    "controlled_v1_DEV_06_02_add",
+                    "controlled_v1_DEV_06_03_percent",
+                    "controlled_v1_DEV_06_03_subtract",
+                    "controlled_v1_DEV_06_04_subtract",
+                    "controlled_v1_DEV_06_05_percent",
+                    "controlled_v1_DEV_06_05_subtract",
+                    "controlled_v1_DEV_07_00_lowercase",
+                    "controlled_v1_DEV_07_01_lowercase",
+                    "controlled_v1_DEV_07_02_lowercase",
+                    "controlled_v1_DEV_07_03_lowercase",
+                    "controlled_v1_DEV_07_04_lowercase",
+                    "controlled_v1_DEV_07_05_lowercase"
+                  ]
+                }
+              }
+            },
+            "centered": {
+              "full": {
+                "fixes": {
+                  "n": 2,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_02_subtract",
+                    "controlled_v1_DEV_07_05_lowercase"
+                  ]
+                },
+                "harms": {
+                  "n": 39,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_03_percent",
+                    "controlled_v1_DEV_00_04_subtract",
+                    "controlled_v1_DEV_01_00_lowercase",
+                    "controlled_v1_DEV_01_01_lowercase",
+                    "controlled_v1_DEV_01_02_lowercase",
+                    "controlled_v1_DEV_01_04_lowercase",
+                    "controlled_v1_DEV_02_00_subtract",
+                    "controlled_v1_DEV_02_01_add",
+                    "controlled_v1_DEV_02_01_percent",
+                    "controlled_v1_DEV_02_03_percent",
+                    "controlled_v1_DEV_02_03_subtract",
+                    "controlled_v1_DEV_02_04_percent",
+                    "controlled_v1_DEV_02_05_percent",
+                    "controlled_v1_DEV_02_05_subtract",
+                    "controlled_v1_DEV_03_03_lowercase",
+                    "controlled_v1_DEV_04_00_subtract",
+                    "controlled_v1_DEV_04_01_add",
+                    "controlled_v1_DEV_04_01_subtract",
+                    "controlled_v1_DEV_04_02_add",
+                    "controlled_v1_DEV_04_02_percent",
+                    "controlled_v1_DEV_04_02_subtract",
+                    "controlled_v1_DEV_04_03_add",
+                    "controlled_v1_DEV_04_03_percent",
+                    "controlled_v1_DEV_04_04_add",
+                    "controlled_v1_DEV_04_04_subtract",
+                    "controlled_v1_DEV_04_05_add",
+                    "controlled_v1_DEV_04_05_percent",
+                    "controlled_v1_DEV_04_05_subtract",
+                    "controlled_v1_DEV_05_01_lowercase",
+                    "controlled_v1_DEV_05_02_lowercase",
+                    "controlled_v1_DEV_05_04_lowercase",
+                    "controlled_v1_DEV_06_02_subtract",
+                    "controlled_v1_DEV_06_03_percent",
+                    "controlled_v1_DEV_06_04_percent",
+                    "controlled_v1_DEV_06_04_subtract",
+                    "controlled_v1_DEV_06_05_subtract",
+                    "controlled_v1_DEV_07_02_lowercase",
+                    "controlled_v1_DEV_07_03_lowercase",
+                    "controlled_v1_DEV_07_04_lowercase"
+                  ]
+                },
+                "changed_text": {
+                  "n": 47,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_02_subtract",
+                    "controlled_v1_DEV_00_03_percent",
+                    "controlled_v1_DEV_00_04_subtract",
+                    "controlled_v1_DEV_01_00_lowercase",
+                    "controlled_v1_DEV_01_01_lowercase",
+                    "controlled_v1_DEV_01_02_lowercase",
+                    "controlled_v1_DEV_01_04_lowercase",
+                    "controlled_v1_DEV_01_05_lowercase",
+                    "controlled_v1_DEV_02_00_subtract",
+                    "controlled_v1_DEV_02_01_add",
+                    "controlled_v1_DEV_02_01_percent",
+                    "controlled_v1_DEV_02_01_subtract",
+                    "controlled_v1_DEV_02_03_percent",
+                    "controlled_v1_DEV_02_03_subtract",
+                    "controlled_v1_DEV_02_04_percent",
+                    "controlled_v1_DEV_02_05_percent",
+                    "controlled_v1_DEV_02_05_subtract",
+                    "controlled_v1_DEV_03_01_lowercase",
+                    "controlled_v1_DEV_03_03_lowercase",
+                    "controlled_v1_DEV_04_00_subtract",
+                    "controlled_v1_DEV_04_01_add",
+                    "controlled_v1_DEV_04_01_subtract",
+                    "controlled_v1_DEV_04_02_add",
+                    "controlled_v1_DEV_04_02_percent",
+                    "controlled_v1_DEV_04_02_subtract",
+                    "controlled_v1_DEV_04_03_add",
+                    "controlled_v1_DEV_04_03_percent",
+                    "controlled_v1_DEV_04_04_add",
+                    "controlled_v1_DEV_04_04_subtract",
+                    "controlled_v1_DEV_04_05_add",
+                    "controlled_v1_DEV_04_05_percent",
+                    "controlled_v1_DEV_04_05_subtract",
+                    "controlled_v1_DEV_05_01_lowercase",
+                    "controlled_v1_DEV_05_02_lowercase",
+                    "controlled_v1_DEV_05_04_lowercase",
+                    "controlled_v1_DEV_06_01_subtract",
+                    "controlled_v1_DEV_06_02_subtract",
+                    "controlled_v1_DEV_06_03_percent",
+                    "controlled_v1_DEV_06_04_percent",
+                    "controlled_v1_DEV_06_04_subtract",
+                    "controlled_v1_DEV_06_05_subtract",
+                    "controlled_v1_DEV_07_00_lowercase",
+                    "controlled_v1_DEV_07_01_lowercase",
+                    "controlled_v1_DEV_07_02_lowercase",
+                    "controlled_v1_DEV_07_03_lowercase",
+                    "controlled_v1_DEV_07_04_lowercase",
+                    "controlled_v1_DEV_07_05_lowercase"
+                  ]
+                }
+              },
+              "shared": {
+                "fixes": {
+                  "n": 12,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_01_percent",
+                    "controlled_v1_DEV_00_02_subtract",
+                    "controlled_v1_DEV_00_03_subtract",
+                    "controlled_v1_DEV_00_05_percent",
+                    "controlled_v1_DEV_00_05_subtract",
+                    "controlled_v1_DEV_04_01_percent",
+                    "controlled_v1_DEV_04_03_subtract",
+                    "controlled_v1_DEV_05_00_lowercase",
+                    "controlled_v1_DEV_06_01_percent",
+                    "controlled_v1_DEV_06_02_add",
+                    "controlled_v1_DEV_06_03_subtract",
+                    "controlled_v1_DEV_06_05_percent"
+                  ]
+                },
+                "harms": {
+                  "n": 8,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_04_subtract",
+                    "controlled_v1_DEV_04_01_add",
+                    "controlled_v1_DEV_04_02_add",
+                    "controlled_v1_DEV_04_02_percent",
+                    "controlled_v1_DEV_04_03_add",
+                    "controlled_v1_DEV_04_05_add",
+                    "controlled_v1_DEV_06_02_subtract",
+                    "controlled_v1_DEV_06_04_percent"
+                  ]
+                },
+                "changed_text": {
+                  "n": 35,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_01_percent",
+                    "controlled_v1_DEV_00_02_subtract",
+                    "controlled_v1_DEV_00_03_subtract",
+                    "controlled_v1_DEV_00_04_subtract",
+                    "controlled_v1_DEV_00_05_percent",
+                    "controlled_v1_DEV_00_05_subtract",
+                    "controlled_v1_DEV_02_01_subtract",
+                    "controlled_v1_DEV_03_01_lowercase",
+                    "controlled_v1_DEV_04_00_subtract",
+                    "controlled_v1_DEV_04_01_add",
+                    "controlled_v1_DEV_04_01_percent",
+                    "controlled_v1_DEV_04_01_subtract",
+                    "controlled_v1_DEV_04_02_add",
+                    "controlled_v1_DEV_04_02_percent",
+                    "controlled_v1_DEV_04_03_add",
+                    "controlled_v1_DEV_04_03_subtract",
+                    "controlled_v1_DEV_04_04_add",
+                    "controlled_v1_DEV_04_04_subtract",
+                    "controlled_v1_DEV_04_05_add",
+                    "controlled_v1_DEV_04_05_percent",
+                    "controlled_v1_DEV_04_05_subtract",
+                    "controlled_v1_DEV_05_00_lowercase",
+                    "controlled_v1_DEV_05_02_lowercase",
+                    "controlled_v1_DEV_05_04_lowercase",
+                    "controlled_v1_DEV_06_01_percent",
+                    "controlled_v1_DEV_06_01_subtract",
+                    "controlled_v1_DEV_06_02_add",
+                    "controlled_v1_DEV_06_02_subtract",
+                    "controlled_v1_DEV_06_03_subtract",
+                    "controlled_v1_DEV_06_04_percent",
+                    "controlled_v1_DEV_06_04_subtract",
+                    "controlled_v1_DEV_06_05_percent",
+                    "controlled_v1_DEV_06_05_subtract",
+                    "controlled_v1_DEV_07_01_lowercase",
+                    "controlled_v1_DEV_07_03_lowercase"
+                  ]
+                }
+              }
+            }
+          },
+          "replay_verified": true
+        },
+        "composition": {
+          "counts": {
+            "full": {
+              "n": 144,
+              "correct": 92,
+              "valid": 140,
+              "correct_fields": 228
+            },
+            "mean": {
+              "n": 144,
+              "correct": 94,
+              "valid": 141,
+              "correct_fields": 233
+            },
+            "centered": {
+              "n": 144,
+              "correct": 58,
+              "valid": 123,
+              "correct_fields": 156
+            },
+            "shared": {
+              "n": 144,
+              "correct": 77,
+              "valid": 118,
+              "correct_fields": 189
+            }
+          },
+          "paired": {
+            "mean": {
+              "full": {
+                "fixes": {
+                  "n": 3,
+                  "query_ids": [
+                    "composition_v1_add_add_3",
+                    "composition_v1_add_copy_number_2",
+                    "composition_v1_lowercase_copy_number_1"
+                  ]
+                },
+                "harms": {
+                  "n": 1,
+                  "query_ids": [
+                    "composition_v1_date_iso_add_1"
+                  ]
+                },
+                "changed_text": {
+                  "n": 10,
+                  "query_ids": [
+                    "composition_v1_add_add_3",
+                    "composition_v1_add_copy_number_2",
+                    "composition_v1_add_lowercase_1",
+                    "composition_v1_add_subtract_0",
+                    "composition_v1_add_subtract_1",
+                    "composition_v1_date_iso_add_1",
+                    "composition_v1_lowercase_copy_number_1",
+                    "composition_v1_subtract_add_2",
+                    "composition_v1_subtract_lowercase_1",
+                    "composition_v1_subtract_subtract_3"
+                  ]
+                }
+              },
+              "shared": {
+                "fixes": {
+                  "n": 27,
+                  "query_ids": [
+                    "composition_v1_add_add_1",
+                    "composition_v1_add_copy_number_1",
+                    "composition_v1_add_date_iso_0",
+                    "composition_v1_add_date_iso_2",
+                    "composition_v1_add_percent_1",
+                    "composition_v1_copy_number_lowercase_2",
+                    "composition_v1_copy_number_percent_0",
+                    "composition_v1_copy_number_percent_3",
+                    "composition_v1_copy_number_subtract_2",
+                    "composition_v1_copy_number_subtract_3",
+                    "composition_v1_date_iso_percent_3",
+                    "composition_v1_date_iso_subtract_1",
+                    "composition_v1_lowercase_add_2",
+                    "composition_v1_lowercase_copy_number_0",
+                    "composition_v1_lowercase_copy_number_2",
+                    "composition_v1_lowercase_copy_number_3",
+                    "composition_v1_lowercase_date_iso_0",
+                    "composition_v1_lowercase_percent_2",
+                    "composition_v1_percent_copy_number_3",
+                    "composition_v1_percent_date_iso_0",
+                    "composition_v1_percent_date_iso_3",
+                    "composition_v1_percent_subtract_2",
+                    "composition_v1_subtract_copy_number_0",
+                    "composition_v1_subtract_copy_number_1",
+                    "composition_v1_subtract_date_iso_0",
+                    "composition_v1_subtract_date_iso_2",
+                    "composition_v1_subtract_percent_1"
+                  ]
+                },
+                "harms": {
+                  "n": 10,
+                  "query_ids": [
+                    "composition_v1_add_lowercase_0",
+                    "composition_v1_add_lowercase_1",
+                    "composition_v1_add_lowercase_3",
+                    "composition_v1_add_percent_2",
+                    "composition_v1_date_iso_lowercase_2",
+                    "composition_v1_lowercase_percent_1",
+                    "composition_v1_percent_add_3",
+                    "composition_v1_percent_lowercase_0",
+                    "composition_v1_subtract_lowercase_0",
+                    "composition_v1_subtract_subtract_3"
+                  ]
+                },
+                "changed_text": {
+                  "n": 72,
+                  "query_ids": [
+                    "composition_v1_add_add_1",
+                    "composition_v1_add_copy_number_1",
+                    "composition_v1_add_date_iso_0",
+                    "composition_v1_add_date_iso_2",
+                    "composition_v1_add_lowercase_0",
+                    "composition_v1_add_lowercase_1",
+                    "composition_v1_add_lowercase_2",
+                    "composition_v1_add_lowercase_3",
+                    "composition_v1_add_percent_1",
+                    "composition_v1_add_percent_2",
+                    "composition_v1_add_subtract_0",
+                    "composition_v1_add_subtract_1",
+                    "composition_v1_add_subtract_2",
+                    "composition_v1_copy_number_add_0",
+                    "composition_v1_copy_number_add_2",
+                    "composition_v1_copy_number_lowercase_2",
+                    "composition_v1_copy_number_lowercase_3",
+                    "composition_v1_copy_number_percent_0",
+                    "composition_v1_copy_number_percent_2",
+                    "composition_v1_copy_number_percent_3",
+                    "composition_v1_copy_number_subtract_0",
+                    "composition_v1_copy_number_subtract_1",
+                    "composition_v1_copy_number_subtract_2",
+                    "composition_v1_copy_number_subtract_3",
+                    "composition_v1_date_iso_add_1",
+                    "composition_v1_date_iso_lowercase_1",
+                    "composition_v1_date_iso_lowercase_2",
+                    "composition_v1_date_iso_percent_3",
+                    "composition_v1_date_iso_subtract_1",
+                    "composition_v1_date_iso_subtract_2",
+                    "composition_v1_lowercase_add_1",
+                    "composition_v1_lowercase_add_2",
+                    "composition_v1_lowercase_copy_number_0",
+                    "composition_v1_lowercase_copy_number_2",
+                    "composition_v1_lowercase_copy_number_3",
+                    "composition_v1_lowercase_date_iso_0",
+                    "composition_v1_lowercase_date_iso_3",
+                    "composition_v1_lowercase_lowercase_2",
+                    "composition_v1_lowercase_lowercase_3",
+                    "composition_v1_lowercase_percent_1",
+                    "composition_v1_lowercase_percent_2",
+                    "composition_v1_lowercase_percent_3",
+                    "composition_v1_lowercase_subtract_1",
+                    "composition_v1_lowercase_subtract_2",
+                    "composition_v1_percent_add_3",
+                    "composition_v1_percent_copy_number_3",
+                    "composition_v1_percent_date_iso_0",
+                    "composition_v1_percent_date_iso_3",
+                    "composition_v1_percent_lowercase_0",
+                    "composition_v1_percent_lowercase_1",
+                    "composition_v1_percent_lowercase_2",
+                    "composition_v1_percent_lowercase_3",
+                    "composition_v1_percent_subtract_0",
+                    "composition_v1_percent_subtract_1",
+                    "composition_v1_percent_subtract_2",
+                    "composition_v1_subtract_add_1",
+                    "composition_v1_subtract_add_2",
+                    "composition_v1_subtract_copy_number_0",
+                    "composition_v1_subtract_copy_number_1",
+                    "composition_v1_subtract_copy_number_2",
+                    "composition_v1_subtract_date_iso_0",
+                    "composition_v1_subtract_date_iso_2",
+                    "composition_v1_subtract_lowercase_0",
+                    "composition_v1_subtract_lowercase_1",
+                    "composition_v1_subtract_lowercase_2",
+                    "composition_v1_subtract_lowercase_3",
+                    "composition_v1_subtract_percent_1",
+                    "composition_v1_subtract_percent_2",
+                    "composition_v1_subtract_subtract_0",
+                    "composition_v1_subtract_subtract_1",
+                    "composition_v1_subtract_subtract_2",
+                    "composition_v1_subtract_subtract_3"
+                  ]
+                }
+              }
+            },
+            "centered": {
+              "full": {
+                "fixes": {
+                  "n": 8,
+                  "query_ids": [
+                    "composition_v1_add_add_3",
+                    "composition_v1_add_copy_number_2",
+                    "composition_v1_add_lowercase_1",
+                    "composition_v1_add_subtract_2",
+                    "composition_v1_copy_number_lowercase_3",
+                    "composition_v1_lowercase_copy_number_1",
+                    "composition_v1_lowercase_percent_1",
+                    "composition_v1_subtract_subtract_3"
+                  ]
+                },
+                "harms": {
+                  "n": 42,
+                  "query_ids": [
+                    "composition_v1_add_add_1",
+                    "composition_v1_add_copy_number_1",
+                    "composition_v1_add_date_iso_0",
+                    "composition_v1_add_date_iso_2",
+                    "composition_v1_add_date_iso_3",
+                    "composition_v1_add_percent_1",
+                    "composition_v1_copy_number_lowercase_2",
+                    "composition_v1_copy_number_percent_0",
+                    "composition_v1_copy_number_subtract_2",
+                    "composition_v1_copy_number_subtract_3",
+                    "composition_v1_date_iso_add_1",
+                    "composition_v1_date_iso_lowercase_3",
+                    "composition_v1_date_iso_percent_3",
+                    "composition_v1_date_iso_subtract_1",
+                    "composition_v1_lowercase_add_2",
+                    "composition_v1_lowercase_copy_number_0",
+                    "composition_v1_lowercase_copy_number_3",
+                    "composition_v1_lowercase_lowercase_1",
+                    "composition_v1_lowercase_percent_2",
+                    "composition_v1_lowercase_subtract_0",
+                    "composition_v1_percent_add_0",
+                    "composition_v1_percent_add_2",
+                    "composition_v1_percent_copy_number_0",
+                    "composition_v1_percent_copy_number_2",
+                    "composition_v1_percent_copy_number_3",
+                    "composition_v1_percent_date_iso_0",
+                    "composition_v1_percent_date_iso_2",
+                    "composition_v1_percent_date_iso_3",
+                    "composition_v1_percent_percent_0",
+                    "composition_v1_percent_percent_2",
+                    "composition_v1_percent_percent_3",
+                    "composition_v1_percent_subtract_2",
+                    "composition_v1_percent_subtract_3",
+                    "composition_v1_subtract_add_0",
+                    "composition_v1_subtract_add_3",
+                    "composition_v1_subtract_copy_number_1",
+                    "composition_v1_subtract_date_iso_0",
+                    "composition_v1_subtract_date_iso_2",
+                    "composition_v1_subtract_date_iso_3",
+                    "composition_v1_subtract_percent_0",
+                    "composition_v1_subtract_percent_1",
+                    "composition_v1_subtract_percent_3"
+                  ]
+                },
+                "changed_text": {
+                  "n": 88,
+                  "query_ids": [
+                    "composition_v1_add_add_1",
+                    "composition_v1_add_add_3",
+                    "composition_v1_add_copy_number_1",
+                    "composition_v1_add_copy_number_2",
+                    "composition_v1_add_date_iso_0",
+                    "composition_v1_add_date_iso_2",
+                    "composition_v1_add_date_iso_3",
+                    "composition_v1_add_lowercase_0",
+                    "composition_v1_add_lowercase_1",
+                    "composition_v1_add_lowercase_2",
+                    "composition_v1_add_lowercase_3",
+                    "composition_v1_add_percent_1",
+                    "composition_v1_add_percent_2",
+                    "composition_v1_add_subtract_0",
+                    "composition_v1_add_subtract_1",
+                    "composition_v1_add_subtract_2",
+                    "composition_v1_copy_number_add_0",
+                    "composition_v1_copy_number_add_2",
+                    "composition_v1_copy_number_lowercase_2",
+                    "composition_v1_copy_number_lowercase_3",
+                    "composition_v1_copy_number_percent_0",
+                    "composition_v1_copy_number_percent_2",
+                    "composition_v1_copy_number_subtract_0",
+                    "composition_v1_copy_number_subtract_1",
+                    "composition_v1_copy_number_subtract_2",
+                    "composition_v1_copy_number_subtract_3",
+                    "composition_v1_date_iso_add_1",
+                    "composition_v1_date_iso_lowercase_1",
+                    "composition_v1_date_iso_lowercase_2",
+                    "composition_v1_date_iso_lowercase_3",
+                    "composition_v1_date_iso_percent_3",
+                    "composition_v1_date_iso_subtract_1",
+                    "composition_v1_date_iso_subtract_2",
+                    "composition_v1_lowercase_add_1",
+                    "composition_v1_lowercase_add_2",
+                    "composition_v1_lowercase_copy_number_0",
+                    "composition_v1_lowercase_copy_number_1",
+                    "composition_v1_lowercase_copy_number_3",
+                    "composition_v1_lowercase_lowercase_1",
+                    "composition_v1_lowercase_lowercase_3",
+                    "composition_v1_lowercase_percent_1",
+                    "composition_v1_lowercase_percent_2",
+                    "composition_v1_lowercase_percent_3",
+                    "composition_v1_lowercase_subtract_0",
+                    "composition_v1_lowercase_subtract_1",
+                    "composition_v1_lowercase_subtract_2",
+                    "composition_v1_percent_add_0",
+                    "composition_v1_percent_add_2",
+                    "composition_v1_percent_add_3",
+                    "composition_v1_percent_copy_number_0",
+                    "composition_v1_percent_copy_number_1",
+                    "composition_v1_percent_copy_number_2",
+                    "composition_v1_percent_copy_number_3",
+                    "composition_v1_percent_date_iso_0",
+                    "composition_v1_percent_date_iso_2",
+                    "composition_v1_percent_date_iso_3",
+                    "composition_v1_percent_lowercase_0",
+                    "composition_v1_percent_lowercase_1",
+                    "composition_v1_percent_lowercase_2",
+                    "composition_v1_percent_lowercase_3",
+                    "composition_v1_percent_percent_0",
+                    "composition_v1_percent_percent_1",
+                    "composition_v1_percent_percent_2",
+                    "composition_v1_percent_percent_3",
+                    "composition_v1_percent_subtract_0",
+                    "composition_v1_percent_subtract_1",
+                    "composition_v1_percent_subtract_2",
+                    "composition_v1_percent_subtract_3",
+                    "composition_v1_subtract_add_0",
+                    "composition_v1_subtract_add_1",
+                    "composition_v1_subtract_add_2",
+                    "composition_v1_subtract_add_3",
+                    "composition_v1_subtract_copy_number_1",
+                    "composition_v1_subtract_date_iso_0",
+                    "composition_v1_subtract_date_iso_2",
+                    "composition_v1_subtract_date_iso_3",
+                    "composition_v1_subtract_lowercase_0",
+                    "composition_v1_subtract_lowercase_1",
+                    "composition_v1_subtract_lowercase_2",
+                    "composition_v1_subtract_lowercase_3",
+                    "composition_v1_subtract_percent_0",
+                    "composition_v1_subtract_percent_1",
+                    "composition_v1_subtract_percent_2",
+                    "composition_v1_subtract_percent_3",
+                    "composition_v1_subtract_subtract_0",
+                    "composition_v1_subtract_subtract_1",
+                    "composition_v1_subtract_subtract_2",
+                    "composition_v1_subtract_subtract_3"
+                  ]
+                }
+              },
+              "shared": {
+                "fixes": {
+                  "n": 6,
+                  "query_ids": [
+                    "composition_v1_add_subtract_2",
+                    "composition_v1_copy_number_lowercase_3",
+                    "composition_v1_copy_number_percent_3",
+                    "composition_v1_lowercase_copy_number_2",
+                    "composition_v1_lowercase_date_iso_0",
+                    "composition_v1_subtract_copy_number_0"
+                  ]
+                },
+                "harms": {
+                  "n": 25,
+                  "query_ids": [
+                    "composition_v1_add_date_iso_3",
+                    "composition_v1_add_lowercase_0",
+                    "composition_v1_add_lowercase_3",
+                    "composition_v1_add_percent_2",
+                    "composition_v1_date_iso_lowercase_2",
+                    "composition_v1_date_iso_lowercase_3",
+                    "composition_v1_lowercase_lowercase_1",
+                    "composition_v1_lowercase_subtract_0",
+                    "composition_v1_percent_add_0",
+                    "composition_v1_percent_add_2",
+                    "composition_v1_percent_add_3",
+                    "composition_v1_percent_copy_number_0",
+                    "composition_v1_percent_copy_number_2",
+                    "composition_v1_percent_date_iso_2",
+                    "composition_v1_percent_lowercase_0",
+                    "composition_v1_percent_percent_0",
+                    "composition_v1_percent_percent_2",
+                    "composition_v1_percent_percent_3",
+                    "composition_v1_percent_subtract_3",
+                    "composition_v1_subtract_add_0",
+                    "composition_v1_subtract_add_3",
+                    "composition_v1_subtract_date_iso_3",
+                    "composition_v1_subtract_lowercase_0",
+                    "composition_v1_subtract_percent_0",
+                    "composition_v1_subtract_percent_3"
+                  ]
+                },
+                "changed_text": {
+                  "n": 60,
+                  "query_ids": [
+                    "composition_v1_add_add_1",
+                    "composition_v1_add_date_iso_2",
+                    "composition_v1_add_date_iso_3",
+                    "composition_v1_add_lowercase_0",
+                    "composition_v1_add_lowercase_2",
+                    "composition_v1_add_lowercase_3",
+                    "composition_v1_add_percent_1",
+                    "composition_v1_add_percent_2",
+                    "composition_v1_add_subtract_0",
+                    "composition_v1_add_subtract_1",
+                    "composition_v1_add_subtract_2",
+                    "composition_v1_copy_number_lowercase_3",
+                    "composition_v1_copy_number_percent_2",
+                    "composition_v1_copy_number_percent_3",
+                    "composition_v1_copy_number_subtract_2",
+                    "composition_v1_date_iso_lowercase_2",
+                    "composition_v1_date_iso_lowercase_3",
+                    "composition_v1_date_iso_subtract_2",
+                    "composition_v1_lowercase_add_2",
+                    "composition_v1_lowercase_copy_number_2",
+                    "composition_v1_lowercase_date_iso_0",
+                    "composition_v1_lowercase_date_iso_3",
+                    "composition_v1_lowercase_lowercase_1",
+                    "composition_v1_lowercase_lowercase_2",
+                    "composition_v1_lowercase_percent_2",
+                    "composition_v1_lowercase_subtract_0",
+                    "composition_v1_lowercase_subtract_2",
+                    "composition_v1_percent_add_0",
+                    "composition_v1_percent_add_2",
+                    "composition_v1_percent_add_3",
+                    "composition_v1_percent_copy_number_0",
+                    "composition_v1_percent_copy_number_1",
+                    "composition_v1_percent_copy_number_2",
+                    "composition_v1_percent_copy_number_3",
+                    "composition_v1_percent_date_iso_2",
+                    "composition_v1_percent_lowercase_0",
+                    "composition_v1_percent_lowercase_2",
+                    "composition_v1_percent_percent_0",
+                    "composition_v1_percent_percent_1",
+                    "composition_v1_percent_percent_2",
+                    "composition_v1_percent_percent_3",
+                    "composition_v1_percent_subtract_0",
+                    "composition_v1_percent_subtract_1",
+                    "composition_v1_percent_subtract_3",
+                    "composition_v1_subtract_add_0",
+                    "composition_v1_subtract_add_1",
+                    "composition_v1_subtract_add_2",
+                    "composition_v1_subtract_add_3",
+                    "composition_v1_subtract_copy_number_0",
+                    "composition_v1_subtract_copy_number_1",
+                    "composition_v1_subtract_copy_number_2",
+                    "composition_v1_subtract_date_iso_3",
+                    "composition_v1_subtract_lowercase_0",
+                    "composition_v1_subtract_lowercase_2",
+                    "composition_v1_subtract_lowercase_3",
+                    "composition_v1_subtract_percent_0",
+                    "composition_v1_subtract_percent_2",
+                    "composition_v1_subtract_percent_3",
+                    "composition_v1_subtract_subtract_1",
+                    "composition_v1_subtract_subtract_2"
+                  ]
+                }
+              }
+            }
+          },
+          "replay_verified": true
+        }
+      }
+    },
+    "evidence": {
+      "residual_stats": [
+        {
+          "bank": 0,
+          "n": 288,
+          "mean_energy": 542.1847832474115,
+          "average_total_energy": 542.2756817781811,
+          "centered_energy": 0.09089853076966392,
+          "mean_fraction_of_total_energy": 0.9998323757936709
+        },
+        {
+          "bank": 1,
+          "n": 864,
+          "mean_energy": 1434.0807868317447,
+          "average_total_energy": 1434.5027872049416,
+          "centered_energy": 0.4220003731968518,
+          "mean_fraction_of_total_energy": 0.999705821154925
+        },
+        {
+          "bank": 2,
+          "n": 576,
+          "mean_energy": 1742.9771556923054,
+          "average_total_energy": 1743.7927611783666,
+          "centered_energy": 0.8156054860612585,
+          "mean_fraction_of_total_energy": 0.9995322807249698
+        }
+      ],
+      "datasets": {
+        "single": {
+          "counts": {
+            "full": {
+              "n": 144,
+              "correct": 138,
+              "valid": 144,
+              "correct_fields": 138
+            },
+            "mean": {
+              "n": 144,
+              "correct": 137,
+              "valid": 144,
+              "correct_fields": 137
+            },
+            "centered": {
+              "n": 144,
+              "correct": 102,
+              "valid": 122,
+              "correct_fields": 102
+            },
+            "shared": {
+              "n": 144,
+              "correct": 95,
+              "valid": 115,
+              "correct_fields": 95
+            }
+          },
+          "paired": {
+            "mean": {
+              "full": {
+                "fixes": {
+                  "n": 0,
+                  "query_ids": []
+                },
+                "harms": {
+                  "n": 1,
+                  "query_ids": [
+                    "controlled_v1_DEV_07_02_lowercase"
+                  ]
+                },
+                "changed_text": {
+                  "n": 1,
+                  "query_ids": [
+                    "controlled_v1_DEV_07_02_lowercase"
+                  ]
+                }
+              },
+              "shared": {
+                "fixes": {
+                  "n": 44,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_01_percent",
+                    "controlled_v1_DEV_00_02_subtract",
+                    "controlled_v1_DEV_00_03_percent",
+                    "controlled_v1_DEV_00_03_subtract",
+                    "controlled_v1_DEV_00_05_percent",
+                    "controlled_v1_DEV_00_05_subtract",
+                    "controlled_v1_DEV_01_00_lowercase",
+                    "controlled_v1_DEV_01_01_lowercase",
+                    "controlled_v1_DEV_01_02_lowercase",
+                    "controlled_v1_DEV_01_04_lowercase",
+                    "controlled_v1_DEV_02_00_subtract",
+                    "controlled_v1_DEV_02_01_add",
+                    "controlled_v1_DEV_02_01_percent",
+                    "controlled_v1_DEV_02_01_subtract",
+                    "controlled_v1_DEV_02_03_percent",
+                    "controlled_v1_DEV_02_03_subtract",
+                    "controlled_v1_DEV_02_04_percent",
+                    "controlled_v1_DEV_02_05_percent",
+                    "controlled_v1_DEV_02_05_subtract",
+                    "controlled_v1_DEV_03_03_lowercase",
+                    "controlled_v1_DEV_04_00_subtract",
+                    "controlled_v1_DEV_04_01_percent",
+                    "controlled_v1_DEV_04_01_subtract",
+                    "controlled_v1_DEV_04_02_subtract",
+                    "controlled_v1_DEV_04_03_percent",
+                    "controlled_v1_DEV_04_03_subtract",
+                    "controlled_v1_DEV_04_04_add",
+                    "controlled_v1_DEV_04_04_subtract",
+                    "controlled_v1_DEV_04_05_percent",
+                    "controlled_v1_DEV_04_05_subtract",
+                    "controlled_v1_DEV_05_00_lowercase",
+                    "controlled_v1_DEV_05_01_lowercase",
+                    "controlled_v1_DEV_05_02_lowercase",
+                    "controlled_v1_DEV_05_04_lowercase",
+                    "controlled_v1_DEV_06_01_percent",
+                    "controlled_v1_DEV_06_01_subtract",
+                    "controlled_v1_DEV_06_02_add",
+                    "controlled_v1_DEV_06_03_percent",
+                    "controlled_v1_DEV_06_03_subtract",
+                    "controlled_v1_DEV_06_04_subtract",
+                    "controlled_v1_DEV_06_05_percent",
+                    "controlled_v1_DEV_07_00_lowercase",
+                    "controlled_v1_DEV_07_03_lowercase",
+                    "controlled_v1_DEV_07_04_lowercase"
+                  ]
+                },
+                "harms": {
+                  "n": 2,
+                  "query_ids": [
+                    "controlled_v1_DEV_03_05_lowercase",
+                    "controlled_v1_DEV_07_05_lowercase"
+                  ]
+                },
+                "changed_text": {
+                  "n": 51,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_01_percent",
+                    "controlled_v1_DEV_00_02_subtract",
+                    "controlled_v1_DEV_00_03_percent",
+                    "controlled_v1_DEV_00_03_subtract",
+                    "controlled_v1_DEV_00_05_percent",
+                    "controlled_v1_DEV_00_05_subtract",
+                    "controlled_v1_DEV_01_00_lowercase",
+                    "controlled_v1_DEV_01_01_lowercase",
+                    "controlled_v1_DEV_01_02_lowercase",
+                    "controlled_v1_DEV_01_04_lowercase",
+                    "controlled_v1_DEV_01_05_lowercase",
+                    "controlled_v1_DEV_02_00_subtract",
+                    "controlled_v1_DEV_02_01_add",
+                    "controlled_v1_DEV_02_01_percent",
+                    "controlled_v1_DEV_02_01_subtract",
+                    "controlled_v1_DEV_02_03_percent",
+                    "controlled_v1_DEV_02_03_subtract",
+                    "controlled_v1_DEV_02_04_percent",
+                    "controlled_v1_DEV_02_05_percent",
+                    "controlled_v1_DEV_02_05_subtract",
+                    "controlled_v1_DEV_03_01_lowercase",
+                    "controlled_v1_DEV_03_03_lowercase",
+                    "controlled_v1_DEV_03_05_lowercase",
+                    "controlled_v1_DEV_04_00_subtract",
+                    "controlled_v1_DEV_04_01_percent",
+                    "controlled_v1_DEV_04_01_subtract",
+                    "controlled_v1_DEV_04_02_subtract",
+                    "controlled_v1_DEV_04_03_percent",
+                    "controlled_v1_DEV_04_03_subtract",
+                    "controlled_v1_DEV_04_04_add",
+                    "controlled_v1_DEV_04_04_subtract",
+                    "controlled_v1_DEV_04_05_percent",
+                    "controlled_v1_DEV_04_05_subtract",
+                    "controlled_v1_DEV_05_00_lowercase",
+                    "controlled_v1_DEV_05_01_lowercase",
+                    "controlled_v1_DEV_05_02_lowercase",
+                    "controlled_v1_DEV_05_04_lowercase",
+                    "controlled_v1_DEV_06_01_percent",
+                    "controlled_v1_DEV_06_01_subtract",
+                    "controlled_v1_DEV_06_02_add",
+                    "controlled_v1_DEV_06_03_percent",
+                    "controlled_v1_DEV_06_03_subtract",
+                    "controlled_v1_DEV_06_04_subtract",
+                    "controlled_v1_DEV_06_05_percent",
+                    "controlled_v1_DEV_06_05_subtract",
+                    "controlled_v1_DEV_07_00_lowercase",
+                    "controlled_v1_DEV_07_01_lowercase",
+                    "controlled_v1_DEV_07_02_lowercase",
+                    "controlled_v1_DEV_07_03_lowercase",
+                    "controlled_v1_DEV_07_04_lowercase",
+                    "controlled_v1_DEV_07_05_lowercase"
+                  ]
+                }
+              }
+            },
+            "centered": {
+              "full": {
+                "fixes": {
+                  "n": 2,
+                  "query_ids": [
+                    "controlled_v1_DEV_03_05_lowercase",
+                    "controlled_v1_DEV_07_05_lowercase"
+                  ]
+                },
+                "harms": {
+                  "n": 38,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_02_subtract",
+                    "controlled_v1_DEV_00_05_subtract",
+                    "controlled_v1_DEV_01_00_lowercase",
+                    "controlled_v1_DEV_01_01_lowercase",
+                    "controlled_v1_DEV_01_02_lowercase",
+                    "controlled_v1_DEV_01_04_lowercase",
+                    "controlled_v1_DEV_02_00_subtract",
+                    "controlled_v1_DEV_02_01_add",
+                    "controlled_v1_DEV_02_01_percent",
+                    "controlled_v1_DEV_02_01_subtract",
+                    "controlled_v1_DEV_02_03_percent",
+                    "controlled_v1_DEV_02_03_subtract",
+                    "controlled_v1_DEV_02_05_percent",
+                    "controlled_v1_DEV_02_05_subtract",
+                    "controlled_v1_DEV_03_03_lowercase",
+                    "controlled_v1_DEV_04_00_subtract",
+                    "controlled_v1_DEV_04_01_percent",
+                    "controlled_v1_DEV_04_01_subtract",
+                    "controlled_v1_DEV_04_02_subtract",
+                    "controlled_v1_DEV_04_03_percent",
+                    "controlled_v1_DEV_04_03_subtract",
+                    "controlled_v1_DEV_04_04_add",
+                    "controlled_v1_DEV_04_04_subtract",
+                    "controlled_v1_DEV_04_05_percent",
+                    "controlled_v1_DEV_04_05_subtract",
+                    "controlled_v1_DEV_05_00_lowercase",
+                    "controlled_v1_DEV_05_01_lowercase",
+                    "controlled_v1_DEV_05_02_lowercase",
+                    "controlled_v1_DEV_05_04_lowercase",
+                    "controlled_v1_DEV_06_01_subtract",
+                    "controlled_v1_DEV_06_02_add",
+                    "controlled_v1_DEV_06_03_percent",
+                    "controlled_v1_DEV_06_04_subtract",
+                    "controlled_v1_DEV_06_05_percent",
+                    "controlled_v1_DEV_07_00_lowercase",
+                    "controlled_v1_DEV_07_02_lowercase",
+                    "controlled_v1_DEV_07_03_lowercase",
+                    "controlled_v1_DEV_07_04_lowercase"
+                  ]
+                },
+                "changed_text": {
+                  "n": 43,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_02_subtract",
+                    "controlled_v1_DEV_00_05_subtract",
+                    "controlled_v1_DEV_01_00_lowercase",
+                    "controlled_v1_DEV_01_01_lowercase",
+                    "controlled_v1_DEV_01_02_lowercase",
+                    "controlled_v1_DEV_01_04_lowercase",
+                    "controlled_v1_DEV_01_05_lowercase",
+                    "controlled_v1_DEV_02_00_subtract",
+                    "controlled_v1_DEV_02_01_add",
+                    "controlled_v1_DEV_02_01_percent",
+                    "controlled_v1_DEV_02_01_subtract",
+                    "controlled_v1_DEV_02_03_percent",
+                    "controlled_v1_DEV_02_03_subtract",
+                    "controlled_v1_DEV_02_05_percent",
+                    "controlled_v1_DEV_02_05_subtract",
+                    "controlled_v1_DEV_03_03_lowercase",
+                    "controlled_v1_DEV_03_05_lowercase",
+                    "controlled_v1_DEV_04_00_subtract",
+                    "controlled_v1_DEV_04_01_percent",
+                    "controlled_v1_DEV_04_01_subtract",
+                    "controlled_v1_DEV_04_02_subtract",
+                    "controlled_v1_DEV_04_03_percent",
+                    "controlled_v1_DEV_04_03_subtract",
+                    "controlled_v1_DEV_04_04_add",
+                    "controlled_v1_DEV_04_04_subtract",
+                    "controlled_v1_DEV_04_05_percent",
+                    "controlled_v1_DEV_04_05_subtract",
+                    "controlled_v1_DEV_05_00_lowercase",
+                    "controlled_v1_DEV_05_01_lowercase",
+                    "controlled_v1_DEV_05_02_lowercase",
+                    "controlled_v1_DEV_05_04_lowercase",
+                    "controlled_v1_DEV_06_01_subtract",
+                    "controlled_v1_DEV_06_02_add",
+                    "controlled_v1_DEV_06_03_percent",
+                    "controlled_v1_DEV_06_04_subtract",
+                    "controlled_v1_DEV_06_05_percent",
+                    "controlled_v1_DEV_06_05_subtract",
+                    "controlled_v1_DEV_07_00_lowercase",
+                    "controlled_v1_DEV_07_01_lowercase",
+                    "controlled_v1_DEV_07_02_lowercase",
+                    "controlled_v1_DEV_07_03_lowercase",
+                    "controlled_v1_DEV_07_04_lowercase",
+                    "controlled_v1_DEV_07_05_lowercase"
+                  ]
+                }
+              },
+              "shared": {
+                "fixes": {
+                  "n": 7,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_01_percent",
+                    "controlled_v1_DEV_00_03_percent",
+                    "controlled_v1_DEV_00_03_subtract",
+                    "controlled_v1_DEV_00_05_percent",
+                    "controlled_v1_DEV_02_04_percent",
+                    "controlled_v1_DEV_06_01_percent",
+                    "controlled_v1_DEV_06_03_subtract"
+                  ]
+                },
+                "harms": {
+                  "n": 0,
+                  "query_ids": []
+                },
+                "changed_text": {
+                  "n": 14,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_01_percent",
+                    "controlled_v1_DEV_00_03_percent",
+                    "controlled_v1_DEV_00_03_subtract",
+                    "controlled_v1_DEV_00_05_percent",
+                    "controlled_v1_DEV_00_05_subtract",
+                    "controlled_v1_DEV_02_04_percent",
+                    "controlled_v1_DEV_03_01_lowercase",
+                    "controlled_v1_DEV_05_02_lowercase",
+                    "controlled_v1_DEV_06_01_percent",
+                    "controlled_v1_DEV_06_03_subtract",
+                    "controlled_v1_DEV_06_05_subtract",
+                    "controlled_v1_DEV_07_01_lowercase",
+                    "controlled_v1_DEV_07_02_lowercase",
+                    "controlled_v1_DEV_07_03_lowercase"
+                  ]
+                }
+              }
+            }
+          },
+          "replay_verified": true
+        },
+        "composition": {
+          "counts": {
+            "full": {
+              "n": 144,
+              "correct": 107,
+              "valid": 138,
+              "correct_fields": 243
+            },
+            "mean": {
+              "n": 144,
+              "correct": 108,
+              "valid": 138,
+              "correct_fields": 244
+            },
+            "centered": {
+              "n": 144,
+              "correct": 75,
+              "valid": 115,
+              "correct_fields": 179
+            },
+            "shared": {
+              "n": 144,
+              "correct": 77,
+              "valid": 118,
+              "correct_fields": 189
+            }
+          },
+          "paired": {
+            "mean": {
+              "full": {
+                "fixes": {
+                  "n": 1,
+                  "query_ids": [
+                    "composition_v1_percent_add_2"
+                  ]
+                },
+                "harms": {
+                  "n": 0,
+                  "query_ids": []
+                },
+                "changed_text": {
+                  "n": 3,
+                  "query_ids": [
+                    "composition_v1_add_subtract_2",
+                    "composition_v1_copy_number_subtract_0",
+                    "composition_v1_percent_add_2"
+                  ]
+                }
+              },
+              "shared": {
+                "fixes": {
+                  "n": 39,
+                  "query_ids": [
+                    "composition_v1_add_add_1",
+                    "composition_v1_add_copy_number_1",
+                    "composition_v1_add_date_iso_0",
+                    "composition_v1_add_date_iso_2",
+                    "composition_v1_add_percent_1",
+                    "composition_v1_add_subtract_1",
+                    "composition_v1_copy_number_add_0",
+                    "composition_v1_copy_number_lowercase_2",
+                    "composition_v1_copy_number_lowercase_3",
+                    "composition_v1_copy_number_percent_0",
+                    "composition_v1_copy_number_percent_3",
+                    "composition_v1_copy_number_subtract_2",
+                    "composition_v1_copy_number_subtract_3",
+                    "composition_v1_date_iso_percent_3",
+                    "composition_v1_date_iso_subtract_1",
+                    "composition_v1_lowercase_add_2",
+                    "composition_v1_lowercase_copy_number_0",
+                    "composition_v1_lowercase_copy_number_2",
+                    "composition_v1_lowercase_copy_number_3",
+                    "composition_v1_lowercase_date_iso_0",
+                    "composition_v1_lowercase_date_iso_3",
+                    "composition_v1_lowercase_lowercase_2",
+                    "composition_v1_lowercase_lowercase_3",
+                    "composition_v1_lowercase_percent_2",
+                    "composition_v1_lowercase_subtract_1",
+                    "composition_v1_percent_copy_number_3",
+                    "composition_v1_percent_date_iso_0",
+                    "composition_v1_percent_date_iso_3",
+                    "composition_v1_percent_lowercase_3",
+                    "composition_v1_percent_subtract_1",
+                    "composition_v1_percent_subtract_2",
+                    "composition_v1_subtract_add_1",
+                    "composition_v1_subtract_copy_number_0",
+                    "composition_v1_subtract_date_iso_0",
+                    "composition_v1_subtract_date_iso_2",
+                    "composition_v1_subtract_lowercase_3",
+                    "composition_v1_subtract_percent_1",
+                    "composition_v1_subtract_percent_2",
+                    "composition_v1_subtract_subtract_1"
+                  ]
+                },
+                "harms": {
+                  "n": 8,
+                  "query_ids": [
+                    "composition_v1_add_copy_number_2",
+                    "composition_v1_add_lowercase_1",
+                    "composition_v1_date_iso_add_0",
+                    "composition_v1_date_iso_lowercase_2",
+                    "composition_v1_lowercase_copy_number_1",
+                    "composition_v1_lowercase_lowercase_1",
+                    "composition_v1_percent_subtract_3",
+                    "composition_v1_subtract_lowercase_0"
+                  ]
+                },
+                "changed_text": {
+                  "n": 65,
+                  "query_ids": [
+                    "composition_v1_add_add_1",
+                    "composition_v1_add_copy_number_1",
+                    "composition_v1_add_copy_number_2",
+                    "composition_v1_add_date_iso_0",
+                    "composition_v1_add_date_iso_2",
+                    "composition_v1_add_lowercase_1",
+                    "composition_v1_add_percent_1",
+                    "composition_v1_add_subtract_0",
+                    "composition_v1_add_subtract_1",
+                    "composition_v1_add_subtract_2",
+                    "composition_v1_copy_number_add_0",
+                    "composition_v1_copy_number_add_2",
+                    "composition_v1_copy_number_lowercase_2",
+                    "composition_v1_copy_number_lowercase_3",
+                    "composition_v1_copy_number_percent_0",
+                    "composition_v1_copy_number_percent_2",
+                    "composition_v1_copy_number_percent_3",
+                    "composition_v1_copy_number_subtract_1",
+                    "composition_v1_copy_number_subtract_2",
+                    "composition_v1_copy_number_subtract_3",
+                    "composition_v1_date_iso_add_0",
+                    "composition_v1_date_iso_add_1",
+                    "composition_v1_date_iso_lowercase_1",
+                    "composition_v1_date_iso_lowercase_2",
+                    "composition_v1_date_iso_percent_3",
+                    "composition_v1_date_iso_subtract_1",
+                    "composition_v1_date_iso_subtract_2",
+                    "composition_v1_lowercase_add_2",
+                    "composition_v1_lowercase_copy_number_0",
+                    "composition_v1_lowercase_copy_number_1",
+                    "composition_v1_lowercase_copy_number_2",
+                    "composition_v1_lowercase_copy_number_3",
+                    "composition_v1_lowercase_date_iso_0",
+                    "composition_v1_lowercase_date_iso_3",
+                    "composition_v1_lowercase_lowercase_1",
+                    "composition_v1_lowercase_lowercase_2",
+                    "composition_v1_lowercase_lowercase_3",
+                    "composition_v1_lowercase_percent_2",
+                    "composition_v1_lowercase_percent_3",
+                    "composition_v1_lowercase_subtract_1",
+                    "composition_v1_lowercase_subtract_2",
+                    "composition_v1_percent_copy_number_3",
+                    "composition_v1_percent_date_iso_0",
+                    "composition_v1_percent_date_iso_3",
+                    "composition_v1_percent_lowercase_1",
+                    "composition_v1_percent_lowercase_3",
+                    "composition_v1_percent_subtract_0",
+                    "composition_v1_percent_subtract_1",
+                    "composition_v1_percent_subtract_2",
+                    "composition_v1_percent_subtract_3",
+                    "composition_v1_subtract_add_1",
+                    "composition_v1_subtract_add_2",
+                    "composition_v1_subtract_copy_number_0",
+                    "composition_v1_subtract_copy_number_1",
+                    "composition_v1_subtract_copy_number_2",
+                    "composition_v1_subtract_date_iso_0",
+                    "composition_v1_subtract_date_iso_2",
+                    "composition_v1_subtract_lowercase_0",
+                    "composition_v1_subtract_lowercase_1",
+                    "composition_v1_subtract_lowercase_3",
+                    "composition_v1_subtract_percent_1",
+                    "composition_v1_subtract_percent_2",
+                    "composition_v1_subtract_subtract_0",
+                    "composition_v1_subtract_subtract_1",
+                    "composition_v1_subtract_subtract_2"
+                  ]
+                }
+              }
+            },
+            "centered": {
+              "full": {
+                "fixes": {
+                  "n": 7,
+                  "query_ids": [
+                    "composition_v1_add_lowercase_1",
+                    "composition_v1_date_iso_add_0",
+                    "composition_v1_date_iso_lowercase_2",
+                    "composition_v1_lowercase_copy_number_1",
+                    "composition_v1_lowercase_lowercase_1",
+                    "composition_v1_percent_add_2",
+                    "composition_v1_subtract_lowercase_0"
+                  ]
+                },
+                "harms": {
+                  "n": 39,
+                  "query_ids": [
+                    "composition_v1_add_add_1",
+                    "composition_v1_add_copy_number_1",
+                    "composition_v1_add_percent_1",
+                    "composition_v1_add_subtract_1",
+                    "composition_v1_copy_number_add_0",
+                    "composition_v1_copy_number_lowercase_2",
+                    "composition_v1_copy_number_lowercase_3",
+                    "composition_v1_copy_number_subtract_2",
+                    "composition_v1_copy_number_subtract_3",
+                    "composition_v1_date_iso_percent_3",
+                    "composition_v1_date_iso_subtract_1",
+                    "composition_v1_lowercase_add_2",
+                    "composition_v1_lowercase_copy_number_0",
+                    "composition_v1_lowercase_copy_number_3",
+                    "composition_v1_lowercase_date_iso_0",
+                    "composition_v1_lowercase_date_iso_3",
+                    "composition_v1_lowercase_lowercase_2",
+                    "composition_v1_lowercase_lowercase_3",
+                    "composition_v1_lowercase_subtract_0",
+                    "composition_v1_lowercase_subtract_1",
+                    "composition_v1_percent_add_1",
+                    "composition_v1_percent_copy_number_0",
+                    "composition_v1_percent_date_iso_0",
+                    "composition_v1_percent_date_iso_1",
+                    "composition_v1_percent_percent_0",
+                    "composition_v1_percent_percent_2",
+                    "composition_v1_percent_percent_3",
+                    "composition_v1_percent_subtract_1",
+                    "composition_v1_percent_subtract_2",
+                    "composition_v1_subtract_add_1",
+                    "composition_v1_subtract_copy_number_0",
+                    "composition_v1_subtract_date_iso_2",
+                    "composition_v1_subtract_date_iso_3",
+                    "composition_v1_subtract_lowercase_3",
+                    "composition_v1_subtract_percent_0",
+                    "composition_v1_subtract_percent_1",
+                    "composition_v1_subtract_percent_2",
+                    "composition_v1_subtract_subtract_1",
+                    "composition_v1_subtract_subtract_3"
+                  ]
+                },
+                "changed_text": {
+                  "n": 66,
+                  "query_ids": [
+                    "composition_v1_add_add_1",
+                    "composition_v1_add_copy_number_1",
+                    "composition_v1_add_copy_number_2",
+                    "composition_v1_add_lowercase_1",
+                    "composition_v1_add_percent_1",
+                    "composition_v1_add_subtract_0",
+                    "composition_v1_add_subtract_1",
+                    "composition_v1_add_subtract_2",
+                    "composition_v1_copy_number_add_0",
+                    "composition_v1_copy_number_add_2",
+                    "composition_v1_copy_number_lowercase_2",
+                    "composition_v1_copy_number_lowercase_3",
+                    "composition_v1_copy_number_percent_2",
+                    "composition_v1_copy_number_subtract_0",
+                    "composition_v1_copy_number_subtract_1",
+                    "composition_v1_copy_number_subtract_2",
+                    "composition_v1_copy_number_subtract_3",
+                    "composition_v1_date_iso_add_0",
+                    "composition_v1_date_iso_add_1",
+                    "composition_v1_date_iso_lowercase_1",
+                    "composition_v1_date_iso_lowercase_2",
+                    "composition_v1_date_iso_percent_3",
+                    "composition_v1_date_iso_subtract_1",
+                    "composition_v1_date_iso_subtract_2",
+                    "composition_v1_lowercase_add_2",
+                    "composition_v1_lowercase_copy_number_0",
+                    "composition_v1_lowercase_copy_number_1",
+                    "composition_v1_lowercase_copy_number_3",
+                    "composition_v1_lowercase_date_iso_0",
+                    "composition_v1_lowercase_date_iso_3",
+                    "composition_v1_lowercase_lowercase_1",
+                    "composition_v1_lowercase_lowercase_2",
+                    "composition_v1_lowercase_lowercase_3",
+                    "composition_v1_lowercase_percent_3",
+                    "composition_v1_lowercase_subtract_0",
+                    "composition_v1_lowercase_subtract_1",
+                    "composition_v1_lowercase_subtract_2",
+                    "composition_v1_percent_add_1",
+                    "composition_v1_percent_add_2",
+                    "composition_v1_percent_copy_number_0",
+                    "composition_v1_percent_date_iso_0",
+                    "composition_v1_percent_date_iso_1",
+                    "composition_v1_percent_lowercase_1",
+                    "composition_v1_percent_percent_0",
+                    "composition_v1_percent_percent_2",
+                    "composition_v1_percent_percent_3",
+                    "composition_v1_percent_subtract_0",
+                    "composition_v1_percent_subtract_1",
+                    "composition_v1_percent_subtract_2",
+                    "composition_v1_percent_subtract_3",
+                    "composition_v1_subtract_add_1",
+                    "composition_v1_subtract_copy_number_0",
+                    "composition_v1_subtract_copy_number_1",
+                    "composition_v1_subtract_date_iso_1",
+                    "composition_v1_subtract_date_iso_2",
+                    "composition_v1_subtract_date_iso_3",
+                    "composition_v1_subtract_lowercase_0",
+                    "composition_v1_subtract_lowercase_1",
+                    "composition_v1_subtract_lowercase_3",
+                    "composition_v1_subtract_percent_0",
+                    "composition_v1_subtract_percent_1",
+                    "composition_v1_subtract_percent_2",
+                    "composition_v1_subtract_subtract_0",
+                    "composition_v1_subtract_subtract_1",
+                    "composition_v1_subtract_subtract_2",
+                    "composition_v1_subtract_subtract_3"
+                  ]
+                }
+              },
+              "shared": {
+                "fixes": {
+                  "n": 10,
+                  "query_ids": [
+                    "composition_v1_add_date_iso_0",
+                    "composition_v1_add_date_iso_2",
+                    "composition_v1_copy_number_percent_0",
+                    "composition_v1_copy_number_percent_3",
+                    "composition_v1_lowercase_copy_number_2",
+                    "composition_v1_lowercase_percent_2",
+                    "composition_v1_percent_copy_number_3",
+                    "composition_v1_percent_date_iso_3",
+                    "composition_v1_percent_lowercase_3",
+                    "composition_v1_subtract_date_iso_0"
+                  ]
+                },
+                "harms": {
+                  "n": 12,
+                  "query_ids": [
+                    "composition_v1_add_copy_number_2",
+                    "composition_v1_lowercase_subtract_0",
+                    "composition_v1_percent_add_1",
+                    "composition_v1_percent_copy_number_0",
+                    "composition_v1_percent_date_iso_1",
+                    "composition_v1_percent_percent_0",
+                    "composition_v1_percent_percent_2",
+                    "composition_v1_percent_percent_3",
+                    "composition_v1_percent_subtract_3",
+                    "composition_v1_subtract_date_iso_3",
+                    "composition_v1_subtract_percent_0",
+                    "composition_v1_subtract_subtract_3"
+                  ]
+                },
+                "changed_text": {
+                  "n": 37,
+                  "query_ids": [
+                    "composition_v1_add_copy_number_2",
+                    "composition_v1_add_date_iso_0",
+                    "composition_v1_add_date_iso_2",
+                    "composition_v1_add_subtract_1",
+                    "composition_v1_add_subtract_2",
+                    "composition_v1_copy_number_percent_0",
+                    "composition_v1_copy_number_percent_3",
+                    "composition_v1_date_iso_lowercase_1",
+                    "composition_v1_lowercase_add_2",
+                    "composition_v1_lowercase_copy_number_2",
+                    "composition_v1_lowercase_percent_2",
+                    "composition_v1_lowercase_subtract_0",
+                    "composition_v1_lowercase_subtract_2",
+                    "composition_v1_percent_add_1",
+                    "composition_v1_percent_copy_number_0",
+                    "composition_v1_percent_copy_number_3",
+                    "composition_v1_percent_date_iso_1",
+                    "composition_v1_percent_date_iso_3",
+                    "composition_v1_percent_lowercase_1",
+                    "composition_v1_percent_lowercase_3",
+                    "composition_v1_percent_percent_0",
+                    "composition_v1_percent_percent_2",
+                    "composition_v1_percent_percent_3",
+                    "composition_v1_percent_subtract_2",
+                    "composition_v1_percent_subtract_3",
+                    "composition_v1_subtract_add_2",
+                    "composition_v1_subtract_copy_number_2",
+                    "composition_v1_subtract_date_iso_0",
+                    "composition_v1_subtract_date_iso_1",
+                    "composition_v1_subtract_date_iso_2",
+                    "composition_v1_subtract_date_iso_3",
+                    "composition_v1_subtract_lowercase_1",
+                    "composition_v1_subtract_lowercase_3",
+                    "composition_v1_subtract_percent_0",
+                    "composition_v1_subtract_percent_2",
+                    "composition_v1_subtract_subtract_1",
+                    "composition_v1_subtract_subtract_3"
+                  ]
+                }
+              }
+            }
+          },
+          "replay_verified": true
+        }
+      }
+    },
+    "shared": {
+      "residual_stats": [
+        {
+          "bank": 0,
+          "n": 1728,
+          "mean_energy": 1643.1481253061702,
+          "average_total_energy": 1644.20736552943,
+          "centered_energy": 1.0592402232598488,
+          "mean_fraction_of_total_energy": 0.9993557745540699
+        },
+        {
+          "bank": 1,
+          "n": 0,
+          "mean_energy": 0.0,
+          "average_total_energy": 0.0,
+          "centered_energy": 0,
+          "mean_fraction_of_total_energy": null
+        },
+        {
+          "bank": 2,
+          "n": 0,
+          "mean_energy": 0.0,
+          "average_total_energy": 0.0,
+          "centered_energy": 0,
+          "mean_fraction_of_total_energy": null
+        }
+      ],
+      "datasets": {
+        "single": {
+          "counts": {
+            "full": {
+              "n": 144,
+              "correct": 136,
+              "valid": 144,
+              "correct_fields": 136
+            },
+            "mean": {
+              "n": 144,
+              "correct": 136,
+              "valid": 144,
+              "correct_fields": 136
+            },
+            "centered": {
+              "n": 144,
+              "correct": 97,
+              "valid": 118,
+              "correct_fields": 97
+            },
+            "shared": {
+              "n": 144,
+              "correct": 95,
+              "valid": 115,
+              "correct_fields": 95
+            }
+          },
+          "paired": {
+            "mean": {
+              "full": {
+                "fixes": {
+                  "n": 0,
+                  "query_ids": []
+                },
+                "harms": {
+                  "n": 0,
+                  "query_ids": []
+                },
+                "changed_text": {
+                  "n": 2,
+                  "query_ids": [
+                    "controlled_v1_DEV_01_05_lowercase",
+                    "controlled_v1_DEV_05_03_lowercase"
+                  ]
+                }
+              },
+              "shared": {
+                "fixes": {
+                  "n": 43,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_01_percent",
+                    "controlled_v1_DEV_00_02_subtract",
+                    "controlled_v1_DEV_00_03_percent",
+                    "controlled_v1_DEV_00_03_subtract",
+                    "controlled_v1_DEV_00_05_percent",
+                    "controlled_v1_DEV_00_05_subtract",
+                    "controlled_v1_DEV_01_00_lowercase",
+                    "controlled_v1_DEV_01_01_lowercase",
+                    "controlled_v1_DEV_01_02_lowercase",
+                    "controlled_v1_DEV_01_04_lowercase",
+                    "controlled_v1_DEV_02_00_subtract",
+                    "controlled_v1_DEV_02_01_add",
+                    "controlled_v1_DEV_02_01_percent",
+                    "controlled_v1_DEV_02_01_subtract",
+                    "controlled_v1_DEV_02_03_percent",
+                    "controlled_v1_DEV_02_03_subtract",
+                    "controlled_v1_DEV_02_04_percent",
+                    "controlled_v1_DEV_02_05_percent",
+                    "controlled_v1_DEV_02_05_subtract",
+                    "controlled_v1_DEV_03_03_lowercase",
+                    "controlled_v1_DEV_04_00_subtract",
+                    "controlled_v1_DEV_04_01_percent",
+                    "controlled_v1_DEV_04_01_subtract",
+                    "controlled_v1_DEV_04_02_subtract",
+                    "controlled_v1_DEV_04_03_percent",
+                    "controlled_v1_DEV_04_03_subtract",
+                    "controlled_v1_DEV_04_04_add",
+                    "controlled_v1_DEV_04_04_subtract",
+                    "controlled_v1_DEV_04_05_percent",
+                    "controlled_v1_DEV_04_05_subtract",
+                    "controlled_v1_DEV_05_00_lowercase",
+                    "controlled_v1_DEV_05_01_lowercase",
+                    "controlled_v1_DEV_05_02_lowercase",
+                    "controlled_v1_DEV_05_04_lowercase",
+                    "controlled_v1_DEV_06_01_percent",
+                    "controlled_v1_DEV_06_02_add",
+                    "controlled_v1_DEV_06_03_percent",
+                    "controlled_v1_DEV_06_03_subtract",
+                    "controlled_v1_DEV_06_04_subtract",
+                    "controlled_v1_DEV_06_05_percent",
+                    "controlled_v1_DEV_06_05_subtract",
+                    "controlled_v1_DEV_07_03_lowercase",
+                    "controlled_v1_DEV_07_04_lowercase"
+                  ]
+                },
+                "harms": {
+                  "n": 2,
+                  "query_ids": [
+                    "controlled_v1_DEV_03_05_lowercase",
+                    "controlled_v1_DEV_05_03_lowercase"
+                  ]
+                },
+                "changed_text": {
+                  "n": 51,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_01_percent",
+                    "controlled_v1_DEV_00_02_subtract",
+                    "controlled_v1_DEV_00_03_percent",
+                    "controlled_v1_DEV_00_03_subtract",
+                    "controlled_v1_DEV_00_05_percent",
+                    "controlled_v1_DEV_00_05_subtract",
+                    "controlled_v1_DEV_01_00_lowercase",
+                    "controlled_v1_DEV_01_01_lowercase",
+                    "controlled_v1_DEV_01_02_lowercase",
+                    "controlled_v1_DEV_01_04_lowercase",
+                    "controlled_v1_DEV_01_05_lowercase",
+                    "controlled_v1_DEV_02_00_subtract",
+                    "controlled_v1_DEV_02_01_add",
+                    "controlled_v1_DEV_02_01_percent",
+                    "controlled_v1_DEV_02_01_subtract",
+                    "controlled_v1_DEV_02_03_percent",
+                    "controlled_v1_DEV_02_03_subtract",
+                    "controlled_v1_DEV_02_04_percent",
+                    "controlled_v1_DEV_02_05_percent",
+                    "controlled_v1_DEV_02_05_subtract",
+                    "controlled_v1_DEV_03_01_lowercase",
+                    "controlled_v1_DEV_03_03_lowercase",
+                    "controlled_v1_DEV_03_05_lowercase",
+                    "controlled_v1_DEV_04_00_subtract",
+                    "controlled_v1_DEV_04_01_percent",
+                    "controlled_v1_DEV_04_01_subtract",
+                    "controlled_v1_DEV_04_02_subtract",
+                    "controlled_v1_DEV_04_03_percent",
+                    "controlled_v1_DEV_04_03_subtract",
+                    "controlled_v1_DEV_04_04_add",
+                    "controlled_v1_DEV_04_04_subtract",
+                    "controlled_v1_DEV_04_05_percent",
+                    "controlled_v1_DEV_04_05_subtract",
+                    "controlled_v1_DEV_05_00_lowercase",
+                    "controlled_v1_DEV_05_01_lowercase",
+                    "controlled_v1_DEV_05_02_lowercase",
+                    "controlled_v1_DEV_05_03_lowercase",
+                    "controlled_v1_DEV_05_04_lowercase",
+                    "controlled_v1_DEV_06_01_percent",
+                    "controlled_v1_DEV_06_01_subtract",
+                    "controlled_v1_DEV_06_02_add",
+                    "controlled_v1_DEV_06_03_percent",
+                    "controlled_v1_DEV_06_03_subtract",
+                    "controlled_v1_DEV_06_04_subtract",
+                    "controlled_v1_DEV_06_05_percent",
+                    "controlled_v1_DEV_06_05_subtract",
+                    "controlled_v1_DEV_07_00_lowercase",
+                    "controlled_v1_DEV_07_01_lowercase",
+                    "controlled_v1_DEV_07_02_lowercase",
+                    "controlled_v1_DEV_07_03_lowercase",
+                    "controlled_v1_DEV_07_04_lowercase"
+                  ]
+                }
+              }
+            },
+            "centered": {
+              "full": {
+                "fixes": {
+                  "n": 2,
+                  "query_ids": [
+                    "controlled_v1_DEV_03_05_lowercase",
+                    "controlled_v1_DEV_05_03_lowercase"
+                  ]
+                },
+                "harms": {
+                  "n": 41,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_01_percent",
+                    "controlled_v1_DEV_00_02_subtract",
+                    "controlled_v1_DEV_00_03_percent",
+                    "controlled_v1_DEV_00_03_subtract",
+                    "controlled_v1_DEV_00_05_percent",
+                    "controlled_v1_DEV_00_05_subtract",
+                    "controlled_v1_DEV_01_00_lowercase",
+                    "controlled_v1_DEV_01_01_lowercase",
+                    "controlled_v1_DEV_01_02_lowercase",
+                    "controlled_v1_DEV_01_04_lowercase",
+                    "controlled_v1_DEV_02_00_subtract",
+                    "controlled_v1_DEV_02_01_add",
+                    "controlled_v1_DEV_02_01_percent",
+                    "controlled_v1_DEV_02_01_subtract",
+                    "controlled_v1_DEV_02_03_percent",
+                    "controlled_v1_DEV_02_03_subtract",
+                    "controlled_v1_DEV_02_05_percent",
+                    "controlled_v1_DEV_02_05_subtract",
+                    "controlled_v1_DEV_03_03_lowercase",
+                    "controlled_v1_DEV_04_00_subtract",
+                    "controlled_v1_DEV_04_01_percent",
+                    "controlled_v1_DEV_04_01_subtract",
+                    "controlled_v1_DEV_04_02_subtract",
+                    "controlled_v1_DEV_04_03_percent",
+                    "controlled_v1_DEV_04_03_subtract",
+                    "controlled_v1_DEV_04_04_add",
+                    "controlled_v1_DEV_04_04_subtract",
+                    "controlled_v1_DEV_04_05_percent",
+                    "controlled_v1_DEV_04_05_subtract",
+                    "controlled_v1_DEV_05_00_lowercase",
+                    "controlled_v1_DEV_05_01_lowercase",
+                    "controlled_v1_DEV_05_02_lowercase",
+                    "controlled_v1_DEV_05_04_lowercase",
+                    "controlled_v1_DEV_06_01_percent",
+                    "controlled_v1_DEV_06_02_add",
+                    "controlled_v1_DEV_06_03_percent",
+                    "controlled_v1_DEV_06_04_subtract",
+                    "controlled_v1_DEV_06_05_percent",
+                    "controlled_v1_DEV_06_05_subtract",
+                    "controlled_v1_DEV_07_03_lowercase",
+                    "controlled_v1_DEV_07_04_lowercase"
+                  ]
+                },
+                "changed_text": {
+                  "n": 49,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_01_percent",
+                    "controlled_v1_DEV_00_02_subtract",
+                    "controlled_v1_DEV_00_03_percent",
+                    "controlled_v1_DEV_00_03_subtract",
+                    "controlled_v1_DEV_00_05_percent",
+                    "controlled_v1_DEV_00_05_subtract",
+                    "controlled_v1_DEV_01_00_lowercase",
+                    "controlled_v1_DEV_01_01_lowercase",
+                    "controlled_v1_DEV_01_02_lowercase",
+                    "controlled_v1_DEV_01_04_lowercase",
+                    "controlled_v1_DEV_01_05_lowercase",
+                    "controlled_v1_DEV_02_00_subtract",
+                    "controlled_v1_DEV_02_01_add",
+                    "controlled_v1_DEV_02_01_percent",
+                    "controlled_v1_DEV_02_01_subtract",
+                    "controlled_v1_DEV_02_03_percent",
+                    "controlled_v1_DEV_02_03_subtract",
+                    "controlled_v1_DEV_02_05_percent",
+                    "controlled_v1_DEV_02_05_subtract",
+                    "controlled_v1_DEV_03_01_lowercase",
+                    "controlled_v1_DEV_03_03_lowercase",
+                    "controlled_v1_DEV_03_05_lowercase",
+                    "controlled_v1_DEV_04_00_subtract",
+                    "controlled_v1_DEV_04_01_percent",
+                    "controlled_v1_DEV_04_01_subtract",
+                    "controlled_v1_DEV_04_02_subtract",
+                    "controlled_v1_DEV_04_03_percent",
+                    "controlled_v1_DEV_04_03_subtract",
+                    "controlled_v1_DEV_04_04_add",
+                    "controlled_v1_DEV_04_04_subtract",
+                    "controlled_v1_DEV_04_05_percent",
+                    "controlled_v1_DEV_04_05_subtract",
+                    "controlled_v1_DEV_05_00_lowercase",
+                    "controlled_v1_DEV_05_01_lowercase",
+                    "controlled_v1_DEV_05_02_lowercase",
+                    "controlled_v1_DEV_05_03_lowercase",
+                    "controlled_v1_DEV_05_04_lowercase",
+                    "controlled_v1_DEV_06_01_percent",
+                    "controlled_v1_DEV_06_01_subtract",
+                    "controlled_v1_DEV_06_02_add",
+                    "controlled_v1_DEV_06_03_percent",
+                    "controlled_v1_DEV_06_04_subtract",
+                    "controlled_v1_DEV_06_05_percent",
+                    "controlled_v1_DEV_06_05_subtract",
+                    "controlled_v1_DEV_07_00_lowercase",
+                    "controlled_v1_DEV_07_01_lowercase",
+                    "controlled_v1_DEV_07_02_lowercase",
+                    "controlled_v1_DEV_07_03_lowercase",
+                    "controlled_v1_DEV_07_04_lowercase"
+                  ]
+                }
+              },
+              "shared": {
+                "fixes": {
+                  "n": 2,
+                  "query_ids": [
+                    "controlled_v1_DEV_02_04_percent",
+                    "controlled_v1_DEV_06_03_subtract"
+                  ]
+                },
+                "harms": {
+                  "n": 0,
+                  "query_ids": []
+                },
+                "changed_text": {
+                  "n": 5,
+                  "query_ids": [
+                    "controlled_v1_DEV_02_01_subtract",
+                    "controlled_v1_DEV_02_04_percent",
+                    "controlled_v1_DEV_03_01_lowercase",
+                    "controlled_v1_DEV_06_03_subtract",
+                    "controlled_v1_DEV_07_03_lowercase"
+                  ]
+                }
+              }
+            }
+          },
+          "replay_verified": true
+        },
+        "composition": {
+          "counts": {
+            "full": {
+              "n": 144,
+              "correct": 80,
+              "valid": 143,
+              "correct_fields": 213
+            },
+            "mean": {
+              "n": 144,
+              "correct": 79,
+              "valid": 144,
+              "correct_fields": 214
+            },
+            "centered": {
+              "n": 144,
+              "correct": 80,
+              "valid": 113,
+              "correct_fields": 187
+            },
+            "shared": {
+              "n": 144,
+              "correct": 77,
+              "valid": 118,
+              "correct_fields": 189
+            }
+          },
+          "paired": {
+            "mean": {
+              "full": {
+                "fixes": {
+                  "n": 3,
+                  "query_ids": [
+                    "composition_v1_date_iso_subtract_2",
+                    "composition_v1_lowercase_date_iso_1",
+                    "composition_v1_percent_subtract_3"
+                  ]
+                },
+                "harms": {
+                  "n": 4,
+                  "query_ids": [
+                    "composition_v1_add_add_3",
+                    "composition_v1_copy_number_add_3",
+                    "composition_v1_date_iso_lowercase_0",
+                    "composition_v1_percent_copy_number_3"
+                  ]
+                },
+                "changed_text": {
+                  "n": 11,
+                  "query_ids": [
+                    "composition_v1_add_add_3",
+                    "composition_v1_copy_number_add_3",
+                    "composition_v1_date_iso_lowercase_0",
+                    "composition_v1_date_iso_percent_2",
+                    "composition_v1_date_iso_subtract_2",
+                    "composition_v1_lowercase_date_iso_1",
+                    "composition_v1_lowercase_subtract_0",
+                    "composition_v1_percent_copy_number_3",
+                    "composition_v1_percent_subtract_3",
+                    "composition_v1_subtract_add_2",
+                    "composition_v1_subtract_percent_2"
+                  ]
+                }
+              },
+              "shared": {
+                "fixes": {
+                  "n": 23,
+                  "query_ids": [
+                    "composition_v1_add_copy_number_1",
+                    "composition_v1_add_date_iso_0",
+                    "composition_v1_add_date_iso_2",
+                    "composition_v1_add_lowercase_2",
+                    "composition_v1_add_percent_1",
+                    "composition_v1_copy_number_lowercase_2",
+                    "composition_v1_copy_number_lowercase_3",
+                    "composition_v1_copy_number_percent_3",
+                    "composition_v1_date_iso_percent_3",
+                    "composition_v1_date_iso_subtract_2",
+                    "composition_v1_lowercase_subtract_2",
+                    "composition_v1_percent_date_iso_0",
+                    "composition_v1_percent_date_iso_3",
+                    "composition_v1_percent_lowercase_2",
+                    "composition_v1_percent_lowercase_3",
+                    "composition_v1_percent_subtract_1",
+                    "composition_v1_percent_subtract_2",
+                    "composition_v1_subtract_copy_number_0",
+                    "composition_v1_subtract_copy_number_3",
+                    "composition_v1_subtract_date_iso_0",
+                    "composition_v1_subtract_date_iso_2",
+                    "composition_v1_subtract_lowercase_2",
+                    "composition_v1_subtract_lowercase_3"
+                  ]
+                },
+                "harms": {
+                  "n": 21,
+                  "query_ids": [
+                    "composition_v1_add_add_3",
+                    "composition_v1_add_lowercase_1",
+                    "composition_v1_copy_number_add_1",
+                    "composition_v1_copy_number_add_3",
+                    "composition_v1_date_iso_add_2",
+                    "composition_v1_date_iso_lowercase_0",
+                    "composition_v1_date_iso_lowercase_2",
+                    "composition_v1_date_iso_percent_0",
+                    "composition_v1_date_iso_percent_2",
+                    "composition_v1_date_iso_subtract_0",
+                    "composition_v1_lowercase_add_0",
+                    "composition_v1_lowercase_copy_number_1",
+                    "composition_v1_lowercase_date_iso_2",
+                    "composition_v1_lowercase_lowercase_0",
+                    "composition_v1_lowercase_lowercase_1",
+                    "composition_v1_lowercase_percent_0",
+                    "composition_v1_lowercase_subtract_0",
+                    "composition_v1_percent_copy_number_0",
+                    "composition_v1_percent_copy_number_2",
+                    "composition_v1_subtract_add_3",
+                    "composition_v1_subtract_subtract_3"
+                  ]
+                },
+                "changed_text": {
+                  "n": 86,
+                  "query_ids": [
+                    "composition_v1_add_add_1",
+                    "composition_v1_add_add_3",
+                    "composition_v1_add_copy_number_1",
+                    "composition_v1_add_date_iso_0",
+                    "composition_v1_add_date_iso_2",
+                    "composition_v1_add_lowercase_1",
+                    "composition_v1_add_lowercase_2",
+                    "composition_v1_add_percent_1",
+                    "composition_v1_add_subtract_0",
+                    "composition_v1_add_subtract_1",
+                    "composition_v1_add_subtract_2",
+                    "composition_v1_copy_number_add_0",
+                    "composition_v1_copy_number_add_1",
+                    "composition_v1_copy_number_add_2",
+                    "composition_v1_copy_number_add_3",
+                    "composition_v1_copy_number_lowercase_2",
+                    "composition_v1_copy_number_lowercase_3",
+                    "composition_v1_copy_number_percent_0",
+                    "composition_v1_copy_number_percent_2",
+                    "composition_v1_copy_number_percent_3",
+                    "composition_v1_copy_number_subtract_0",
+                    "composition_v1_copy_number_subtract_1",
+                    "composition_v1_copy_number_subtract_2",
+                    "composition_v1_copy_number_subtract_3",
+                    "composition_v1_date_iso_add_1",
+                    "composition_v1_date_iso_add_2",
+                    "composition_v1_date_iso_lowercase_0",
+                    "composition_v1_date_iso_lowercase_2",
+                    "composition_v1_date_iso_percent_0",
+                    "composition_v1_date_iso_percent_2",
+                    "composition_v1_date_iso_percent_3",
+                    "composition_v1_date_iso_subtract_0",
+                    "composition_v1_date_iso_subtract_1",
+                    "composition_v1_date_iso_subtract_2",
+                    "composition_v1_lowercase_add_0",
+                    "composition_v1_lowercase_add_1",
+                    "composition_v1_lowercase_add_2",
+                    "composition_v1_lowercase_add_3",
+                    "composition_v1_lowercase_copy_number_0",
+                    "composition_v1_lowercase_copy_number_1",
+                    "composition_v1_lowercase_copy_number_2",
+                    "composition_v1_lowercase_copy_number_3",
+                    "composition_v1_lowercase_date_iso_0",
+                    "composition_v1_lowercase_date_iso_2",
+                    "composition_v1_lowercase_date_iso_3",
+                    "composition_v1_lowercase_lowercase_0",
+                    "composition_v1_lowercase_lowercase_1",
+                    "composition_v1_lowercase_lowercase_2",
+                    "composition_v1_lowercase_lowercase_3",
+                    "composition_v1_lowercase_percent_0",
+                    "composition_v1_lowercase_percent_2",
+                    "composition_v1_lowercase_percent_3",
+                    "composition_v1_lowercase_subtract_0",
+                    "composition_v1_lowercase_subtract_1",
+                    "composition_v1_lowercase_subtract_2",
+                    "composition_v1_lowercase_subtract_3",
+                    "composition_v1_percent_copy_number_0",
+                    "composition_v1_percent_copy_number_2",
+                    "composition_v1_percent_copy_number_3",
+                    "composition_v1_percent_date_iso_0",
+                    "composition_v1_percent_date_iso_3",
+                    "composition_v1_percent_lowercase_1",
+                    "composition_v1_percent_lowercase_2",
+                    "composition_v1_percent_lowercase_3",
+                    "composition_v1_percent_subtract_0",
+                    "composition_v1_percent_subtract_1",
+                    "composition_v1_percent_subtract_2",
+                    "composition_v1_subtract_add_1",
+                    "composition_v1_subtract_add_2",
+                    "composition_v1_subtract_add_3",
+                    "composition_v1_subtract_copy_number_0",
+                    "composition_v1_subtract_copy_number_1",
+                    "composition_v1_subtract_copy_number_2",
+                    "composition_v1_subtract_copy_number_3",
+                    "composition_v1_subtract_date_iso_0",
+                    "composition_v1_subtract_date_iso_1",
+                    "composition_v1_subtract_date_iso_2",
+                    "composition_v1_subtract_lowercase_1",
+                    "composition_v1_subtract_lowercase_2",
+                    "composition_v1_subtract_lowercase_3",
+                    "composition_v1_subtract_percent_1",
+                    "composition_v1_subtract_percent_2",
+                    "composition_v1_subtract_subtract_0",
+                    "composition_v1_subtract_subtract_1",
+                    "composition_v1_subtract_subtract_2",
+                    "composition_v1_subtract_subtract_3"
+                  ]
+                }
+              }
+            },
+            "centered": {
+              "full": {
+                "fixes": {
+                  "n": 22,
+                  "query_ids": [
+                    "composition_v1_add_add_1",
+                    "composition_v1_add_lowercase_1",
+                    "composition_v1_copy_number_add_1",
+                    "composition_v1_date_iso_add_2",
+                    "composition_v1_date_iso_lowercase_2",
+                    "composition_v1_date_iso_percent_2",
+                    "composition_v1_date_iso_subtract_0",
+                    "composition_v1_lowercase_add_0",
+                    "composition_v1_lowercase_copy_number_0",
+                    "composition_v1_lowercase_copy_number_1",
+                    "composition_v1_lowercase_copy_number_2",
+                    "composition_v1_lowercase_date_iso_0",
+                    "composition_v1_lowercase_date_iso_1",
+                    "composition_v1_lowercase_date_iso_2",
+                    "composition_v1_lowercase_lowercase_0",
+                    "composition_v1_lowercase_lowercase_1",
+                    "composition_v1_lowercase_percent_0",
+                    "composition_v1_percent_copy_number_0",
+                    "composition_v1_percent_copy_number_2",
+                    "composition_v1_percent_subtract_3",
+                    "composition_v1_subtract_add_3",
+                    "composition_v1_subtract_subtract_3"
+                  ]
+                },
+                "harms": {
+                  "n": 22,
+                  "query_ids": [
+                    "composition_v1_add_copy_number_0",
+                    "composition_v1_add_copy_number_1",
+                    "composition_v1_add_date_iso_0",
+                    "composition_v1_add_lowercase_2",
+                    "composition_v1_add_percent_1",
+                    "composition_v1_copy_number_lowercase_2",
+                    "composition_v1_copy_number_percent_3",
+                    "composition_v1_date_iso_percent_3",
+                    "composition_v1_lowercase_subtract_2",
+                    "composition_v1_percent_add_1",
+                    "composition_v1_percent_copy_number_3",
+                    "composition_v1_percent_date_iso_0",
+                    "composition_v1_percent_lowercase_2",
+                    "composition_v1_percent_subtract_1",
+                    "composition_v1_percent_subtract_2",
+                    "composition_v1_subtract_copy_number_0",
+                    "composition_v1_subtract_copy_number_3",
+                    "composition_v1_subtract_date_iso_0",
+                    "composition_v1_subtract_date_iso_2",
+                    "composition_v1_subtract_date_iso_3",
+                    "composition_v1_subtract_lowercase_2",
+                    "composition_v1_subtract_lowercase_3"
+                  ]
+                },
+                "changed_text": {
+                  "n": 86,
+                  "query_ids": [
+                    "composition_v1_add_add_1",
+                    "composition_v1_add_copy_number_0",
+                    "composition_v1_add_copy_number_1",
+                    "composition_v1_add_date_iso_0",
+                    "composition_v1_add_lowercase_1",
+                    "composition_v1_add_lowercase_2",
+                    "composition_v1_add_percent_1",
+                    "composition_v1_add_subtract_0",
+                    "composition_v1_add_subtract_1",
+                    "composition_v1_add_subtract_2",
+                    "composition_v1_copy_number_add_0",
+                    "composition_v1_copy_number_add_1",
+                    "composition_v1_copy_number_add_2",
+                    "composition_v1_copy_number_add_3",
+                    "composition_v1_copy_number_lowercase_2",
+                    "composition_v1_copy_number_percent_0",
+                    "composition_v1_copy_number_percent_2",
+                    "composition_v1_copy_number_percent_3",
+                    "composition_v1_copy_number_subtract_0",
+                    "composition_v1_copy_number_subtract_1",
+                    "composition_v1_copy_number_subtract_2",
+                    "composition_v1_copy_number_subtract_3",
+                    "composition_v1_date_iso_add_1",
+                    "composition_v1_date_iso_add_2",
+                    "composition_v1_date_iso_lowercase_1",
+                    "composition_v1_date_iso_lowercase_2",
+                    "composition_v1_date_iso_percent_0",
+                    "composition_v1_date_iso_percent_2",
+                    "composition_v1_date_iso_percent_3",
+                    "composition_v1_date_iso_subtract_0",
+                    "composition_v1_date_iso_subtract_1",
+                    "composition_v1_date_iso_subtract_2",
+                    "composition_v1_lowercase_add_0",
+                    "composition_v1_lowercase_add_1",
+                    "composition_v1_lowercase_add_2",
+                    "composition_v1_lowercase_add_3",
+                    "composition_v1_lowercase_copy_number_0",
+                    "composition_v1_lowercase_copy_number_1",
+                    "composition_v1_lowercase_copy_number_2",
+                    "composition_v1_lowercase_copy_number_3",
+                    "composition_v1_lowercase_date_iso_0",
+                    "composition_v1_lowercase_date_iso_1",
+                    "composition_v1_lowercase_date_iso_2",
+                    "composition_v1_lowercase_date_iso_3",
+                    "composition_v1_lowercase_lowercase_0",
+                    "composition_v1_lowercase_lowercase_1",
+                    "composition_v1_lowercase_lowercase_2",
+                    "composition_v1_lowercase_lowercase_3",
+                    "composition_v1_lowercase_percent_0",
+                    "composition_v1_lowercase_percent_2",
+                    "composition_v1_lowercase_percent_3",
+                    "composition_v1_lowercase_subtract_0",
+                    "composition_v1_lowercase_subtract_1",
+                    "composition_v1_lowercase_subtract_2",
+                    "composition_v1_lowercase_subtract_3",
+                    "composition_v1_percent_add_1",
+                    "composition_v1_percent_copy_number_0",
+                    "composition_v1_percent_copy_number_2",
+                    "composition_v1_percent_copy_number_3",
+                    "composition_v1_percent_date_iso_0",
+                    "composition_v1_percent_lowercase_1",
+                    "composition_v1_percent_lowercase_2",
+                    "composition_v1_percent_subtract_0",
+                    "composition_v1_percent_subtract_1",
+                    "composition_v1_percent_subtract_2",
+                    "composition_v1_percent_subtract_3",
+                    "composition_v1_subtract_add_1",
+                    "composition_v1_subtract_add_2",
+                    "composition_v1_subtract_add_3",
+                    "composition_v1_subtract_copy_number_0",
+                    "composition_v1_subtract_copy_number_1",
+                    "composition_v1_subtract_copy_number_2",
+                    "composition_v1_subtract_copy_number_3",
+                    "composition_v1_subtract_date_iso_0",
+                    "composition_v1_subtract_date_iso_1",
+                    "composition_v1_subtract_date_iso_2",
+                    "composition_v1_subtract_date_iso_3",
+                    "composition_v1_subtract_lowercase_1",
+                    "composition_v1_subtract_lowercase_2",
+                    "composition_v1_subtract_lowercase_3",
+                    "composition_v1_subtract_percent_1",
+                    "composition_v1_subtract_percent_2",
+                    "composition_v1_subtract_subtract_0",
+                    "composition_v1_subtract_subtract_1",
+                    "composition_v1_subtract_subtract_2",
+                    "composition_v1_subtract_subtract_3"
+                  ]
+                }
+              },
+              "shared": {
+                "fixes": {
+                  "n": 8,
+                  "query_ids": [
+                    "composition_v1_add_add_1",
+                    "composition_v1_add_date_iso_2",
+                    "composition_v1_copy_number_lowercase_3",
+                    "composition_v1_lowercase_copy_number_0",
+                    "composition_v1_lowercase_copy_number_2",
+                    "composition_v1_lowercase_date_iso_0",
+                    "composition_v1_percent_date_iso_3",
+                    "composition_v1_percent_lowercase_3"
+                  ]
+                },
+                "harms": {
+                  "n": 5,
+                  "query_ids": [
+                    "composition_v1_add_copy_number_0",
+                    "composition_v1_date_iso_percent_0",
+                    "composition_v1_lowercase_subtract_0",
+                    "composition_v1_percent_add_1",
+                    "composition_v1_subtract_date_iso_3"
+                  ]
+                },
+                "changed_text": {
+                  "n": 23,
+                  "query_ids": [
+                    "composition_v1_add_add_1",
+                    "composition_v1_add_copy_number_0",
+                    "composition_v1_add_date_iso_2",
+                    "composition_v1_copy_number_lowercase_3",
+                    "composition_v1_date_iso_lowercase_1",
+                    "composition_v1_date_iso_percent_0",
+                    "composition_v1_lowercase_add_2",
+                    "composition_v1_lowercase_copy_number_0",
+                    "composition_v1_lowercase_copy_number_2",
+                    "composition_v1_lowercase_copy_number_3",
+                    "composition_v1_lowercase_date_iso_0",
+                    "composition_v1_lowercase_date_iso_3",
+                    "composition_v1_lowercase_percent_2",
+                    "composition_v1_lowercase_subtract_0",
+                    "composition_v1_lowercase_subtract_2",
+                    "composition_v1_percent_add_1",
+                    "composition_v1_percent_date_iso_3",
+                    "composition_v1_percent_lowercase_3",
+                    "composition_v1_percent_subtract_2",
+                    "composition_v1_subtract_date_iso_3",
+                    "composition_v1_subtract_lowercase_3",
+                    "composition_v1_subtract_percent_2",
+                    "composition_v1_subtract_subtract_2"
+                  ]
+                }
+              }
+            }
+          },
+          "replay_verified": true
+        }
+      }
+    },
+    "shuffled": {
+      "residual_stats": [
+        {
+          "bank": 0,
+          "n": 288,
+          "mean_energy": 1203.451337558684,
+          "average_total_energy": 1203.8572206583979,
+          "centered_energy": 0.40588309971394665,
+          "mean_fraction_of_total_energy": 0.9996628478089021
+        },
+        {
+          "bank": 1,
+          "n": 864,
+          "mean_energy": 1878.2009788991088,
+          "average_total_energy": 1879.6163045771953,
+          "centered_energy": 1.4153256780864467,
+          "mean_fraction_of_total_energy": 0.9992470135130027
+        },
+        {
+          "bank": 2,
+          "n": 576,
+          "mean_energy": 758.5975788166221,
+          "average_total_energy": 758.8317084457515,
+          "centered_energy": 0.2341296291293702,
+          "mean_fraction_of_total_energy": 0.9996914604035078
+        }
+      ],
+      "datasets": {
+        "single": {
+          "counts": {
+            "full": {
+              "n": 144,
+              "correct": 138,
+              "valid": 144,
+              "correct_fields": 138
+            },
+            "mean": {
+              "n": 144,
+              "correct": 137,
+              "valid": 144,
+              "correct_fields": 137
+            },
+            "centered": {
+              "n": 144,
+              "correct": 96,
+              "valid": 118,
+              "correct_fields": 96
+            },
+            "shared": {
+              "n": 144,
+              "correct": 95,
+              "valid": 115,
+              "correct_fields": 95
+            }
+          },
+          "paired": {
+            "mean": {
+              "full": {
+                "fixes": {
+                  "n": 0,
+                  "query_ids": []
+                },
+                "harms": {
+                  "n": 1,
+                  "query_ids": [
+                    "controlled_v1_DEV_07_02_lowercase"
+                  ]
+                },
+                "changed_text": {
+                  "n": 2,
+                  "query_ids": [
+                    "controlled_v1_DEV_03_00_lowercase",
+                    "controlled_v1_DEV_07_02_lowercase"
+                  ]
+                }
+              },
+              "shared": {
+                "fixes": {
+                  "n": 44,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_01_percent",
+                    "controlled_v1_DEV_00_02_subtract",
+                    "controlled_v1_DEV_00_03_percent",
+                    "controlled_v1_DEV_00_03_subtract",
+                    "controlled_v1_DEV_00_05_percent",
+                    "controlled_v1_DEV_00_05_subtract",
+                    "controlled_v1_DEV_01_00_lowercase",
+                    "controlled_v1_DEV_01_01_lowercase",
+                    "controlled_v1_DEV_01_02_lowercase",
+                    "controlled_v1_DEV_01_04_lowercase",
+                    "controlled_v1_DEV_01_05_lowercase",
+                    "controlled_v1_DEV_02_00_subtract",
+                    "controlled_v1_DEV_02_01_add",
+                    "controlled_v1_DEV_02_01_percent",
+                    "controlled_v1_DEV_02_03_percent",
+                    "controlled_v1_DEV_02_04_percent",
+                    "controlled_v1_DEV_02_05_percent",
+                    "controlled_v1_DEV_02_05_subtract",
+                    "controlled_v1_DEV_03_03_lowercase",
+                    "controlled_v1_DEV_04_00_subtract",
+                    "controlled_v1_DEV_04_01_percent",
+                    "controlled_v1_DEV_04_01_subtract",
+                    "controlled_v1_DEV_04_02_subtract",
+                    "controlled_v1_DEV_04_03_percent",
+                    "controlled_v1_DEV_04_03_subtract",
+                    "controlled_v1_DEV_04_04_add",
+                    "controlled_v1_DEV_04_04_subtract",
+                    "controlled_v1_DEV_04_05_percent",
+                    "controlled_v1_DEV_04_05_subtract",
+                    "controlled_v1_DEV_05_00_lowercase",
+                    "controlled_v1_DEV_05_01_lowercase",
+                    "controlled_v1_DEV_05_02_lowercase",
+                    "controlled_v1_DEV_05_04_lowercase",
+                    "controlled_v1_DEV_06_01_percent",
+                    "controlled_v1_DEV_06_02_add",
+                    "controlled_v1_DEV_06_03_percent",
+                    "controlled_v1_DEV_06_03_subtract",
+                    "controlled_v1_DEV_06_04_subtract",
+                    "controlled_v1_DEV_06_05_percent",
+                    "controlled_v1_DEV_06_05_subtract",
+                    "controlled_v1_DEV_07_00_lowercase",
+                    "controlled_v1_DEV_07_01_lowercase",
+                    "controlled_v1_DEV_07_03_lowercase",
+                    "controlled_v1_DEV_07_04_lowercase"
+                  ]
+                },
+                "harms": {
+                  "n": 2,
+                  "query_ids": [
+                    "controlled_v1_DEV_03_00_lowercase",
+                    "controlled_v1_DEV_03_05_lowercase"
+                  ]
+                },
+                "changed_text": {
+                  "n": 51,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_01_percent",
+                    "controlled_v1_DEV_00_02_subtract",
+                    "controlled_v1_DEV_00_03_percent",
+                    "controlled_v1_DEV_00_03_subtract",
+                    "controlled_v1_DEV_00_05_percent",
+                    "controlled_v1_DEV_00_05_subtract",
+                    "controlled_v1_DEV_01_00_lowercase",
+                    "controlled_v1_DEV_01_01_lowercase",
+                    "controlled_v1_DEV_01_02_lowercase",
+                    "controlled_v1_DEV_01_04_lowercase",
+                    "controlled_v1_DEV_01_05_lowercase",
+                    "controlled_v1_DEV_02_00_subtract",
+                    "controlled_v1_DEV_02_01_add",
+                    "controlled_v1_DEV_02_01_percent",
+                    "controlled_v1_DEV_02_01_subtract",
+                    "controlled_v1_DEV_02_03_percent",
+                    "controlled_v1_DEV_02_03_subtract",
+                    "controlled_v1_DEV_02_04_percent",
+                    "controlled_v1_DEV_02_05_percent",
+                    "controlled_v1_DEV_02_05_subtract",
+                    "controlled_v1_DEV_03_00_lowercase",
+                    "controlled_v1_DEV_03_01_lowercase",
+                    "controlled_v1_DEV_03_03_lowercase",
+                    "controlled_v1_DEV_03_05_lowercase",
+                    "controlled_v1_DEV_04_00_subtract",
+                    "controlled_v1_DEV_04_01_percent",
+                    "controlled_v1_DEV_04_01_subtract",
+                    "controlled_v1_DEV_04_02_subtract",
+                    "controlled_v1_DEV_04_03_percent",
+                    "controlled_v1_DEV_04_03_subtract",
+                    "controlled_v1_DEV_04_04_add",
+                    "controlled_v1_DEV_04_04_subtract",
+                    "controlled_v1_DEV_04_05_percent",
+                    "controlled_v1_DEV_04_05_subtract",
+                    "controlled_v1_DEV_05_00_lowercase",
+                    "controlled_v1_DEV_05_01_lowercase",
+                    "controlled_v1_DEV_05_02_lowercase",
+                    "controlled_v1_DEV_05_04_lowercase",
+                    "controlled_v1_DEV_06_01_percent",
+                    "controlled_v1_DEV_06_01_subtract",
+                    "controlled_v1_DEV_06_02_add",
+                    "controlled_v1_DEV_06_03_percent",
+                    "controlled_v1_DEV_06_03_subtract",
+                    "controlled_v1_DEV_06_04_subtract",
+                    "controlled_v1_DEV_06_05_percent",
+                    "controlled_v1_DEV_06_05_subtract",
+                    "controlled_v1_DEV_07_00_lowercase",
+                    "controlled_v1_DEV_07_01_lowercase",
+                    "controlled_v1_DEV_07_02_lowercase",
+                    "controlled_v1_DEV_07_03_lowercase",
+                    "controlled_v1_DEV_07_04_lowercase"
+                  ]
+                }
+              }
+            },
+            "centered": {
+              "full": {
+                "fixes": {
+                  "n": 2,
+                  "query_ids": [
+                    "controlled_v1_DEV_03_00_lowercase",
+                    "controlled_v1_DEV_03_05_lowercase"
+                  ]
+                },
+                "harms": {
+                  "n": 44,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_01_percent",
+                    "controlled_v1_DEV_00_02_subtract",
+                    "controlled_v1_DEV_00_03_percent",
+                    "controlled_v1_DEV_00_03_subtract",
+                    "controlled_v1_DEV_00_05_percent",
+                    "controlled_v1_DEV_00_05_subtract",
+                    "controlled_v1_DEV_01_00_lowercase",
+                    "controlled_v1_DEV_01_01_lowercase",
+                    "controlled_v1_DEV_01_02_lowercase",
+                    "controlled_v1_DEV_01_04_lowercase",
+                    "controlled_v1_DEV_01_05_lowercase",
+                    "controlled_v1_DEV_02_00_subtract",
+                    "controlled_v1_DEV_02_01_add",
+                    "controlled_v1_DEV_02_01_percent",
+                    "controlled_v1_DEV_02_03_percent",
+                    "controlled_v1_DEV_02_04_percent",
+                    "controlled_v1_DEV_02_05_percent",
+                    "controlled_v1_DEV_02_05_subtract",
+                    "controlled_v1_DEV_03_02_lowercase",
+                    "controlled_v1_DEV_03_03_lowercase",
+                    "controlled_v1_DEV_04_00_subtract",
+                    "controlled_v1_DEV_04_01_percent",
+                    "controlled_v1_DEV_04_01_subtract",
+                    "controlled_v1_DEV_04_02_subtract",
+                    "controlled_v1_DEV_04_03_percent",
+                    "controlled_v1_DEV_04_03_subtract",
+                    "controlled_v1_DEV_04_04_add",
+                    "controlled_v1_DEV_04_04_subtract",
+                    "controlled_v1_DEV_04_05_percent",
+                    "controlled_v1_DEV_04_05_subtract",
+                    "controlled_v1_DEV_05_00_lowercase",
+                    "controlled_v1_DEV_05_01_lowercase",
+                    "controlled_v1_DEV_05_02_lowercase",
+                    "controlled_v1_DEV_05_04_lowercase",
+                    "controlled_v1_DEV_06_03_percent",
+                    "controlled_v1_DEV_06_03_subtract",
+                    "controlled_v1_DEV_06_04_subtract",
+                    "controlled_v1_DEV_06_05_percent",
+                    "controlled_v1_DEV_06_05_subtract",
+                    "controlled_v1_DEV_07_00_lowercase",
+                    "controlled_v1_DEV_07_01_lowercase",
+                    "controlled_v1_DEV_07_02_lowercase",
+                    "controlled_v1_DEV_07_03_lowercase",
+                    "controlled_v1_DEV_07_04_lowercase"
+                  ]
+                },
+                "changed_text": {
+                  "n": 50,
+                  "query_ids": [
+                    "controlled_v1_DEV_00_01_percent",
+                    "controlled_v1_DEV_00_02_subtract",
+                    "controlled_v1_DEV_00_03_percent",
+                    "controlled_v1_DEV_00_03_subtract",
+                    "controlled_v1_DEV_00_05_percent",
+                    "controlled_v1_DEV_00_05_subtract",
+                    "controlled_v1_DEV_01_00_lowercase",
+                    "controlled_v1_DEV_01_01_lowercase",
+                    "controlled_v1_DEV_01_02_lowercase",
+                    "controlled_v1_DEV_01_04_lowercase",
+                    "controlled_v1_DEV_01_05_lowercase",
+                    "controlled_v1_DEV_02_00_subtract",
+                    "controlled_v1_DEV_02_01_add",
+                    "controlled_v1_DEV_02_01_percent",
+                    "controlled_v1_DEV_02_01_subtract",
+                    "controlled_v1_DEV_02_03_percent",
+                    "controlled_v1_DEV_02_03_subtract",
+                    "controlled_v1_DEV_02_04_percent",
+                    "controlled_v1_DEV_02_05_percent",
+                    "controlled_v1_DEV_02_05_subtract",
+                    "controlled_v1_DEV_03_00_lowercase",
+                    "controlled_v1_DEV_03_01_lowercase",
+                    "controlled_v1_DEV_03_02_lowercase",
+                    "controlled_v1_DEV_03_03_lowercase",
+                    "controlled_v1_DEV_03_05_lowercase",
+                    "controlled_v1_DEV_04_00_subtract",
+                    "controlled_v1_DEV_04_01_percent",
+                    "controlled_v1_DEV_04_01_subtract",
+                    "controlled_v1_DEV_04_02_subtract",
+                    "controlled_v1_DEV_04_03_percent",
+                    "controlled_v1_DEV_04_03_subtract",
+                    "controlled_v1_DEV_04_04_add",
+                    "controlled_v1_DEV_04_04_subtract",
+                    "controlled_v1_DEV_04_05_percent",
+                    "controlled_v1_DEV_04_05_subtract",
+                    "controlled_v1_DEV_05_00_lowercase",
+                    "controlled_v1_DEV_05_01_lowercase",
+                    "controlled_v1_DEV_05_02_lowercase",
+                    "controlled_v1_DEV_05_04_lowercase",
+                    "controlled_v1_DEV_06_01_subtract",
+                    "controlled_v1_DEV_06_03_percent",
+                    "controlled_v1_DEV_06_03_subtract",
+                    "controlled_v1_DEV_06_04_subtract",
+                    "controlled_v1_DEV_06_05_percent",
+                    "controlled_v1_DEV_06_05_subtract",
+                    "controlled_v1_DEV_07_00_lowercase",
+                    "controlled_v1_DEV_07_01_lowercase",
+                    "controlled_v1_DEV_07_02_lowercase",
+                    "controlled_v1_DEV_07_03_lowercase",
+                    "controlled_v1_DEV_07_04_lowercase"
+                  ]
+                }
+              },
+              "shared": {
+                "fixes": {
+                  "n": 2,
+                  "query_ids": [
+                    "controlled_v1_DEV_06_01_percent",
+                    "controlled_v1_DEV_06_02_add"
+                  ]
+                },
+                "harms": {
+                  "n": 1,
+                  "query_ids": [
+                    "controlled_v1_DEV_03_02_lowercase"
+                  ]
+                },
+                "changed_text": {
+                  "n": 6,
+                  "query_ids": [
+                    "controlled_v1_DEV_01_02_lowercase",
+                    "controlled_v1_DEV_02_01_subtract",
+                    "controlled_v1_DEV_03_02_lowercase",
+                    "controlled_v1_DEV_06_01_percent",
+                    "controlled_v1_DEV_06_02_add",
+                    "controlled_v1_DEV_07_03_lowercase"
+                  ]
+                }
+              }
+            }
+          },
+          "replay_verified": true
+        },
+        "composition": {
+          "counts": {
+            "full": {
+              "n": 144,
+              "correct": 96,
+              "valid": 143,
+              "correct_fields": 233
+            },
+            "mean": {
+              "n": 144,
+              "correct": 97,
+              "valid": 143,
+              "correct_fields": 233
+            },
+            "centered": {
+              "n": 144,
+              "correct": 85,
+              "valid": 120,
+              "correct_fields": 200
+            },
+            "shared": {
+              "n": 144,
+              "correct": 77,
+              "valid": 118,
+              "correct_fields": 189
+            }
+          },
+          "paired": {
+            "mean": {
+              "full": {
+                "fixes": {
+                  "n": 2,
+                  "query_ids": [
+                    "composition_v1_copy_number_add_0",
+                    "composition_v1_subtract_subtract_2"
+                  ]
+                },
+                "harms": {
+                  "n": 1,
+                  "query_ids": [
+                    "composition_v1_lowercase_date_iso_1"
+                  ]
+                },
+                "changed_text": {
+                  "n": 6,
+                  "query_ids": [
+                    "composition_v1_copy_number_add_0",
+                    "composition_v1_copy_number_subtract_0",
+                    "composition_v1_lowercase_copy_number_3",
+                    "composition_v1_lowercase_date_iso_1",
+                    "composition_v1_subtract_subtract_1",
+                    "composition_v1_subtract_subtract_2"
+                  ]
+                }
+              },
+              "shared": {
+                "fixes": {
+                  "n": 33,
+                  "query_ids": [
+                    "composition_v1_add_add_1",
+                    "composition_v1_add_copy_number_1",
+                    "composition_v1_add_date_iso_0",
+                    "composition_v1_add_date_iso_2",
+                    "composition_v1_add_lowercase_2",
+                    "composition_v1_add_percent_1",
+                    "composition_v1_copy_number_add_0",
+                    "composition_v1_copy_number_lowercase_2",
+                    "composition_v1_copy_number_lowercase_3",
+                    "composition_v1_copy_number_percent_0",
+                    "composition_v1_copy_number_percent_3",
+                    "composition_v1_date_iso_add_1",
+                    "composition_v1_date_iso_percent_3",
+                    "composition_v1_lowercase_add_2",
+                    "composition_v1_lowercase_copy_number_0",
+                    "composition_v1_lowercase_copy_number_2",
+                    "composition_v1_lowercase_date_iso_0",
+                    "composition_v1_lowercase_lowercase_2",
+                    "composition_v1_lowercase_percent_2",
+                    "composition_v1_lowercase_subtract_2",
+                    "composition_v1_percent_copy_number_3",
+                    "composition_v1_percent_date_iso_0",
+                    "composition_v1_percent_date_iso_3",
+                    "composition_v1_percent_lowercase_3",
+                    "composition_v1_percent_subtract_2",
+                    "composition_v1_subtract_copy_number_0",
+                    "composition_v1_subtract_copy_number_3",
+                    "composition_v1_subtract_date_iso_0",
+                    "composition_v1_subtract_lowercase_2",
+                    "composition_v1_subtract_lowercase_3",
+                    "composition_v1_subtract_percent_1",
+                    "composition_v1_subtract_subtract_0",
+                    "composition_v1_subtract_subtract_2"
+                  ]
+                },
+                "harms": {
+                  "n": 13,
+                  "query_ids": [
+                    "composition_v1_add_add_2",
+                    "composition_v1_add_lowercase_1",
+                    "composition_v1_copy_number_add_3",
+                    "composition_v1_date_iso_lowercase_2",
+                    "composition_v1_lowercase_copy_number_1",
+                    "composition_v1_lowercase_date_iso_1",
+                    "composition_v1_lowercase_lowercase_1",
+                    "composition_v1_lowercase_percent_1",
+                    "composition_v1_lowercase_subtract_0",
+                    "composition_v1_percent_copy_number_0",
+                    "composition_v1_percent_copy_number_2",
+                    "composition_v1_subtract_lowercase_0",
+                    "composition_v1_subtract_subtract_3"
+                  ]
+                },
+                "changed_text": {
+                  "n": 70,
+                  "query_ids": [
+                    "composition_v1_add_add_1",
+                    "composition_v1_add_add_2",
+                    "composition_v1_add_copy_number_1",
+                    "composition_v1_add_date_iso_0",
+                    "composition_v1_add_date_iso_2",
+                    "composition_v1_add_lowercase_1",
+                    "composition_v1_add_lowercase_2",
+                    "composition_v1_add_percent_1",
+                    "composition_v1_add_subtract_0",
+                    "composition_v1_add_subtract_2",
+                    "composition_v1_copy_number_add_0",
+                    "composition_v1_copy_number_add_2",
+                    "composition_v1_copy_number_add_3",
+                    "composition_v1_copy_number_lowercase_2",
+                    "composition_v1_copy_number_lowercase_3",
+                    "composition_v1_copy_number_percent_0",
+                    "composition_v1_copy_number_percent_2",
+                    "composition_v1_copy_number_percent_3",
+                    "composition_v1_copy_number_subtract_0",
+                    "composition_v1_copy_number_subtract_1",
+                    "composition_v1_copy_number_subtract_2",
+                    "composition_v1_copy_number_subtract_3",
+                    "composition_v1_date_iso_add_1",
+                    "composition_v1_date_iso_lowercase_2",
+                    "composition_v1_date_iso_percent_3",
+                    "composition_v1_date_iso_subtract_1",
+                    "composition_v1_date_iso_subtract_2",
+                    "composition_v1_lowercase_add_1",
+                    "composition_v1_lowercase_add_2",
+                    "composition_v1_lowercase_copy_number_0",
+                    "composition_v1_lowercase_copy_number_1",
+                    "composition_v1_lowercase_copy_number_2",
+                    "composition_v1_lowercase_date_iso_0",
+                    "composition_v1_lowercase_date_iso_1",
+                    "composition_v1_lowercase_date_iso_3",
+                    "composition_v1_lowercase_lowercase_1",
+                    "composition_v1_lowercase_lowercase_2",
+                    "composition_v1_lowercase_percent_1",
+                    "composition_v1_lowercase_percent_2",
+                    "composition_v1_lowercase_percent_3",
+                    "composition_v1_lowercase_subtract_0",
+                    "composition_v1_lowercase_subtract_1",
+                    "composition_v1_lowercase_subtract_2",
+                    "composition_v1_percent_copy_number_0",
+                    "composition_v1_percent_copy_number_2",
+                    "composition_v1_percent_copy_number_3",
+                    "composition_v1_percent_date_iso_0",
+                    "composition_v1_percent_date_iso_3",
+                    "composition_v1_percent_lowercase_1",
+                    "composition_v1_percent_lowercase_3",
+                    "composition_v1_percent_subtract_0",
+                    "composition_v1_percent_subtract_2",
+                    "composition_v1_subtract_add_1",
+                    "composition_v1_subtract_add_2",
+                    "composition_v1_subtract_copy_number_0",
+                    "composition_v1_subtract_copy_number_1",
+                    "composition_v1_subtract_copy_number_2",
+                    "composition_v1_subtract_copy_number_3",
+                    "composition_v1_subtract_date_iso_0",
+                    "composition_v1_subtract_date_iso_2",
+                    "composition_v1_subtract_lowercase_0",
+                    "composition_v1_subtract_lowercase_1",
+                    "composition_v1_subtract_lowercase_2",
+                    "composition_v1_subtract_lowercase_3",
+                    "composition_v1_subtract_percent_1",
+                    "composition_v1_subtract_percent_2",
+                    "composition_v1_subtract_subtract_0",
+                    "composition_v1_subtract_subtract_1",
+                    "composition_v1_subtract_subtract_2",
+                    "composition_v1_subtract_subtract_3"
+                  ]
+                }
+              }
+            },
+            "centered": {
+              "full": {
+                "fixes": {
+                  "n": 10,
+                  "query_ids": [
+                    "composition_v1_add_add_2",
+                    "composition_v1_add_lowercase_1",
+                    "composition_v1_copy_number_add_3",
+                    "composition_v1_lowercase_copy_number_1",
+                    "composition_v1_lowercase_lowercase_1",
+                    "composition_v1_lowercase_percent_1",
+                    "composition_v1_percent_copy_number_0",
+                    "composition_v1_percent_copy_number_2",
+                    "composition_v1_subtract_lowercase_0",
+                    "composition_v1_subtract_subtract_3"
+                  ]
+                },
+                "harms": {
+                  "n": 21,
+                  "query_ids": [
+                    "composition_v1_add_copy_number_1",
+                    "composition_v1_add_date_iso_2",
+                    "composition_v1_add_lowercase_2",
+                    "composition_v1_copy_number_lowercase_2",
+                    "composition_v1_copy_number_percent_3",
+                    "composition_v1_date_iso_add_1",
+                    "composition_v1_date_iso_percent_3",
+                    "composition_v1_lowercase_add_2",
+                    "composition_v1_lowercase_lowercase_2",
+                    "composition_v1_lowercase_percent_2",
+                    "composition_v1_lowercase_subtract_2",
+                    "composition_v1_percent_lowercase_3",
+                    "composition_v1_percent_subtract_2",
+                    "composition_v1_subtract_add_0",
+                    "composition_v1_subtract_add_3",
+                    "composition_v1_subtract_copy_number_3",
+                    "composition_v1_subtract_date_iso_0",
+                    "composition_v1_subtract_lowercase_2",
+                    "composition_v1_subtract_lowercase_3",
+                    "composition_v1_subtract_percent_1",
+                    "composition_v1_subtract_subtract_0"
+                  ]
+                },
+                "changed_text": {
+                  "n": 60,
+                  "query_ids": [
+                    "composition_v1_add_add_2",
+                    "composition_v1_add_copy_number_1",
+                    "composition_v1_add_date_iso_2",
+                    "composition_v1_add_lowercase_1",
+                    "composition_v1_add_lowercase_2",
+                    "composition_v1_add_subtract_0",
+                    "composition_v1_add_subtract_2",
+                    "composition_v1_copy_number_add_0",
+                    "composition_v1_copy_number_add_2",
+                    "composition_v1_copy_number_add_3",
+                    "composition_v1_copy_number_lowercase_2",
+                    "composition_v1_copy_number_percent_2",
+                    "composition_v1_copy_number_percent_3",
+                    "composition_v1_copy_number_subtract_0",
+                    "composition_v1_copy_number_subtract_1",
+                    "composition_v1_copy_number_subtract_2",
+                    "composition_v1_copy_number_subtract_3",
+                    "composition_v1_date_iso_add_1",
+                    "composition_v1_date_iso_lowercase_2",
+                    "composition_v1_date_iso_percent_3",
+                    "composition_v1_date_iso_subtract_1",
+                    "composition_v1_date_iso_subtract_2",
+                    "composition_v1_lowercase_add_1",
+                    "composition_v1_lowercase_add_2",
+                    "composition_v1_lowercase_copy_number_1",
+                    "composition_v1_lowercase_copy_number_3",
+                    "composition_v1_lowercase_lowercase_1",
+                    "composition_v1_lowercase_lowercase_2",
+                    "composition_v1_lowercase_percent_1",
+                    "composition_v1_lowercase_percent_2",
+                    "composition_v1_lowercase_percent_3",
+                    "composition_v1_lowercase_subtract_0",
+                    "composition_v1_lowercase_subtract_1",
+                    "composition_v1_lowercase_subtract_2",
+                    "composition_v1_percent_copy_number_0",
+                    "composition_v1_percent_copy_number_2",
+                    "composition_v1_percent_lowercase_1",
+                    "composition_v1_percent_lowercase_2",
+                    "composition_v1_percent_lowercase_3",
+                    "composition_v1_percent_subtract_1",
+                    "composition_v1_percent_subtract_2",
+                    "composition_v1_subtract_add_0",
+                    "composition_v1_subtract_add_1",
+                    "composition_v1_subtract_add_3",
+                    "composition_v1_subtract_copy_number_1",
+                    "composition_v1_subtract_copy_number_2",
+                    "composition_v1_subtract_copy_number_3",
+                    "composition_v1_subtract_date_iso_0",
+                    "composition_v1_subtract_date_iso_1",
+                    "composition_v1_subtract_date_iso_2",
+                    "composition_v1_subtract_lowercase_0",
+                    "composition_v1_subtract_lowercase_1",
+                    "composition_v1_subtract_lowercase_2",
+                    "composition_v1_subtract_lowercase_3",
+                    "composition_v1_subtract_percent_1",
+                    "composition_v1_subtract_percent_2",
+                    "composition_v1_subtract_subtract_0",
+                    "composition_v1_subtract_subtract_1",
+                    "composition_v1_subtract_subtract_2",
+                    "composition_v1_subtract_subtract_3"
+                  ]
+                }
+              },
+              "shared": {
+                "fixes": {
+                  "n": 12,
+                  "query_ids": [
+                    "composition_v1_add_add_1",
+                    "composition_v1_add_date_iso_0",
+                    "composition_v1_add_percent_1",
+                    "composition_v1_copy_number_lowercase_3",
+                    "composition_v1_copy_number_percent_0",
+                    "composition_v1_lowercase_copy_number_0",
+                    "composition_v1_lowercase_copy_number_2",
+                    "composition_v1_lowercase_date_iso_0",
+                    "composition_v1_percent_copy_number_3",
+                    "composition_v1_percent_date_iso_0",
+                    "composition_v1_percent_date_iso_3",
+                    "composition_v1_subtract_copy_number_0"
+                  ]
+                },
+                "harms": {
+                  "n": 4,
+                  "query_ids": [
+                    "composition_v1_date_iso_lowercase_2",
+                    "composition_v1_lowercase_subtract_0",
+                    "composition_v1_subtract_add_0",
+                    "composition_v1_subtract_add_3"
+                  ]
+                },
+                "changed_text": {
+                  "n": 31,
+                  "query_ids": [
+                    "composition_v1_add_add_1",
+                    "composition_v1_add_date_iso_0",
+                    "composition_v1_add_percent_1",
+                    "composition_v1_copy_number_lowercase_2",
+                    "composition_v1_copy_number_lowercase_3",
+                    "composition_v1_copy_number_percent_0",
+                    "composition_v1_date_iso_lowercase_2",
+                    "composition_v1_lowercase_add_2",
+                    "composition_v1_lowercase_copy_number_0",
+                    "composition_v1_lowercase_copy_number_2",
+                    "composition_v1_lowercase_date_iso_0",
+                    "composition_v1_lowercase_date_iso_3",
+                    "composition_v1_lowercase_subtract_0",
+                    "composition_v1_lowercase_subtract_2",
+                    "composition_v1_percent_copy_number_3",
+                    "composition_v1_percent_date_iso_0",
+                    "composition_v1_percent_date_iso_3",
+                    "composition_v1_percent_lowercase_2",
+                    "composition_v1_percent_subtract_0",
+                    "composition_v1_percent_subtract_1",
+                    "composition_v1_percent_subtract_2",
+                    "composition_v1_subtract_add_0",
+                    "composition_v1_subtract_add_2",
+                    "composition_v1_subtract_add_3",
+                    "composition_v1_subtract_copy_number_0",
+                    "composition_v1_subtract_date_iso_1",
+                    "composition_v1_subtract_date_iso_2",
+                    "composition_v1_subtract_lowercase_1",
+                    "composition_v1_subtract_lowercase_2",
+                    "composition_v1_subtract_percent_2",
+                    "composition_v1_subtract_subtract_1"
+                  ]
+                }
+              }
+            }
+          },
+          "replay_verified": true
+        }
+      }
+    }
+  },
+  "interpretation_limits": [
+    "TRAIN means, frozen models; no refitting to evaluation data.",
+    "Mean-only still uses gold bank assignments and request-dependent shared prefix/base model.",
+    "Centering removes energy and shifts the learned input distribution; failure alone does not prove absence of useful variable signal.",
+    "Composition panel reuses 60 components / 20 source groups; descriptive counts only."
+  ]
+}

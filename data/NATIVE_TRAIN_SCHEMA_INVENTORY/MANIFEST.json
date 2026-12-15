@@ -1,0 +1,6 @@
+{
+  "n_families": 2192,
+  "n_schemas": 2469,
+  "sha256": "fbfdf96013320b8969332b97f417215a04ba4f4ccb8b3535910ee1ace42a9245",
+  "scope": "TRAIN schema metadata only; no natural requests or answers exported; family-disjoint from native DEV"
+}

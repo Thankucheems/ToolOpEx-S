@@ -1,0 +1,38 @@
+{
+  "gpus": [
+    2
+  ],
+  "jobs": [
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B0",
+        "--numerics"
+      ],
+      "gpu": 2,
+      "module": "opex_v2.probe",
+      "name": "B0"
+    }
+  ],
+  "minimum_free_mib": 22528,
+  "purpose": "Diagnose 3% RMS breach / top1 flip. Match initial probe updates, change one numerical path at a time after training on fixed weights. Log standard B0, E. Threshold retained, FP32 math reference expected <0.001 and exact top1; no benchmark selection.",
+  "retry_of": "V2_P1_NUMERICS_02",
+  "root": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207",
+  "run_id": "V2_P1_NUMERICS_03",
+  "source_sha256": {
+    "controller/events.py": "047c35cc77c4863a422782da06137c1219876ba05c20f3fa2098b6d07786a7c7",
+    "controller/io_utils.py": "41e6b9232ca351089449316efbdd54a32240d9a0adbdfff77b49a89f31dab4a0",
+    "controller/supervisor.py": "bc5387befaaa8887fc6c2d7071b1542e9d63ba7fb35377b3c87a434baafb9188",
+    "opex_v2/__init__.py": "6c198e2dafec32e0bd772cee0975c2741775f9f3670fde4730114e4be428d5b9",
+    "opex_v2/baseline.py": "92f9475af5f970b4fdafddda02b434f05eedc01e2a9d8ff12ec82e49ac134eef",
+    "opex_v2/encoding.py": "81b310e145a13c623e0927a805ec2315151c31f35edf9d7e4a8130ea99f6c2ba",
+    "opex_v2/generate.py": "b612688c36fbb895cbdb9f7877448148712ba168e31498048872a91d63a8d667",
+    "opex_v2/io.py": "ed5d1d98b06e1248163893a787fd746695d4ff9d8898150479e827114abdd21c",
+    "opex_v2/prefix.py": "f4fb66242196f261f5f6bae16f6d4695ed6423e2142a1eaea9176d24ec2d8066",
+    "opex_v2/probe.py": "00490b12e1840303cc9e1813bbd95f887a44d7ef8748fc662be9741de0894d58",
+    "opex_v2/routing.py": "e5bf849801d3dbb73ea7cfeb3dc60227ae506191e9c3cd9192755450fddddf80",
+    "opex_v2/schema.py": "2e71563eedc1fa71a7417fd8ecb7d8365a6714ffe150adc86ac85b469df93153"
+  }
+}

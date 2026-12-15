@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "adapted": {
+      "n": 192,
+      "correct": 170,
+      "structural": 192,
+      "caps": 0
+    },
+    "shared": {
+      "n": 192,
+      "correct": 134,
+      "structural": 169,
+      "caps": 0
+    },
+    "no_prefix": {
+      "n": 192,
+      "correct": 143,
+      "structural": 174,
+      "caps": 0
+    }
+  },
+  "seconds": 196.33933401014656,
+  "peak_reserved_gib": 6.326171875
+}

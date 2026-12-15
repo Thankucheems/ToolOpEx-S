@@ -1,0 +1,31 @@
+{
+  "root": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207",
+  "run_id": "R18_NATIVE_FIELD_PLAN_20261208",
+  "gpus": [
+    "1"
+  ],
+  "minimum_free_mib": 16000,
+  "jobs": [
+    {
+      "name": "native",
+      "gpu": "1",
+      "module": "opex.native_field_plan",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R8_CONSTANT_20261208/shared/checkpoint_432.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/CYCLE3_DATA_V1/DEV.jsonl",
+        "--panel",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R2_PANEL64_FOURSEED_20261207/S20270211_shared/PANEL.json",
+        "--reference",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R13_NATIVE_TRANSFER_20261208/native/PREDICTIONS.jsonl"
+      ]
+    }
+  ],
+  "expert_sha256": "73786e93313c61749a43e95f1e41a245c0d0e32cf4deaa9d34ca5b309d0ec5cb",
+  "purpose": "Fixed predicted key plan versus explicit oracle-key diagnostic, strict local values; no TEST"
+}

@@ -1,0 +1,60 @@
+{
+  "baseline": {},
+  "final": {},
+  "validation": [
+    {
+      "step": 2,
+      "scores": {
+        "planned": {
+          "n": 6,
+          "raw_typed_exact": 0,
+          "raw_semantic": 0,
+          "valid": 0
+        },
+        "planned/add": {
+          "n": 1,
+          "raw_typed_exact": false,
+          "raw_semantic": false,
+          "valid": false
+        },
+        "planned/copy_number": {
+          "n": 1,
+          "raw_typed_exact": false,
+          "raw_semantic": false,
+          "valid": false
+        },
+        "planned/date_iso": {
+          "n": 1,
+          "raw_typed_exact": false,
+          "raw_semantic": false,
+          "valid": false
+        },
+        "planned/lowercase": {
+          "n": 1,
+          "raw_typed_exact": false,
+          "raw_semantic": false,
+          "valid": false
+        },
+        "planned/percent": {
+          "n": 1,
+          "raw_typed_exact": false,
+          "raw_semantic": false,
+          "valid": false
+        },
+        "planned/subtract": {
+          "n": 1,
+          "raw_typed_exact": false,
+          "raw_semantic": false,
+          "valid": false
+        }
+      }
+    }
+  ],
+  "steps": 2,
+  "dev_evaluated": false,
+  "checkpoint_sha256": {
+    "checkpoint_2.pt": "8659009b6761fd8ab41c983a589a2fa35507e48ddd10fff3b107b3c8f751f126"
+  },
+  "seconds": 29.855803531128913,
+  "peak_reserved_gib": 6.771484375
+}

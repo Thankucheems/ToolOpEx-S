@@ -1,0 +1,20 @@
+{
+  "calibration": {
+    "native_unfiltered_diagnostic": 964,
+    "primary_natural": 942,
+    "primary_synthetic": 760,
+    "retained_native_schema_conflicts": 7
+  },
+  "constraints": "DEV and BFCL denominator unchanged. Original TEST remains sealed. Evaluate final cross-risk overlaps in the same one-time report without altering denominators.",
+  "date": "2026-12-14",
+  "manifest": "048ba164d13815ea6dda3e69b67d0010d999fa9b4ab5a68276ee3986b0f981ea",
+  "previous": "3e51723c9c9344d95a2dc5c823c4a09f16e86b1909035b4d7c778ccb8afa23f2",
+  "primary": "natural_v2",
+  "reason": "P6 group leakage scan before any candidate score. Exclude all TRAIN-derived groups linked by P0 signatures to native DEV or BFCL questions, including via quarantined source members. No reassignment.",
+  "selection": "unchanged 50% clean-group native CALIB micro (all 942), 50% CALIB equal macro across six synthetic panels (object-level per-panel micro), all arms and seeds",
+  "train": {
+    "Augmented": 32225,
+    "Natural": 16225
+  },
+  "version": "v2-phase1.1-a2"
+}

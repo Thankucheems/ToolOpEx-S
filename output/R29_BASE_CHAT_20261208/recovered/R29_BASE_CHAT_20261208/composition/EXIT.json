@@ -1,0 +1,29 @@
+{
+  "name": "composition",
+  "pid": 3694376,
+  "start_ticks": "251073589",
+  "uid": 1007,
+  "gpu_index": "0",
+  "gpu_uuid": "GPU_94aca70534",
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "-m",
+    "opex.base_chat_probe",
+    "--model",
+    "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+    "--checkpoint",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+    "--kind",
+    "composition",
+    "--data",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/composition_v1_2627d4561f4b/DEV_COMPOSITION.jsonl",
+    "--replay-file",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R20_INTERFACE_READOUT_20261208/target_single_semantic_20261208/local_composition/FIELDS.jsonl",
+    "--replay-format",
+    "fields",
+    "--out",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R29_BASE_CHAT_20261208/composition"
+  ],
+  "run_id": "R29_BASE_CHAT_20261208",
+  "exit_code": 0
+}

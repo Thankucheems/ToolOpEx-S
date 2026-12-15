@@ -1,0 +1,10 @@
+{
+  "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+  "expert_sha256": "9f64c216dc17108284bf3d914a281163519b6e139b7ea60da0350375ad03d3e5",
+  "input": "evidence",
+  "grouping": "shared",
+  "device": "1",
+  "train_sha256": "12c7b547a0dadde9fb90153f50f374beb8685108792c8e33e8d2ecc29ae2fbf8",
+  "dev_sha256": "ace8cbbb9344d221d624a6e064f8937bde555c37186b556f11a561f51a7e5218",
+  "trainable_parameters": 0
+}

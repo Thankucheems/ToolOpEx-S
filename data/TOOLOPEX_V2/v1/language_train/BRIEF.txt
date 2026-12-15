@@ -1,0 +1,37 @@
+TRAIN only, writing pack v2. Produce a UTF-8 text file, one line per request PATTERN: kind followed by one tab then English text. No header, numbering or comments. Write TWO genuinely distinct patterns for EACH of 34 kinds below (68 lines). Use each required placeholder exactly as shown {name}, never substitute values. Everything else is literal English. These requests update one current {record} (an event, repair order, station visit, booking, invoice etc.). The tool has optional fields, writes only requested values and cannot do computation itself. Refer to the destination key explicitly e.g. "Put ... in {text}." {text},{code},{date},{number},{notice},{mode},{rows} will become exact parameter names such as memo, ref, day, figure, notify, preference, entries. {record} is optional in EVERY pattern. Write each as a natural standalone work request. Patterns other than "omit" may also be concatenated, so NEVER request that other keys be omitted or anything else updated. No semicolons. Quote source strings with plain double quotes, no added punctuation inside. Vary clause order, register, length and punctuation fairly across kinds. Keep it clear and economical. Never invent facts or extra placeholders. No apostrophe in a placeholder.
+For the first 7 kinds, put ONE pair of alternative phrases inside [[first|second]]. Both alternatives must give a fully unambiguous request and preserve all facts, order and punctuation outside the choice. Match lengths, use same punctuation inside and same overall sentence, with the minimal semantic edit. For example 'We charged {x} and refunded {y}. Set {number} to the balance [[after|before]] the refund.' Do NOT copy this example. No other patterns have choices. The placeholders on each line are specified below. Use only the listed placeholders and optional {record}.
+refund {x} initial fee, {y} refund, {number} stores [[net after refund|initial fee before refund]].
+case {tag} mixed-case reference, {code} stores [[{casing} version|original verbatim]]. {casing} is the word uppercase or lowercase, use inside first alternative.
+calendar {when} calendar date like April 27, 2027 as a quoted string. {date} stores [[in {fmt} format|as originally written]], {fmt} is YYYY-MM-DD or DD/MM/YYYY etc. inside first alternative.
+rate {pct}% rate (supply percent sign yourself), {number} stores [[as decimal fraction of one|as given number without percent sign]]. No ratio examples.
+alert {notice} explicitly [[enable|disable]] notification for the record, both are requests to SET the option. Include {tag} as quoted case reference for context only.
+role {left} and {right} are singular role nouns (organizer/host etc.), {a} and {b} respectively are their names. {text} gets [[{left}|{right}]] person's exact name. Mention each role in the facts AND the choice, no possessive ambiguity.
+omit {tag} quoted identifier must always go into {code}. Mention the quoted note {note} as context. [[set {text} to this exact note|leave {text} unchanged]]. Do not refer to any prior value as being equal to the new note.
+Standalone kinds below.
+literal {tag} verbatim including case and punctuation into {code}.
+quantity {x} {units} is the actual count to enter into {number}, {y} is an unrelated count for another record. {units} is plural countable noun e.g. parcels.
+memo {note} entire verbatim quoted text in {text}, obsolete note {old} quoted distractor.
+verbatim {word} literal setting code (e.g. cost_asc) directly into {mode}, no interpretation.
+bit {truth} literal boolean value true/false (unquoted) directly into {notice}.
+public {mode} set visibility for everyone. {tag} quoted contextual reference, not a requested field.
+internal {mode} set visible to staff only. {tag} as above.
+private {mode} set visible only to owner. {tag} as above.
+cost_asc {mode} set cheapest charge first for displayed charges, {tag} as above.
+cost_desc {mode} priciest charge first, {tag} as above.
+date_asc {mode} earliest date first, {tag} as above.
+date_desc {mode} latest date first, {tag} as above.
+urgent {mode} immediate attention via implicit but unique urgency cue, {tag} as above.
+routine {mode} next normal cycle via implicit unambiguous cue (not indefinitely deferrable), {tag} as above.
+defer {mode} no deadline, can wait indefinitely via everyday cue, {tag} as above.
+sum {x} and {y} separate charges, total into {number}.
+times {x} per unit and {y} units (use the generic words unit or units), total charge into {number}.
+share {x} total charge evenly split across {y} people, one person's share into {number}.
+diff {x} new charge above {y} previous charge, absolute increase into {number}.
+floor {x} calculated fee and {y} minimum billable fee, final charge into {number} (either can be bigger).
+length {measure} length noun (e.g. rack width), {x} cm converted to meters into {number}.
+join {tag} then {old} as two quoted parts joined by one quoted separator "{sep}" (e.g. / or +), no spaces, into {code}.
+fixed {x} fee in {text} as a plain number with exactly two decimal places, no currency symbol.
+totaltext {x} plus {y} charges, total in {text} as plain number with exactly two decimal places, no currency symbol.
+initials {left} named {a} and {right} named {b}, {text} gets full name of {left} in {casing}. Mention {left} twice.
+nettext {x} and {y} charges less a single {z} credit from combined bill, net into {text} with exactly two decimal places, no currency symbol.
+lines {rows} two charges in order: quoted {tag} and quoted {old} as exact line refs. First line amount is sum of fees {x} and {y}, second amount unchanged fee {z}. Make destination of each amount clear.

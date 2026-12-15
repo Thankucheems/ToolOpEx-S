@@ -1,0 +1,72 @@
+{
+  "counts": {
+    "predicted/no_prefix": {
+      "n": 64,
+      "raw": 54,
+      "semantic": 55,
+      "p1_semantic": 55,
+      "valid": 64,
+      "correct_fields": 119,
+      "caps": 0,
+      "generated_fields": 127
+    },
+    "predicted/shared": {
+      "n": 64,
+      "raw": 54,
+      "semantic": 55,
+      "p1_semantic": 55,
+      "valid": 64,
+      "correct_fields": 119,
+      "caps": 0,
+      "generated_fields": 127
+    },
+    "predicted/adapted": {
+      "n": 64,
+      "raw": 45,
+      "semantic": 46,
+      "p1_semantic": 46,
+      "valid": 63,
+      "correct_fields": 108,
+      "caps": 0,
+      "generated_fields": 127
+    },
+    "oracle/no_prefix": {
+      "n": 64,
+      "raw": 58,
+      "semantic": 58,
+      "p1_semantic": 58,
+      "valid": 64,
+      "correct_fields": 124,
+      "caps": 0,
+      "generated_fields": 132
+    },
+    "oracle/shared": {
+      "n": 64,
+      "raw": 58,
+      "semantic": 58,
+      "p1_semantic": 58,
+      "valid": 64,
+      "correct_fields": 124,
+      "caps": 0,
+      "generated_fields": 132
+    },
+    "oracle/adapted": {
+      "n": 64,
+      "raw": 48,
+      "semantic": 48,
+      "p1_semantic": 48,
+      "valid": 63,
+      "correct_fields": 112,
+      "caps": 0,
+      "generated_fields": 132
+    }
+  },
+  "plan_counts": {
+    "n": 64,
+    "correct_predicted_keys": 57,
+    "missing": 8,
+    "extra": 3
+  },
+  "seconds": 105.35816916776821,
+  "peak_reserved_gib": 6.34765625
+}

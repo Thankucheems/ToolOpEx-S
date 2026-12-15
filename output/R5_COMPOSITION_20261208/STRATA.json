@@ -1,0 +1,122 @@
+{
+  "schema": {
+    "same_primitive": {
+      "n": 24,
+      "correct": 17,
+      "invalid": 0,
+      "missing": 0,
+      "extra": 0
+    },
+    "same_semantic_bank": {
+      "n": 56,
+      "correct": 36,
+      "invalid": 1,
+      "missing": 2,
+      "extra": 0
+    },
+    "different_primitive": {
+      "n": 120,
+      "correct": 75,
+      "invalid": 4,
+      "missing": 11,
+      "extra": 1
+    },
+    "different_semantic_bank": {
+      "n": 88,
+      "correct": 56,
+      "invalid": 3,
+      "missing": 9,
+      "extra": 1
+    }
+  },
+  "evidence": {
+    "same_primitive": {
+      "n": 24,
+      "correct": 21,
+      "invalid": 0,
+      "missing": 0,
+      "extra": 0
+    },
+    "same_semantic_bank": {
+      "n": 56,
+      "correct": 45,
+      "invalid": 0,
+      "missing": 0,
+      "extra": 0
+    },
+    "different_primitive": {
+      "n": 120,
+      "correct": 86,
+      "invalid": 6,
+      "missing": 12,
+      "extra": 0
+    },
+    "different_semantic_bank": {
+      "n": 88,
+      "correct": 62,
+      "invalid": 6,
+      "missing": 12,
+      "extra": 0
+    }
+  },
+  "shared": {
+    "same_primitive": {
+      "n": 24,
+      "correct": 15,
+      "invalid": 0,
+      "missing": 0,
+      "extra": 0
+    },
+    "same_semantic_bank": {
+      "n": 56,
+      "correct": 31,
+      "invalid": 0,
+      "missing": 0,
+      "extra": 0
+    },
+    "different_primitive": {
+      "n": 120,
+      "correct": 65,
+      "invalid": 1,
+      "missing": 5,
+      "extra": 0
+    },
+    "different_semantic_bank": {
+      "n": 88,
+      "correct": 49,
+      "invalid": 1,
+      "missing": 5,
+      "extra": 0
+    }
+  },
+  "shuffled": {
+    "same_primitive": {
+      "n": 24,
+      "correct": 18,
+      "invalid": 0,
+      "missing": 0,
+      "extra": 0
+    },
+    "same_semantic_bank": {
+      "n": 56,
+      "correct": 39,
+      "invalid": 0,
+      "missing": 0,
+      "extra": 0
+    },
+    "different_primitive": {
+      "n": 120,
+      "correct": 78,
+      "invalid": 1,
+      "missing": 4,
+      "extra": 0
+    },
+    "different_semantic_bank": {
+      "n": 88,
+      "correct": 57,
+      "invalid": 1,
+      "missing": 4,
+      "extra": 0
+    }
+  }
+}

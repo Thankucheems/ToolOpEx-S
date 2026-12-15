@@ -1,0 +1,60 @@
+{
+  "memory": {
+    "allocated": 13511.9482421875,
+    "reserved": 13778.0
+  },
+  "record": {
+    "adam": "9f118e268ac38f9a5527dd7fc2c694994d31b5d3398b8a41da397f2959f910db",
+    "answer_tokens": 62,
+    "balance": 0.0,
+    "ce": 1.1372586488723755,
+    "grad": "d90c77bb70528113d7d852d91db005668ff1c9b305637e16027a209ffa458ade",
+    "grad_norm": 5.11683988571167,
+    "ids": [
+      "5347a207fbe16e68b43da768",
+      "049544425b824761334987fb",
+      "bc8ec9c74ec7dc44678a43fc",
+      "4cc4b6573f9bd97a2433896a",
+      "36a191f23f6d7ca211dd0998",
+      "d6106c4b8167b4062d132b7c",
+      "39fb6330273067b93bd2dc0d",
+      "64ba21ae35fbc000a46c8d79"
+    ],
+    "loss": 1.1372586488723755,
+    "lr": 7.444168734491316e-07,
+    "micro": 1,
+    "op": 0.0,
+    "padded_tokens": 4030,
+    "post": "89e211c5965de3c762c49cc9e5716c05e1b7f29cde551a4aac490b380e765f06",
+    "prompt_tokens": 3976,
+    "rng": "a1a3c09fd522fb8178f5a4f94fb69987c317dbe57a2053cdd3b28867f5a9320f",
+    "step": 3,
+    "topk_by_layer": [
+      [
+        28
+      ],
+      [
+        28
+      ],
+      [
+        28
+      ],
+      [
+        28
+      ],
+      [
+        28
+      ],
+      [
+        28
+      ],
+      [
+        28
+      ],
+      [
+        28
+      ]
+    ]
+  },
+  "seconds": 5.9143253597430885
+}

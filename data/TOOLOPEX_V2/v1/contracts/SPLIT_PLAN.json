@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "native": {
+    "inventory": "output/V2_P0_20261213/D1_INVENTORY.json",
+    "assignments": "output/V2_P0_20261213/D1_ASSIGNMENTS.jsonl",
+    "method": "transitive components over family, NFKC folded request, nonempty exact parameter maps and >=40-char anonymized field descriptions with types; hash prefix nearest 5% calibration",
+    "counts_before_QA": {
+      "TRAIN": 18321,
+      "CALIB": 964
+    },
+    "DEV": "original 4140 development only; check overlap after freeze of train data",
+    "TEST": "sealed 3391, no example access until one final report",
+    "trust": "A requires source and intent, B plausible but ambiguous, C unknown/conflict; only A gives operation supervision; quarantine incorrect answers"
+  },
+  "synthetic": {
+    "training": {
+      "D2": [
+        2000,
+        2000,
+        2000,
+        2000
+      ],
+      "D3_pairs": [
+        400,
+        400,
+        250,
+        250,
+        250,
+        300,
+        150
+      ],
+      "D4": [
+        1200,
+        800,
+        1200,
+        400,
+        400
+      ]
+    },
+    "pilot": {
+      "D2": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "D3_pairs": [
+        12,
+        12,
+        7,
+        7,
+        7,
+        10,
+        5
+      ],
+      "D4": [
+        36,
+        24,
+        36,
+        12,
+        12
+      ],
+      "use": "TRAIN or discard, count once, all blind reviewed"
+    },
+    "partitions": [
+      "TRAIN",
+      "CALIB",
+      "DEV",
+      "ANALYSIS",
+      "CONFIRM"
+    ],
+    "panels": {
+      "columns": [
+        "unit",
+        "CALIB",
+        "DEV",
+        "ANALYSIS",
+        "CONFIRM"
+      ],
+      "Atomic": [
+        "item",
+        160,
+        800,
+        160,
+        800
+      ],
+      "Counterfactual": [
+        "pair",
+        80,
+        400,
+        80,
+        400
+      ],
+      "Binding": [
+        "pair",
+        40,
+        200,
+        40,
+        200
+      ],
+      "Identity": [
+        "group",
+        40,
+        200,
+        40,
+        200
+      ],
+      "Composition": [
+        "item",
+        120,
+        600,
+        120,
+        600
+      ],
+      "Mixed": [
+        "item",
+        80,
+        400,
+        80,
+        400
+      ]
+    },
+    "panel_policy": "independent blueprint, wording batch and family pools. ANALYSIS only for naming I and mechanism mapping. CONFIRM sealed before model iteration. CALIB additional. Identity each group includes base, rename, reorder and valid paraphrase.",
+    "pools": {
+      "TRAIN": [
+        "invoice",
+        "calendar",
+        "catalog",
+        "shipping",
+        "library",
+        "workshop",
+        "transit",
+        "weather",
+        "tickets",
+        "contacts",
+        "warehouse",
+        "appointment",
+        "campaign",
+        "rental",
+        "inventory",
+        "payments"
+      ],
+      "CALIB": [
+        "campground",
+        "museum",
+        "festival",
+        "laundry"
+      ],
+      "DEV": [
+        "factory",
+        "theatre",
+        "parking",
+        "grocery",
+        "volunteering",
+        "courier"
+      ],
+      "ANALYSIS": [
+        "bakery",
+        "farmers_market",
+        "music_studio",
+        "catering"
+      ],
+      "CONFIRM": [
+        "marina",
+        "nature_reserve",
+        "planetarium",
+        "sign_printing",
+        "hotel",
+        "recycling"
+      ]
+    },
+    "numeric_ranges": {
+      "TRAIN": [
+        11,
+        399
+      ],
+      "CALIB": [
+        400,
+        499
+      ],
+      "DEV": [
+        500,
+        649
+      ],
+      "ANALYSIS": [
+        650,
+        749
+      ],
+      "CONFIRM": [
+        750,
+        999
+      ]
+    },
+    "numeric_policy": "main positive magnitude above for range-shift strata only. For other strata sample common 11..399, disallow repeating ordered tuples of variable operands across partitions; single operands can recur. Keep count, percents, dates and constants semantically valid.",
+    "templates": "family/template/source_group/batch prefixed by partition and domain. Reserve full scenario pools above. Reject cross-partition exact or instantiated-equivalent templates and renamed schema clones. In-panel controlled variants share a parent. Multi-parent derivations cannot cross partitions.",
+    "held_out_ordered_chains": {
+      "CALIB": [
+        [
+          "add",
+          "lower_bound",
+          "fixed_decimal"
+        ]
+      ],
+      "DEV": [
+        [
+          "subtract",
+          "multiply",
+          "fixed_decimal"
+        ],
+        [
+          "uppercase",
+          "join"
+        ]
+      ],
+      "ANALYSIS": [
+        [
+          "add",
+          "divide",
+          "fixed_decimal"
+        ]
+      ],
+      "CONFIRM": [
+        [
+          "subtract",
+          "unit_scale",
+          "fixed_decimal"
+        ],
+        [
+          "enum_map",
+          "join"
+        ],
+        [
+          "join",
+          "lowercase"
+        ]
+      ]
+    },
+    "holdout": "exclude listed contiguous ordered chains from training, including equivalent aliases and hidden subchains; each primitive seen separately. Audit D1 ambiguity, restrict claims to controlled synthesis if exposure uncertain. Counterpart order controls on noncommuting operations. Report within-family transformations and joint shifts separately."
+  },
+  "external": "pin BFCL release, scoring and single-given-tool subset before evaluation, no leaderboard extrapolation"
+}

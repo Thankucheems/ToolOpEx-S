@@ -1,0 +1,320 @@
+{
+  "selection": {
+    "rule": "FINAL step432 CALIB raw_typed_exact max; lower learning rate tie",
+    "groups": {
+      "semantic": {
+        "candidates": [
+          {
+            "parent": "R8_CONSTANT_20261208",
+            "arm": "semantic",
+            "lr": 3e-05,
+            "calib_n": 144,
+            "calib_correct": 138,
+            "checkpoint_sha256": "b8b4cfa811b0837c9740e3abcda64c001c69db2ab868355d2d0d6a01c2ad645a",
+            "calib_prediction_sha256": "6188bbbccd033668e62df24e6fefea6ce44377cf96bed3a658600b0af1750cf8"
+          },
+          {
+            "parent": "R11_CALIB_LR_20261208",
+            "arm": "semantic_lr3e6",
+            "lr": 3e-06,
+            "calib_n": 144,
+            "calib_correct": 136,
+            "checkpoint_sha256": "9f7e57cbc2e0e2d321f08b0a7830c09384ab85ce4717d32fabb8c280372a7dc2",
+            "calib_prediction_sha256": "e27fc07d5da386e71300eb810d405e4b419da4e832446d3ededa43013a633469"
+          },
+          {
+            "parent": "R11_CALIB_LR_20261208",
+            "arm": "semantic_lr9e6",
+            "lr": 9e-06,
+            "calib_n": 144,
+            "calib_correct": 137,
+            "checkpoint_sha256": "fcab43a2788b0112aeac32eba3128dbdaac5106d9d463263624182dca6f8a71e",
+            "calib_prediction_sha256": "353f5e2cb69d49f7ece89af1e62cea8e5ccd5f281b70666fe98ac58fd5a0bcad"
+          }
+        ],
+        "selected": {
+          "parent": "R8_CONSTANT_20261208",
+          "arm": "semantic",
+          "lr": 3e-05,
+          "calib_n": 144,
+          "calib_correct": 138,
+          "checkpoint_sha256": "b8b4cfa811b0837c9740e3abcda64c001c69db2ab868355d2d0d6a01c2ad645a",
+          "calib_prediction_sha256": "6188bbbccd033668e62df24e6fefea6ce44377cf96bed3a658600b0af1750cf8"
+        },
+        "reuse_existing_dev": true
+      },
+      "shared": {
+        "candidates": [
+          {
+            "parent": "R8_CONSTANT_20261208",
+            "arm": "shared",
+            "lr": 3e-05,
+            "calib_n": 144,
+            "calib_correct": 137,
+            "checkpoint_sha256": "73786e93313c61749a43e95f1e41a245c0d0e32cf4deaa9d34ca5b309d0ec5cb",
+            "calib_prediction_sha256": "3d82c08e2068175cf2418f55a1c46338df798cba958fa6b3e399532011b6f5be"
+          },
+          {
+            "parent": "R11_CALIB_LR_20261208",
+            "arm": "shared_lr3e6",
+            "lr": 3e-06,
+            "calib_n": 144,
+            "calib_correct": 133,
+            "checkpoint_sha256": "0b05175e0e9c05d8dcbe5df9fdccd7030a267feacccef1f22a6fcdf180352f2b",
+            "calib_prediction_sha256": "8d08680873f6828ef0f05465289ee668daeabaf6d84724dc7b1cf7c86f585143"
+          },
+          {
+            "parent": "R11_CALIB_LR_20261208",
+            "arm": "shared_lr9e6",
+            "lr": 9e-06,
+            "calib_n": 144,
+            "calib_correct": 136,
+            "checkpoint_sha256": "3e80d4a1c4e50888e728bcef48ba3900b70eb4badc2efa9867ddce2c692fe97b",
+            "calib_prediction_sha256": "95946b5b9c200b542f218ae806ac3046f954a3bee8c08d6c81aa445a5a5e8d36"
+          }
+        ],
+        "selected": {
+          "parent": "R8_CONSTANT_20261208",
+          "arm": "shared",
+          "lr": 3e-05,
+          "calib_n": 144,
+          "calib_correct": 137,
+          "checkpoint_sha256": "73786e93313c61749a43e95f1e41a245c0d0e32cf4deaa9d34ca5b309d0ec5cb",
+          "calib_prediction_sha256": "3d82c08e2068175cf2418f55a1c46338df798cba958fa6b3e399532011b6f5be"
+        },
+        "reuse_existing_dev": true
+      },
+      "shuffled": {
+        "candidates": [
+          {
+            "parent": "R8_CONSTANT_20261208",
+            "arm": "shuffled",
+            "lr": 3e-05,
+            "calib_n": 144,
+            "calib_correct": 115,
+            "checkpoint_sha256": "d8098e3a4ecbe02c2c2414f47555e5f3902d4f0f407d86af3b1bccbc5339c510",
+            "calib_prediction_sha256": "9e53a9fa23e1901fa0e19143fa6c12b2e6fd5744eb8f35bdc156b812fd4685cf"
+          },
+          {
+            "parent": "R11_CALIB_LR_20261208",
+            "arm": "shuffled_lr3e6",
+            "lr": 3e-06,
+            "calib_n": 144,
+            "calib_correct": 137,
+            "checkpoint_sha256": "db266f5d859b7dfc4bc58b6328d47a201b590890ab887d04a14ea8c10a006964",
+            "calib_prediction_sha256": "f9e54f2713409e9d5399f59d1b08c7b8892c59ef81ceec892a05ca2429de8370"
+          },
+          {
+            "parent": "R11_CALIB_LR_20261208",
+            "arm": "shuffled_lr9e6",
+            "lr": 9e-06,
+            "calib_n": 144,
+            "calib_correct": 135,
+            "checkpoint_sha256": "0a6160bba0c4794402ff285d8caa92017c38b86e3dd775308cfe9fa6249ff904",
+            "calib_prediction_sha256": "723d10f9ab27d3c8ca4312a58c61c223928d94c213ef0b8754584b4675eaa9c2"
+          }
+        ],
+        "selected": {
+          "parent": "R11_CALIB_LR_20261208",
+          "arm": "shuffled_lr3e6",
+          "lr": 3e-06,
+          "calib_n": 144,
+          "calib_correct": 137,
+          "checkpoint_sha256": "db266f5d859b7dfc4bc58b6328d47a201b590890ab887d04a14ea8c10a006964",
+          "calib_prediction_sha256": "f9e54f2713409e9d5399f59d1b08c7b8892c59ef81ceec892a05ca2429de8370"
+        },
+        "reuse_existing_dev": false
+      }
+    },
+    "limitation": "Exploratory follow-up to observed DEV failure, not a fresh confirmation set"
+  },
+  "groups": {
+    "semantic": {
+      "reused": true,
+      "datasets": {
+        "single": {
+          "counts": {
+            "n": 144,
+            "selected": 135,
+            "old": 135,
+            "valid": 144,
+            "correct_fields": 135
+          },
+          "cases": {
+            "fixes": [],
+            "harms": []
+          },
+          "per_operation_correct": {
+            "add": 24,
+            "copy_number": 24,
+            "date_iso": 24,
+            "lowercase": 19,
+            "percent": 24,
+            "subtract": 20
+          }
+        },
+        "composition": {
+          "counts": {
+            "n": 144,
+            "selected": 109,
+            "old": 109,
+            "valid": 144,
+            "correct_fields": 248
+          },
+          "cases": {
+            "fixes": [],
+            "harms": []
+          },
+          "per_operation_correct": {}
+        }
+      }
+    },
+    "shared": {
+      "reused": true,
+      "datasets": {
+        "single": {
+          "counts": {
+            "n": 144,
+            "selected": 139,
+            "old": 139,
+            "valid": 144,
+            "correct_fields": 139
+          },
+          "cases": {
+            "fixes": [],
+            "harms": []
+          },
+          "per_operation_correct": {
+            "add": 24,
+            "copy_number": 24,
+            "date_iso": 24,
+            "lowercase": 21,
+            "percent": 24,
+            "subtract": 22
+          }
+        },
+        "composition": {
+          "counts": {
+            "n": 144,
+            "selected": 104,
+            "old": 104,
+            "valid": 144,
+            "correct_fields": 243
+          },
+          "cases": {
+            "fixes": [],
+            "harms": []
+          },
+          "per_operation_correct": {}
+        }
+      }
+    },
+    "shuffled": {
+      "reused": false,
+      "datasets": {
+        "single": {
+          "counts": {
+            "n": 144,
+            "selected": 136,
+            "old": 112,
+            "valid": 144,
+            "correct_fields": 136
+          },
+          "cases": {
+            "fixes": [
+              "controlled_v1_DEV_00_00_subtract",
+              "controlled_v1_DEV_00_01_subtract",
+              "controlled_v1_DEV_00_02_subtract",
+              "controlled_v1_DEV_00_03_subtract",
+              "controlled_v1_DEV_00_04_subtract",
+              "controlled_v1_DEV_02_00_subtract",
+              "controlled_v1_DEV_02_01_subtract",
+              "controlled_v1_DEV_02_02_subtract",
+              "controlled_v1_DEV_02_03_subtract",
+              "controlled_v1_DEV_02_04_subtract",
+              "controlled_v1_DEV_02_05_subtract",
+              "controlled_v1_DEV_03_00_lowercase",
+              "controlled_v1_DEV_04_00_subtract",
+              "controlled_v1_DEV_04_01_subtract",
+              "controlled_v1_DEV_04_02_subtract",
+              "controlled_v1_DEV_04_03_subtract",
+              "controlled_v1_DEV_04_04_subtract",
+              "controlled_v1_DEV_05_01_lowercase",
+              "controlled_v1_DEV_05_02_lowercase",
+              "controlled_v1_DEV_06_00_subtract",
+              "controlled_v1_DEV_06_01_subtract",
+              "controlled_v1_DEV_06_02_subtract",
+              "controlled_v1_DEV_06_03_subtract",
+              "controlled_v1_DEV_06_04_subtract",
+              "controlled_v1_DEV_06_05_subtract",
+              "controlled_v1_DEV_07_02_lowercase"
+            ],
+            "harms": [
+              "controlled_v1_DEV_03_05_lowercase",
+              "controlled_v1_DEV_07_00_lowercase"
+            ]
+          },
+          "per_operation_correct": {
+            "copy_number": 24,
+            "add": 24,
+            "subtract": 22,
+            "percent": 24,
+            "date_iso": 24,
+            "lowercase": 18
+          }
+        },
+        "composition": {
+          "counts": {
+            "n": 144,
+            "selected": 99,
+            "old": 90,
+            "valid": 141,
+            "correct_fields": 231
+          },
+          "cases": {
+            "fixes": [
+              "composition_v1_add_add_0",
+              "composition_v1_add_add_1",
+              "composition_v1_add_add_3",
+              "composition_v1_add_subtract_2",
+              "composition_v1_copy_number_add_0",
+              "composition_v1_copy_number_add_3",
+              "composition_v1_copy_number_percent_0",
+              "composition_v1_date_iso_add_0",
+              "composition_v1_date_iso_lowercase_2",
+              "composition_v1_date_iso_subtract_1",
+              "composition_v1_lowercase_add_3",
+              "composition_v1_lowercase_lowercase_0",
+              "composition_v1_lowercase_lowercase_2",
+              "composition_v1_lowercase_lowercase_3",
+              "composition_v1_lowercase_subtract_1",
+              "composition_v1_percent_copy_number_0",
+              "composition_v1_percent_copy_number_2",
+              "composition_v1_percent_subtract_2",
+              "composition_v1_subtract_add_1",
+              "composition_v1_subtract_percent_0",
+              "composition_v1_subtract_percent_1",
+              "composition_v1_subtract_subtract_2"
+            ],
+            "harms": [
+              "composition_v1_add_copy_number_1",
+              "composition_v1_copy_number_lowercase_2",
+              "composition_v1_copy_number_subtract_1",
+              "composition_v1_date_iso_add_2",
+              "composition_v1_date_iso_subtract_0",
+              "composition_v1_lowercase_copy_number_2",
+              "composition_v1_lowercase_subtract_3",
+              "composition_v1_subtract_add_0",
+              "composition_v1_subtract_add_3",
+              "composition_v1_subtract_copy_number_0",
+              "composition_v1_subtract_copy_number_3",
+              "composition_v1_subtract_lowercase_0",
+              "composition_v1_subtract_lowercase_3"
+            ]
+          },
+          "per_operation_correct": {}
+        }
+      }
+    }
+  }
+}

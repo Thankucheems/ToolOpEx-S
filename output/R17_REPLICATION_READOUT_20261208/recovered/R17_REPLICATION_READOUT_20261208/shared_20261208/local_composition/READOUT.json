@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "target_planned": {
+      "n": 144,
+      "correct": 112,
+      "valid": 144,
+      "field_correct": 254,
+      "field_structural": 288,
+      "output_tokens": 4095,
+      "input_tokens": 46314
+    },
+    "target_shared": {
+      "n": 144,
+      "correct": 87,
+      "valid": 129,
+      "field_correct": 225,
+      "field_structural": 272,
+      "output_tokens": 4148,
+      "input_tokens": 46314
+    },
+    "no_prefix": {
+      "n": 144,
+      "correct": 85,
+      "valid": 132,
+      "field_correct": 222,
+      "field_structural": 275,
+      "output_tokens": 4145,
+      "input_tokens": 46026
+    }
+  },
+  "seconds": 310.71244468027726,
+  "peak_reserved_gib": 6.31640625
+}

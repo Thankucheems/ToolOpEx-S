@@ -1,0 +1,114 @@
+{
+  "gpus": [
+    1
+  ],
+  "jobs": [
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B0",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/training_d5cb509ae946dd03",
+        "--manifest",
+        "1686ac05638b41fb550747df857e3496df88d521cc6cb353261affc9a5f8e34e",
+        "--cap",
+        "18432",
+        "--width",
+        "1"
+      ],
+      "gpu": 1,
+      "module": "opex_v2.short_run",
+      "name": "B0"
+    },
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "I",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/training_d5cb509ae946dd03",
+        "--manifest",
+        "1686ac05638b41fb550747df857e3496df88d521cc6cb353261affc9a5f8e34e",
+        "--cap",
+        "18432",
+        "--width",
+        "1"
+      ],
+      "gpu": 1,
+      "module": "opex_v2.short_run",
+      "name": "I"
+    },
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B1",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/training_d5cb509ae946dd03",
+        "--manifest",
+        "1686ac05638b41fb550747df857e3496df88d521cc6cb353261affc9a5f8e34e",
+        "--cap",
+        "18432",
+        "--width",
+        "1"
+      ],
+      "gpu": 1,
+      "module": "opex_v2.short_run",
+      "name": "B1"
+    },
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B2",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/training_d5cb509ae946dd03",
+        "--manifest",
+        "1686ac05638b41fb550747df857e3496df88d521cc6cb353261affc9a5f8e34e",
+        "--cap",
+        "18432",
+        "--width",
+        "1"
+      ],
+      "gpu": 1,
+      "module": "opex_v2.short_run",
+      "name": "B2"
+    }
+  ],
+  "minimum_free_mib": 21504,
+  "purpose": "P7 optimizer, memory, long sequences, restart, export and calibration pipeline. No candidate scores.",
+  "run_id": "V2_P7_SMOKE_02",
+  "root": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207",
+  "source_sha256": {
+    "opex_v2/__init__.py": "6c198e2dafec32e0bd772cee0975c2741775f9f3670fde4730114e4be428d5b9",
+    "opex_v2/baseline.py": "0cb4b6aeb59ca1f83d1823d45979c1bd15857b149803c2c69fc785eae4856606",
+    "opex_v2/blueprints.py": "958627051e704fa2890bc99655f05b2cae0b05214895538c7467a3cf17971ae4",
+    "opex_v2/encoding.py": "81b310e145a13c623e0927a805ec2315151c31f35edf9d7e4a8130ea99f6c2ba",
+    "opex_v2/generate.py": "b612688c36fbb895cbdb9f7877448148712ba168e31498048872a91d63a8d667",
+    "opex_v2/io.py": "ed5d1d98b06e1248163893a787fd746695d4ff9d8898150479e827114abdd21c",
+    "opex_v2/language.py": "3e4981d344498f689e3079e70877e696ad19202b31a01e7c9a97cb8638e89fd2",
+    "opex_v2/material.py": "c546631c2bbb737a022c4136122cfe39eadcfb5a29e44ff5356f0ea6423e2c9f",
+    "opex_v2/natural.py": "43079c98d163c44f8d3a6f618635181d12fc6f3d6d4c7ea033ca18bd618e4ed0",
+    "opex_v2/panel_logic.py": "26dcc02b120197a64094c238129ba46d52082afa56a2a10e23ef62e0cb6552c8",
+    "opex_v2/panel_scenarios.py": "0f5ca0f04c2caf5eca4a0989146c636b4c96e5d0142b25877520f1980f745ccf",
+    "opex_v2/parity_controls.py": "a8ca6307f7c6bc43f3d97e7aac9153b3b9b47a70d1042db1e4d66cffaa4dcbd8",
+    "opex_v2/pilot.py": "40455faa863e8c705178b165ca36e3138f2a76daf5547165b422fb3350a1ad6c",
+    "opex_v2/prefix.py": "dc44358cf30252553e2475d4295a8c068e503174bdd2810ace5ca79ee44236a8",
+    "opex_v2/probe.py": "c9ba06ca810a5865bc1cfbc3d000d00cd0367fe9d31a84ace446a8d9d4d9dbdf",
+    "opex_v2/release_language.py": "7a1203e7acac1f6f2c0efa8a21e2f9d018ba2fbd4ee3e4d41d3f570b27f67d9d",
+    "opex_v2/routing.py": "87d18181199b8efaabccd15932e223a60e67a4d0307f08634ac9762e5e44ce4f",
+    "opex_v2/scenarios.py": "33b3c5cc87452006ef3e6b0d22e5e8640916b4942bdc023f8c602cfe1427d0b0",
+    "opex_v2/schema.py": "2e71563eedc1fa71a7417fd8ecb7d8365a6714ffe150adc86ac85b469df93153",
+    "opex_v2/short_run.py": "95744da9943c962c78cb250b18c621d4825c049327f8bbc7117b76b7a879ed51",
+    "opex_v2/training.py": "3a3664552d17756db9afc0cccf6a8ea63ad0857837fbf50b56c2e9b0a6ebfb1c",
+    "controller/supervisor.py": "bc5387befaaa8887fc6c2d7071b1542e9d63ba7fb35377b3c87a434baafb9188",
+    "controller/io_utils.py": "41e6b9232ca351089449316efbdd54a32240d9a0adbdfff77b49a89f31dab4a0",
+    "controller/events.py": "047c35cc77c4863a422782da06137c1219876ba05c20f3fa2098b6d07786a7c7"
+  },
+  "code_path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P7_SMOKE_02/CODE"
+}

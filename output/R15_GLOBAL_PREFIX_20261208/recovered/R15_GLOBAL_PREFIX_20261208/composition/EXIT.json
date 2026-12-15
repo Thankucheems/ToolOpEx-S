@@ -1,0 +1,29 @@
+{
+  "name": "composition",
+  "pid": 2664162,
+  "start_ticks": "248474514",
+  "uid": 1007,
+  "gpu_index": "0",
+  "gpu_uuid": "GPU_94aca70534",
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "-m",
+    "opex.global_prefix",
+    "--model",
+    "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+    "--checkpoint",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+    "--experts",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R8_CONSTANT_20261208/shared/checkpoint_432.pt",
+    "--data",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/composition_v1_2627d4561f4b/DEV_COMPOSITION.jsonl",
+    "--reference",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R8_CONSTANT_20261208/shared/composition/PREDICTIONS.jsonl",
+    "--kind",
+    "composition",
+    "--out",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R15_GLOBAL_PREFIX_20261208/composition"
+  ],
+  "run_id": "R15_GLOBAL_PREFIX_20261208",
+  "exit_code": 0
+}

@@ -1,0 +1,570 @@
+{
+  "modes": {
+    "no_prefix_lm": {
+      "counts": {
+        "n": 64,
+        "raw": 54,
+        "semantic": 54,
+        "p1": 46,
+        "p1_semantic": 54,
+        "valid": 64,
+        "correct_fields": 122,
+        "missing": 6,
+        "extra": 3,
+        "caps": 0
+      },
+      "by_schema_fields": {
+        "five_plus": {
+          "n": 10,
+          "raw": 6,
+          "semantic": 6,
+          "p1": 5,
+          "p1_semantic": 6,
+          "valid": 10,
+          "correct_fields": 27,
+          "missing": 3,
+          "extra": 3,
+          "caps": 0
+        },
+        "two_to_four": {
+          "n": 38,
+          "raw": 33,
+          "semantic": 33,
+          "p1": 28,
+          "p1_semantic": 33,
+          "valid": 38,
+          "correct_fields": 80,
+          "missing": 3,
+          "extra": 0,
+          "caps": 0
+        },
+        "one": {
+          "n": 16,
+          "raw": 15,
+          "semantic": 15,
+          "p1": 13,
+          "p1_semantic": 15,
+          "valid": 16,
+          "correct_fields": 15,
+          "missing": 0,
+          "extra": 0,
+          "caps": 0
+        }
+      }
+    },
+    "shared_lm": {
+      "counts": {
+        "n": 64,
+        "raw": 54,
+        "semantic": 55,
+        "p1": 46,
+        "p1_semantic": 55,
+        "valid": 64,
+        "correct_fields": 119,
+        "missing": 8,
+        "extra": 3,
+        "caps": 0
+      },
+      "by_schema_fields": {
+        "five_plus": {
+          "n": 10,
+          "raw": 7,
+          "semantic": 7,
+          "p1": 5,
+          "p1_semantic": 7,
+          "valid": 10,
+          "correct_fields": 25,
+          "missing": 4,
+          "extra": 3,
+          "caps": 0
+        },
+        "two_to_four": {
+          "n": 38,
+          "raw": 32,
+          "semantic": 33,
+          "p1": 28,
+          "p1_semantic": 33,
+          "valid": 38,
+          "correct_fields": 79,
+          "missing": 4,
+          "extra": 0,
+          "caps": 0
+        },
+        "one": {
+          "n": 16,
+          "raw": 15,
+          "semantic": 15,
+          "p1": 13,
+          "p1_semantic": 15,
+          "valid": 16,
+          "correct_fields": 15,
+          "missing": 0,
+          "extra": 0,
+          "caps": 0
+        }
+      }
+    },
+    "adapted_lm": {
+      "counts": {
+        "n": 64,
+        "raw": 38,
+        "semantic": 39,
+        "p1": 32,
+        "p1_semantic": 39,
+        "valid": 61,
+        "correct_fields": 99,
+        "missing": 15,
+        "extra": 25,
+        "caps": 3
+      },
+      "by_schema_fields": {
+        "five_plus": {
+          "n": 10,
+          "raw": 1,
+          "semantic": 1,
+          "p1": 0,
+          "p1_semantic": 1,
+          "valid": 9,
+          "correct_fields": 15,
+          "missing": 8,
+          "extra": 19,
+          "caps": 3
+        },
+        "two_to_four": {
+          "n": 38,
+          "raw": 22,
+          "semantic": 23,
+          "p1": 19,
+          "p1_semantic": 23,
+          "valid": 36,
+          "correct_fields": 69,
+          "missing": 7,
+          "extra": 6,
+          "caps": 0
+        },
+        "one": {
+          "n": 16,
+          "raw": 15,
+          "semantic": 15,
+          "p1": 13,
+          "p1_semantic": 15,
+          "valid": 16,
+          "correct_fields": 15,
+          "missing": 0,
+          "extra": 0,
+          "caps": 0
+        }
+      }
+    },
+    "adapted_l2_lm": {
+      "counts": {
+        "n": 64,
+        "raw": 48,
+        "semantic": 49,
+        "p1": 40,
+        "p1_semantic": 49,
+        "valid": 63,
+        "correct_fields": 114,
+        "missing": 10,
+        "extra": 7,
+        "caps": 0
+      },
+      "by_schema_fields": {
+        "five_plus": {
+          "n": 10,
+          "raw": 6,
+          "semantic": 6,
+          "p1": 4,
+          "p1_semantic": 6,
+          "valid": 10,
+          "correct_fields": 25,
+          "missing": 4,
+          "extra": 5,
+          "caps": 0
+        },
+        "two_to_four": {
+          "n": 38,
+          "raw": 27,
+          "semantic": 28,
+          "p1": 23,
+          "p1_semantic": 28,
+          "valid": 37,
+          "correct_fields": 74,
+          "missing": 6,
+          "extra": 2,
+          "caps": 0
+        },
+        "one": {
+          "n": 16,
+          "raw": 15,
+          "semantic": 15,
+          "p1": 13,
+          "p1_semantic": 15,
+          "valid": 16,
+          "correct_fields": 15,
+          "missing": 0,
+          "extra": 0,
+          "caps": 0
+        }
+      }
+    },
+    "adapted_l1_lm": {
+      "counts": {
+        "n": 64,
+        "raw": 51,
+        "semantic": 52,
+        "p1": 43,
+        "p1_semantic": 52,
+        "valid": 64,
+        "correct_fields": 115,
+        "missing": 11,
+        "extra": 5,
+        "caps": 0
+      },
+      "by_schema_fields": {
+        "five_plus": {
+          "n": 10,
+          "raw": 6,
+          "semantic": 6,
+          "p1": 4,
+          "p1_semantic": 6,
+          "valid": 10,
+          "correct_fields": 24,
+          "missing": 5,
+          "extra": 5,
+          "caps": 0
+        },
+        "two_to_four": {
+          "n": 38,
+          "raw": 30,
+          "semantic": 31,
+          "p1": 26,
+          "p1_semantic": 31,
+          "valid": 38,
+          "correct_fields": 76,
+          "missing": 6,
+          "extra": 0,
+          "caps": 0
+        },
+        "one": {
+          "n": 16,
+          "raw": 15,
+          "semantic": 15,
+          "p1": 13,
+          "p1_semantic": 15,
+          "valid": 16,
+          "correct_fields": 15,
+          "missing": 0,
+          "extra": 0,
+          "caps": 0
+        }
+      }
+    },
+    "no_prefix_copy": {
+      "counts": {
+        "n": 64,
+        "raw": 54,
+        "semantic": 54,
+        "p1": 46,
+        "p1_semantic": 54,
+        "valid": 64,
+        "correct_fields": 122,
+        "missing": 6,
+        "extra": 3,
+        "caps": 0
+      },
+      "by_schema_fields": {
+        "five_plus": {
+          "n": 10,
+          "raw": 6,
+          "semantic": 6,
+          "p1": 5,
+          "p1_semantic": 6,
+          "valid": 10,
+          "correct_fields": 27,
+          "missing": 3,
+          "extra": 3,
+          "caps": 0
+        },
+        "two_to_four": {
+          "n": 38,
+          "raw": 33,
+          "semantic": 33,
+          "p1": 28,
+          "p1_semantic": 33,
+          "valid": 38,
+          "correct_fields": 80,
+          "missing": 3,
+          "extra": 0,
+          "caps": 0
+        },
+        "one": {
+          "n": 16,
+          "raw": 15,
+          "semantic": 15,
+          "p1": 13,
+          "p1_semantic": 15,
+          "valid": 16,
+          "correct_fields": 15,
+          "missing": 0,
+          "extra": 0,
+          "caps": 0
+        }
+      }
+    },
+    "shared_copy": {
+      "counts": {
+        "n": 64,
+        "raw": 54,
+        "semantic": 55,
+        "p1": 46,
+        "p1_semantic": 55,
+        "valid": 64,
+        "correct_fields": 119,
+        "missing": 8,
+        "extra": 3,
+        "caps": 0
+      },
+      "by_schema_fields": {
+        "five_plus": {
+          "n": 10,
+          "raw": 7,
+          "semantic": 7,
+          "p1": 5,
+          "p1_semantic": 7,
+          "valid": 10,
+          "correct_fields": 25,
+          "missing": 4,
+          "extra": 3,
+          "caps": 0
+        },
+        "two_to_four": {
+          "n": 38,
+          "raw": 32,
+          "semantic": 33,
+          "p1": 28,
+          "p1_semantic": 33,
+          "valid": 38,
+          "correct_fields": 79,
+          "missing": 4,
+          "extra": 0,
+          "caps": 0
+        },
+        "one": {
+          "n": 16,
+          "raw": 15,
+          "semantic": 15,
+          "p1": 13,
+          "p1_semantic": 15,
+          "valid": 16,
+          "correct_fields": 15,
+          "missing": 0,
+          "extra": 0,
+          "caps": 0
+        }
+      }
+    },
+    "adapted_copy": {
+      "counts": {
+        "n": 64,
+        "raw": 38,
+        "semantic": 40,
+        "p1": 32,
+        "p1_semantic": 40,
+        "valid": 61,
+        "correct_fields": 99,
+        "missing": 15,
+        "extra": 25,
+        "caps": 3
+      },
+      "by_schema_fields": {
+        "five_plus": {
+          "n": 10,
+          "raw": 1,
+          "semantic": 1,
+          "p1": 0,
+          "p1_semantic": 1,
+          "valid": 9,
+          "correct_fields": 15,
+          "missing": 8,
+          "extra": 19,
+          "caps": 3
+        },
+        "two_to_four": {
+          "n": 38,
+          "raw": 22,
+          "semantic": 24,
+          "p1": 19,
+          "p1_semantic": 24,
+          "valid": 36,
+          "correct_fields": 69,
+          "missing": 7,
+          "extra": 6,
+          "caps": 0
+        },
+        "one": {
+          "n": 16,
+          "raw": 15,
+          "semantic": 15,
+          "p1": 13,
+          "p1_semantic": 15,
+          "valid": 16,
+          "correct_fields": 15,
+          "missing": 0,
+          "extra": 0,
+          "caps": 0
+        }
+      }
+    }
+  },
+  "paired": {
+    "adapted_lm_vs_shared_lm": {
+      "raw_typed_exact": {
+        "fixes": [
+          "apigen:46870",
+          "apigen:7210"
+        ],
+        "harms": [
+          "apigen:26725",
+          "apigen:8545",
+          "apigen:17999",
+          "apigen:38523",
+          "apigen:34018",
+          "apigen:24052",
+          "apigen:52823",
+          "apigen:15897",
+          "apigen:49933",
+          "apigen:31984",
+          "apigen:12771",
+          "apigen:25194",
+          "apigen:14957",
+          "apigen:9164",
+          "apigen:12709",
+          "apigen:15908",
+          "apigen:16166",
+          "apigen:20337"
+        ]
+      },
+      "p1_semantic": {
+        "fixes": [
+          "apigen:7210"
+        ],
+        "harms": [
+          "apigen:26725",
+          "apigen:8545",
+          "apigen:17999",
+          "apigen:38523",
+          "apigen:34018",
+          "apigen:24052",
+          "apigen:52823",
+          "apigen:15897",
+          "apigen:49933",
+          "apigen:31984",
+          "apigen:12771",
+          "apigen:25194",
+          "apigen:9164",
+          "apigen:12709",
+          "apigen:15908",
+          "apigen:16166",
+          "apigen:20337"
+        ]
+      }
+    },
+    "adapted_l2_lm_vs_shared_lm": {
+      "raw_typed_exact": {
+        "fixes": [
+          "apigen:46870"
+        ],
+        "harms": [
+          "apigen:38523",
+          "apigen:15897",
+          "apigen:31984",
+          "apigen:14957",
+          "apigen:12709",
+          "apigen:16166",
+          "apigen:20337"
+        ]
+      },
+      "p1_semantic": {
+        "fixes": [],
+        "harms": [
+          "apigen:38523",
+          "apigen:15897",
+          "apigen:31984",
+          "apigen:12709",
+          "apigen:16166",
+          "apigen:20337"
+        ]
+      }
+    },
+    "adapted_l1_lm_vs_shared_lm": {
+      "raw_typed_exact": {
+        "fixes": [],
+        "harms": [
+          "apigen:31984",
+          "apigen:12709",
+          "apigen:16166"
+        ]
+      },
+      "p1_semantic": {
+        "fixes": [],
+        "harms": [
+          "apigen:31984",
+          "apigen:12709",
+          "apigen:16166"
+        ]
+      }
+    },
+    "adapted_copy_vs_shared_copy": {
+      "raw_typed_exact": {
+        "fixes": [
+          "apigen:46870",
+          "apigen:7210"
+        ],
+        "harms": [
+          "apigen:26725",
+          "apigen:8545",
+          "apigen:17999",
+          "apigen:38523",
+          "apigen:34018",
+          "apigen:24052",
+          "apigen:52823",
+          "apigen:15897",
+          "apigen:49933",
+          "apigen:31984",
+          "apigen:12771",
+          "apigen:25194",
+          "apigen:14957",
+          "apigen:9164",
+          "apigen:12709",
+          "apigen:15908",
+          "apigen:16166",
+          "apigen:20337"
+        ]
+      },
+      "p1_semantic": {
+        "fixes": [
+          "apigen:7210"
+        ],
+        "harms": [
+          "apigen:26725",
+          "apigen:8545",
+          "apigen:17999",
+          "apigen:38523",
+          "apigen:34018",
+          "apigen:52823",
+          "apigen:15897",
+          "apigen:49933",
+          "apigen:31984",
+          "apigen:12771",
+          "apigen:25194",
+          "apigen:9164",
+          "apigen:12709",
+          "apigen:15908",
+          "apigen:16166",
+          "apigen:20337"
+        ]
+      }
+    }
+  }
+}

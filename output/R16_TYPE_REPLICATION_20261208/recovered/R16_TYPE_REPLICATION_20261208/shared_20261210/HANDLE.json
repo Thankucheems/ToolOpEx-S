@@ -1,0 +1,33 @@
+{
+  "name": "shared_20261210",
+  "pid": 2697642,
+  "start_ticks": "248631154",
+  "uid": 1007,
+  "gpu_index": "0",
+  "gpu_uuid": "GPU_94aca70534",
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "-m",
+    "opex.train_controlled",
+    "--model",
+    "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+    "--checkpoint",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+    "--data",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/controlled_ops_v1_0ff9a2a112d2",
+    "--input",
+    "evidence",
+    "--expert-form",
+    "constant",
+    "--grouping",
+    "shared",
+    "--seed",
+    "20261210",
+    "--lr",
+    "3e-5",
+    "--calib-only",
+    "--out",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R16_TYPE_REPLICATION_20261208/shared_20261210"
+  ],
+  "run_id": "R16_TYPE_REPLICATION_20261208"
+}

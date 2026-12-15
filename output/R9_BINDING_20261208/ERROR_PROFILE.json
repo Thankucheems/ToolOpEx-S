@@ -1,0 +1,27 @@
+{
+  "oracle": {
+    "terminated": 144,
+    "cap": 0,
+    "invalid_with_slash": 31
+  },
+  "bag": {
+    "terminated": 144,
+    "cap": 0,
+    "invalid_with_slash": 18
+  },
+  "contextual": {
+    "terminated": 144,
+    "cap": 0,
+    "invalid_with_slash": 30
+  },
+  "shared": {
+    "terminated": 144,
+    "cap": 0,
+    "invalid_with_slash": 0
+  },
+  "no_prefix": {
+    "terminated": 144,
+    "cap": 0,
+    "invalid_with_slash": 0
+  }
+}

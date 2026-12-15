@@ -1,0 +1,30 @@
+{
+  "counts": {
+    "A": {
+      "n": 4,
+      "semantic": 3,
+      "valid": 4,
+      "filtered": 3
+    },
+    "shared_fields": {
+      "n": 4,
+      "semantic": 3,
+      "valid": 4,
+      "filtered": 3
+    },
+    "soft": {
+      "n": 4,
+      "semantic": 3,
+      "valid": 4,
+      "filtered": 3
+    },
+    "gold_legacy": {
+      "n": 4,
+      "semantic": 3,
+      "valid": 4,
+      "filtered": 3
+    }
+  },
+  "seconds": 21.105693735182285,
+  "peak_reserved_gib": 7.978515625
+}

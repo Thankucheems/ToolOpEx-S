@@ -1,0 +1,10 @@
+{
+  "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+  "expert_sha256": "627ad032ac9fb95518861b5f9528b3d28f25157a3239fac6b91b01f95093bf4d",
+  "input": "evidence",
+  "grouping": "semantic",
+  "device": "0",
+  "train_sha256": "12c7b547a0dadde9fb90153f50f374beb8685108792c8e33e8d2ecc29ae2fbf8",
+  "dev_sha256": "ace8cbbb9344d221d624a6e064f8937bde555c37186b556f11a561f51a7e5218",
+  "trainable_parameters": 0
+}

@@ -1,0 +1,9 @@
+{
+  "run_id": "V2_P1_QUALIFY_03",
+  "pid": 1101747,
+  "start_ticks": "298803997",
+  "uid": 1007,
+  "gpus": [
+    3
+  ]
+}

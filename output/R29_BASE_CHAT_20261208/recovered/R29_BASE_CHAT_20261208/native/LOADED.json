@@ -1,0 +1,21 @@
+{
+  "base_checkpoint_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+  "data_sha256": "4cfba35206875a1bb9b5896c9d4d0b755d3b3b1050d4edac9f3da26ff8a097d0",
+  "replay_sha256": "a274fe752066c784db27b77d3be1b2311f329d8034ca6660d0783d76588908c6",
+  "model_path": "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+  "config_sha256": "39fb36dc5416f445ebc4e71cb71fbcf6727e80a35836d8ba1a1474c318467b7a",
+  "tokenizer_config_sha256": "9823dcfdc1121869029da45192238e85cf44f0b232a6d9dc20e4fe6f4242a14e",
+  "kind": "native",
+  "device": "0",
+  "trainable_parameters": 0,
+  "stop_token_ids": [
+    128001,
+    128008,
+    128009
+  ],
+  "legacy_stop_token_id": 128009,
+  "chat_date": "07 Dec 2026",
+  "greedy": true,
+  "no_prefix": true,
+  "copy_enabled": false
+}

@@ -1,0 +1,743 @@
+{
+  "composition": {
+    "routing": {
+      "classification": {
+        "oracle": {
+          "n": 288,
+          "correct": 288,
+          "macro_f1": 1.0,
+          "confusion": [
+            [
+              48,
+              0,
+              0
+            ],
+            [
+              0,
+              144,
+              0
+            ],
+            [
+              0,
+              0,
+              96
+            ]
+          ],
+          "per_class_f1": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "bag": {
+          "n": 288,
+          "correct": 246,
+          "macro_f1": 0.6983164983164983,
+          "confusion": [
+            [
+              6,
+              42,
+              0
+            ],
+            [
+              0,
+              144,
+              0
+            ],
+            [
+              0,
+              0,
+              96
+            ]
+          ],
+          "per_class_f1": [
+            0.2222222222222222,
+            0.8727272727272727,
+            1.0
+          ]
+        },
+        "contextual": {
+          "n": 288,
+          "correct": 244,
+          "macro_f1": 0.7963404652102278,
+          "confusion": [
+            [
+              26,
+              20,
+              2
+            ],
+            [
+              0,
+              144,
+              0
+            ],
+            [
+              8,
+              14,
+              74
+            ]
+          ],
+          "per_class_f1": [
+            0.6341463414634146,
+            0.8944099378881988,
+            0.8604651162790697
+          ]
+        },
+        "type_rule": {
+          "n": 288,
+          "correct": 240,
+          "macro_f1": 0.6190476190476191,
+          "confusion": [
+            [
+              0,
+              48,
+              0
+            ],
+            [
+              0,
+              144,
+              0
+            ],
+            [
+              0,
+              0,
+              96
+            ]
+          ],
+          "per_class_f1": [
+            0.0,
+            0.8571428571428571,
+            1.0
+          ]
+        }
+      },
+      "feature_seconds": {
+        "bag": 0.5583805139176548,
+        "contextual": 7.499571927357465
+      }
+    },
+    "routes": {
+      "oracle": {
+        "counts": {
+          "n": 144,
+          "correct": 117,
+          "valid": 135,
+          "route_fields_correct": 288,
+          "route_all_correct": 144,
+          "field_correct": 258,
+          "field_structural": 279,
+          "output_tokens": 4101,
+          "input_tokens": 46314,
+          "generation_caps": 0
+        },
+        "paired": {
+          "oracle": {
+            "fixes": [],
+            "harms": []
+          },
+          "trained_shared": {
+            "fixes": [
+              "composition_v1_copy_number_add_1",
+              "composition_v1_copy_number_subtract_1",
+              "composition_v1_date_iso_subtract_1",
+              "composition_v1_date_iso_subtract_2",
+              "composition_v1_lowercase_lowercase_2",
+              "composition_v1_lowercase_subtract_2",
+              "composition_v1_percent_add_2",
+              "composition_v1_percent_date_iso_3",
+              "composition_v1_percent_subtract_3",
+              "composition_v1_subtract_add_1",
+              "composition_v1_subtract_date_iso_1",
+              "composition_v1_subtract_subtract_1"
+            ],
+            "harms": [
+              "composition_v1_add_date_iso_2",
+              "composition_v1_add_percent_2",
+              "composition_v1_copy_number_add_0",
+              "composition_v1_copy_number_lowercase_3",
+              "composition_v1_copy_number_subtract_2",
+              "composition_v1_percent_subtract_1",
+              "composition_v1_subtract_copy_number_2"
+            ]
+          }
+        }
+      },
+      "bag": {
+        "counts": {
+          "n": 144,
+          "correct": 118,
+          "valid": 138,
+          "route_fields_correct": 246,
+          "route_all_correct": 102,
+          "field_correct": 260,
+          "field_structural": 282,
+          "output_tokens": 4086,
+          "input_tokens": 46314,
+          "generation_caps": 0
+        },
+        "paired": {
+          "oracle": {
+            "fixes": [
+              "composition_v1_copy_number_add_0",
+              "composition_v1_copy_number_lowercase_3",
+              "composition_v1_copy_number_percent_0"
+            ],
+            "harms": [
+              "composition_v1_copy_number_subtract_1",
+              "composition_v1_percent_copy_number_0"
+            ]
+          },
+          "trained_shared": {
+            "fixes": [
+              "composition_v1_copy_number_add_1",
+              "composition_v1_copy_number_percent_0",
+              "composition_v1_date_iso_subtract_1",
+              "composition_v1_date_iso_subtract_2",
+              "composition_v1_lowercase_lowercase_2",
+              "composition_v1_lowercase_subtract_2",
+              "composition_v1_percent_add_2",
+              "composition_v1_percent_date_iso_3",
+              "composition_v1_percent_subtract_3",
+              "composition_v1_subtract_add_1",
+              "composition_v1_subtract_date_iso_1",
+              "composition_v1_subtract_subtract_1"
+            ],
+            "harms": [
+              "composition_v1_add_date_iso_2",
+              "composition_v1_add_percent_2",
+              "composition_v1_copy_number_subtract_2",
+              "composition_v1_percent_copy_number_0",
+              "composition_v1_percent_subtract_1",
+              "composition_v1_subtract_copy_number_2"
+            ]
+          }
+        }
+      },
+      "contextual": {
+        "counts": {
+          "n": 144,
+          "correct": 108,
+          "valid": 138,
+          "route_fields_correct": 244,
+          "route_all_correct": 100,
+          "field_correct": 250,
+          "field_structural": 282,
+          "output_tokens": 4060,
+          "input_tokens": 46314,
+          "generation_caps": 0
+        },
+        "paired": {
+          "oracle": {
+            "fixes": [
+              "composition_v1_add_date_iso_0",
+              "composition_v1_copy_number_add_0",
+              "composition_v1_copy_number_lowercase_3",
+              "composition_v1_copy_number_percent_0"
+            ],
+            "harms": [
+              "composition_v1_add_lowercase_0",
+              "composition_v1_add_lowercase_2",
+              "composition_v1_copy_number_subtract_1",
+              "composition_v1_lowercase_add_0",
+              "composition_v1_lowercase_add_2",
+              "composition_v1_lowercase_lowercase_2",
+              "composition_v1_lowercase_percent_0",
+              "composition_v1_lowercase_percent_2",
+              "composition_v1_lowercase_subtract_0",
+              "composition_v1_percent_copy_number_0",
+              "composition_v1_percent_lowercase_0",
+              "composition_v1_subtract_lowercase_0",
+              "composition_v1_subtract_lowercase_2"
+            ]
+          },
+          "trained_shared": {
+            "fixes": [
+              "composition_v1_add_date_iso_0",
+              "composition_v1_copy_number_add_1",
+              "composition_v1_copy_number_percent_0",
+              "composition_v1_date_iso_subtract_1",
+              "composition_v1_date_iso_subtract_2",
+              "composition_v1_lowercase_subtract_2",
+              "composition_v1_percent_add_2",
+              "composition_v1_percent_date_iso_3",
+              "composition_v1_percent_subtract_3",
+              "composition_v1_subtract_add_1",
+              "composition_v1_subtract_date_iso_1",
+              "composition_v1_subtract_subtract_1"
+            ],
+            "harms": [
+              "composition_v1_add_date_iso_2",
+              "composition_v1_add_lowercase_0",
+              "composition_v1_add_lowercase_2",
+              "composition_v1_add_percent_2",
+              "composition_v1_copy_number_subtract_2",
+              "composition_v1_lowercase_add_0",
+              "composition_v1_lowercase_add_2",
+              "composition_v1_lowercase_percent_0",
+              "composition_v1_lowercase_percent_2",
+              "composition_v1_lowercase_subtract_0",
+              "composition_v1_percent_copy_number_0",
+              "composition_v1_percent_lowercase_0",
+              "composition_v1_percent_subtract_1",
+              "composition_v1_subtract_copy_number_2",
+              "composition_v1_subtract_lowercase_0",
+              "composition_v1_subtract_lowercase_2"
+            ]
+          }
+        }
+      },
+      "type_rule": {
+        "counts": {
+          "n": 144,
+          "correct": 118,
+          "valid": 138,
+          "route_fields_correct": 240,
+          "route_all_correct": 100,
+          "field_correct": 260,
+          "field_structural": 282,
+          "output_tokens": 4086,
+          "input_tokens": 46314,
+          "generation_caps": 0
+        },
+        "paired": {
+          "oracle": {
+            "fixes": [
+              "composition_v1_copy_number_add_0",
+              "composition_v1_copy_number_lowercase_3",
+              "composition_v1_copy_number_percent_0"
+            ],
+            "harms": [
+              "composition_v1_copy_number_subtract_1",
+              "composition_v1_percent_copy_number_0"
+            ]
+          },
+          "trained_shared": {
+            "fixes": [
+              "composition_v1_copy_number_add_1",
+              "composition_v1_copy_number_percent_0",
+              "composition_v1_date_iso_subtract_1",
+              "composition_v1_date_iso_subtract_2",
+              "composition_v1_lowercase_lowercase_2",
+              "composition_v1_lowercase_subtract_2",
+              "composition_v1_percent_add_2",
+              "composition_v1_percent_date_iso_3",
+              "composition_v1_percent_subtract_3",
+              "composition_v1_subtract_add_1",
+              "composition_v1_subtract_date_iso_1",
+              "composition_v1_subtract_subtract_1"
+            ],
+            "harms": [
+              "composition_v1_add_date_iso_2",
+              "composition_v1_add_percent_2",
+              "composition_v1_copy_number_subtract_2",
+              "composition_v1_percent_copy_number_0",
+              "composition_v1_percent_subtract_1",
+              "composition_v1_subtract_copy_number_2"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "binding": {
+    "routing": {
+      "classification": {
+        "oracle": {
+          "n": 288,
+          "correct": 288,
+          "macro_f1": 0.6666666666666666,
+          "confusion": [
+            [
+              144,
+              0,
+              0
+            ],
+            [
+              0,
+              144,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class_f1": [
+            1.0,
+            1.0,
+            0.0
+          ]
+        },
+        "bag": {
+          "n": 288,
+          "correct": 144,
+          "macro_f1": 0.3274274028629857,
+          "confusion": [
+            [
+              53,
+              91,
+              0
+            ],
+            [
+              53,
+              91,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class_f1": [
+            0.424,
+            0.558282208588957,
+            0.0
+          ]
+        },
+        "contextual": {
+          "n": 288,
+          "correct": 215,
+          "macro_f1": 0.4860830165990251,
+          "confusion": [
+            [
+              71,
+              73,
+              0
+            ],
+            [
+              0,
+              144,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class_f1": [
+            0.6604651162790698,
+            0.7977839335180056,
+            0.0
+          ]
+        },
+        "type_rule": {
+          "n": 288,
+          "correct": 144,
+          "macro_f1": 0.2222222222222222,
+          "confusion": [
+            [
+              0,
+              144,
+              0
+            ],
+            [
+              0,
+              144,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class_f1": [
+            0.0,
+            0.6666666666666666,
+            0.0
+          ]
+        }
+      },
+      "feature_seconds": {
+        "bag": 0.6886457563377917,
+        "contextual": 7.328840056434274
+      }
+    },
+    "routes": {
+      "oracle": {
+        "counts": {
+          "n": 144,
+          "correct": 135,
+          "valid": 144,
+          "route_fields_correct": 288,
+          "route_all_correct": 144,
+          "field_correct": 279,
+          "field_structural": 288,
+          "output_tokens": 2692,
+          "input_tokens": 32588,
+          "generation_caps": 0
+        },
+        "paired": {
+          "oracle": {
+            "fixes": [],
+            "harms": []
+          },
+          "trained_shared": {
+            "fixes": [
+              "binding_v1_controlled_v1_DEV_00_00_add_1",
+              "binding_v1_controlled_v1_DEV_00_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_05_add_1",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_00_percent_1",
+              "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_03_add_1",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_03_percent_1",
+              "binding_v1_controlled_v1_DEV_02_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_05_add_1",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_05_percent_0",
+              "binding_v1_controlled_v1_DEV_02_05_percent_1",
+              "binding_v1_controlled_v1_DEV_04_01_percent_0",
+              "binding_v1_controlled_v1_DEV_04_01_percent_1",
+              "binding_v1_controlled_v1_DEV_04_02_add_1",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_05_add_1",
+              "binding_v1_controlled_v1_DEV_06_00_percent_0",
+              "binding_v1_controlled_v1_DEV_06_04_add_1",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_05_percent_1"
+            ],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_00_02_percent_1",
+              "binding_v1_controlled_v1_DEV_00_05_percent_0",
+              "binding_v1_controlled_v1_DEV_06_00_percent_1"
+            ]
+          }
+        }
+      },
+      "bag": {
+        "counts": {
+          "n": 144,
+          "correct": 99,
+          "valid": 141,
+          "route_fields_correct": 144,
+          "route_all_correct": 9,
+          "field_correct": 243,
+          "field_structural": 285,
+          "output_tokens": 2701,
+          "input_tokens": 32588,
+          "generation_caps": 0
+        },
+        "paired": {
+          "oracle": {
+            "fixes": [],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_00_00_percent_0",
+              "binding_v1_controlled_v1_DEV_00_00_percent_1",
+              "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_01_percent_0",
+              "binding_v1_controlled_v1_DEV_00_01_percent_1",
+              "binding_v1_controlled_v1_DEV_00_02_percent_0",
+              "binding_v1_controlled_v1_DEV_00_03_percent_0",
+              "binding_v1_controlled_v1_DEV_00_03_percent_1",
+              "binding_v1_controlled_v1_DEV_00_04_percent_0",
+              "binding_v1_controlled_v1_DEV_00_04_percent_1",
+              "binding_v1_controlled_v1_DEV_00_05_add_1",
+              "binding_v1_controlled_v1_DEV_02_00_percent_0",
+              "binding_v1_controlled_v1_DEV_02_00_percent_1",
+              "binding_v1_controlled_v1_DEV_02_01_percent_1",
+              "binding_v1_controlled_v1_DEV_02_03_percent_0",
+              "binding_v1_controlled_v1_DEV_02_03_percent_1",
+              "binding_v1_controlled_v1_DEV_02_04_percent_0",
+              "binding_v1_controlled_v1_DEV_02_04_percent_1",
+              "binding_v1_controlled_v1_DEV_02_05_percent_0",
+              "binding_v1_controlled_v1_DEV_02_05_percent_1",
+              "binding_v1_controlled_v1_DEV_04_00_percent_0",
+              "binding_v1_controlled_v1_DEV_04_00_percent_1",
+              "binding_v1_controlled_v1_DEV_04_02_add_1",
+              "binding_v1_controlled_v1_DEV_04_02_percent_1",
+              "binding_v1_controlled_v1_DEV_04_03_percent_0",
+              "binding_v1_controlled_v1_DEV_04_03_percent_1",
+              "binding_v1_controlled_v1_DEV_04_04_percent_0",
+              "binding_v1_controlled_v1_DEV_04_04_percent_1",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_00_percent_0",
+              "binding_v1_controlled_v1_DEV_06_02_percent_0",
+              "binding_v1_controlled_v1_DEV_06_02_percent_1",
+              "binding_v1_controlled_v1_DEV_06_03_percent_0",
+              "binding_v1_controlled_v1_DEV_06_03_percent_1",
+              "binding_v1_controlled_v1_DEV_06_05_percent_0",
+              "binding_v1_controlled_v1_DEV_06_05_percent_1"
+            ]
+          },
+          "trained_shared": {
+            "fixes": [
+              "binding_v1_controlled_v1_DEV_00_00_add_1",
+              "binding_v1_controlled_v1_DEV_00_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_03_add_1",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_05_add_1",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_01_percent_0",
+              "binding_v1_controlled_v1_DEV_04_01_percent_1",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_05_add_1",
+              "binding_v1_controlled_v1_DEV_06_04_add_1",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_1"
+            ],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_00_00_percent_0",
+              "binding_v1_controlled_v1_DEV_00_00_percent_1",
+              "binding_v1_controlled_v1_DEV_00_01_percent_0",
+              "binding_v1_controlled_v1_DEV_00_01_percent_1",
+              "binding_v1_controlled_v1_DEV_00_02_percent_0",
+              "binding_v1_controlled_v1_DEV_00_02_percent_1",
+              "binding_v1_controlled_v1_DEV_00_03_percent_0",
+              "binding_v1_controlled_v1_DEV_00_03_percent_1",
+              "binding_v1_controlled_v1_DEV_00_04_percent_0",
+              "binding_v1_controlled_v1_DEV_00_04_percent_1",
+              "binding_v1_controlled_v1_DEV_00_05_percent_0",
+              "binding_v1_controlled_v1_DEV_02_00_percent_0",
+              "binding_v1_controlled_v1_DEV_02_01_percent_1",
+              "binding_v1_controlled_v1_DEV_02_03_percent_0",
+              "binding_v1_controlled_v1_DEV_02_04_percent_0",
+              "binding_v1_controlled_v1_DEV_02_04_percent_1",
+              "binding_v1_controlled_v1_DEV_04_00_percent_0",
+              "binding_v1_controlled_v1_DEV_04_00_percent_1",
+              "binding_v1_controlled_v1_DEV_04_02_percent_1",
+              "binding_v1_controlled_v1_DEV_04_03_percent_0",
+              "binding_v1_controlled_v1_DEV_04_03_percent_1",
+              "binding_v1_controlled_v1_DEV_04_04_percent_0",
+              "binding_v1_controlled_v1_DEV_04_04_percent_1",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_00_percent_1",
+              "binding_v1_controlled_v1_DEV_06_02_percent_0",
+              "binding_v1_controlled_v1_DEV_06_02_percent_1",
+              "binding_v1_controlled_v1_DEV_06_03_percent_0",
+              "binding_v1_controlled_v1_DEV_06_03_percent_1",
+              "binding_v1_controlled_v1_DEV_06_05_percent_0"
+            ]
+          }
+        }
+      },
+      "contextual": {
+        "counts": {
+          "n": 144,
+          "correct": 134,
+          "valid": 144,
+          "route_fields_correct": 215,
+          "route_all_correct": 71,
+          "field_correct": 278,
+          "field_structural": 288,
+          "output_tokens": 2692,
+          "input_tokens": 32588,
+          "generation_caps": 0
+        },
+        "paired": {
+          "oracle": {
+            "fixes": [],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_00_01_subtract_1"
+            ]
+          },
+          "trained_shared": {
+            "fixes": [
+              "binding_v1_controlled_v1_DEV_00_00_add_1",
+              "binding_v1_controlled_v1_DEV_00_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_05_add_1",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_00_percent_1",
+              "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_03_add_1",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_03_percent_1",
+              "binding_v1_controlled_v1_DEV_02_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_05_add_1",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_05_percent_0",
+              "binding_v1_controlled_v1_DEV_02_05_percent_1",
+              "binding_v1_controlled_v1_DEV_04_01_percent_0",
+              "binding_v1_controlled_v1_DEV_04_01_percent_1",
+              "binding_v1_controlled_v1_DEV_04_02_add_1",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_05_add_1",
+              "binding_v1_controlled_v1_DEV_06_00_percent_0",
+              "binding_v1_controlled_v1_DEV_06_04_add_1",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_05_percent_1"
+            ],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_00_02_percent_1",
+              "binding_v1_controlled_v1_DEV_00_05_percent_0",
+              "binding_v1_controlled_v1_DEV_06_00_percent_1"
+            ]
+          }
+        }
+      },
+      "type_rule": {
+        "counts": {
+          "n": 144,
+          "correct": 132,
+          "valid": 144,
+          "route_fields_correct": 144,
+          "route_all_correct": 0,
+          "field_correct": 276,
+          "field_structural": 288,
+          "output_tokens": 2692,
+          "input_tokens": 32588,
+          "generation_caps": 0
+        },
+        "paired": {
+          "oracle": {
+            "fixes": [],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_05_add_1",
+              "binding_v1_controlled_v1_DEV_04_02_add_1"
+            ]
+          },
+          "trained_shared": {
+            "fixes": [
+              "binding_v1_controlled_v1_DEV_00_00_add_1",
+              "binding_v1_controlled_v1_DEV_00_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_00_percent_1",
+              "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_03_add_1",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_03_percent_1",
+              "binding_v1_controlled_v1_DEV_02_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_05_add_1",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_05_percent_0",
+              "binding_v1_controlled_v1_DEV_02_05_percent_1",
+              "binding_v1_controlled_v1_DEV_04_01_percent_0",
+              "binding_v1_controlled_v1_DEV_04_01_percent_1",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_05_add_1",
+              "binding_v1_controlled_v1_DEV_06_00_percent_0",
+              "binding_v1_controlled_v1_DEV_06_04_add_1",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_05_percent_1"
+            ],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_00_02_percent_1",
+              "binding_v1_controlled_v1_DEV_00_05_percent_0",
+              "binding_v1_controlled_v1_DEV_06_00_percent_1"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

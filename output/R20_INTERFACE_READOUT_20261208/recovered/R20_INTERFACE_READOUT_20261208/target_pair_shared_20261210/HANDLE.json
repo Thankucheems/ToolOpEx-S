@@ -1,0 +1,32 @@
+{
+  "name": "target_pair_shared_20261210",
+  "pid": 2821017,
+  "start_ticks": "249830023",
+  "uid": 1007,
+  "gpu_index": "1",
+  "gpu_uuid": "GPU_c17092ac6f",
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "-m",
+    "opex.eval_controlled_adapter",
+    "--model",
+    "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+    "--checkpoint",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+    "--experts",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_shared_20261210/checkpoint_432.pt",
+    "--data",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/controlled_ops_v1_0ff9a2a112d2",
+    "--local-composition-data",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/composition_v1_2627d4561f4b/DEV_COMPOSITION.jsonl",
+    "--local-binding-data",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/binding_v1_c750e5bb0f3e/DEV_BINDING.jsonl",
+    "--single-modes",
+    "planned",
+    "--local-modes",
+    "target_planned",
+    "--out",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R20_INTERFACE_READOUT_20261208/target_pair_shared_20261210"
+  ],
+  "run_id": "R20_INTERFACE_READOUT_20261208"
+}

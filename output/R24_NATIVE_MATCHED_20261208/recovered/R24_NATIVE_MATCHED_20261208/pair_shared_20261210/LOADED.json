@@ -1,0 +1,13 @@
+{
+  "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+  "experts_sha256": "949b9bd0892329463cef72ddbf07e759a800fb73a5bf0426fb4a0fc773feb3f4",
+  "data_sha256": "4cfba35206875a1bb9b5896c9d4d0b755d3b3b1050d4edac9f3da26ff8a097d0",
+  "panel_sha256": "4716a1264dde2e3e6b412a41b97275fd4a128325bedcedda86883ede8387b069",
+  "reference_sha256": "5ceb035bc0d1005406cdb8db95affd4baa225cff096b6a4614261bf6be38eb69",
+  "device": "1",
+  "trainable_parameters": 0,
+  "grouping": "shared",
+  "type_routing": true,
+  "modes": "adapted",
+  "oracle": "Gold keys only in oracle plan; no gold values/labels in tokenized input"
+}

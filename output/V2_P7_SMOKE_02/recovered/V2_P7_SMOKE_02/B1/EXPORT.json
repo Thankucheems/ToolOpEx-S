@@ -1,0 +1,6 @@
+{
+  "adapter/README.md": "761b637773c4dbf37c20857935f0b16da9f20b2c5f796c81880ca4f96445929d",
+  "adapter/adapter_config.json": "86fa560de2c2763819d9ffcb545baad37a530f03f5859ac016e99eb42df4a93d",
+  "adapter/adapter_model.safetensors": "0ddc79aed4d74cb3751b87dee83ee1649cba1ee552aeb1dae546f347d1d674f4",
+  "extra.pt": "b2d990037d4e88a9688020e39b68fa6fb1b69407badae417395d6b602c1d0edd"
+}

@@ -1,0 +1,202 @@
+{
+  "validation": [
+    {
+      "step": 360,
+      "scores": {
+        "all": {
+          "n": 288,
+          "strict_correct": 263,
+          "caps": 0
+        },
+        "copy_number": {
+          "n": 24,
+          "strict_correct": 24,
+          "caps": 0
+        },
+        "add": {
+          "n": 24,
+          "strict_correct": 24,
+          "caps": 0
+        },
+        "subtract": {
+          "n": 24,
+          "strict_correct": 21,
+          "caps": 0
+        },
+        "percent": {
+          "n": 24,
+          "strict_correct": 24,
+          "caps": 0
+        },
+        "date_iso": {
+          "n": 24,
+          "strict_correct": 24,
+          "caps": 0
+        },
+        "lowercase": {
+          "n": 24,
+          "strict_correct": 10,
+          "caps": 0
+        },
+        "text": {
+          "n": 24,
+          "strict_correct": 24,
+          "caps": 0
+        },
+        "api_numeric": {
+          "n": 24,
+          "strict_correct": 24,
+          "caps": 0
+        },
+        "schema_add": {
+          "n": 9,
+          "strict_correct": 9,
+          "caps": 0
+        },
+        "schema_copy_number": {
+          "n": 18,
+          "strict_correct": 18,
+          "caps": 0
+        },
+        "schema_subtract": {
+          "n": 9,
+          "strict_correct": 9,
+          "caps": 0
+        },
+        "schema_percent": {
+          "n": 6,
+          "strict_correct": 6,
+          "caps": 0
+        },
+        "schema_copy_decimal": {
+          "n": 6,
+          "strict_correct": 6,
+          "caps": 0
+        },
+        "schema_lowercase": {
+          "n": 12,
+          "strict_correct": 4,
+          "caps": 0
+        },
+        "schema_copy_text": {
+          "n": 12,
+          "strict_correct": 12,
+          "caps": 0
+        },
+        "schema_date_iso": {
+          "n": 12,
+          "strict_correct": 12,
+          "caps": 0
+        },
+        "schema_copy_date": {
+          "n": 12,
+          "strict_correct": 12,
+          "caps": 0
+        }
+      }
+    },
+    {
+      "step": 720,
+      "scores": {
+        "all": {
+          "n": 288,
+          "strict_correct": 270,
+          "caps": 0
+        },
+        "copy_number": {
+          "n": 24,
+          "strict_correct": 24,
+          "caps": 0
+        },
+        "add": {
+          "n": 24,
+          "strict_correct": 24,
+          "caps": 0
+        },
+        "subtract": {
+          "n": 24,
+          "strict_correct": 22,
+          "caps": 0
+        },
+        "percent": {
+          "n": 24,
+          "strict_correct": 24,
+          "caps": 0
+        },
+        "date_iso": {
+          "n": 24,
+          "strict_correct": 24,
+          "caps": 0
+        },
+        "lowercase": {
+          "n": 24,
+          "strict_correct": 14,
+          "caps": 0
+        },
+        "text": {
+          "n": 24,
+          "strict_correct": 24,
+          "caps": 0
+        },
+        "api_numeric": {
+          "n": 24,
+          "strict_correct": 24,
+          "caps": 0
+        },
+        "schema_add": {
+          "n": 9,
+          "strict_correct": 9,
+          "caps": 0
+        },
+        "schema_copy_number": {
+          "n": 18,
+          "strict_correct": 18,
+          "caps": 0
+        },
+        "schema_subtract": {
+          "n": 9,
+          "strict_correct": 9,
+          "caps": 0
+        },
+        "schema_percent": {
+          "n": 6,
+          "strict_correct": 6,
+          "caps": 0
+        },
+        "schema_copy_decimal": {
+          "n": 6,
+          "strict_correct": 6,
+          "caps": 0
+        },
+        "schema_lowercase": {
+          "n": 12,
+          "strict_correct": 6,
+          "caps": 0
+        },
+        "schema_copy_text": {
+          "n": 12,
+          "strict_correct": 12,
+          "caps": 0
+        },
+        "schema_date_iso": {
+          "n": 12,
+          "strict_correct": 12,
+          "caps": 0
+        },
+        "schema_copy_date": {
+          "n": 12,
+          "strict_correct": 12,
+          "caps": 0
+        }
+      }
+    }
+  ],
+  "steps": 720,
+  "dev_evaluated": false,
+  "seconds": 856.2922171270475,
+  "peak_reserved_gib": 6.98046875,
+  "checkpoint_sha256": {
+    "checkpoint_360.pt": "d435758dcd560b8945db1495eae022cebe9243d46f0b8fa2eaa2da3480eb1b59",
+    "checkpoint_720.pt": "01353c9e3d9b58ee1e8957dbd4f47421346c5b449c355ee22bb482c6877dd79f"
+  }
+}

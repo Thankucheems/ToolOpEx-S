@@ -1,0 +1,43 @@
+{
+  "sha256": "7141418c3f56da6b2e89db883fb29cf0064bc288b5a396253f34b3fe4479d5c0",
+  "counts": {
+    "TRAIN": 2880,
+    "CALIB": 288,
+    "DEV": 192,
+    "SCHEMA": 84,
+    "COMPOSITION": 288,
+    "BINDING": 288,
+    "NATIVE": 135
+  },
+  "timing": {
+    "TRAIN": {
+      "bag_seconds": 4.396322397515178,
+      "contextual_seconds": 78.87750552967191
+    },
+    "CALIB": {
+      "bag_seconds": 0.4135285886004567,
+      "contextual_seconds": 7.847256417386234
+    },
+    "DEV": {
+      "bag_seconds": 0.26631701178848743,
+      "contextual_seconds": 5.207043909467757
+    },
+    "SCHEMA": {
+      "bag_seconds": 0.13611621921882033,
+      "contextual_seconds": 2.2942353701218963
+    },
+    "COMPOSITION": {
+      "bag_seconds": 0.39994437620043755,
+      "contextual_seconds": 7.777790906839073
+    },
+    "BINDING": {
+      "bag_seconds": 0.39585357066243887,
+      "contextual_seconds": 7.898472495377064
+    },
+    "NATIVE": {
+      "bag_seconds": 0.2022440661676228,
+      "contextual_seconds": 3.66375822853297
+    }
+  },
+  "peak_reserved_gib": 6.359375
+}

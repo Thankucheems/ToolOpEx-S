@@ -1,0 +1,116 @@
+{
+  "requests": 358,
+  "reviews": {
+    "a": "718e010528efde964fe43915907016fa061c5d4b446818b0e4a29624f1829726",
+    "b": "a584fb07b738d9e23a16bc56943e7cff2d9307d3a946669ba43f1d3b8319b215",
+    "c": "b7189518f3d078962af641c6718cd68a4075fd9c6e68437cf9b48ec321dcc032"
+  },
+  "summary": {
+    "B": {
+      "ambiguity": 11,
+      "leaf_agree": 37,
+      "n": 40,
+      "object_agree": 32
+    },
+    "C": {
+      "ambiguity": 17,
+      "leaf_agree": 28,
+      "n": 40,
+      "object_agree": 23
+    },
+    "decade boundary in declared range": {
+      "ambiguity": 4,
+      "both": 0,
+      "leaf_agree": 4,
+      "n": 4,
+      "object_agree": 0,
+      "op_agree": 0
+    },
+    "explicit calendar to ISO": {
+      "ambiguity": 6,
+      "both": 22,
+      "leaf_agree": 22,
+      "n": 22,
+      "object_agree": 19,
+      "op_agree": 22
+    },
+    "human exclusion": {
+      "ambiguity": 1,
+      "both": 22,
+      "leaf_agree": 22,
+      "n": 22,
+      "object_agree": 22,
+      "op_agree": 22
+    },
+    "human inclusion": {
+      "ambiguity": 0,
+      "both": 22,
+      "leaf_agree": 22,
+      "n": 22,
+      "object_agree": 21,
+      "op_agree": 22
+    },
+    "literal and local role": {
+      "ambiguity": 3,
+      "both": 40,
+      "leaf_agree": 40,
+      "n": 40,
+      "object_agree": 35,
+      "op_agree": 40
+    },
+    "literal quotation": {
+      "ambiguity": 9,
+      "both": 39,
+      "leaf_agree": 39,
+      "n": 40,
+      "object_agree": 34,
+      "op_agree": 39
+    },
+    "month boundary to ISO": {
+      "ambiguity": 0,
+      "both": 3,
+      "leaf_agree": 3,
+      "n": 3,
+      "object_agree": 3,
+      "op_agree": 3
+    },
+    "order intent": {
+      "ambiguity": 1,
+      "both": 22,
+      "leaf_agree": 22,
+      "n": 22,
+      "object_agree": 22,
+      "op_agree": 22
+    },
+    "ordered list literal": {
+      "ambiguity": 0,
+      "both": 22,
+      "leaf_agree": 22,
+      "n": 22,
+      "object_agree": 21,
+      "op_agree": 22
+    },
+    "percentage to declared decimal": {
+      "ambiguity": 2,
+      "both": 22,
+      "leaf_agree": 22,
+      "n": 22,
+      "object_agree": 20,
+      "op_agree": 22
+    },
+    "quarantine": {
+      "ambiguity": 32,
+      "leaf_agree": 4,
+      "n": 40,
+      "object_agree": 4
+    },
+    "single identifier": {
+      "ambiguity": 0,
+      "both": 22,
+      "leaf_agree": 22,
+      "n": 22,
+      "object_agree": 22,
+      "op_agree": 22
+    }
+  }
+}

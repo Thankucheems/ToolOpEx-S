@@ -1,0 +1,53 @@
+{
+  "root": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207",
+  "run_id": "R9_BINDING_20261208",
+  "gpus": [
+    "1"
+  ],
+  "minimum_free_mib": 16000,
+  "jobs": [
+    {
+      "name": "binding",
+      "gpu": "1",
+      "module": "opex.binding_probe",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R4_INPUT_MATCHED_20261208/evidence/checkpoint_432.pt",
+        "--routers",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R7_ROUTING_20261208/routing",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/binding_v1_c750e5bb0f3e/DEV_BINDING.jsonl"
+      ]
+    }
+  ],
+  "purpose": "Frozen field-role minimal pairs, equal request token bags verified on actual tokenizer",
+  "dataset_manifest_sha256": "c750e5bb0f3ebd2c991f95352f72760f609ccd00b0c1111d4b64ad2344813c30",
+  "code_path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R9_BINDING_20261208/CODE/repo",
+  "source_sha256": {
+    "repo/opex/eval_composition.py": "e52946a2b9b9f70933eeb4f5e8ec4bdfcbbf8e43920369a7410b4d4422b0bd36",
+    "repo/opex/engine.py": "d08902f5f42b11203500d309fee91045e46521d9cfd4ed981e3cf7352fb76905",
+    "repo/opex/residual_probe.py": "3cb72cee57d59720c122f7f3c5f71c929fb34db7e4686195d97248ba93deaf17",
+    "repo/opex/diagnose.py": "642334f1efda3245065f111a67a1fcca4046c2e3aef9ac81798aa2dfad16aae9",
+    "repo/opex/io_utils.py": "41e6b9232ca351089449316efbdd54a32240d9a0adbdfff77b49a89f31dab4a0",
+    "repo/opex/scoring.py": "e9ae7ff2b432587a1b6bf14121fbdda17eb732d8412e1b2562bfed84fb45420c",
+    "repo/opex/train_controlled.py": "0caba1b931092ba598770e823e3d78ebafe2f98aff04726838580decf025f472",
+    "repo/opex/supervisor.py": "bc5387befaaa8887fc6c2d7071b1542e9d63ba7fb35377b3c87a434baafb9188",
+    "repo/opex/router_probe.py": "7e987d6bc209092cd1b1c420e0f8b3eff5626d730fd11f8ab47ed5d3eaaa3e95",
+    "repo/opex/events.py": "047c35cc77c4863a422782da06137c1219876ba05c20f3fa2098b6d07786a7c7",
+    "repo/opex/binding_probe.py": "be272f273c81a89d5836786f31bd3350e0ce7cdccbe8ddff1494aac5c8bb8051",
+    "repo/opex/__init__.py": "4989a4d9cd6acbeb01c3f70572376c41a7e3d9e08c8db4b5090310c0a1c31bd4",
+    "repo/operation_pyramid/worker.py": "e2274fe7b00d59ef5c1fb4316ab8f7ad1e01a89c5879df38ba2311b8278a3355",
+    "repo/operation_pyramid/local.py": "dd73e17782d8095dbd4aa2f1e09b8c1f91a19aabd62aea9f7bd78e4eeb7d9f6c",
+    "repo/operation_pyramid/scoring.py": "0f22b61e1a3a8c015229b16785d46ae3020e8c260eed2ad7d9199a52e611dcac",
+    "repo/operation_pyramid/objective.py": "f1ff45733d6ffac8ed6b64245661f23b4d13ddb7c184a0e6065a7aeeed38c129",
+    "repo/operation_pyramid/queue.py": "7c26f9f1b04af446266a9e4a71519ef1a96f276fb4467e312a419e6b1b61d6c9",
+    "repo/operation_pyramid/taxonomy.py": "7f59c5604998d200a7f7a18104e35f09e9c7d46a6d8e3c7eac54cfa37ffe7fde",
+    "repo/operation_pyramid/runtime.py": "9d733617ee4901aece1e13bd22cf80c314ce3c607a35fa403932c759e9e39f9c",
+    "repo/operation_pyramid/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repo/operation_pyramid/items.py": "943815c21c26a304b499e1c9046904e39fa0541c1b84b7b70b4742d921ec8c9f"
+  }
+}

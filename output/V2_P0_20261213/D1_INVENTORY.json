@@ -1,0 +1,156 @@
+{
+  "counts": {
+    "CALIB": 964,
+    "TRAIN": 18321
+  },
+  "declarations": {
+    "Callable[[float], float]": 80,
+    "Dict": 98,
+    "List": 209,
+    "List[List[float]]": 116,
+    "List[List[int]]": 257,
+    "List[Tuple[float, float]]": 78,
+    "List[Union[int, float]]": 219,
+    "List[float]": 1050,
+    "List[int]": 666,
+    "List[str]": 50,
+    "bool": 27,
+    "bool, optional": 1293,
+    "float": 2961,
+    "float, optional": 449,
+    "int": 7876,
+    "int, optional": 5225,
+    "int, optional, default=100": 1,
+    "list": 393,
+    "set": 2,
+    "str": 15478,
+    "str, default='elonmusk'": 1,
+    "str, optional": 10846,
+    "str, optional, default 'London'": 4,
+    "str, optional, default='20'": 7,
+    "str, optional, default='fr-FR'": 1
+  },
+  "extra_keys": [
+    {
+      "extra": [
+        "country",
+        "lang",
+        "pageno",
+        "perpage",
+        "search"
+      ],
+      "id": "apigen:14972",
+      "partition": "TRAIN"
+    },
+    {
+      "extra": [
+        "language",
+        "q",
+        "sort"
+      ],
+      "id": "apigen:20642",
+      "partition": "TRAIN"
+    },
+    {
+      "extra": [
+        "category",
+        "country",
+        "locale",
+        "per_page"
+      ],
+      "id": "apigen:25156",
+      "partition": "TRAIN"
+    },
+    {
+      "extra": [
+        "asin",
+        "delivery",
+        "limit"
+      ],
+      "id": "apigen:25168",
+      "partition": "TRAIN"
+    },
+    {
+      "extra": [
+        "c",
+        "lat",
+        "lon"
+      ],
+      "id": "apigen:43169",
+      "partition": "TRAIN"
+    },
+    {
+      "extra": [
+        "date_posted",
+        "employment_types",
+        "remote_jobs_only"
+      ],
+      "id": "apigen:44227",
+      "partition": "TRAIN"
+    },
+    {
+      "extra": [
+        "dest",
+        "src"
+      ],
+      "id": "apigen:48306",
+      "partition": "TRAIN"
+    },
+    {
+      "extra": [
+        "date_posted",
+        "employment_types",
+        "radius"
+      ],
+      "id": "apigen:57210",
+      "partition": "TRAIN"
+    },
+    {
+      "extra": [
+        "date_posted"
+      ],
+      "id": "apigen:7753",
+      "partition": "TRAIN"
+    },
+    {
+      "extra": [
+        "asin",
+        "delivery",
+        "limit",
+        "product_condition"
+      ],
+      "id": "apigen:9748",
+      "partition": "TRAIN"
+    },
+    {
+      "extra": [
+        "country",
+        "lang",
+        "pageno",
+        "perpage",
+        "search"
+      ],
+      "id": "apigen:9917",
+      "partition": "TRAIN"
+    }
+  ],
+  "families": 2192,
+  "family_counts": {
+    "CALIB": 95,
+    "TRAIN": 2097
+  },
+  "groups": 2150,
+  "groups_calib": 87,
+  "largest_group": 502,
+  "links_across_families": {
+    "anonymous": 10,
+    "params": 16,
+    "request": 32
+  },
+  "metadata_sha256": "ca3e0495124d41658a78d22070e57af88070985b920686d0b3d7f8c4fd27cd92",
+  "n": 19285,
+  "sha256": "d3f487f622449156865ee1eed294261dcf7bcaaa3fe5dc4d67025e69660e6724",
+  "shared_signatures": 0,
+  "source": "data/CYCLE3_DATA/TRAIN.jsonl",
+  "test_content_accessed": false
+}

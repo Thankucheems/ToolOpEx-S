@@ -1,0 +1,66 @@
+{
+  "run_id": "V2_P1_INTERFACE_02",
+  "gpus": [
+    1
+  ],
+  "minimum_free_mib": 16384,
+  "numerical_amendment": "Before any benchmark: disable BF16 reduced precision reductions and TF32 from initialization for all arms. Same 3% RMS bound. Previous BF16 peak 7334 MiB; no FP32 full-model pass here. B0 reload sequentially.",
+  "purpose": "Interface pilot, two fixed-fixture updates per arm; exact initial zero delta. Before full studies require max relative RMS <= 0.03, report all top2 and greedy disagreements, investigate each. No performance selection.",
+  "jobs": [
+    {
+      "name": "B1",
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B1"
+      ]
+    },
+    {
+      "name": "B2",
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B2"
+      ]
+    },
+    {
+      "name": "E",
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "E"
+      ]
+    },
+    {
+      "name": "I",
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "I"
+      ]
+    },
+    {
+      "name": "B0",
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "name": "semantic_20261210_head_20261208",
+  "expert": "semantic_20261210",
+  "seed": 20261208,
+  "choice": {
+    "epoch": 17,
+    "threshold": 0.05,
+    "counts": {
+      "n": 288,
+      "correct": 266,
+      "activated": 155,
+      "fixes": 42,
+      "harms": 4,
+      "shared_correct": 228,
+      "adapted_correct": 254,
+      "oracle_correct": 271
+    }
+  },
+  "counts": {
+    "TRAIN": {
+      "n": 2880,
+      "correct": 2722,
+      "activated": 1847,
+      "fixes": 619,
+      "harms": 11,
+      "shared_correct": 2114,
+      "adapted_correct": 2611,
+      "oracle_correct": 2750,
+      "class_correct": 2280
+    },
+    "CALIB": {
+      "n": 288,
+      "correct": 266,
+      "activated": 155,
+      "fixes": 42,
+      "harms": 4,
+      "shared_correct": 228,
+      "adapted_correct": 254,
+      "oracle_correct": 271,
+      "class_correct": 232
+    },
+    "DEV": {
+      "n": 192,
+      "activated": 147
+    },
+    "SCHEMA": {
+      "n": 84,
+      "activated": 33
+    },
+    "COMPOSITION": {
+      "n": 288,
+      "activated": 258
+    },
+    "BINDING": {
+      "n": 288,
+      "activated": 275
+    },
+    "NATIVE": {
+      "n": 135,
+      "activated": 17
+    },
+    "FRESH": {
+      "n": 192,
+      "activated": 74
+    }
+  },
+  "parameters": 9219,
+  "checkpoint_sha256": "35b7fecd86dd50dc1eda53a8cb97ca5e4ffd96dac8188a4f83434250575ea98f",
+  "predictions_sha256": "8ef9caf308689c08f8ec65d92b75f4d13b5314c4f64e81eca99e12d94b000ac5"
+}

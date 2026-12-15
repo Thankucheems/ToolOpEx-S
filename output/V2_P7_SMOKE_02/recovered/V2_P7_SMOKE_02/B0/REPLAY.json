@@ -1,0 +1,26 @@
+{
+  "checkpoints": {
+    "initial": "972be202f6e27608859dab86367ed772ed061f0ac57d5ca31f55dbf24a2300bf",
+    "step2": "1df8016379b5b4449104ad94c978ff7902a4595dde2c7c80b6ae3e2181c2ef16"
+  },
+  "compared": [
+    "step",
+    "lr",
+    "loss",
+    "ce",
+    "balance",
+    "op",
+    "grad_norm",
+    "ids",
+    "prompt_tokens",
+    "answer_tokens",
+    "padded_tokens",
+    "topk_by_layer",
+    "micro",
+    "grad",
+    "post",
+    "adam",
+    "rng"
+  ],
+  "passed": true
+}

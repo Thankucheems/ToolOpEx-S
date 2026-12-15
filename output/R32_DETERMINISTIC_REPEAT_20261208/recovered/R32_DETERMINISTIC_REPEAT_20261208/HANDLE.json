@@ -1,0 +1,10 @@
+{
+  "run_id": "R32_DETERMINISTIC_REPEAT_20261208",
+  "pid": 1810590,
+  "start_ticks": "256970503",
+  "uid": 1007,
+  "gpus": [
+    "1",
+    "0"
+  ]
+}

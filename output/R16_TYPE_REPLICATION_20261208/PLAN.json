@@ -1,0 +1,184 @@
+{
+  "root": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207",
+  "run_id": "R16_TYPE_REPLICATION_20261208",
+  "gpus": [
+    "1",
+    "0"
+  ],
+  "minimum_free_mib": 16000,
+  "jobs": [
+    {
+      "name": "type_20261208",
+      "gpu": "1",
+      "module": "opex.train_controlled",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/controlled_ops_v1_0ff9a2a112d2",
+        "--input",
+        "evidence",
+        "--expert-form",
+        "constant",
+        "--grouping",
+        "type",
+        "--seed",
+        "20261208",
+        "--lr",
+        "3e-5",
+        "--calib-only"
+      ]
+    },
+    {
+      "name": "semantic_20261209",
+      "gpu": "0",
+      "module": "opex.train_controlled",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/controlled_ops_v1_0ff9a2a112d2",
+        "--input",
+        "evidence",
+        "--expert-form",
+        "constant",
+        "--grouping",
+        "semantic",
+        "--seed",
+        "20261209",
+        "--lr",
+        "3e-5",
+        "--calib-only"
+      ]
+    },
+    {
+      "name": "shared_20261209",
+      "gpu": "1",
+      "module": "opex.train_controlled",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/controlled_ops_v1_0ff9a2a112d2",
+        "--input",
+        "evidence",
+        "--expert-form",
+        "constant",
+        "--grouping",
+        "shared",
+        "--seed",
+        "20261209",
+        "--lr",
+        "3e-5",
+        "--calib-only"
+      ]
+    },
+    {
+      "name": "type_20261209",
+      "gpu": "0",
+      "module": "opex.train_controlled",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/controlled_ops_v1_0ff9a2a112d2",
+        "--input",
+        "evidence",
+        "--expert-form",
+        "constant",
+        "--grouping",
+        "type",
+        "--seed",
+        "20261209",
+        "--lr",
+        "3e-5",
+        "--calib-only"
+      ]
+    },
+    {
+      "name": "semantic_20261210",
+      "gpu": "1",
+      "module": "opex.train_controlled",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/controlled_ops_v1_0ff9a2a112d2",
+        "--input",
+        "evidence",
+        "--expert-form",
+        "constant",
+        "--grouping",
+        "semantic",
+        "--seed",
+        "20261210",
+        "--lr",
+        "3e-5",
+        "--calib-only"
+      ]
+    },
+    {
+      "name": "shared_20261210",
+      "gpu": "0",
+      "module": "opex.train_controlled",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/controlled_ops_v1_0ff9a2a112d2",
+        "--input",
+        "evidence",
+        "--expert-form",
+        "constant",
+        "--grouping",
+        "shared",
+        "--seed",
+        "20261210",
+        "--lr",
+        "3e-5",
+        "--calib-only"
+      ]
+    },
+    {
+      "name": "type_20261210",
+      "gpu": "1",
+      "module": "opex.train_controlled",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/controlled_ops_v1_0ff9a2a112d2",
+        "--input",
+        "evidence",
+        "--expert-form",
+        "constant",
+        "--grouping",
+        "type",
+        "--seed",
+        "20261210",
+        "--lr",
+        "3e-5",
+        "--calib-only"
+      ]
+    }
+  ],
+  "reuse": {
+    "semantic_20261208": "R8_CONSTANT_20261208/semantic",
+    "shared_20261208": "R8_CONSTANT_20261208/shared"
+  },
+  "purpose": "Three paired training orders; fixed final432 lr3e-5; CALIB monitoring only, all seeds reported"
+}

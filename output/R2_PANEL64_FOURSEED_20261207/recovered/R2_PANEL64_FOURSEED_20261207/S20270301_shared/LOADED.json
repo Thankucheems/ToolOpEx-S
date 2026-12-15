@@ -1,0 +1,14 @@
+{
+  "checkpoint": "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270301_shared/checkpoint_final.pt",
+  "checkpoint_sha256": "fd18cd9ecac38a30bb982d5a3196e1092f8e298f6f8e7532d5963d923f94cc50",
+  "model": "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+  "torch": "2.9.1+cu128",
+  "python": "3.13.9",
+  "transformers": "5.0.0",
+  "cuda": "12.8",
+  "dtype": "torch.bfloat16",
+  "trainable_parameters": 68771850,
+  "attention_implementation": "sdpa",
+  "cuda_visible_devices": "1",
+  "memory_allocated": 6701114880
+}

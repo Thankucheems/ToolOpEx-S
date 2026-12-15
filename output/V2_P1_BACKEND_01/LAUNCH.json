@@ -1,0 +1,9 @@
+{
+  "gpus": [
+    1
+  ],
+  "pid": 1010046,
+  "run_id": "V2_P1_BACKEND_01",
+  "start_ticks": "298700423",
+  "uid": 1007
+}

@@ -1,0 +1,174 @@
+{
+  "final": {
+    "planned": {
+      "n": 144,
+      "raw_typed_exact": 137,
+      "raw_semantic": 137,
+      "valid": 144
+    },
+    "planned/copy_number": {
+      "n": 24,
+      "raw_typed_exact": 24,
+      "raw_semantic": 24,
+      "valid": 24
+    },
+    "shared": {
+      "n": 144,
+      "raw_typed_exact": 95,
+      "raw_semantic": 95,
+      "valid": 115
+    },
+    "shared/copy_number": {
+      "n": 24,
+      "raw_typed_exact": 24,
+      "raw_semantic": 24,
+      "valid": 24
+    },
+    "swapped": {
+      "n": 144,
+      "raw_typed_exact": 95,
+      "raw_semantic": 95,
+      "valid": 115
+    },
+    "swapped/copy_number": {
+      "n": 24,
+      "raw_typed_exact": 24,
+      "raw_semantic": 24,
+      "valid": 24
+    },
+    "no_prefix": {
+      "n": 144,
+      "raw_typed_exact": 97,
+      "raw_semantic": 97,
+      "valid": 118
+    },
+    "no_prefix/copy_number": {
+      "n": 24,
+      "raw_typed_exact": 24,
+      "raw_semantic": 24,
+      "valid": 24
+    },
+    "planned/add": {
+      "n": 24,
+      "raw_typed_exact": 24,
+      "raw_semantic": 24,
+      "valid": 24
+    },
+    "shared/add": {
+      "n": 24,
+      "raw_typed_exact": 21,
+      "raw_semantic": 21,
+      "valid": 21
+    },
+    "swapped/add": {
+      "n": 24,
+      "raw_typed_exact": 21,
+      "raw_semantic": 21,
+      "valid": 21
+    },
+    "no_prefix/add": {
+      "n": 24,
+      "raw_typed_exact": 21,
+      "raw_semantic": 21,
+      "valid": 21
+    },
+    "planned/subtract": {
+      "n": 24,
+      "raw_typed_exact": 22,
+      "raw_semantic": 22,
+      "valid": 24
+    },
+    "shared/subtract": {
+      "n": 24,
+      "raw_typed_exact": 7,
+      "raw_semantic": 7,
+      "valid": 11
+    },
+    "swapped/subtract": {
+      "n": 24,
+      "raw_typed_exact": 7,
+      "raw_semantic": 7,
+      "valid": 11
+    },
+    "no_prefix/subtract": {
+      "n": 24,
+      "raw_typed_exact": 9,
+      "raw_semantic": 9,
+      "valid": 14
+    },
+    "planned/percent": {
+      "n": 24,
+      "raw_typed_exact": 24,
+      "raw_semantic": 24,
+      "valid": 24
+    },
+    "shared/percent": {
+      "n": 24,
+      "raw_typed_exact": 11,
+      "raw_semantic": 11,
+      "valid": 11
+    },
+    "swapped/percent": {
+      "n": 24,
+      "raw_typed_exact": 11,
+      "raw_semantic": 11,
+      "valid": 11
+    },
+    "no_prefix/percent": {
+      "n": 24,
+      "raw_typed_exact": 11,
+      "raw_semantic": 11,
+      "valid": 11
+    },
+    "planned/date_iso": {
+      "n": 24,
+      "raw_typed_exact": 24,
+      "raw_semantic": 24,
+      "valid": 24
+    },
+    "shared/date_iso": {
+      "n": 24,
+      "raw_typed_exact": 24,
+      "raw_semantic": 24,
+      "valid": 24
+    },
+    "swapped/date_iso": {
+      "n": 24,
+      "raw_typed_exact": 24,
+      "raw_semantic": 24,
+      "valid": 24
+    },
+    "no_prefix/date_iso": {
+      "n": 24,
+      "raw_typed_exact": 24,
+      "raw_semantic": 24,
+      "valid": 24
+    },
+    "planned/lowercase": {
+      "n": 24,
+      "raw_typed_exact": 19,
+      "raw_semantic": 19,
+      "valid": 24
+    },
+    "shared/lowercase": {
+      "n": 24,
+      "raw_typed_exact": 8,
+      "raw_semantic": 8,
+      "valid": 24
+    },
+    "swapped/lowercase": {
+      "n": 24,
+      "raw_typed_exact": 8,
+      "raw_semantic": 8,
+      "valid": 24
+    },
+    "no_prefix/lowercase": {
+      "n": 24,
+      "raw_typed_exact": 8,
+      "raw_semantic": 8,
+      "valid": 24
+    }
+  },
+  "seconds": 721.3811710719019,
+  "peak_reserved_gib": 6.31640625
+}

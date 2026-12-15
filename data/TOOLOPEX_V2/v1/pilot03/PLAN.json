@@ -1,0 +1,26 @@
+{
+  "files": {
+    "data/TOOLOPEX_V2/v1/language_train/revised/a.tsv": "4944a43f452f8e277492bc269593b8afc043e876229277a937c4e25778ba4919",
+    "data/TOOLOPEX_V2/v1/language_train/revised/b.tsv": "f1e596080aa9945cfbac31a7003722c33f86c1f96ede35afef8268920ef20039",
+    "data/TOOLOPEX_V2/v1/language_train/revised/c.tsv": "ab18b7d26c5088f87e4b145e0a35c8d02aec50d531162094e19b93d9182162a2",
+    "data/TOOLOPEX_V2/v1/pilot03/blind/r00.jsonl": "b932cba4dcff0ff9c3df6a641254a7dae2d85698d9abf1119ad8d24e08bd3423",
+    "data/TOOLOPEX_V2/v1/pilot03/blind/r01.jsonl": "3f19dfc71cb22b94d62766f4c2b0094e54e568cf2340152fe5f4cfb03fff9182",
+    "data/TOOLOPEX_V2/v1/pilot03/blind/r02.jsonl": "a16bb1875becc3bf0017347d8758448546a3357886ccf96238798b0d8bf9cceb",
+    "data/TOOLOPEX_V2/v1/pilot03/blind/r03.jsonl": "ea06981154f7017ef1c602eedd27859ae2f0ebec6b3a6fc07afb0271b57f08c5",
+    "data/TOOLOPEX_V2/v1/pilot03/blind/r04.jsonl": "5de866f13da18035d06c32b6c6963aeb547d54a0a352cb0df9635697bdf3cb59",
+    "data/TOOLOPEX_V2/v1/pilot03/blind/r05.jsonl": "7e438d7f807e2618e7b0612298a1c72790b631195041135c1348c8108006b6ae",
+    "data/TOOLOPEX_V2/v1/pilot03/blind/r06.jsonl": "2d1b85bf08cb9d37bd63cf8549cb8b32baa6659c7309c6df61dd19003397c4e7",
+    "data/TOOLOPEX_V2/v1/pilot03/blind/r07.jsonl": "c670ad4b22b1c6cc058e51c2fcc3970b85f47fc63cff061f58efae1e8fbf283d",
+    "data/TOOLOPEX_V2/v1/pilot03/blind/r08.jsonl": "4d7a12c4ec39a48add23f2bdd884ff4b403e9323be667e64897857a977c5c99c",
+    "data/TOOLOPEX_V2/v1/pilot03/blind/r09.jsonl": "707cf3e5f32a684340b9c7734a32c2f7c9099ade9b2e9c2e03a0a9e7910368ff",
+    "data/TOOLOPEX_V2/v1/pilot03/private.jsonl": "2e2c1640c2079fe7cf16837b685041bd047b7bbb0ace0ac8ab8bb7319322d0e0",
+    "repo/opex_v2/blueprints.py": "958627051e704fa2890bc99655f05b2cae0b05214895538c7467a3cf17971ae4",
+    "repo/opex_v2/language.py": "3e4981d344498f689e3079e70877e696ad19202b31a01e7c9a97cb8638e89fd2",
+    "repo/opex_v2/pilot.py": "40455faa863e8c705178b165ca36e3138f2a76daf5547165b422fb3350a1ad6c",
+    "repo/opex_v2/release_language.py": "7a1203e7acac1f6f2c0efa8a21e2f9d018ba2fbd4ee3e4d41d3f570b27f67d9d",
+    "repo/opex_v2/scenarios.py": "33b3c5cc87452006ef3e6b0d22e5e8640916b4942bdc023f8c602cfe1427d0b0",
+    "tools/opex_v2/produce_train.py": "7c35198ded241d787bcc44b5f930f6ed26eefb2cfcc47bdd401d9861610fe49d",
+    "tools/opex_v2/training_corpus.py": "ab354b48e55055649be7bc78c83857d97e65b89d76f774b5156df9dcf82382c9"
+  },
+  "pilot": true
+}

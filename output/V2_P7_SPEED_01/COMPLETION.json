@@ -1,0 +1,52 @@
+{
+  "completion": {
+    "error": null,
+    "exit_code": 1,
+    "finished_at": 1797182851.141755,
+    "jobs": [
+      {
+        "command": [
+          "/opt/anaconda3/bin/python",
+          "-m",
+          "opex_v2.efficiency",
+          "--model",
+          "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+          "--arm",
+          "E",
+          "--data",
+          "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/training_d5cb509ae946dd03",
+          "--manifest",
+          "1686ac05638b41fb550747df857e3496df88d521cc6cb353261affc9a5f8e34e",
+          "--cap",
+          "24576",
+          "--width",
+          "1",
+          "--out",
+          "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P7_SPEED_01/E"
+        ],
+        "exit_code": 1,
+        "gpu_index": "2",
+        "gpu_uuid": "GPU_d3f789c0c0",
+        "name": "E",
+        "pid": 1630002,
+        "run_id": "V2_P7_SPEED_01",
+        "start_ticks": "299354873",
+        "uid": 1007
+      }
+    ],
+    "pid": 1629842,
+    "run_id": "V2_P7_SPEED_01",
+    "start_ticks": "299354648",
+    "uid": 1007
+  },
+  "event": "completed",
+  "launch": {
+    "gpus": [
+      2
+    ],
+    "pid": 1629842,
+    "run_id": "V2_P7_SPEED_01",
+    "start_ticks": "299354648",
+    "uid": 1007
+  }
+}

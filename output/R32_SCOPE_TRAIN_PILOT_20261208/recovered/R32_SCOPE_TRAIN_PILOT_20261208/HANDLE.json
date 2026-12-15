@@ -1,0 +1,10 @@
+{
+  "run_id": "R32_SCOPE_TRAIN_PILOT_20261208",
+  "pid": 3683166,
+  "start_ticks": "255551761",
+  "uid": 1007,
+  "gpus": [
+    "1",
+    "0"
+  ]
+}

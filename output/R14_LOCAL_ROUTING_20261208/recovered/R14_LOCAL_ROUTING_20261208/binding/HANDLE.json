@@ -1,0 +1,30 @@
+{
+  "name": "binding",
+  "pid": 2649221,
+  "start_ticks": "248408655",
+  "uid": 1007,
+  "gpu_index": "0",
+  "gpu_uuid": "GPU_94aca70534",
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "-m",
+    "opex.local_routing",
+    "--model",
+    "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+    "--checkpoint",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+    "--experts",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R8_CONSTANT_20261208/semantic/checkpoint_432.pt",
+    "--routers",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R7_ROUTING_20261208/routing",
+    "--data",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/binding_v1_c750e5bb0f3e/DEV_BINDING.jsonl",
+    "--reference",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R12_LOCAL_CONTROLS_V2_20261208/semantic_binding/PREDICTIONS.jsonl",
+    "--routing-reference",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R9_BINDING_20261208/binding/PREDICTIONS.jsonl",
+    "--out",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R14_LOCAL_ROUTING_20261208/binding"
+  ],
+  "run_id": "R14_LOCAL_ROUTING_20261208"
+}

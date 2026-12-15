@@ -1,0 +1,2813 @@
+{
+  "native": {
+    "readout": {
+      "counts": {
+        "no_prefix": {
+          "n": 64,
+          "raw": 54,
+          "semantic": 54,
+          "p1_semantic": 54,
+          "valid": 64,
+          "correct_fields": 122,
+          "caps": 0
+        },
+        "field_shared": {
+          "n": 64,
+          "raw": 54,
+          "semantic": 55,
+          "p1_semantic": 55,
+          "valid": 64,
+          "correct_fields": 119,
+          "caps": 0
+        },
+        "field_adapted": {
+          "n": 64,
+          "raw": 38,
+          "semantic": 39,
+          "p1_semantic": 39,
+          "valid": 61,
+          "correct_fields": 99,
+          "caps": 3
+        },
+        "global_shared": {
+          "n": 64,
+          "raw": 54,
+          "semantic": 54,
+          "p1_semantic": 54,
+          "valid": 64,
+          "correct_fields": 123,
+          "caps": 0
+        },
+        "global_adapted": {
+          "n": 64,
+          "raw": 47,
+          "semantic": 48,
+          "p1_semantic": 48,
+          "valid": 63,
+          "correct_fields": 113,
+          "caps": 0
+        },
+        "global_constant": {
+          "n": 64,
+          "raw": 48,
+          "semantic": 49,
+          "p1_semantic": 49,
+          "valid": 63,
+          "correct_fields": 114,
+          "caps": 0
+        },
+        "global_zero": {
+          "n": 64,
+          "raw": 48,
+          "semantic": 48,
+          "p1_semantic": 48,
+          "valid": 64,
+          "correct_fields": 118,
+          "caps": 0
+        }
+      },
+      "reference_text_replays": 192,
+      "seconds": 260.5873772217892,
+      "peak_reserved_gib": 6.353515625
+    },
+    "modes": {
+      "no_prefix": {
+        "counts": {
+          "n": 64,
+          "raw": 54,
+          "semantic": 54,
+          "p1_semantic": 54,
+          "valid": 64,
+          "caps": 0,
+          "correct_fields": 122
+        },
+        "by_schema_fields": {
+          "five_plus": {
+            "n": 10,
+            "raw": 6,
+            "semantic": 6,
+            "p1_semantic": 6,
+            "valid": 10,
+            "caps": 0,
+            "correct_fields": 27
+          },
+          "two_to_four": {
+            "n": 38,
+            "raw": 33,
+            "semantic": 33,
+            "p1_semantic": 33,
+            "valid": 38,
+            "caps": 0,
+            "correct_fields": 80
+          },
+          "one": {
+            "n": 16,
+            "raw": 15,
+            "semantic": 15,
+            "p1_semantic": 15,
+            "valid": 16,
+            "caps": 0,
+            "correct_fields": 15
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [
+              "apigen:46870"
+            ],
+            "harms": [
+              "apigen:25194"
+            ]
+          },
+          "global_shared": {
+            "fixes": [],
+            "harms": []
+          },
+          "no_prefix": {
+            "fixes": [],
+            "harms": []
+          }
+        }
+      },
+      "field_shared": {
+        "counts": {
+          "n": 64,
+          "raw": 54,
+          "semantic": 55,
+          "p1_semantic": 55,
+          "valid": 64,
+          "caps": 0,
+          "correct_fields": 119
+        },
+        "by_schema_fields": {
+          "five_plus": {
+            "n": 10,
+            "raw": 7,
+            "semantic": 7,
+            "p1_semantic": 7,
+            "valid": 10,
+            "caps": 0,
+            "correct_fields": 25
+          },
+          "two_to_four": {
+            "n": 38,
+            "raw": 32,
+            "semantic": 33,
+            "p1_semantic": 33,
+            "valid": 38,
+            "caps": 0,
+            "correct_fields": 79
+          },
+          "one": {
+            "n": 16,
+            "raw": 15,
+            "semantic": 15,
+            "p1_semantic": 15,
+            "valid": 16,
+            "caps": 0,
+            "correct_fields": 15
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [],
+            "harms": []
+          },
+          "global_shared": {
+            "fixes": [
+              "apigen:25194"
+            ],
+            "harms": [
+              "apigen:46870"
+            ]
+          },
+          "no_prefix": {
+            "fixes": [
+              "apigen:25194"
+            ],
+            "harms": [
+              "apigen:46870"
+            ]
+          }
+        }
+      },
+      "field_adapted": {
+        "counts": {
+          "n": 64,
+          "raw": 38,
+          "semantic": 39,
+          "p1_semantic": 39,
+          "valid": 61,
+          "caps": 3,
+          "correct_fields": 99
+        },
+        "by_schema_fields": {
+          "five_plus": {
+            "n": 10,
+            "raw": 1,
+            "semantic": 1,
+            "p1_semantic": 1,
+            "valid": 9,
+            "caps": 3,
+            "correct_fields": 15
+          },
+          "two_to_four": {
+            "n": 38,
+            "raw": 22,
+            "semantic": 23,
+            "p1_semantic": 23,
+            "valid": 36,
+            "caps": 0,
+            "correct_fields": 69
+          },
+          "one": {
+            "n": 16,
+            "raw": 15,
+            "semantic": 15,
+            "p1_semantic": 15,
+            "valid": 16,
+            "caps": 0,
+            "correct_fields": 15
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [
+              "apigen:46870",
+              "apigen:7210"
+            ],
+            "harms": [
+              "apigen:26725",
+              "apigen:8545",
+              "apigen:17999",
+              "apigen:38523",
+              "apigen:34018",
+              "apigen:24052",
+              "apigen:52823",
+              "apigen:15897",
+              "apigen:49933",
+              "apigen:31984",
+              "apigen:12771",
+              "apigen:25194",
+              "apigen:14957",
+              "apigen:9164",
+              "apigen:12709",
+              "apigen:15908",
+              "apigen:16166",
+              "apigen:20337"
+            ]
+          },
+          "global_shared": {
+            "fixes": [
+              "apigen:7210"
+            ],
+            "harms": [
+              "apigen:26725",
+              "apigen:8545",
+              "apigen:17999",
+              "apigen:38523",
+              "apigen:34018",
+              "apigen:24052",
+              "apigen:52823",
+              "apigen:15897",
+              "apigen:49933",
+              "apigen:31984",
+              "apigen:12771",
+              "apigen:14957",
+              "apigen:9164",
+              "apigen:12709",
+              "apigen:15908",
+              "apigen:16166",
+              "apigen:20337"
+            ]
+          },
+          "no_prefix": {
+            "fixes": [
+              "apigen:7210"
+            ],
+            "harms": [
+              "apigen:26725",
+              "apigen:8545",
+              "apigen:17999",
+              "apigen:38523",
+              "apigen:34018",
+              "apigen:24052",
+              "apigen:52823",
+              "apigen:15897",
+              "apigen:49933",
+              "apigen:31984",
+              "apigen:12771",
+              "apigen:14957",
+              "apigen:9164",
+              "apigen:12709",
+              "apigen:15908",
+              "apigen:16166",
+              "apigen:20337"
+            ]
+          }
+        }
+      },
+      "global_shared": {
+        "counts": {
+          "n": 64,
+          "raw": 54,
+          "semantic": 54,
+          "p1_semantic": 54,
+          "valid": 64,
+          "caps": 0,
+          "correct_fields": 123
+        },
+        "by_schema_fields": {
+          "five_plus": {
+            "n": 10,
+            "raw": 6,
+            "semantic": 6,
+            "p1_semantic": 6,
+            "valid": 10,
+            "caps": 0,
+            "correct_fields": 28
+          },
+          "two_to_four": {
+            "n": 38,
+            "raw": 33,
+            "semantic": 33,
+            "p1_semantic": 33,
+            "valid": 38,
+            "caps": 0,
+            "correct_fields": 80
+          },
+          "one": {
+            "n": 16,
+            "raw": 15,
+            "semantic": 15,
+            "p1_semantic": 15,
+            "valid": 16,
+            "caps": 0,
+            "correct_fields": 15
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [
+              "apigen:46870"
+            ],
+            "harms": [
+              "apigen:25194"
+            ]
+          },
+          "global_shared": {
+            "fixes": [],
+            "harms": []
+          },
+          "no_prefix": {
+            "fixes": [],
+            "harms": []
+          }
+        }
+      },
+      "global_adapted": {
+        "counts": {
+          "n": 64,
+          "raw": 47,
+          "semantic": 48,
+          "p1_semantic": 48,
+          "valid": 63,
+          "caps": 0,
+          "correct_fields": 113
+        },
+        "by_schema_fields": {
+          "five_plus": {
+            "n": 10,
+            "raw": 5,
+            "semantic": 5,
+            "p1_semantic": 5,
+            "valid": 10,
+            "caps": 0,
+            "correct_fields": 24
+          },
+          "two_to_four": {
+            "n": 38,
+            "raw": 27,
+            "semantic": 28,
+            "p1_semantic": 28,
+            "valid": 37,
+            "caps": 0,
+            "correct_fields": 74
+          },
+          "one": {
+            "n": 16,
+            "raw": 15,
+            "semantic": 15,
+            "p1_semantic": 15,
+            "valid": 16,
+            "caps": 0,
+            "correct_fields": 15
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [
+              "apigen:46870"
+            ],
+            "harms": [
+              "apigen:38523",
+              "apigen:15897",
+              "apigen:51734",
+              "apigen:49933",
+              "apigen:25194",
+              "apigen:14957",
+              "apigen:12709",
+              "apigen:20337"
+            ]
+          },
+          "global_shared": {
+            "fixes": [],
+            "harms": [
+              "apigen:38523",
+              "apigen:15897",
+              "apigen:51734",
+              "apigen:49933",
+              "apigen:14957",
+              "apigen:12709",
+              "apigen:20337"
+            ]
+          },
+          "no_prefix": {
+            "fixes": [],
+            "harms": [
+              "apigen:38523",
+              "apigen:15897",
+              "apigen:51734",
+              "apigen:49933",
+              "apigen:14957",
+              "apigen:12709",
+              "apigen:20337"
+            ]
+          }
+        }
+      },
+      "global_constant": {
+        "counts": {
+          "n": 64,
+          "raw": 48,
+          "semantic": 49,
+          "p1_semantic": 49,
+          "valid": 63,
+          "caps": 0,
+          "correct_fields": 114
+        },
+        "by_schema_fields": {
+          "five_plus": {
+            "n": 10,
+            "raw": 5,
+            "semantic": 5,
+            "p1_semantic": 5,
+            "valid": 10,
+            "caps": 0,
+            "correct_fields": 24
+          },
+          "two_to_four": {
+            "n": 38,
+            "raw": 28,
+            "semantic": 29,
+            "p1_semantic": 29,
+            "valid": 37,
+            "caps": 0,
+            "correct_fields": 75
+          },
+          "one": {
+            "n": 16,
+            "raw": 15,
+            "semantic": 15,
+            "p1_semantic": 15,
+            "valid": 16,
+            "caps": 0,
+            "correct_fields": 15
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [
+              "apigen:46870"
+            ],
+            "harms": [
+              "apigen:38523",
+              "apigen:15897",
+              "apigen:51734",
+              "apigen:49933",
+              "apigen:25194",
+              "apigen:14957",
+              "apigen:20337"
+            ]
+          },
+          "global_shared": {
+            "fixes": [],
+            "harms": [
+              "apigen:38523",
+              "apigen:15897",
+              "apigen:51734",
+              "apigen:49933",
+              "apigen:14957",
+              "apigen:20337"
+            ]
+          },
+          "no_prefix": {
+            "fixes": [],
+            "harms": [
+              "apigen:38523",
+              "apigen:15897",
+              "apigen:51734",
+              "apigen:49933",
+              "apigen:14957",
+              "apigen:20337"
+            ]
+          }
+        }
+      },
+      "global_zero": {
+        "counts": {
+          "n": 64,
+          "raw": 48,
+          "semantic": 48,
+          "p1_semantic": 48,
+          "valid": 64,
+          "caps": 0,
+          "correct_fields": 118
+        },
+        "by_schema_fields": {
+          "five_plus": {
+            "n": 10,
+            "raw": 7,
+            "semantic": 7,
+            "p1_semantic": 7,
+            "valid": 10,
+            "caps": 0,
+            "correct_fields": 27
+          },
+          "two_to_four": {
+            "n": 38,
+            "raw": 27,
+            "semantic": 27,
+            "p1_semantic": 27,
+            "valid": 38,
+            "caps": 0,
+            "correct_fields": 77
+          },
+          "one": {
+            "n": 16,
+            "raw": 14,
+            "semantic": 14,
+            "p1_semantic": 14,
+            "valid": 16,
+            "caps": 0,
+            "correct_fields": 14
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [
+              "apigen:39141",
+              "apigen:46870"
+            ],
+            "harms": [
+              "apigen:8545",
+              "apigen:17999",
+              "apigen:381",
+              "apigen:15897",
+              "apigen:51734",
+              "apigen:10754",
+              "apigen:9164",
+              "apigen:20337"
+            ]
+          },
+          "global_shared": {
+            "fixes": [
+              "apigen:39141",
+              "apigen:25194"
+            ],
+            "harms": [
+              "apigen:8545",
+              "apigen:17999",
+              "apigen:381",
+              "apigen:15897",
+              "apigen:51734",
+              "apigen:10754",
+              "apigen:9164",
+              "apigen:20337"
+            ]
+          },
+          "no_prefix": {
+            "fixes": [
+              "apigen:39141",
+              "apigen:25194"
+            ],
+            "harms": [
+              "apigen:8545",
+              "apigen:17999",
+              "apigen:381",
+              "apigen:15897",
+              "apigen:51734",
+              "apigen:10754",
+              "apigen:9164",
+              "apigen:20337"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "composition": {
+    "readout": {
+      "counts": {
+        "no_prefix": {
+          "n": 144,
+          "raw": 83,
+          "semantic": 83,
+          "p1_semantic": 83,
+          "valid": 108,
+          "correct_fields": 189,
+          "caps": 0
+        },
+        "field_shared": {
+          "n": 144,
+          "raw": 77,
+          "semantic": 77,
+          "p1_semantic": 77,
+          "valid": 118,
+          "correct_fields": 189,
+          "caps": 0
+        },
+        "field_adapted": {
+          "n": 144,
+          "raw": 104,
+          "semantic": 104,
+          "p1_semantic": 104,
+          "valid": 144,
+          "correct_fields": 243,
+          "caps": 0
+        },
+        "global_shared": {
+          "n": 144,
+          "raw": 82,
+          "semantic": 82,
+          "p1_semantic": 82,
+          "valid": 109,
+          "correct_fields": 189,
+          "caps": 0
+        },
+        "global_adapted": {
+          "n": 144,
+          "raw": 115,
+          "semantic": 115,
+          "p1_semantic": 115,
+          "valid": 144,
+          "correct_fields": 258,
+          "caps": 0
+        },
+        "global_constant": {
+          "n": 144,
+          "raw": 115,
+          "semantic": 115,
+          "p1_semantic": 115,
+          "valid": 144,
+          "correct_fields": 258,
+          "caps": 0
+        },
+        "global_zero": {
+          "n": 144,
+          "raw": 52,
+          "semantic": 52,
+          "p1_semantic": 52,
+          "valid": 113,
+          "correct_fields": 133,
+          "caps": 0
+        }
+      },
+      "reference_text_replays": 432,
+      "seconds": 717.7928940029815,
+      "peak_reserved_gib": 6.3125
+    },
+    "modes": {
+      "no_prefix": {
+        "counts": {
+          "n": 144,
+          "raw": 83,
+          "semantic": 83,
+          "p1_semantic": 83,
+          "valid": 108,
+          "caps": 0,
+          "correct_fields": 189
+        },
+        "by_schema_fields": {
+          "two_to_four": {
+            "n": 144,
+            "raw": 83,
+            "semantic": 83,
+            "p1_semantic": 83,
+            "valid": 108,
+            "caps": 0,
+            "correct_fields": 189
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [
+              "composition_v1_add_date_iso_0",
+              "composition_v1_add_date_iso_2",
+              "composition_v1_copy_number_lowercase_3",
+              "composition_v1_copy_number_percent_0",
+              "composition_v1_lowercase_copy_number_0",
+              "composition_v1_lowercase_copy_number_2",
+              "composition_v1_lowercase_date_iso_0",
+              "composition_v1_lowercase_percent_2",
+              "composition_v1_percent_copy_number_3",
+              "composition_v1_percent_date_iso_0",
+              "composition_v1_percent_date_iso_3",
+              "composition_v1_percent_lowercase_3",
+              "composition_v1_subtract_date_iso_0"
+            ],
+            "harms": [
+              "composition_v1_add_copy_number_2",
+              "composition_v1_date_iso_lowercase_2",
+              "composition_v1_lowercase_subtract_0",
+              "composition_v1_percent_subtract_3",
+              "composition_v1_subtract_add_3",
+              "composition_v1_subtract_date_iso_3",
+              "composition_v1_subtract_percent_3"
+            ]
+          },
+          "global_shared": {
+            "fixes": [
+              "composition_v1_add_copy_number_0",
+              "composition_v1_date_iso_percent_0",
+              "composition_v1_lowercase_percent_2"
+            ],
+            "harms": [
+              "composition_v1_add_add_1",
+              "composition_v1_add_percent_1"
+            ]
+          },
+          "no_prefix": {
+            "fixes": [],
+            "harms": []
+          }
+        }
+      },
+      "field_shared": {
+        "counts": {
+          "n": 144,
+          "raw": 77,
+          "semantic": 77,
+          "p1_semantic": 77,
+          "valid": 118,
+          "caps": 0,
+          "correct_fields": 189
+        },
+        "by_schema_fields": {
+          "two_to_four": {
+            "n": 144,
+            "raw": 77,
+            "semantic": 77,
+            "p1_semantic": 77,
+            "valid": 118,
+            "caps": 0,
+            "correct_fields": 189
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [],
+            "harms": []
+          },
+          "global_shared": {
+            "fixes": [
+              "composition_v1_add_copy_number_0",
+              "composition_v1_add_copy_number_2",
+              "composition_v1_date_iso_lowercase_2",
+              "composition_v1_date_iso_percent_0",
+              "composition_v1_lowercase_subtract_0",
+              "composition_v1_percent_subtract_3",
+              "composition_v1_subtract_add_3",
+              "composition_v1_subtract_date_iso_3",
+              "composition_v1_subtract_percent_3"
+            ],
+            "harms": [
+              "composition_v1_add_add_1",
+              "composition_v1_add_date_iso_0",
+              "composition_v1_add_date_iso_2",
+              "composition_v1_add_percent_1",
+              "composition_v1_copy_number_lowercase_3",
+              "composition_v1_copy_number_percent_0",
+              "composition_v1_lowercase_copy_number_0",
+              "composition_v1_lowercase_copy_number_2",
+              "composition_v1_lowercase_date_iso_0",
+              "composition_v1_percent_copy_number_3",
+              "composition_v1_percent_date_iso_0",
+              "composition_v1_percent_date_iso_3",
+              "composition_v1_percent_lowercase_3",
+              "composition_v1_subtract_date_iso_0"
+            ]
+          },
+          "no_prefix": {
+            "fixes": [
+              "composition_v1_add_copy_number_2",
+              "composition_v1_date_iso_lowercase_2",
+              "composition_v1_lowercase_subtract_0",
+              "composition_v1_percent_subtract_3",
+              "composition_v1_subtract_add_3",
+              "composition_v1_subtract_date_iso_3",
+              "composition_v1_subtract_percent_3"
+            ],
+            "harms": [
+              "composition_v1_add_date_iso_0",
+              "composition_v1_add_date_iso_2",
+              "composition_v1_copy_number_lowercase_3",
+              "composition_v1_copy_number_percent_0",
+              "composition_v1_lowercase_copy_number_0",
+              "composition_v1_lowercase_copy_number_2",
+              "composition_v1_lowercase_date_iso_0",
+              "composition_v1_lowercase_percent_2",
+              "composition_v1_percent_copy_number_3",
+              "composition_v1_percent_date_iso_0",
+              "composition_v1_percent_date_iso_3",
+              "composition_v1_percent_lowercase_3",
+              "composition_v1_subtract_date_iso_0"
+            ]
+          }
+        }
+      },
+      "field_adapted": {
+        "counts": {
+          "n": 144,
+          "raw": 104,
+          "semantic": 104,
+          "p1_semantic": 104,
+          "valid": 144,
+          "caps": 0,
+          "correct_fields": 243
+        },
+        "by_schema_fields": {
+          "two_to_four": {
+            "n": 144,
+            "raw": 104,
+            "semantic": 104,
+            "p1_semantic": 104,
+            "valid": 144,
+            "caps": 0,
+            "correct_fields": 243
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [
+              "composition_v1_add_add_1",
+              "composition_v1_add_copy_number_1",
+              "composition_v1_add_date_iso_0",
+              "composition_v1_add_date_iso_2",
+              "composition_v1_add_lowercase_2",
+              "composition_v1_add_percent_1",
+              "composition_v1_add_subtract_1",
+              "composition_v1_copy_number_lowercase_2",
+              "composition_v1_copy_number_lowercase_3",
+              "composition_v1_copy_number_percent_3",
+              "composition_v1_date_iso_add_1",
+              "composition_v1_lowercase_add_1",
+              "composition_v1_lowercase_add_2",
+              "composition_v1_lowercase_add_3",
+              "composition_v1_lowercase_copy_number_0",
+              "composition_v1_lowercase_copy_number_2",
+              "composition_v1_lowercase_copy_number_3",
+              "composition_v1_lowercase_date_iso_0",
+              "composition_v1_lowercase_lowercase_2",
+              "composition_v1_lowercase_percent_2",
+              "composition_v1_lowercase_subtract_2",
+              "composition_v1_percent_date_iso_0",
+              "composition_v1_percent_date_iso_3",
+              "composition_v1_percent_lowercase_2",
+              "composition_v1_percent_lowercase_3",
+              "composition_v1_percent_subtract_0",
+              "composition_v1_percent_subtract_1",
+              "composition_v1_subtract_add_1",
+              "composition_v1_subtract_copy_number_0",
+              "composition_v1_subtract_copy_number_1",
+              "composition_v1_subtract_copy_number_3",
+              "composition_v1_subtract_date_iso_0",
+              "composition_v1_subtract_lowercase_2",
+              "composition_v1_subtract_lowercase_3"
+            ],
+            "harms": [
+              "composition_v1_add_lowercase_1",
+              "composition_v1_copy_number_add_1",
+              "composition_v1_date_iso_add_0",
+              "composition_v1_lowercase_lowercase_1",
+              "composition_v1_percent_add_2",
+              "composition_v1_percent_copy_number_0",
+              "composition_v1_percent_copy_number_2"
+            ]
+          },
+          "global_shared": {
+            "fixes": [
+              "composition_v1_add_copy_number_0",
+              "composition_v1_add_copy_number_1",
+              "composition_v1_add_copy_number_2",
+              "composition_v1_add_lowercase_2",
+              "composition_v1_add_subtract_1",
+              "composition_v1_copy_number_lowercase_2",
+              "composition_v1_copy_number_percent_3",
+              "composition_v1_date_iso_add_1",
+              "composition_v1_date_iso_lowercase_2",
+              "composition_v1_date_iso_percent_0",
+              "composition_v1_lowercase_add_1",
+              "composition_v1_lowercase_add_2",
+              "composition_v1_lowercase_add_3",
+              "composition_v1_lowercase_copy_number_3",
+              "composition_v1_lowercase_lowercase_2",
+              "composition_v1_lowercase_percent_2",
+              "composition_v1_lowercase_subtract_0",
+              "composition_v1_lowercase_subtract_2",
+              "composition_v1_percent_lowercase_2",
+              "composition_v1_percent_subtract_0",
+              "composition_v1_percent_subtract_1",
+              "composition_v1_percent_subtract_3",
+              "composition_v1_subtract_add_1",
+              "composition_v1_subtract_add_3",
+              "composition_v1_subtract_copy_number_0",
+              "composition_v1_subtract_copy_number_1",
+              "composition_v1_subtract_copy_number_3",
+              "composition_v1_subtract_date_iso_3",
+              "composition_v1_subtract_lowercase_2",
+              "composition_v1_subtract_lowercase_3",
+              "composition_v1_subtract_percent_3"
+            ],
+            "harms": [
+              "composition_v1_add_lowercase_1",
+              "composition_v1_copy_number_add_1",
+              "composition_v1_copy_number_percent_0",
+              "composition_v1_date_iso_add_0",
+              "composition_v1_lowercase_lowercase_1",
+              "composition_v1_percent_add_2",
+              "composition_v1_percent_copy_number_0",
+              "composition_v1_percent_copy_number_2",
+              "composition_v1_percent_copy_number_3"
+            ]
+          },
+          "no_prefix": {
+            "fixes": [
+              "composition_v1_add_add_1",
+              "composition_v1_add_copy_number_1",
+              "composition_v1_add_copy_number_2",
+              "composition_v1_add_lowercase_2",
+              "composition_v1_add_percent_1",
+              "composition_v1_add_subtract_1",
+              "composition_v1_copy_number_lowercase_2",
+              "composition_v1_copy_number_percent_3",
+              "composition_v1_date_iso_add_1",
+              "composition_v1_date_iso_lowercase_2",
+              "composition_v1_lowercase_add_1",
+              "composition_v1_lowercase_add_2",
+              "composition_v1_lowercase_add_3",
+              "composition_v1_lowercase_copy_number_3",
+              "composition_v1_lowercase_lowercase_2",
+              "composition_v1_lowercase_subtract_0",
+              "composition_v1_lowercase_subtract_2",
+              "composition_v1_percent_lowercase_2",
+              "composition_v1_percent_subtract_0",
+              "composition_v1_percent_subtract_1",
+              "composition_v1_percent_subtract_3",
+              "composition_v1_subtract_add_1",
+              "composition_v1_subtract_add_3",
+              "composition_v1_subtract_copy_number_0",
+              "composition_v1_subtract_copy_number_1",
+              "composition_v1_subtract_copy_number_3",
+              "composition_v1_subtract_date_iso_3",
+              "composition_v1_subtract_lowercase_2",
+              "composition_v1_subtract_lowercase_3",
+              "composition_v1_subtract_percent_3"
+            ],
+            "harms": [
+              "composition_v1_add_lowercase_1",
+              "composition_v1_copy_number_add_1",
+              "composition_v1_copy_number_percent_0",
+              "composition_v1_date_iso_add_0",
+              "composition_v1_lowercase_lowercase_1",
+              "composition_v1_percent_add_2",
+              "composition_v1_percent_copy_number_0",
+              "composition_v1_percent_copy_number_2",
+              "composition_v1_percent_copy_number_3"
+            ]
+          }
+        }
+      },
+      "global_shared": {
+        "counts": {
+          "n": 144,
+          "raw": 82,
+          "semantic": 82,
+          "p1_semantic": 82,
+          "valid": 109,
+          "caps": 0,
+          "correct_fields": 189
+        },
+        "by_schema_fields": {
+          "two_to_four": {
+            "n": 144,
+            "raw": 82,
+            "semantic": 82,
+            "p1_semantic": 82,
+            "valid": 109,
+            "caps": 0,
+            "correct_fields": 189
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [
+              "composition_v1_add_add_1",
+              "composition_v1_add_date_iso_0",
+              "composition_v1_add_date_iso_2",
+              "composition_v1_add_percent_1",
+              "composition_v1_copy_number_lowercase_3",
+              "composition_v1_copy_number_percent_0",
+              "composition_v1_lowercase_copy_number_0",
+              "composition_v1_lowercase_copy_number_2",
+              "composition_v1_lowercase_date_iso_0",
+              "composition_v1_percent_copy_number_3",
+              "composition_v1_percent_date_iso_0",
+              "composition_v1_percent_date_iso_3",
+              "composition_v1_percent_lowercase_3",
+              "composition_v1_subtract_date_iso_0"
+            ],
+            "harms": [
+              "composition_v1_add_copy_number_0",
+              "composition_v1_add_copy_number_2",
+              "composition_v1_date_iso_lowercase_2",
+              "composition_v1_date_iso_percent_0",
+              "composition_v1_lowercase_subtract_0",
+              "composition_v1_percent_subtract_3",
+              "composition_v1_subtract_add_3",
+              "composition_v1_subtract_date_iso_3",
+              "composition_v1_subtract_percent_3"
+            ]
+          },
+          "global_shared": {
+            "fixes": [],
+            "harms": []
+          },
+          "no_prefix": {
+            "fixes": [
+              "composition_v1_add_add_1",
+              "composition_v1_add_percent_1"
+            ],
+            "harms": [
+              "composition_v1_add_copy_number_0",
+              "composition_v1_date_iso_percent_0",
+              "composition_v1_lowercase_percent_2"
+            ]
+          }
+        }
+      },
+      "global_adapted": {
+        "counts": {
+          "n": 144,
+          "raw": 115,
+          "semantic": 115,
+          "p1_semantic": 115,
+          "valid": 144,
+          "caps": 0,
+          "correct_fields": 258
+        },
+        "by_schema_fields": {
+          "two_to_four": {
+            "n": 144,
+            "raw": 115,
+            "semantic": 115,
+            "p1_semantic": 115,
+            "valid": 144,
+            "caps": 0,
+            "correct_fields": 258
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [
+              "composition_v1_add_add_1",
+              "composition_v1_add_copy_number_1",
+              "composition_v1_add_date_iso_0",
+              "composition_v1_add_date_iso_2",
+              "composition_v1_add_lowercase_2",
+              "composition_v1_add_percent_1",
+              "composition_v1_add_subtract_1",
+              "composition_v1_copy_number_add_0",
+              "composition_v1_copy_number_lowercase_2",
+              "composition_v1_copy_number_lowercase_3",
+              "composition_v1_copy_number_percent_0",
+              "composition_v1_copy_number_percent_3",
+              "composition_v1_copy_number_subtract_2",
+              "composition_v1_copy_number_subtract_3",
+              "composition_v1_date_iso_add_1",
+              "composition_v1_date_iso_percent_3",
+              "composition_v1_lowercase_add_1",
+              "composition_v1_lowercase_add_2",
+              "composition_v1_lowercase_add_3",
+              "composition_v1_lowercase_copy_number_0",
+              "composition_v1_lowercase_copy_number_2",
+              "composition_v1_lowercase_copy_number_3",
+              "composition_v1_lowercase_date_iso_0",
+              "composition_v1_lowercase_date_iso_3",
+              "composition_v1_lowercase_lowercase_3",
+              "composition_v1_lowercase_percent_2",
+              "composition_v1_lowercase_percent_3",
+              "composition_v1_lowercase_subtract_2",
+              "composition_v1_lowercase_subtract_3",
+              "composition_v1_percent_copy_number_3",
+              "composition_v1_percent_date_iso_0",
+              "composition_v1_percent_date_iso_3",
+              "composition_v1_percent_lowercase_2",
+              "composition_v1_percent_lowercase_3",
+              "composition_v1_percent_subtract_1",
+              "composition_v1_subtract_add_1",
+              "composition_v1_subtract_copy_number_0",
+              "composition_v1_subtract_copy_number_1",
+              "composition_v1_subtract_copy_number_3",
+              "composition_v1_subtract_date_iso_0",
+              "composition_v1_subtract_lowercase_3",
+              "composition_v1_subtract_percent_1",
+              "composition_v1_subtract_subtract_1"
+            ],
+            "harms": [
+              "composition_v1_add_lowercase_1",
+              "composition_v1_lowercase_lowercase_1",
+              "composition_v1_percent_add_2",
+              "composition_v1_percent_copy_number_0",
+              "composition_v1_percent_copy_number_2"
+            ]
+          },
+          "global_shared": {
+            "fixes": [
+              "composition_v1_add_copy_number_0",
+              "composition_v1_add_copy_number_1",
+              "composition_v1_add_copy_number_2",
+              "composition_v1_add_lowercase_2",
+              "composition_v1_add_subtract_1",
+              "composition_v1_copy_number_add_0",
+              "composition_v1_copy_number_lowercase_2",
+              "composition_v1_copy_number_percent_3",
+              "composition_v1_copy_number_subtract_2",
+              "composition_v1_copy_number_subtract_3",
+              "composition_v1_date_iso_add_1",
+              "composition_v1_date_iso_lowercase_2",
+              "composition_v1_date_iso_percent_0",
+              "composition_v1_date_iso_percent_3",
+              "composition_v1_lowercase_add_1",
+              "composition_v1_lowercase_add_2",
+              "composition_v1_lowercase_add_3",
+              "composition_v1_lowercase_copy_number_3",
+              "composition_v1_lowercase_date_iso_3",
+              "composition_v1_lowercase_lowercase_3",
+              "composition_v1_lowercase_percent_2",
+              "composition_v1_lowercase_percent_3",
+              "composition_v1_lowercase_subtract_0",
+              "composition_v1_lowercase_subtract_2",
+              "composition_v1_lowercase_subtract_3",
+              "composition_v1_percent_lowercase_2",
+              "composition_v1_percent_subtract_1",
+              "composition_v1_percent_subtract_3",
+              "composition_v1_subtract_add_1",
+              "composition_v1_subtract_add_3",
+              "composition_v1_subtract_copy_number_0",
+              "composition_v1_subtract_copy_number_1",
+              "composition_v1_subtract_copy_number_3",
+              "composition_v1_subtract_date_iso_3",
+              "composition_v1_subtract_lowercase_3",
+              "composition_v1_subtract_percent_1",
+              "composition_v1_subtract_percent_3",
+              "composition_v1_subtract_subtract_1"
+            ],
+            "harms": [
+              "composition_v1_add_lowercase_1",
+              "composition_v1_lowercase_lowercase_1",
+              "composition_v1_percent_add_2",
+              "composition_v1_percent_copy_number_0",
+              "composition_v1_percent_copy_number_2"
+            ]
+          },
+          "no_prefix": {
+            "fixes": [
+              "composition_v1_add_add_1",
+              "composition_v1_add_copy_number_1",
+              "composition_v1_add_copy_number_2",
+              "composition_v1_add_lowercase_2",
+              "composition_v1_add_percent_1",
+              "composition_v1_add_subtract_1",
+              "composition_v1_copy_number_add_0",
+              "composition_v1_copy_number_lowercase_2",
+              "composition_v1_copy_number_percent_3",
+              "composition_v1_copy_number_subtract_2",
+              "composition_v1_copy_number_subtract_3",
+              "composition_v1_date_iso_add_1",
+              "composition_v1_date_iso_lowercase_2",
+              "composition_v1_date_iso_percent_3",
+              "composition_v1_lowercase_add_1",
+              "composition_v1_lowercase_add_2",
+              "composition_v1_lowercase_add_3",
+              "composition_v1_lowercase_copy_number_3",
+              "composition_v1_lowercase_date_iso_3",
+              "composition_v1_lowercase_lowercase_3",
+              "composition_v1_lowercase_percent_3",
+              "composition_v1_lowercase_subtract_0",
+              "composition_v1_lowercase_subtract_2",
+              "composition_v1_lowercase_subtract_3",
+              "composition_v1_percent_lowercase_2",
+              "composition_v1_percent_subtract_1",
+              "composition_v1_percent_subtract_3",
+              "composition_v1_subtract_add_1",
+              "composition_v1_subtract_add_3",
+              "composition_v1_subtract_copy_number_0",
+              "composition_v1_subtract_copy_number_1",
+              "composition_v1_subtract_copy_number_3",
+              "composition_v1_subtract_date_iso_3",
+              "composition_v1_subtract_lowercase_3",
+              "composition_v1_subtract_percent_1",
+              "composition_v1_subtract_percent_3",
+              "composition_v1_subtract_subtract_1"
+            ],
+            "harms": [
+              "composition_v1_add_lowercase_1",
+              "composition_v1_lowercase_lowercase_1",
+              "composition_v1_percent_add_2",
+              "composition_v1_percent_copy_number_0",
+              "composition_v1_percent_copy_number_2"
+            ]
+          }
+        }
+      },
+      "global_constant": {
+        "counts": {
+          "n": 144,
+          "raw": 115,
+          "semantic": 115,
+          "p1_semantic": 115,
+          "valid": 144,
+          "caps": 0,
+          "correct_fields": 258
+        },
+        "by_schema_fields": {
+          "two_to_four": {
+            "n": 144,
+            "raw": 115,
+            "semantic": 115,
+            "p1_semantic": 115,
+            "valid": 144,
+            "caps": 0,
+            "correct_fields": 258
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [
+              "composition_v1_add_add_1",
+              "composition_v1_add_copy_number_1",
+              "composition_v1_add_date_iso_0",
+              "composition_v1_add_date_iso_2",
+              "composition_v1_add_lowercase_2",
+              "composition_v1_add_percent_1",
+              "composition_v1_add_subtract_1",
+              "composition_v1_copy_number_add_0",
+              "composition_v1_copy_number_lowercase_2",
+              "composition_v1_copy_number_lowercase_3",
+              "composition_v1_copy_number_percent_0",
+              "composition_v1_copy_number_percent_3",
+              "composition_v1_copy_number_subtract_2",
+              "composition_v1_copy_number_subtract_3",
+              "composition_v1_date_iso_add_1",
+              "composition_v1_date_iso_percent_3",
+              "composition_v1_lowercase_add_1",
+              "composition_v1_lowercase_add_2",
+              "composition_v1_lowercase_add_3",
+              "composition_v1_lowercase_copy_number_0",
+              "composition_v1_lowercase_copy_number_2",
+              "composition_v1_lowercase_copy_number_3",
+              "composition_v1_lowercase_date_iso_0",
+              "composition_v1_lowercase_date_iso_3",
+              "composition_v1_lowercase_lowercase_3",
+              "composition_v1_lowercase_percent_2",
+              "composition_v1_lowercase_percent_3",
+              "composition_v1_lowercase_subtract_2",
+              "composition_v1_lowercase_subtract_3",
+              "composition_v1_percent_copy_number_3",
+              "composition_v1_percent_date_iso_0",
+              "composition_v1_percent_date_iso_3",
+              "composition_v1_percent_lowercase_2",
+              "composition_v1_percent_lowercase_3",
+              "composition_v1_percent_subtract_1",
+              "composition_v1_subtract_add_1",
+              "composition_v1_subtract_copy_number_0",
+              "composition_v1_subtract_copy_number_1",
+              "composition_v1_subtract_copy_number_3",
+              "composition_v1_subtract_date_iso_0",
+              "composition_v1_subtract_lowercase_3",
+              "composition_v1_subtract_percent_1",
+              "composition_v1_subtract_subtract_1"
+            ],
+            "harms": [
+              "composition_v1_add_lowercase_1",
+              "composition_v1_lowercase_lowercase_1",
+              "composition_v1_percent_add_2",
+              "composition_v1_percent_copy_number_0",
+              "composition_v1_percent_copy_number_2"
+            ]
+          },
+          "global_shared": {
+            "fixes": [
+              "composition_v1_add_copy_number_0",
+              "composition_v1_add_copy_number_1",
+              "composition_v1_add_copy_number_2",
+              "composition_v1_add_lowercase_2",
+              "composition_v1_add_subtract_1",
+              "composition_v1_copy_number_add_0",
+              "composition_v1_copy_number_lowercase_2",
+              "composition_v1_copy_number_percent_3",
+              "composition_v1_copy_number_subtract_2",
+              "composition_v1_copy_number_subtract_3",
+              "composition_v1_date_iso_add_1",
+              "composition_v1_date_iso_lowercase_2",
+              "composition_v1_date_iso_percent_0",
+              "composition_v1_date_iso_percent_3",
+              "composition_v1_lowercase_add_1",
+              "composition_v1_lowercase_add_2",
+              "composition_v1_lowercase_add_3",
+              "composition_v1_lowercase_copy_number_3",
+              "composition_v1_lowercase_date_iso_3",
+              "composition_v1_lowercase_lowercase_3",
+              "composition_v1_lowercase_percent_2",
+              "composition_v1_lowercase_percent_3",
+              "composition_v1_lowercase_subtract_0",
+              "composition_v1_lowercase_subtract_2",
+              "composition_v1_lowercase_subtract_3",
+              "composition_v1_percent_lowercase_2",
+              "composition_v1_percent_subtract_1",
+              "composition_v1_percent_subtract_3",
+              "composition_v1_subtract_add_1",
+              "composition_v1_subtract_add_3",
+              "composition_v1_subtract_copy_number_0",
+              "composition_v1_subtract_copy_number_1",
+              "composition_v1_subtract_copy_number_3",
+              "composition_v1_subtract_date_iso_3",
+              "composition_v1_subtract_lowercase_3",
+              "composition_v1_subtract_percent_1",
+              "composition_v1_subtract_percent_3",
+              "composition_v1_subtract_subtract_1"
+            ],
+            "harms": [
+              "composition_v1_add_lowercase_1",
+              "composition_v1_lowercase_lowercase_1",
+              "composition_v1_percent_add_2",
+              "composition_v1_percent_copy_number_0",
+              "composition_v1_percent_copy_number_2"
+            ]
+          },
+          "no_prefix": {
+            "fixes": [
+              "composition_v1_add_add_1",
+              "composition_v1_add_copy_number_1",
+              "composition_v1_add_copy_number_2",
+              "composition_v1_add_lowercase_2",
+              "composition_v1_add_percent_1",
+              "composition_v1_add_subtract_1",
+              "composition_v1_copy_number_add_0",
+              "composition_v1_copy_number_lowercase_2",
+              "composition_v1_copy_number_percent_3",
+              "composition_v1_copy_number_subtract_2",
+              "composition_v1_copy_number_subtract_3",
+              "composition_v1_date_iso_add_1",
+              "composition_v1_date_iso_lowercase_2",
+              "composition_v1_date_iso_percent_3",
+              "composition_v1_lowercase_add_1",
+              "composition_v1_lowercase_add_2",
+              "composition_v1_lowercase_add_3",
+              "composition_v1_lowercase_copy_number_3",
+              "composition_v1_lowercase_date_iso_3",
+              "composition_v1_lowercase_lowercase_3",
+              "composition_v1_lowercase_percent_3",
+              "composition_v1_lowercase_subtract_0",
+              "composition_v1_lowercase_subtract_2",
+              "composition_v1_lowercase_subtract_3",
+              "composition_v1_percent_lowercase_2",
+              "composition_v1_percent_subtract_1",
+              "composition_v1_percent_subtract_3",
+              "composition_v1_subtract_add_1",
+              "composition_v1_subtract_add_3",
+              "composition_v1_subtract_copy_number_0",
+              "composition_v1_subtract_copy_number_1",
+              "composition_v1_subtract_copy_number_3",
+              "composition_v1_subtract_date_iso_3",
+              "composition_v1_subtract_lowercase_3",
+              "composition_v1_subtract_percent_1",
+              "composition_v1_subtract_percent_3",
+              "composition_v1_subtract_subtract_1"
+            ],
+            "harms": [
+              "composition_v1_add_lowercase_1",
+              "composition_v1_lowercase_lowercase_1",
+              "composition_v1_percent_add_2",
+              "composition_v1_percent_copy_number_0",
+              "composition_v1_percent_copy_number_2"
+            ]
+          }
+        }
+      },
+      "global_zero": {
+        "counts": {
+          "n": 144,
+          "raw": 52,
+          "semantic": 52,
+          "p1_semantic": 52,
+          "valid": 113,
+          "caps": 0,
+          "correct_fields": 133
+        },
+        "by_schema_fields": {
+          "two_to_four": {
+            "n": 144,
+            "raw": 52,
+            "semantic": 52,
+            "p1_semantic": 52,
+            "valid": 113,
+            "caps": 0,
+            "correct_fields": 133
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [
+              "composition_v1_add_date_iso_0",
+              "composition_v1_copy_number_percent_3",
+              "composition_v1_lowercase_copy_number_0",
+              "composition_v1_lowercase_copy_number_2",
+              "composition_v1_lowercase_date_iso_0",
+              "composition_v1_percent_copy_number_3",
+              "composition_v1_percent_date_iso_3",
+              "composition_v1_subtract_date_iso_0"
+            ],
+            "harms": [
+              "composition_v1_add_add_2",
+              "composition_v1_add_copy_number_2",
+              "composition_v1_add_date_iso_1",
+              "composition_v1_add_lowercase_1",
+              "composition_v1_add_lowercase_3",
+              "composition_v1_add_percent_2",
+              "composition_v1_add_subtract_3",
+              "composition_v1_copy_number_add_3",
+              "composition_v1_date_iso_add_2",
+              "composition_v1_date_iso_lowercase_2",
+              "composition_v1_date_iso_percent_0",
+              "composition_v1_date_iso_percent_2",
+              "composition_v1_lowercase_lowercase_1",
+              "composition_v1_lowercase_subtract_0",
+              "composition_v1_percent_add_0",
+              "composition_v1_percent_add_1",
+              "composition_v1_percent_add_2",
+              "composition_v1_percent_copy_number_0",
+              "composition_v1_percent_copy_number_1",
+              "composition_v1_percent_copy_number_2",
+              "composition_v1_percent_date_iso_1",
+              "composition_v1_percent_date_iso_2",
+              "composition_v1_percent_lowercase_0",
+              "composition_v1_percent_percent_0",
+              "composition_v1_percent_percent_1",
+              "composition_v1_percent_percent_2",
+              "composition_v1_percent_percent_3",
+              "composition_v1_percent_subtract_3",
+              "composition_v1_subtract_add_0",
+              "composition_v1_subtract_add_3",
+              "composition_v1_subtract_date_iso_3",
+              "composition_v1_subtract_percent_3",
+              "composition_v1_subtract_subtract_3"
+            ]
+          },
+          "global_shared": {
+            "fixes": [
+              "composition_v1_add_copy_number_0",
+              "composition_v1_copy_number_percent_3"
+            ],
+            "harms": [
+              "composition_v1_add_add_1",
+              "composition_v1_add_add_2",
+              "composition_v1_add_date_iso_1",
+              "composition_v1_add_date_iso_2",
+              "composition_v1_add_lowercase_1",
+              "composition_v1_add_lowercase_3",
+              "composition_v1_add_percent_1",
+              "composition_v1_add_percent_2",
+              "composition_v1_add_subtract_3",
+              "composition_v1_copy_number_add_3",
+              "composition_v1_copy_number_lowercase_3",
+              "composition_v1_copy_number_percent_0",
+              "composition_v1_date_iso_add_2",
+              "composition_v1_date_iso_percent_2",
+              "composition_v1_lowercase_lowercase_1",
+              "composition_v1_percent_add_0",
+              "composition_v1_percent_add_1",
+              "composition_v1_percent_add_2",
+              "composition_v1_percent_copy_number_0",
+              "composition_v1_percent_copy_number_1",
+              "composition_v1_percent_copy_number_2",
+              "composition_v1_percent_date_iso_0",
+              "composition_v1_percent_date_iso_1",
+              "composition_v1_percent_date_iso_2",
+              "composition_v1_percent_lowercase_0",
+              "composition_v1_percent_lowercase_3",
+              "composition_v1_percent_percent_0",
+              "composition_v1_percent_percent_1",
+              "composition_v1_percent_percent_2",
+              "composition_v1_percent_percent_3",
+              "composition_v1_subtract_add_0",
+              "composition_v1_subtract_subtract_3"
+            ]
+          },
+          "no_prefix": {
+            "fixes": [
+              "composition_v1_copy_number_percent_3"
+            ],
+            "harms": [
+              "composition_v1_add_add_2",
+              "composition_v1_add_date_iso_1",
+              "composition_v1_add_date_iso_2",
+              "composition_v1_add_lowercase_1",
+              "composition_v1_add_lowercase_3",
+              "composition_v1_add_percent_2",
+              "composition_v1_add_subtract_3",
+              "composition_v1_copy_number_add_3",
+              "composition_v1_copy_number_lowercase_3",
+              "composition_v1_copy_number_percent_0",
+              "composition_v1_date_iso_add_2",
+              "composition_v1_date_iso_percent_0",
+              "composition_v1_date_iso_percent_2",
+              "composition_v1_lowercase_lowercase_1",
+              "composition_v1_lowercase_percent_2",
+              "composition_v1_percent_add_0",
+              "composition_v1_percent_add_1",
+              "composition_v1_percent_add_2",
+              "composition_v1_percent_copy_number_0",
+              "composition_v1_percent_copy_number_1",
+              "composition_v1_percent_copy_number_2",
+              "composition_v1_percent_date_iso_0",
+              "composition_v1_percent_date_iso_1",
+              "composition_v1_percent_date_iso_2",
+              "composition_v1_percent_lowercase_0",
+              "composition_v1_percent_lowercase_3",
+              "composition_v1_percent_percent_0",
+              "composition_v1_percent_percent_1",
+              "composition_v1_percent_percent_2",
+              "composition_v1_percent_percent_3",
+              "composition_v1_subtract_add_0",
+              "composition_v1_subtract_subtract_3"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "binding": {
+    "readout": {
+      "counts": {
+        "no_prefix": {
+          "n": 144,
+          "raw": 44,
+          "semantic": 44,
+          "p1_semantic": 44,
+          "valid": 86,
+          "correct_fields": 130,
+          "caps": 0
+        },
+        "field_shared": {
+          "n": 144,
+          "raw": 57,
+          "semantic": 57,
+          "p1_semantic": 57,
+          "valid": 99,
+          "correct_fields": 156,
+          "caps": 0
+        },
+        "field_adapted": {
+          "n": 144,
+          "raw": 116,
+          "semantic": 116,
+          "p1_semantic": 116,
+          "valid": 144,
+          "correct_fields": 259,
+          "caps": 0
+        },
+        "global_shared": {
+          "n": 144,
+          "raw": 44,
+          "semantic": 44,
+          "p1_semantic": 44,
+          "valid": 87,
+          "correct_fields": 131,
+          "caps": 0
+        },
+        "global_adapted": {
+          "n": 144,
+          "raw": 122,
+          "semantic": 122,
+          "p1_semantic": 122,
+          "valid": 144,
+          "correct_fields": 266,
+          "caps": 0
+        },
+        "global_constant": {
+          "n": 144,
+          "raw": 123,
+          "semantic": 123,
+          "p1_semantic": 123,
+          "valid": 144,
+          "correct_fields": 267,
+          "caps": 0
+        },
+        "global_zero": {
+          "n": 144,
+          "raw": 31,
+          "semantic": 31,
+          "p1_semantic": 31,
+          "valid": 69,
+          "correct_fields": 91,
+          "caps": 0
+        }
+      },
+      "reference_text_replays": 288,
+      "seconds": 448.0213170899078,
+      "peak_reserved_gib": 6.302734375
+    },
+    "modes": {
+      "no_prefix": {
+        "counts": {
+          "n": 144,
+          "raw": 44,
+          "semantic": 44,
+          "p1_semantic": 44,
+          "valid": 86,
+          "caps": 0,
+          "correct_fields": 130
+        },
+        "by_schema_fields": {
+          "two_to_four": {
+            "n": 144,
+            "raw": 44,
+            "semantic": 44,
+            "p1_semantic": 44,
+            "valid": 86,
+            "caps": 0,
+            "correct_fields": 130
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [
+              "binding_v1_controlled_v1_DEV_02_01_percent_0",
+              "binding_v1_controlled_v1_DEV_04_05_add_1"
+            ],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_00_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_00_add_0",
+              "binding_v1_controlled_v1_DEV_02_04_add_0",
+              "binding_v1_controlled_v1_DEV_02_05_add_0",
+              "binding_v1_controlled_v1_DEV_04_02_add_0",
+              "binding_v1_controlled_v1_DEV_04_03_add_0",
+              "binding_v1_controlled_v1_DEV_04_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_05_add_0",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_01_percent_0",
+              "binding_v1_controlled_v1_DEV_06_02_add_0",
+              "binding_v1_controlled_v1_DEV_06_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_04_add_0",
+              "binding_v1_controlled_v1_DEV_06_04_add_1",
+              "binding_v1_controlled_v1_DEV_06_05_add_0"
+            ]
+          },
+          "global_shared": {
+            "fixes": [],
+            "harms": []
+          },
+          "no_prefix": {
+            "fixes": [],
+            "harms": []
+          }
+        }
+      },
+      "field_shared": {
+        "counts": {
+          "n": 144,
+          "raw": 57,
+          "semantic": 57,
+          "p1_semantic": 57,
+          "valid": 99,
+          "caps": 0,
+          "correct_fields": 156
+        },
+        "by_schema_fields": {
+          "two_to_four": {
+            "n": 144,
+            "raw": 57,
+            "semantic": 57,
+            "p1_semantic": 57,
+            "valid": 99,
+            "caps": 0,
+            "correct_fields": 156
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [],
+            "harms": []
+          },
+          "global_shared": {
+            "fixes": [
+              "binding_v1_controlled_v1_DEV_00_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_00_add_0",
+              "binding_v1_controlled_v1_DEV_02_04_add_0",
+              "binding_v1_controlled_v1_DEV_02_05_add_0",
+              "binding_v1_controlled_v1_DEV_04_02_add_0",
+              "binding_v1_controlled_v1_DEV_04_03_add_0",
+              "binding_v1_controlled_v1_DEV_04_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_05_add_0",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_01_percent_0",
+              "binding_v1_controlled_v1_DEV_06_02_add_0",
+              "binding_v1_controlled_v1_DEV_06_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_04_add_0",
+              "binding_v1_controlled_v1_DEV_06_04_add_1",
+              "binding_v1_controlled_v1_DEV_06_05_add_0"
+            ],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_02_01_percent_0",
+              "binding_v1_controlled_v1_DEV_04_05_add_1"
+            ]
+          },
+          "no_prefix": {
+            "fixes": [
+              "binding_v1_controlled_v1_DEV_00_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_00_add_0",
+              "binding_v1_controlled_v1_DEV_02_04_add_0",
+              "binding_v1_controlled_v1_DEV_02_05_add_0",
+              "binding_v1_controlled_v1_DEV_04_02_add_0",
+              "binding_v1_controlled_v1_DEV_04_03_add_0",
+              "binding_v1_controlled_v1_DEV_04_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_05_add_0",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_01_percent_0",
+              "binding_v1_controlled_v1_DEV_06_02_add_0",
+              "binding_v1_controlled_v1_DEV_06_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_04_add_0",
+              "binding_v1_controlled_v1_DEV_06_04_add_1",
+              "binding_v1_controlled_v1_DEV_06_05_add_0"
+            ],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_02_01_percent_0",
+              "binding_v1_controlled_v1_DEV_04_05_add_1"
+            ]
+          }
+        }
+      },
+      "field_adapted": {
+        "counts": {
+          "n": 144,
+          "raw": 116,
+          "semantic": 116,
+          "p1_semantic": 116,
+          "valid": 144,
+          "caps": 0,
+          "correct_fields": 259
+        },
+        "by_schema_fields": {
+          "two_to_four": {
+            "n": 144,
+            "raw": 116,
+            "semantic": 116,
+            "p1_semantic": 116,
+            "valid": 144,
+            "caps": 0,
+            "correct_fields": 259
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [
+              "binding_v1_controlled_v1_DEV_00_00_percent_0",
+              "binding_v1_controlled_v1_DEV_00_00_percent_1",
+              "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_01_percent_0",
+              "binding_v1_controlled_v1_DEV_00_01_percent_1",
+              "binding_v1_controlled_v1_DEV_00_02_add_0",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_02_percent_0",
+              "binding_v1_controlled_v1_DEV_00_02_percent_1",
+              "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_04_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_04_percent_0",
+              "binding_v1_controlled_v1_DEV_00_04_percent_1",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_05_percent_0",
+              "binding_v1_controlled_v1_DEV_02_00_add_1",
+              "binding_v1_controlled_v1_DEV_02_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_01_add_0",
+              "binding_v1_controlled_v1_DEV_02_01_add_1",
+              "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_03_add_0",
+              "binding_v1_controlled_v1_DEV_02_03_add_1",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_04_percent_0",
+              "binding_v1_controlled_v1_DEV_02_04_percent_1",
+              "binding_v1_controlled_v1_DEV_02_05_add_1",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_00_percent_0",
+              "binding_v1_controlled_v1_DEV_04_00_percent_1",
+              "binding_v1_controlled_v1_DEV_04_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_02_percent_0",
+              "binding_v1_controlled_v1_DEV_04_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_03_percent_0",
+              "binding_v1_controlled_v1_DEV_04_03_percent_1",
+              "binding_v1_controlled_v1_DEV_04_04_add_0",
+              "binding_v1_controlled_v1_DEV_04_04_add_1",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_05_add_1",
+              "binding_v1_controlled_v1_DEV_04_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_00_percent_0",
+              "binding_v1_controlled_v1_DEV_06_00_percent_1",
+              "binding_v1_controlled_v1_DEV_06_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_02_percent_0",
+              "binding_v1_controlled_v1_DEV_06_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_03_percent_0",
+              "binding_v1_controlled_v1_DEV_06_03_percent_1",
+              "binding_v1_controlled_v1_DEV_06_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_05_add_1",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_1"
+            ],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_02_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_01_percent_1",
+              "binding_v1_controlled_v1_DEV_02_02_percent_0",
+              "binding_v1_controlled_v1_DEV_04_01_percent_0",
+              "binding_v1_controlled_v1_DEV_04_01_percent_1",
+              "binding_v1_controlled_v1_DEV_06_01_percent_0",
+              "binding_v1_controlled_v1_DEV_06_01_percent_1"
+            ]
+          },
+          "global_shared": {
+            "fixes": [
+              "binding_v1_controlled_v1_DEV_00_00_percent_0",
+              "binding_v1_controlled_v1_DEV_00_00_percent_1",
+              "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_01_percent_0",
+              "binding_v1_controlled_v1_DEV_00_01_percent_1",
+              "binding_v1_controlled_v1_DEV_00_02_add_0",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_02_percent_0",
+              "binding_v1_controlled_v1_DEV_00_02_percent_1",
+              "binding_v1_controlled_v1_DEV_00_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_04_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_04_percent_0",
+              "binding_v1_controlled_v1_DEV_00_04_percent_1",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_05_percent_0",
+              "binding_v1_controlled_v1_DEV_02_00_add_0",
+              "binding_v1_controlled_v1_DEV_02_00_add_1",
+              "binding_v1_controlled_v1_DEV_02_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_01_add_0",
+              "binding_v1_controlled_v1_DEV_02_01_add_1",
+              "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_03_add_0",
+              "binding_v1_controlled_v1_DEV_02_03_add_1",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_04_add_0",
+              "binding_v1_controlled_v1_DEV_02_04_percent_0",
+              "binding_v1_controlled_v1_DEV_02_04_percent_1",
+              "binding_v1_controlled_v1_DEV_02_05_add_0",
+              "binding_v1_controlled_v1_DEV_02_05_add_1",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_00_percent_0",
+              "binding_v1_controlled_v1_DEV_04_00_percent_1",
+              "binding_v1_controlled_v1_DEV_04_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_02_add_0",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_02_percent_0",
+              "binding_v1_controlled_v1_DEV_04_03_add_0",
+              "binding_v1_controlled_v1_DEV_04_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_03_percent_0",
+              "binding_v1_controlled_v1_DEV_04_03_percent_1",
+              "binding_v1_controlled_v1_DEV_04_04_add_0",
+              "binding_v1_controlled_v1_DEV_04_04_add_1",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_05_add_0",
+              "binding_v1_controlled_v1_DEV_04_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_00_percent_0",
+              "binding_v1_controlled_v1_DEV_06_00_percent_1",
+              "binding_v1_controlled_v1_DEV_06_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_02_add_0",
+              "binding_v1_controlled_v1_DEV_06_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_02_percent_0",
+              "binding_v1_controlled_v1_DEV_06_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_03_percent_0",
+              "binding_v1_controlled_v1_DEV_06_03_percent_1",
+              "binding_v1_controlled_v1_DEV_06_04_add_0",
+              "binding_v1_controlled_v1_DEV_06_04_add_1",
+              "binding_v1_controlled_v1_DEV_06_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_05_add_0",
+              "binding_v1_controlled_v1_DEV_06_05_add_1",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_1"
+            ],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_02_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_01_percent_0",
+              "binding_v1_controlled_v1_DEV_02_01_percent_1",
+              "binding_v1_controlled_v1_DEV_02_02_percent_0",
+              "binding_v1_controlled_v1_DEV_04_01_percent_0",
+              "binding_v1_controlled_v1_DEV_04_01_percent_1",
+              "binding_v1_controlled_v1_DEV_06_01_percent_1"
+            ]
+          },
+          "no_prefix": {
+            "fixes": [
+              "binding_v1_controlled_v1_DEV_00_00_percent_0",
+              "binding_v1_controlled_v1_DEV_00_00_percent_1",
+              "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_01_percent_0",
+              "binding_v1_controlled_v1_DEV_00_01_percent_1",
+              "binding_v1_controlled_v1_DEV_00_02_add_0",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_02_percent_0",
+              "binding_v1_controlled_v1_DEV_00_02_percent_1",
+              "binding_v1_controlled_v1_DEV_00_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_04_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_04_percent_0",
+              "binding_v1_controlled_v1_DEV_00_04_percent_1",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_05_percent_0",
+              "binding_v1_controlled_v1_DEV_02_00_add_0",
+              "binding_v1_controlled_v1_DEV_02_00_add_1",
+              "binding_v1_controlled_v1_DEV_02_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_01_add_0",
+              "binding_v1_controlled_v1_DEV_02_01_add_1",
+              "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_03_add_0",
+              "binding_v1_controlled_v1_DEV_02_03_add_1",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_04_add_0",
+              "binding_v1_controlled_v1_DEV_02_04_percent_0",
+              "binding_v1_controlled_v1_DEV_02_04_percent_1",
+              "binding_v1_controlled_v1_DEV_02_05_add_0",
+              "binding_v1_controlled_v1_DEV_02_05_add_1",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_00_percent_0",
+              "binding_v1_controlled_v1_DEV_04_00_percent_1",
+              "binding_v1_controlled_v1_DEV_04_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_02_add_0",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_02_percent_0",
+              "binding_v1_controlled_v1_DEV_04_03_add_0",
+              "binding_v1_controlled_v1_DEV_04_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_03_percent_0",
+              "binding_v1_controlled_v1_DEV_04_03_percent_1",
+              "binding_v1_controlled_v1_DEV_04_04_add_0",
+              "binding_v1_controlled_v1_DEV_04_04_add_1",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_05_add_0",
+              "binding_v1_controlled_v1_DEV_04_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_00_percent_0",
+              "binding_v1_controlled_v1_DEV_06_00_percent_1",
+              "binding_v1_controlled_v1_DEV_06_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_02_add_0",
+              "binding_v1_controlled_v1_DEV_06_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_02_percent_0",
+              "binding_v1_controlled_v1_DEV_06_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_03_percent_0",
+              "binding_v1_controlled_v1_DEV_06_03_percent_1",
+              "binding_v1_controlled_v1_DEV_06_04_add_0",
+              "binding_v1_controlled_v1_DEV_06_04_add_1",
+              "binding_v1_controlled_v1_DEV_06_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_05_add_0",
+              "binding_v1_controlled_v1_DEV_06_05_add_1",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_1"
+            ],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_02_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_01_percent_0",
+              "binding_v1_controlled_v1_DEV_02_01_percent_1",
+              "binding_v1_controlled_v1_DEV_02_02_percent_0",
+              "binding_v1_controlled_v1_DEV_04_01_percent_0",
+              "binding_v1_controlled_v1_DEV_04_01_percent_1",
+              "binding_v1_controlled_v1_DEV_06_01_percent_1"
+            ]
+          }
+        }
+      },
+      "global_shared": {
+        "counts": {
+          "n": 144,
+          "raw": 44,
+          "semantic": 44,
+          "p1_semantic": 44,
+          "valid": 87,
+          "caps": 0,
+          "correct_fields": 131
+        },
+        "by_schema_fields": {
+          "two_to_four": {
+            "n": 144,
+            "raw": 44,
+            "semantic": 44,
+            "p1_semantic": 44,
+            "valid": 87,
+            "caps": 0,
+            "correct_fields": 131
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [
+              "binding_v1_controlled_v1_DEV_02_01_percent_0",
+              "binding_v1_controlled_v1_DEV_04_05_add_1"
+            ],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_00_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_00_add_0",
+              "binding_v1_controlled_v1_DEV_02_04_add_0",
+              "binding_v1_controlled_v1_DEV_02_05_add_0",
+              "binding_v1_controlled_v1_DEV_04_02_add_0",
+              "binding_v1_controlled_v1_DEV_04_03_add_0",
+              "binding_v1_controlled_v1_DEV_04_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_05_add_0",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_01_percent_0",
+              "binding_v1_controlled_v1_DEV_06_02_add_0",
+              "binding_v1_controlled_v1_DEV_06_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_04_add_0",
+              "binding_v1_controlled_v1_DEV_06_04_add_1",
+              "binding_v1_controlled_v1_DEV_06_05_add_0"
+            ]
+          },
+          "global_shared": {
+            "fixes": [],
+            "harms": []
+          },
+          "no_prefix": {
+            "fixes": [],
+            "harms": []
+          }
+        }
+      },
+      "global_adapted": {
+        "counts": {
+          "n": 144,
+          "raw": 122,
+          "semantic": 122,
+          "p1_semantic": 122,
+          "valid": 144,
+          "caps": 0,
+          "correct_fields": 266
+        },
+        "by_schema_fields": {
+          "two_to_four": {
+            "n": 144,
+            "raw": 122,
+            "semantic": 122,
+            "p1_semantic": 122,
+            "valid": 144,
+            "caps": 0,
+            "correct_fields": 266
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [
+              "binding_v1_controlled_v1_DEV_00_00_percent_0",
+              "binding_v1_controlled_v1_DEV_00_00_percent_1",
+              "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_01_percent_0",
+              "binding_v1_controlled_v1_DEV_00_01_percent_1",
+              "binding_v1_controlled_v1_DEV_00_02_add_0",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_02_percent_0",
+              "binding_v1_controlled_v1_DEV_00_02_percent_1",
+              "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_03_percent_0",
+              "binding_v1_controlled_v1_DEV_00_03_percent_1",
+              "binding_v1_controlled_v1_DEV_00_04_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_04_percent_0",
+              "binding_v1_controlled_v1_DEV_00_04_percent_1",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_05_percent_0",
+              "binding_v1_controlled_v1_DEV_02_00_add_1",
+              "binding_v1_controlled_v1_DEV_02_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_01_add_0",
+              "binding_v1_controlled_v1_DEV_02_01_add_1",
+              "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_01_percent_0",
+              "binding_v1_controlled_v1_DEV_02_03_add_0",
+              "binding_v1_controlled_v1_DEV_02_03_add_1",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_03_percent_0",
+              "binding_v1_controlled_v1_DEV_02_04_percent_0",
+              "binding_v1_controlled_v1_DEV_02_04_percent_1",
+              "binding_v1_controlled_v1_DEV_02_05_add_1",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_00_percent_0",
+              "binding_v1_controlled_v1_DEV_04_00_percent_1",
+              "binding_v1_controlled_v1_DEV_04_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_02_percent_0",
+              "binding_v1_controlled_v1_DEV_04_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_03_percent_0",
+              "binding_v1_controlled_v1_DEV_04_03_percent_1",
+              "binding_v1_controlled_v1_DEV_04_04_add_0",
+              "binding_v1_controlled_v1_DEV_04_04_add_1",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_05_add_1",
+              "binding_v1_controlled_v1_DEV_04_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_00_percent_0",
+              "binding_v1_controlled_v1_DEV_06_00_percent_1",
+              "binding_v1_controlled_v1_DEV_06_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_02_percent_0",
+              "binding_v1_controlled_v1_DEV_06_02_percent_1",
+              "binding_v1_controlled_v1_DEV_06_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_03_percent_1",
+              "binding_v1_controlled_v1_DEV_06_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_05_add_1",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_05_percent_0"
+            ],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_02_02_percent_0",
+              "binding_v1_controlled_v1_DEV_02_02_percent_1",
+              "binding_v1_controlled_v1_DEV_04_01_percent_0",
+              "binding_v1_controlled_v1_DEV_04_01_percent_1",
+              "binding_v1_controlled_v1_DEV_06_01_percent_0",
+              "binding_v1_controlled_v1_DEV_06_01_percent_1"
+            ]
+          },
+          "global_shared": {
+            "fixes": [
+              "binding_v1_controlled_v1_DEV_00_00_percent_0",
+              "binding_v1_controlled_v1_DEV_00_00_percent_1",
+              "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_01_percent_0",
+              "binding_v1_controlled_v1_DEV_00_01_percent_1",
+              "binding_v1_controlled_v1_DEV_00_02_add_0",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_02_percent_0",
+              "binding_v1_controlled_v1_DEV_00_02_percent_1",
+              "binding_v1_controlled_v1_DEV_00_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_03_percent_0",
+              "binding_v1_controlled_v1_DEV_00_03_percent_1",
+              "binding_v1_controlled_v1_DEV_00_04_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_04_percent_0",
+              "binding_v1_controlled_v1_DEV_00_04_percent_1",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_05_percent_0",
+              "binding_v1_controlled_v1_DEV_02_00_add_0",
+              "binding_v1_controlled_v1_DEV_02_00_add_1",
+              "binding_v1_controlled_v1_DEV_02_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_01_add_0",
+              "binding_v1_controlled_v1_DEV_02_01_add_1",
+              "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_03_add_0",
+              "binding_v1_controlled_v1_DEV_02_03_add_1",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_03_percent_0",
+              "binding_v1_controlled_v1_DEV_02_04_add_0",
+              "binding_v1_controlled_v1_DEV_02_04_percent_0",
+              "binding_v1_controlled_v1_DEV_02_04_percent_1",
+              "binding_v1_controlled_v1_DEV_02_05_add_0",
+              "binding_v1_controlled_v1_DEV_02_05_add_1",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_00_percent_0",
+              "binding_v1_controlled_v1_DEV_04_00_percent_1",
+              "binding_v1_controlled_v1_DEV_04_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_02_add_0",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_02_percent_0",
+              "binding_v1_controlled_v1_DEV_04_03_add_0",
+              "binding_v1_controlled_v1_DEV_04_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_03_percent_0",
+              "binding_v1_controlled_v1_DEV_04_03_percent_1",
+              "binding_v1_controlled_v1_DEV_04_04_add_0",
+              "binding_v1_controlled_v1_DEV_04_04_add_1",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_05_add_0",
+              "binding_v1_controlled_v1_DEV_04_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_00_percent_0",
+              "binding_v1_controlled_v1_DEV_06_00_percent_1",
+              "binding_v1_controlled_v1_DEV_06_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_02_add_0",
+              "binding_v1_controlled_v1_DEV_06_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_02_percent_0",
+              "binding_v1_controlled_v1_DEV_06_02_percent_1",
+              "binding_v1_controlled_v1_DEV_06_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_03_percent_1",
+              "binding_v1_controlled_v1_DEV_06_04_add_0",
+              "binding_v1_controlled_v1_DEV_06_04_add_1",
+              "binding_v1_controlled_v1_DEV_06_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_05_add_0",
+              "binding_v1_controlled_v1_DEV_06_05_add_1",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_05_percent_0"
+            ],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_02_02_percent_0",
+              "binding_v1_controlled_v1_DEV_02_02_percent_1",
+              "binding_v1_controlled_v1_DEV_04_01_percent_0",
+              "binding_v1_controlled_v1_DEV_04_01_percent_1",
+              "binding_v1_controlled_v1_DEV_06_01_percent_1"
+            ]
+          },
+          "no_prefix": {
+            "fixes": [
+              "binding_v1_controlled_v1_DEV_00_00_percent_0",
+              "binding_v1_controlled_v1_DEV_00_00_percent_1",
+              "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_01_percent_0",
+              "binding_v1_controlled_v1_DEV_00_01_percent_1",
+              "binding_v1_controlled_v1_DEV_00_02_add_0",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_02_percent_0",
+              "binding_v1_controlled_v1_DEV_00_02_percent_1",
+              "binding_v1_controlled_v1_DEV_00_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_03_percent_0",
+              "binding_v1_controlled_v1_DEV_00_03_percent_1",
+              "binding_v1_controlled_v1_DEV_00_04_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_04_percent_0",
+              "binding_v1_controlled_v1_DEV_00_04_percent_1",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_05_percent_0",
+              "binding_v1_controlled_v1_DEV_02_00_add_0",
+              "binding_v1_controlled_v1_DEV_02_00_add_1",
+              "binding_v1_controlled_v1_DEV_02_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_01_add_0",
+              "binding_v1_controlled_v1_DEV_02_01_add_1",
+              "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_03_add_0",
+              "binding_v1_controlled_v1_DEV_02_03_add_1",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_03_percent_0",
+              "binding_v1_controlled_v1_DEV_02_04_add_0",
+              "binding_v1_controlled_v1_DEV_02_04_percent_0",
+              "binding_v1_controlled_v1_DEV_02_04_percent_1",
+              "binding_v1_controlled_v1_DEV_02_05_add_0",
+              "binding_v1_controlled_v1_DEV_02_05_add_1",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_00_percent_0",
+              "binding_v1_controlled_v1_DEV_04_00_percent_1",
+              "binding_v1_controlled_v1_DEV_04_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_02_add_0",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_02_percent_0",
+              "binding_v1_controlled_v1_DEV_04_03_add_0",
+              "binding_v1_controlled_v1_DEV_04_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_03_percent_0",
+              "binding_v1_controlled_v1_DEV_04_03_percent_1",
+              "binding_v1_controlled_v1_DEV_04_04_add_0",
+              "binding_v1_controlled_v1_DEV_04_04_add_1",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_05_add_0",
+              "binding_v1_controlled_v1_DEV_04_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_00_percent_0",
+              "binding_v1_controlled_v1_DEV_06_00_percent_1",
+              "binding_v1_controlled_v1_DEV_06_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_02_add_0",
+              "binding_v1_controlled_v1_DEV_06_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_02_percent_0",
+              "binding_v1_controlled_v1_DEV_06_02_percent_1",
+              "binding_v1_controlled_v1_DEV_06_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_03_percent_1",
+              "binding_v1_controlled_v1_DEV_06_04_add_0",
+              "binding_v1_controlled_v1_DEV_06_04_add_1",
+              "binding_v1_controlled_v1_DEV_06_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_05_add_0",
+              "binding_v1_controlled_v1_DEV_06_05_add_1",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_05_percent_0"
+            ],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_02_02_percent_0",
+              "binding_v1_controlled_v1_DEV_02_02_percent_1",
+              "binding_v1_controlled_v1_DEV_04_01_percent_0",
+              "binding_v1_controlled_v1_DEV_04_01_percent_1",
+              "binding_v1_controlled_v1_DEV_06_01_percent_1"
+            ]
+          }
+        }
+      },
+      "global_constant": {
+        "counts": {
+          "n": 144,
+          "raw": 123,
+          "semantic": 123,
+          "p1_semantic": 123,
+          "valid": 144,
+          "caps": 0,
+          "correct_fields": 267
+        },
+        "by_schema_fields": {
+          "two_to_four": {
+            "n": 144,
+            "raw": 123,
+            "semantic": 123,
+            "p1_semantic": 123,
+            "valid": 144,
+            "caps": 0,
+            "correct_fields": 267
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [
+              "binding_v1_controlled_v1_DEV_00_00_percent_0",
+              "binding_v1_controlled_v1_DEV_00_00_percent_1",
+              "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_01_percent_0",
+              "binding_v1_controlled_v1_DEV_00_01_percent_1",
+              "binding_v1_controlled_v1_DEV_00_02_add_0",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_02_percent_0",
+              "binding_v1_controlled_v1_DEV_00_02_percent_1",
+              "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_03_percent_0",
+              "binding_v1_controlled_v1_DEV_00_03_percent_1",
+              "binding_v1_controlled_v1_DEV_00_04_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_04_percent_0",
+              "binding_v1_controlled_v1_DEV_00_04_percent_1",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_05_percent_0",
+              "binding_v1_controlled_v1_DEV_02_00_add_1",
+              "binding_v1_controlled_v1_DEV_02_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_01_add_0",
+              "binding_v1_controlled_v1_DEV_02_01_add_1",
+              "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_01_percent_0",
+              "binding_v1_controlled_v1_DEV_02_03_add_0",
+              "binding_v1_controlled_v1_DEV_02_03_add_1",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_03_percent_0",
+              "binding_v1_controlled_v1_DEV_02_04_percent_0",
+              "binding_v1_controlled_v1_DEV_02_04_percent_1",
+              "binding_v1_controlled_v1_DEV_02_05_add_1",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_00_percent_0",
+              "binding_v1_controlled_v1_DEV_04_00_percent_1",
+              "binding_v1_controlled_v1_DEV_04_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_02_percent_0",
+              "binding_v1_controlled_v1_DEV_04_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_03_percent_0",
+              "binding_v1_controlled_v1_DEV_04_03_percent_1",
+              "binding_v1_controlled_v1_DEV_04_04_add_0",
+              "binding_v1_controlled_v1_DEV_04_04_add_1",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_05_add_1",
+              "binding_v1_controlled_v1_DEV_04_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_00_percent_0",
+              "binding_v1_controlled_v1_DEV_06_00_percent_1",
+              "binding_v1_controlled_v1_DEV_06_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_02_percent_0",
+              "binding_v1_controlled_v1_DEV_06_02_percent_1",
+              "binding_v1_controlled_v1_DEV_06_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_03_percent_1",
+              "binding_v1_controlled_v1_DEV_06_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_05_add_1",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_05_percent_0"
+            ],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_02_02_percent_0",
+              "binding_v1_controlled_v1_DEV_02_02_percent_1",
+              "binding_v1_controlled_v1_DEV_04_01_percent_0",
+              "binding_v1_controlled_v1_DEV_04_01_percent_1",
+              "binding_v1_controlled_v1_DEV_06_01_percent_0"
+            ]
+          },
+          "global_shared": {
+            "fixes": [
+              "binding_v1_controlled_v1_DEV_00_00_percent_0",
+              "binding_v1_controlled_v1_DEV_00_00_percent_1",
+              "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_01_percent_0",
+              "binding_v1_controlled_v1_DEV_00_01_percent_1",
+              "binding_v1_controlled_v1_DEV_00_02_add_0",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_02_percent_0",
+              "binding_v1_controlled_v1_DEV_00_02_percent_1",
+              "binding_v1_controlled_v1_DEV_00_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_03_percent_0",
+              "binding_v1_controlled_v1_DEV_00_03_percent_1",
+              "binding_v1_controlled_v1_DEV_00_04_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_04_percent_0",
+              "binding_v1_controlled_v1_DEV_00_04_percent_1",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_05_percent_0",
+              "binding_v1_controlled_v1_DEV_02_00_add_0",
+              "binding_v1_controlled_v1_DEV_02_00_add_1",
+              "binding_v1_controlled_v1_DEV_02_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_01_add_0",
+              "binding_v1_controlled_v1_DEV_02_01_add_1",
+              "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_03_add_0",
+              "binding_v1_controlled_v1_DEV_02_03_add_1",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_03_percent_0",
+              "binding_v1_controlled_v1_DEV_02_04_add_0",
+              "binding_v1_controlled_v1_DEV_02_04_percent_0",
+              "binding_v1_controlled_v1_DEV_02_04_percent_1",
+              "binding_v1_controlled_v1_DEV_02_05_add_0",
+              "binding_v1_controlled_v1_DEV_02_05_add_1",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_00_percent_0",
+              "binding_v1_controlled_v1_DEV_04_00_percent_1",
+              "binding_v1_controlled_v1_DEV_04_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_02_add_0",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_02_percent_0",
+              "binding_v1_controlled_v1_DEV_04_03_add_0",
+              "binding_v1_controlled_v1_DEV_04_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_03_percent_0",
+              "binding_v1_controlled_v1_DEV_04_03_percent_1",
+              "binding_v1_controlled_v1_DEV_04_04_add_0",
+              "binding_v1_controlled_v1_DEV_04_04_add_1",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_05_add_0",
+              "binding_v1_controlled_v1_DEV_04_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_00_percent_0",
+              "binding_v1_controlled_v1_DEV_06_00_percent_1",
+              "binding_v1_controlled_v1_DEV_06_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_02_add_0",
+              "binding_v1_controlled_v1_DEV_06_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_02_percent_0",
+              "binding_v1_controlled_v1_DEV_06_02_percent_1",
+              "binding_v1_controlled_v1_DEV_06_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_03_percent_1",
+              "binding_v1_controlled_v1_DEV_06_04_add_0",
+              "binding_v1_controlled_v1_DEV_06_04_add_1",
+              "binding_v1_controlled_v1_DEV_06_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_05_add_0",
+              "binding_v1_controlled_v1_DEV_06_05_add_1",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_05_percent_0"
+            ],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_02_02_percent_0",
+              "binding_v1_controlled_v1_DEV_02_02_percent_1",
+              "binding_v1_controlled_v1_DEV_04_01_percent_0",
+              "binding_v1_controlled_v1_DEV_04_01_percent_1"
+            ]
+          },
+          "no_prefix": {
+            "fixes": [
+              "binding_v1_controlled_v1_DEV_00_00_percent_0",
+              "binding_v1_controlled_v1_DEV_00_00_percent_1",
+              "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_01_percent_0",
+              "binding_v1_controlled_v1_DEV_00_01_percent_1",
+              "binding_v1_controlled_v1_DEV_00_02_add_0",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_02_percent_0",
+              "binding_v1_controlled_v1_DEV_00_02_percent_1",
+              "binding_v1_controlled_v1_DEV_00_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_03_percent_0",
+              "binding_v1_controlled_v1_DEV_00_03_percent_1",
+              "binding_v1_controlled_v1_DEV_00_04_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_04_percent_0",
+              "binding_v1_controlled_v1_DEV_00_04_percent_1",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_00_05_percent_0",
+              "binding_v1_controlled_v1_DEV_02_00_add_0",
+              "binding_v1_controlled_v1_DEV_02_00_add_1",
+              "binding_v1_controlled_v1_DEV_02_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_01_add_0",
+              "binding_v1_controlled_v1_DEV_02_01_add_1",
+              "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_03_add_0",
+              "binding_v1_controlled_v1_DEV_02_03_add_1",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_03_percent_0",
+              "binding_v1_controlled_v1_DEV_02_04_add_0",
+              "binding_v1_controlled_v1_DEV_02_04_percent_0",
+              "binding_v1_controlled_v1_DEV_02_04_percent_1",
+              "binding_v1_controlled_v1_DEV_02_05_add_0",
+              "binding_v1_controlled_v1_DEV_02_05_add_1",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_00_percent_0",
+              "binding_v1_controlled_v1_DEV_04_00_percent_1",
+              "binding_v1_controlled_v1_DEV_04_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_02_add_0",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_02_percent_0",
+              "binding_v1_controlled_v1_DEV_04_03_add_0",
+              "binding_v1_controlled_v1_DEV_04_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_03_percent_0",
+              "binding_v1_controlled_v1_DEV_04_03_percent_1",
+              "binding_v1_controlled_v1_DEV_04_04_add_0",
+              "binding_v1_controlled_v1_DEV_04_04_add_1",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_04_05_add_0",
+              "binding_v1_controlled_v1_DEV_04_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_00_percent_0",
+              "binding_v1_controlled_v1_DEV_06_00_percent_1",
+              "binding_v1_controlled_v1_DEV_06_01_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_01_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_02_add_0",
+              "binding_v1_controlled_v1_DEV_06_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_02_percent_0",
+              "binding_v1_controlled_v1_DEV_06_02_percent_1",
+              "binding_v1_controlled_v1_DEV_06_03_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_03_percent_1",
+              "binding_v1_controlled_v1_DEV_06_04_add_0",
+              "binding_v1_controlled_v1_DEV_06_04_add_1",
+              "binding_v1_controlled_v1_DEV_06_04_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_05_add_0",
+              "binding_v1_controlled_v1_DEV_06_05_add_1",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_05_subtract_1",
+              "binding_v1_controlled_v1_DEV_06_05_percent_0"
+            ],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_02_02_percent_0",
+              "binding_v1_controlled_v1_DEV_02_02_percent_1",
+              "binding_v1_controlled_v1_DEV_04_01_percent_0",
+              "binding_v1_controlled_v1_DEV_04_01_percent_1"
+            ]
+          }
+        }
+      },
+      "global_zero": {
+        "counts": {
+          "n": 144,
+          "raw": 31,
+          "semantic": 31,
+          "p1_semantic": 31,
+          "valid": 69,
+          "caps": 0,
+          "correct_fields": 91
+        },
+        "by_schema_fields": {
+          "two_to_four": {
+            "n": 144,
+            "raw": 31,
+            "semantic": 31,
+            "p1_semantic": 31,
+            "valid": 69,
+            "caps": 0,
+            "correct_fields": 91
+          }
+        },
+        "paired": {
+          "field_shared": {
+            "fixes": [
+              "binding_v1_controlled_v1_DEV_02_01_percent_0",
+              "binding_v1_controlled_v1_DEV_04_05_add_1"
+            ],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_00_01_add_0",
+              "binding_v1_controlled_v1_DEV_00_01_add_1",
+              "binding_v1_controlled_v1_DEV_00_02_add_1",
+              "binding_v1_controlled_v1_DEV_00_03_add_0",
+              "binding_v1_controlled_v1_DEV_00_03_add_1",
+              "binding_v1_controlled_v1_DEV_00_04_add_0",
+              "binding_v1_controlled_v1_DEV_00_04_add_1",
+              "binding_v1_controlled_v1_DEV_02_00_add_0",
+              "binding_v1_controlled_v1_DEV_02_01_percent_1",
+              "binding_v1_controlled_v1_DEV_02_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_04_add_0",
+              "binding_v1_controlled_v1_DEV_02_04_add_1",
+              "binding_v1_controlled_v1_DEV_02_05_add_0",
+              "binding_v1_controlled_v1_DEV_04_00_add_0",
+              "binding_v1_controlled_v1_DEV_04_00_add_1",
+              "binding_v1_controlled_v1_DEV_04_02_add_0",
+              "binding_v1_controlled_v1_DEV_04_02_add_1",
+              "binding_v1_controlled_v1_DEV_04_03_add_0",
+              "binding_v1_controlled_v1_DEV_04_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_00_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_01_percent_1",
+              "binding_v1_controlled_v1_DEV_06_02_add_0",
+              "binding_v1_controlled_v1_DEV_06_02_add_1",
+              "binding_v1_controlled_v1_DEV_06_02_subtract_0",
+              "binding_v1_controlled_v1_DEV_06_03_add_0",
+              "binding_v1_controlled_v1_DEV_06_04_add_0",
+              "binding_v1_controlled_v1_DEV_06_04_add_1",
+              "binding_v1_controlled_v1_DEV_06_05_add_0"
+            ]
+          },
+          "global_shared": {
+            "fixes": [
+              "binding_v1_controlled_v1_DEV_00_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_05_add_0",
+              "binding_v1_controlled_v1_DEV_06_01_percent_0"
+            ],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_00_01_add_0",
+              "binding_v1_controlled_v1_DEV_00_01_add_1",
+              "binding_v1_controlled_v1_DEV_00_02_add_1",
+              "binding_v1_controlled_v1_DEV_00_03_add_0",
+              "binding_v1_controlled_v1_DEV_00_03_add_1",
+              "binding_v1_controlled_v1_DEV_00_04_add_0",
+              "binding_v1_controlled_v1_DEV_00_04_add_1",
+              "binding_v1_controlled_v1_DEV_02_01_percent_1",
+              "binding_v1_controlled_v1_DEV_02_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_04_add_1",
+              "binding_v1_controlled_v1_DEV_04_00_add_0",
+              "binding_v1_controlled_v1_DEV_04_00_add_1",
+              "binding_v1_controlled_v1_DEV_04_02_add_1",
+              "binding_v1_controlled_v1_DEV_06_01_percent_1",
+              "binding_v1_controlled_v1_DEV_06_02_add_1",
+              "binding_v1_controlled_v1_DEV_06_03_add_0"
+            ]
+          },
+          "no_prefix": {
+            "fixes": [
+              "binding_v1_controlled_v1_DEV_00_03_subtract_0",
+              "binding_v1_controlled_v1_DEV_04_05_add_0",
+              "binding_v1_controlled_v1_DEV_06_01_percent_0"
+            ],
+            "harms": [
+              "binding_v1_controlled_v1_DEV_00_01_add_0",
+              "binding_v1_controlled_v1_DEV_00_01_add_1",
+              "binding_v1_controlled_v1_DEV_00_02_add_1",
+              "binding_v1_controlled_v1_DEV_00_03_add_0",
+              "binding_v1_controlled_v1_DEV_00_03_add_1",
+              "binding_v1_controlled_v1_DEV_00_04_add_0",
+              "binding_v1_controlled_v1_DEV_00_04_add_1",
+              "binding_v1_controlled_v1_DEV_02_01_percent_1",
+              "binding_v1_controlled_v1_DEV_02_02_subtract_1",
+              "binding_v1_controlled_v1_DEV_02_04_add_1",
+              "binding_v1_controlled_v1_DEV_04_00_add_0",
+              "binding_v1_controlled_v1_DEV_04_00_add_1",
+              "binding_v1_controlled_v1_DEV_04_02_add_1",
+              "binding_v1_controlled_v1_DEV_06_01_percent_1",
+              "binding_v1_controlled_v1_DEV_06_02_add_1",
+              "binding_v1_controlled_v1_DEV_06_03_add_0"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

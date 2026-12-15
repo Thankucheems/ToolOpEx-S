@@ -1,0 +1,32 @@
+{
+  "name": "shared",
+  "pid": 2455551,
+  "start_ticks": "255196514",
+  "uid": 1007,
+  "gpu_index": "1",
+  "gpu_uuid": "GPU_c17092ac6f",
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "-m",
+    "opex.utility_labels",
+    "--model",
+    "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+    "--checkpoint",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+    "--base-sha256",
+    "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+    "--experts",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_semantic_20261208/checkpoint_432.pt",
+    "--experts-sha256",
+    "3f841e9c32e96800b5d785d73743719728d55412114b81840f915db6c2405257",
+    "--data",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/demand_scope_v2_6ab93238a808",
+    "--mode",
+    "shared",
+    "--pilot-reference",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R30_UTILITY_PILOT_20261208/shared/PREDICTIONS.jsonl",
+    "--out",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R30_UTILITY_LABELS_20261208/shared"
+  ],
+  "run_id": "R30_UTILITY_LABELS_20261208"
+}

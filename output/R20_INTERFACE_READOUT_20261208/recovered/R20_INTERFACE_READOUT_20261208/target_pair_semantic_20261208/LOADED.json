@@ -1,0 +1,89 @@
+{
+  "experts_sha256": "3f841e9c32e96800b5d785d73743719728d55412114b81840f915db6c2405257",
+  "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+  "manifest": {
+    "version": "controlled_ops_v1",
+    "seed": 20261208,
+    "checks": {
+      "ids": "disjoint",
+      "groups": "disjoint",
+      "families": "disjoint",
+      "requests": "disjoint",
+      "numeric_a": "disjoint",
+      "date": "disjoint",
+      "word": "disjoint"
+    },
+    "counts": {
+      "TRAIN": {
+        "n": 1728,
+        "families": 48,
+        "operations": {
+          "copy_number": 288,
+          "add": 288,
+          "subtract": 288,
+          "percent": 288,
+          "date_iso": 288,
+          "lowercase": 288
+        }
+      },
+      "CALIB": {
+        "n": 144,
+        "families": 8,
+        "operations": {
+          "copy_number": 24,
+          "add": 24,
+          "subtract": 24,
+          "percent": 24,
+          "date_iso": 24,
+          "lowercase": 24
+        }
+      },
+      "DEV": {
+        "n": 144,
+        "families": 8,
+        "operations": {
+          "copy_number": 24,
+          "add": 24,
+          "subtract": 24,
+          "percent": 24,
+          "date_iso": 24,
+          "lowercase": 24
+        }
+      }
+    },
+    "sha256": {
+      "TRAIN.jsonl": "12c7b547a0dadde9fb90153f50f374beb8685108792c8e33e8d2ecc29ae2fbf8",
+      "CALIB.jsonl": "ba964d3e0ed55a7583df0d08da5a5d09db3f2bb0c7000e8d7ed99d6b0f9fa510",
+      "DEV.jsonl": "ace8cbbb9344d221d624a6e064f8937bde555c37186b556f11a561f51a7e5218",
+      "templates_candidate.json": "ea26acf88b403b08d26b32bed3884b4dca6e4be20d1b0829a72d148f0cab2bc7"
+    },
+    "template_review": "48/48 primary-agent semantic review; arithmetic direction, percent division, date and case semantics checked",
+    "limitations": [
+      "single output field",
+      "oracle operation routing",
+      "template-based requests",
+      "lowercase operands are ASCII pseudowords",
+      "DEV is exploratory; no TEST"
+    ]
+  },
+  "delta_metadata": {
+    "input": "evidence",
+    "step": 432,
+    "expert_form": "constant",
+    "interface": "target_pair",
+    "base_checkpoint": "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+    "seed": 20261208,
+    "grouping": "semantic",
+    "group_map": {
+      "copy_number": 0,
+      "add": 1,
+      "subtract": 1,
+      "percent": 1,
+      "date_iso": 2,
+      "lowercase": 2
+    },
+    "definition": "controlled grouping; pure LM; RMS input"
+  },
+  "device": "0",
+  "trainable_parameters": 0
+}

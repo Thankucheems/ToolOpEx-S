@@ -1,0 +1,26 @@
+{
+  "root": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207",
+  "run_id": "R31_UTILITY_LIVE_20261208",
+  "gpus": [
+    "1"
+  ],
+  "minimum_free_mib": 16000,
+  "jobs": [
+    {
+      "name": "live",
+      "gpu": "1",
+      "module": "opex.utility_live",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/utility_live_v1_cc5c02eeb954",
+        "--requests-sha256",
+        "cc5c02eeb954e44cf46b1e4ffa2a5a08b68f51470ed9c11e90d381a3509f9567"
+      ]
+    }
+  ],
+  "purpose": "Real utility feature and selected value-stream checks across nine frozen heads and five DEV panels; branch-stratified, no correctness-based sampling"
+}

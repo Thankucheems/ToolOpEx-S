@@ -1,0 +1,27 @@
+{
+  "name": "gpu0",
+  "pid": 1802171,
+  "start_ticks": "256954117",
+  "uid": 1007,
+  "gpu_index": "0",
+  "gpu_uuid": "GPU_94aca70534",
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "-m",
+    "opex.backward_repeat",
+    "--model",
+    "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+    "--checkpoint",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+    "--data",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/scope_train_v1_35d3423d97a3/A_TRAIN.jsonl",
+    "--order",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R32_SCOPE_TRAIN_20261208/A_shared_20261208_low/ORDER.json",
+    "--gains",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R32_SCOPE_TRAIN_PILOT_20261208/A_shared_20261208_low/CONSTANT_GAINS.json",
+    "--out",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R32_BACKWARD_REPEAT_20261208/gpu0"
+  ],
+  "run_id": "R32_BACKWARD_REPEAT_20261208",
+  "exit_code": 0
+}

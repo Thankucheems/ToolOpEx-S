@@ -1,0 +1,22 @@
+{
+  "name": "E",
+  "pid": 1101811,
+  "start_ticks": "298804043",
+  "uid": 1007,
+  "gpu_index": "3",
+  "gpu_uuid": "GPU_8db8b057e3",
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "-m",
+    "opex_v2.probe",
+    "--model",
+    "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+    "--arm",
+    "E",
+    "--qualification",
+    "--fp32",
+    "--out",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P1_QUALIFY_03/E"
+  ],
+  "run_id": "V2_P1_QUALIFY_03"
+}

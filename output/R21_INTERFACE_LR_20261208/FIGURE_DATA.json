@@ -1,0 +1,603 @@
+{
+  "source_sha256": {
+    "original": "a4862ceb2714ba5dcbbff9d92a40cbd427c758b6d17a7edb7ab923e507daf233",
+    "fixed": "c2c775a2f4c29686674a86321e27c28a9fe42503c7bca066821a0c727cef77dc",
+    "selected": "458905e79dd025405b4b25bd33209246f38a8606e49c35c5c1ce9b8284601c3c"
+  },
+  "records": [
+    {
+      "policy": "fixed_high",
+      "group": "semantic",
+      "panel": "single",
+      "seed": 20261208,
+      "counts": [
+        135,
+        66,
+        139
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "semantic",
+      "panel": "single",
+      "seed": 20261209,
+      "counts": [
+        140,
+        104,
+        123
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "semantic",
+      "panel": "single",
+      "seed": 20261210,
+      "counts": [
+        136,
+        138,
+        136
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "semantic",
+      "panel": "composition",
+      "seed": 20261208,
+      "counts": [
+        117,
+        48,
+        133
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "semantic",
+      "panel": "composition",
+      "seed": 20261209,
+      "counts": [
+        114,
+        58,
+        128
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "semantic",
+      "panel": "composition",
+      "seed": 20261210,
+      "counts": [
+        93,
+        64,
+        128
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "semantic",
+      "panel": "binding",
+      "seed": 20261208,
+      "counts": [
+        135,
+        30,
+        122
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "semantic",
+      "panel": "binding",
+      "seed": 20261209,
+      "counts": [
+        100,
+        47,
+        134
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "semantic",
+      "panel": "binding",
+      "seed": 20261210,
+      "counts": [
+        116,
+        55,
+        128
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "shared",
+      "panel": "single",
+      "seed": 20261208,
+      "counts": [
+        139,
+        122,
+        105
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "shared",
+      "panel": "single",
+      "seed": 20261209,
+      "counts": [
+        137,
+        135,
+        135
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "shared",
+      "panel": "single",
+      "seed": 20261210,
+      "counts": [
+        137,
+        130,
+        134
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "shared",
+      "panel": "composition",
+      "seed": 20261208,
+      "counts": [
+        112,
+        88,
+        127
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "shared",
+      "panel": "composition",
+      "seed": 20261209,
+      "counts": [
+        89,
+        71,
+        123
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "shared",
+      "panel": "composition",
+      "seed": 20261210,
+      "counts": [
+        103,
+        83,
+        125
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "shared",
+      "panel": "binding",
+      "seed": 20261208,
+      "counts": [
+        111,
+        75,
+        67
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "shared",
+      "panel": "binding",
+      "seed": 20261209,
+      "counts": [
+        76,
+        50,
+        105
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "shared",
+      "panel": "binding",
+      "seed": 20261210,
+      "counts": [
+        84,
+        59,
+        85
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "type",
+      "panel": "single",
+      "seed": 20261208,
+      "counts": [
+        141,
+        139,
+        41
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "type",
+      "panel": "single",
+      "seed": 20261209,
+      "counts": [
+        139,
+        94,
+        137
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "type",
+      "panel": "single",
+      "seed": 20261210,
+      "counts": [
+        133,
+        139,
+        136
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "type",
+      "panel": "composition",
+      "seed": 20261208,
+      "counts": [
+        118,
+        105,
+        80
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "type",
+      "panel": "composition",
+      "seed": 20261209,
+      "counts": [
+        114,
+        62,
+        133
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "type",
+      "panel": "composition",
+      "seed": 20261210,
+      "counts": [
+        102,
+        95,
+        135
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "type",
+      "panel": "binding",
+      "seed": 20261208,
+      "counts": [
+        106,
+        59,
+        13
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "type",
+      "panel": "binding",
+      "seed": 20261209,
+      "counts": [
+        107,
+        98,
+        105
+      ]
+    },
+    {
+      "policy": "fixed_high",
+      "group": "type",
+      "panel": "binding",
+      "seed": 20261210,
+      "counts": [
+        30,
+        88,
+        119
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "semantic",
+      "panel": "single",
+      "seed": 20261208,
+      "counts": [
+        135,
+        137,
+        139
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "semantic",
+      "panel": "single",
+      "seed": 20261209,
+      "counts": [
+        140,
+        134,
+        123
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "semantic",
+      "panel": "single",
+      "seed": 20261210,
+      "counts": [
+        136,
+        133,
+        136
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "semantic",
+      "panel": "composition",
+      "seed": 20261208,
+      "counts": [
+        117,
+        85,
+        133
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "semantic",
+      "panel": "composition",
+      "seed": 20261209,
+      "counts": [
+        114,
+        95,
+        128
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "semantic",
+      "panel": "composition",
+      "seed": 20261210,
+      "counts": [
+        93,
+        92,
+        128
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "semantic",
+      "panel": "binding",
+      "seed": 20261208,
+      "counts": [
+        135,
+        103,
+        122
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "semantic",
+      "panel": "binding",
+      "seed": 20261209,
+      "counts": [
+        100,
+        111,
+        134
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "semantic",
+      "panel": "binding",
+      "seed": 20261210,
+      "counts": [
+        116,
+        95,
+        128
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "shared",
+      "panel": "single",
+      "seed": 20261208,
+      "counts": [
+        139,
+        134,
+        105
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "shared",
+      "panel": "single",
+      "seed": 20261209,
+      "counts": [
+        137,
+        126,
+        135
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "shared",
+      "panel": "single",
+      "seed": 20261210,
+      "counts": [
+        137,
+        136,
+        134
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "shared",
+      "panel": "composition",
+      "seed": 20261208,
+      "counts": [
+        112,
+        60,
+        127
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "shared",
+      "panel": "composition",
+      "seed": 20261209,
+      "counts": [
+        89,
+        82,
+        123
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "shared",
+      "panel": "composition",
+      "seed": 20261210,
+      "counts": [
+        103,
+        107,
+        125
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "shared",
+      "panel": "binding",
+      "seed": 20261208,
+      "counts": [
+        111,
+        52,
+        67
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "shared",
+      "panel": "binding",
+      "seed": 20261209,
+      "counts": [
+        76,
+        112,
+        105
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "shared",
+      "panel": "binding",
+      "seed": 20261210,
+      "counts": [
+        84,
+        90,
+        85
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "type",
+      "panel": "single",
+      "seed": 20261208,
+      "counts": [
+        141,
+        128,
+        135
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "type",
+      "panel": "single",
+      "seed": 20261209,
+      "counts": [
+        139,
+        134,
+        132
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "type",
+      "panel": "single",
+      "seed": 20261210,
+      "counts": [
+        133,
+        138,
+        133
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "type",
+      "panel": "composition",
+      "seed": 20261208,
+      "counts": [
+        118,
+        87,
+        127
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "type",
+      "panel": "composition",
+      "seed": 20261209,
+      "counts": [
+        114,
+        77,
+        130
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "type",
+      "panel": "composition",
+      "seed": 20261210,
+      "counts": [
+        102,
+        77,
+        131
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "type",
+      "panel": "binding",
+      "seed": 20261208,
+      "counts": [
+        106,
+        43,
+        109
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "type",
+      "panel": "binding",
+      "seed": 20261209,
+      "counts": [
+        107,
+        14,
+        112
+      ]
+    },
+    {
+      "policy": "calib_selected",
+      "group": "type",
+      "panel": "binding",
+      "seed": 20261210,
+      "counts": [
+        30,
+        83,
+        108
+      ]
+    }
+  ]
+}

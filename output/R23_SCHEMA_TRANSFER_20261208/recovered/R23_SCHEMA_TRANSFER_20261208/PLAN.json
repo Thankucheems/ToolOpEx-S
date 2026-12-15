@@ -1,0 +1,411 @@
+{
+  "root": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207",
+  "run_id": "R23_SCHEMA_TRANSFER_20261208",
+  "gpus": [
+    "1",
+    "0"
+  ],
+  "minimum_free_mib": 16000,
+  "jobs": [
+    {
+      "name": "pair_semantic_20261208",
+      "gpu": "1",
+      "module": "opex.schema_transfer",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_semantic_20261208/checkpoint_432.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/schema_transfer_v1_f4cd0ac310a5/DEV_SCHEMA_TRANSFER.jsonl",
+        "--controls"
+      ]
+    },
+    {
+      "name": "pair_semantic_20261209",
+      "gpu": "0",
+      "module": "opex.schema_transfer",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_semantic_20261209/checkpoint_432.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/schema_transfer_v1_f4cd0ac310a5/DEV_SCHEMA_TRANSFER.jsonl"
+      ]
+    },
+    {
+      "name": "pair_semantic_20261210",
+      "gpu": "1",
+      "module": "opex.schema_transfer",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_semantic_20261210/checkpoint_432.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/schema_transfer_v1_f4cd0ac310a5/DEV_SCHEMA_TRANSFER.jsonl"
+      ]
+    },
+    {
+      "name": "pair_shared_20261208",
+      "gpu": "0",
+      "module": "opex.schema_transfer",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_shared_20261208/checkpoint_432.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/schema_transfer_v1_f4cd0ac310a5/DEV_SCHEMA_TRANSFER.jsonl"
+      ]
+    },
+    {
+      "name": "pair_shared_20261209",
+      "gpu": "1",
+      "module": "opex.schema_transfer",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_shared_20261209/checkpoint_432.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/schema_transfer_v1_f4cd0ac310a5/DEV_SCHEMA_TRANSFER.jsonl"
+      ]
+    },
+    {
+      "name": "pair_shared_20261210",
+      "gpu": "0",
+      "module": "opex.schema_transfer",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_shared_20261210/checkpoint_432.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/schema_transfer_v1_f4cd0ac310a5/DEV_SCHEMA_TRANSFER.jsonl"
+      ]
+    },
+    {
+      "name": "pair_type_20261208",
+      "gpu": "1",
+      "module": "opex.schema_transfer",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R21_INTERFACE_LR_20261208/target_pair_type_20261208/checkpoint_432.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/schema_transfer_v1_f4cd0ac310a5/DEV_SCHEMA_TRANSFER.jsonl"
+      ]
+    },
+    {
+      "name": "pair_type_20261209",
+      "gpu": "0",
+      "module": "opex.schema_transfer",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R21_INTERFACE_LR_20261208/target_pair_type_20261209/checkpoint_432.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/schema_transfer_v1_f4cd0ac310a5/DEV_SCHEMA_TRANSFER.jsonl"
+      ]
+    },
+    {
+      "name": "pair_type_20261210",
+      "gpu": "1",
+      "module": "opex.schema_transfer",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R21_INTERFACE_LR_20261208/target_pair_type_20261210/checkpoint_432.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/schema_transfer_v1_f4cd0ac310a5/DEV_SCHEMA_TRANSFER.jsonl"
+      ]
+    },
+    {
+      "name": "joint_shared_20261208",
+      "gpu": "0",
+      "module": "opex.schema_transfer",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R8_CONSTANT_20261208/shared/checkpoint_432.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/schema_transfer_v1_f4cd0ac310a5/DEV_SCHEMA_TRANSFER.jsonl"
+      ]
+    },
+    {
+      "name": "joint_shared_20261209",
+      "gpu": "1",
+      "module": "opex.schema_transfer",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R16_TYPE_REPLICATION_20261208/shared_20261209/checkpoint_432.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/schema_transfer_v1_f4cd0ac310a5/DEV_SCHEMA_TRANSFER.jsonl"
+      ]
+    },
+    {
+      "name": "joint_shared_20261210",
+      "gpu": "0",
+      "module": "opex.schema_transfer",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R16_TYPE_REPLICATION_20261208/shared_20261210/checkpoint_432.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/schema_transfer_v1_f4cd0ac310a5/DEV_SCHEMA_TRANSFER.jsonl"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "seed": 20261208,
+      "group": "semantic",
+      "interface": "target_pair",
+      "parent": "R19_INTERFACE_TRAIN_20261208",
+      "arm": "target_pair_semantic_20261208",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_semantic_20261208/checkpoint_432.pt",
+      "sha256": "3f841e9c32e96800b5d785d73743719728d55412114b81840f915db6c2405257",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "calib_correct": 136,
+      "last_quarter_ce": 0.022464795254543795,
+      "lr": 3e-05,
+      "cohort": "matched_pair",
+      "name": "pair_semantic_20261208"
+    },
+    {
+      "seed": 20261209,
+      "group": "semantic",
+      "interface": "target_pair",
+      "parent": "R19_INTERFACE_TRAIN_20261208",
+      "arm": "target_pair_semantic_20261209",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_semantic_20261209/checkpoint_432.pt",
+      "sha256": "a05ae6597ab19b594b7bba77d49705b0e075bd83bf6cec50e0eff0fed312cfed",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "calib_correct": 136,
+      "last_quarter_ce": 0.024883556335324825,
+      "lr": 3e-05,
+      "cohort": "matched_pair",
+      "name": "pair_semantic_20261209"
+    },
+    {
+      "seed": 20261210,
+      "group": "semantic",
+      "interface": "target_pair",
+      "parent": "R19_INTERFACE_TRAIN_20261208",
+      "arm": "target_pair_semantic_20261210",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_semantic_20261210/checkpoint_432.pt",
+      "sha256": "b29d6429751bee8f9f71d74a6e03f8fe97bf8cef7b1c57c96ce4ee98dc116b7b",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "calib_correct": 135,
+      "last_quarter_ce": 0.019612328666144648,
+      "lr": 3e-05,
+      "cohort": "matched_pair",
+      "name": "pair_semantic_20261210"
+    },
+    {
+      "seed": 20261208,
+      "group": "shared",
+      "interface": "target_pair",
+      "parent": "R19_INTERFACE_TRAIN_20261208",
+      "arm": "target_pair_shared_20261208",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_shared_20261208/checkpoint_432.pt",
+      "sha256": "8d4eca0127c0b7c830e03500292a82ba19f32521cbe4d95eacc0dc117dd2f6c8",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "calib_correct": 134,
+      "last_quarter_ce": 0.025390716820592938,
+      "lr": 3e-05,
+      "cohort": "matched_pair",
+      "name": "pair_shared_20261208"
+    },
+    {
+      "seed": 20261209,
+      "group": "shared",
+      "interface": "target_pair",
+      "parent": "R19_INTERFACE_TRAIN_20261208",
+      "arm": "target_pair_shared_20261209",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_shared_20261209/checkpoint_432.pt",
+      "sha256": "6943c849e459db8d676356f103e7c652b73f27ff1f7f8ae170fa8925e584db1c",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "calib_correct": 133,
+      "last_quarter_ce": 0.022349159726923484,
+      "lr": 3e-05,
+      "cohort": "matched_pair",
+      "name": "pair_shared_20261209"
+    },
+    {
+      "seed": 20261210,
+      "group": "shared",
+      "interface": "target_pair",
+      "parent": "R19_INTERFACE_TRAIN_20261208",
+      "arm": "target_pair_shared_20261210",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_shared_20261210/checkpoint_432.pt",
+      "sha256": "949b9bd0892329463cef72ddbf07e759a800fb73a5bf0426fb4a0fc773feb3f4",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "calib_correct": 130,
+      "last_quarter_ce": 0.022703507250759633,
+      "lr": 3e-05,
+      "cohort": "matched_pair",
+      "name": "pair_shared_20261210"
+    },
+    {
+      "seed": 20261208,
+      "group": "type",
+      "interface": "target_pair",
+      "parent": "R21_INTERFACE_LR_20261208",
+      "arm": "target_pair_type_20261208",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R21_INTERFACE_LR_20261208/target_pair_type_20261208/checkpoint_432.pt",
+      "sha256": "1d9bbc7a0444b8a7f6024be2899eaeee7237e43fda09ce39e341c2995abc423c",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "calib_correct": 130,
+      "last_quarter_ce": 0.03301002770668102,
+      "lr": 3e-06,
+      "cohort": "matched_pair",
+      "name": "pair_type_20261208"
+    },
+    {
+      "seed": 20261209,
+      "group": "type",
+      "interface": "target_pair",
+      "parent": "R21_INTERFACE_LR_20261208",
+      "arm": "target_pair_type_20261209",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R21_INTERFACE_LR_20261208/target_pair_type_20261209/checkpoint_432.pt",
+      "sha256": "ecdfe4248e9ee8274774a406c8176d057362775b30c7003012ba70e45fef2804",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "calib_correct": 131,
+      "last_quarter_ce": 0.029225654864297387,
+      "lr": 3e-06,
+      "cohort": "matched_pair",
+      "name": "pair_type_20261209"
+    },
+    {
+      "seed": 20261210,
+      "group": "type",
+      "interface": "target_pair",
+      "parent": "R21_INTERFACE_LR_20261208",
+      "arm": "target_pair_type_20261210",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R21_INTERFACE_LR_20261208/target_pair_type_20261210/checkpoint_432.pt",
+      "sha256": "e68a9d1af15814f8576a0a12049a3c729137c8322b5d833f9595d796fa3021e6",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "calib_correct": 135,
+      "last_quarter_ce": 0.02725568096479736,
+      "lr": 3e-06,
+      "cohort": "matched_pair",
+      "name": "pair_type_20261210"
+    },
+    {
+      "seed": 20261208,
+      "group": "shared",
+      "parent": "R8_CONSTANT_20261208",
+      "arm": "shared",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R8_CONSTANT_20261208/shared/checkpoint_432.pt",
+      "sha256": "73786e93313c61749a43e95f1e41a245c0d0e32cf4deaa9d34ca5b309d0ec5cb",
+      "calib_correct": 137,
+      "order_sha256": "7c06e99e61e8f774b71669dc4860483f5e293c700181ce590e7ff7a28fac1297",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "trainable_parameters": 3072,
+      "last_quarter_ce": 0.021378405387565108,
+      "cohort": "original_shared",
+      "name": "joint_shared_20261208"
+    },
+    {
+      "seed": 20261209,
+      "group": "shared",
+      "parent": "R16_TYPE_REPLICATION_20261208",
+      "arm": "shared_20261209",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R16_TYPE_REPLICATION_20261208/shared_20261209/checkpoint_432.pt",
+      "sha256": "8cb89c33a25677cbd736cff4639437bf5b002e43b13ea5822e5775a6d6b1b07a",
+      "calib_correct": 138,
+      "order_sha256": "c0a57c1ab10faaaecd6294ac6b145f084a89a205e390c1fbf4ef4627d07c8db2",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "trainable_parameters": 3072,
+      "last_quarter_ce": 0.018509046359648517,
+      "cohort": "original_shared",
+      "name": "joint_shared_20261209"
+    },
+    {
+      "seed": 20261210,
+      "group": "shared",
+      "parent": "R16_TYPE_REPLICATION_20261208",
+      "arm": "shared_20261210",
+      "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R16_TYPE_REPLICATION_20261208/shared_20261210/checkpoint_432.pt",
+      "sha256": "5f7f1ce71bb81dc68218615f014d9ff1fcc9fc41c342270946dd2402a0cd19d6",
+      "calib_correct": 136,
+      "order_sha256": "ca67341cb8d63ae6e4a1fbcd4e4bac3dfbfc176d70707389a3234ba112646fc3",
+      "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+      "trainable_parameters": 3072,
+      "last_quarter_ce": 0.01920471071924131,
+      "cohort": "original_shared",
+      "name": "joint_shared_20261210"
+    }
+  ],
+  "data": {
+    "path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/schema_transfer_v1_f4cd0ac310a5",
+    "manifest_sha256": "f4cd0ac310a5aa92620dc018aae6aaf32e46407cb224b2ab0ee8b0fc52eff14f"
+  },
+  "selection_sha256": "33b12d14c142fccb744959dae380ea3bd19c9f478267aaf338dcefdcefb66f14",
+  "purpose": "Frozen fresh real-schema/synthetic-request target-only probe; 13 families/24 input groups, no TEST or model selection",
+  "code_path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R23_SCHEMA_TRANSFER_20261208/CODE/repo",
+  "source_sha256": {
+    "repo/opex/local_routing.py": "f569a606921b7ababc33bdc561553868e96e8406aa95f9f69a2e030b2f2cc8ca",
+    "repo/opex/eval_composition.py": "5ca19d2c9bdb79f153906661f671c75d912772f0702003d5bc8cc34a82e57f7c",
+    "repo/opex/engine.py": "242b909d193cd3f260542df63c63cb41dcdc2f010fe62dcd7f87e69afed0856b",
+    "repo/opex/residual_probe.py": "3cb72cee57d59720c122f7f3c5f71c929fb34db7e4686195d97248ba93deaf17",
+    "repo/opex/global_prefix.py": "9c67d0f27c40fbfacd40deec6d01d24af813a73fd003523c4a21540f8c6aad7d",
+    "repo/opex/schema_transfer.py": "a8dad7eb011ac2081b018a955f834232ca4a4c85064a73803a7f760eac4676cb",
+    "repo/opex/eval_controlled_adapter.py": "c8461fae3f620e04f08759a9a765b84c473985a1c7d3e82b3bfc2b1df6adc86f",
+    "repo/opex/diagnose.py": "642334f1efda3245065f111a67a1fcca4046c2e3aef9ac81798aa2dfad16aae9",
+    "repo/opex/field_local_probe.py": "e6fc230bb2dd19b61924fe83bb91b21413a9b0ae3351270534c25dbee0ea7d0b",
+    "repo/opex/io_utils.py": "41e6b9232ca351089449316efbdd54a32240d9a0adbdfff77b49a89f31dab4a0",
+    "repo/opex/scoring.py": "e9ae7ff2b432587a1b6bf14121fbdda17eb732d8412e1b2562bfed84fb45420c",
+    "repo/opex/train_controlled.py": "baf85ddfbd4c1ce8ec15d2e8c7e24edf1a031e713e0ae66897257e90d1332c47",
+    "repo/opex/native_field_plan.py": "7607984fe23de3b30da59f69d4da4b1bfbca250e14aced569ce016cd5b49bc63",
+    "repo/opex/supervisor.py": "bc5387befaaa8887fc6c2d7071b1542e9d63ba7fb35377b3c87a434baafb9188",
+    "repo/opex/router_probe.py": "7e987d6bc209092cd1b1c420e0f8b3eff5626d730fd11f8ab47ed5d3eaaa3e95",
+    "repo/opex/events.py": "047c35cc77c4863a422782da06137c1219876ba05c20f3fa2098b6d07786a7c7",
+    "repo/opex/binding_probe.py": "be272f273c81a89d5836786f31bd3350e0ce7cdccbe8ddff1494aac5c8bb8051",
+    "repo/opex/__init__.py": "4989a4d9cd6acbeb01c3f70572376c41a7e3d9e08c8db4b5090310c0a1c31bd4",
+    "repo/opex/native_transfer.py": "1ed3c54d80903f69aec8a8c1b32be875fe27d1c1cc2b66a112513ec62652e15e",
+    "repo/operation_pyramid/worker.py": "e2274fe7b00d59ef5c1fb4316ab8f7ad1e01a89c5879df38ba2311b8278a3355",
+    "repo/operation_pyramid/local.py": "dd73e17782d8095dbd4aa2f1e09b8c1f91a19aabd62aea9f7bd78e4eeb7d9f6c",
+    "repo/operation_pyramid/scoring.py": "0f22b61e1a3a8c015229b16785d46ae3020e8c260eed2ad7d9199a52e611dcac",
+    "repo/operation_pyramid/objective.py": "f1ff45733d6ffac8ed6b64245661f23b4d13ddb7c184a0e6065a7aeeed38c129",
+    "repo/operation_pyramid/queue.py": "7c26f9f1b04af446266a9e4a71519ef1a96f276fb4467e312a419e6b1b61d6c9",
+    "repo/operation_pyramid/taxonomy.py": "7f59c5604998d200a7f7a18104e35f09e9c7d46a6d8e3c7eac54cfa37ffe7fde",
+    "repo/operation_pyramid/runtime.py": "9d733617ee4901aece1e13bd22cf80c314ce3c607a35fa403932c759e9e39f9c",
+    "repo/operation_pyramid/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repo/operation_pyramid/items.py": "943815c21c26a304b499e1c9046904e39fa0541c1b84b7b70b4742d921ec8c9f"
+  }
+}

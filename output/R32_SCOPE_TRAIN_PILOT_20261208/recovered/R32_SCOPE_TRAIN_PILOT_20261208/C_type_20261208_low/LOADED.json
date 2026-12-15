@@ -1,0 +1,45 @@
+{
+  "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+  "manifest_sha256": "35d3423d97a38d7f1357fcd761cad3169614a039ba98f208f99369abae95159c",
+  "core_sha256": "b75e2a34c963c062437fd414abdf8457547932b448014ad40738937c4316f657",
+  "train_sha256": "86f5be78360e511ca8e71904a96b0d1584f6c0c92cf524a6e5e996260b09b33d",
+  "calib_sha256": "07ac8d3d30658fd024aee1dde92f0443a993dfe5ea75535feaa0cef307b89bf9",
+  "condition": "C",
+  "grouping": "type",
+  "seed": 20261208,
+  "lr": 3e-06,
+  "trainable_parameters": 6144,
+  "device": "0",
+  "args": {
+    "model": "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+    "checkpoint": "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+    "data": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/scope_train_v1_35d3423d97a3",
+    "out": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R32_SCOPE_TRAIN_PILOT_20261208/C_type_20261208_low",
+    "condition": "C",
+    "grouping": "type",
+    "seed": 20261208,
+    "lr": 3e-06,
+    "steps": 2,
+    "gains": null,
+    "verify_interface": true
+  },
+  "counts": {
+    "TRAIN": 2880,
+    "CALIB": 17,
+    "CORE": 1728
+  },
+  "tokens": {
+    "TRAIN": {
+      "prompt": 432050,
+      "answer": 39452
+    },
+    "CALIB": {
+      "prompt": 3228,
+      "answer": 206
+    },
+    "CORE": {
+      "prompt": 271510,
+      "answer": 24665
+    }
+  }
+}

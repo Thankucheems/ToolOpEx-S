@@ -1,0 +1,225 @@
+{
+  "parity": [
+    {
+      "query_id": "apigen:2286",
+      "legacy_teacher": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "relative_rms": 0.0,
+        "argmax_agreement": 1.0
+      },
+      "cached_teacher": {
+        "max_abs": 0.34375,
+        "rms": 0.03608374297618866,
+        "relative_rms": 0.01888415217399597,
+        "argmax_agreement": 1.0
+      },
+      "mixed": {
+        "max_abs": 0.02493506669998169,
+        "rms": 3.151827695546672e-05,
+        "relative_rms": 0.01288704015314579,
+        "argmax_agreement": 1.0
+      }
+    },
+    {
+      "query_id": "apigen:26725",
+      "legacy_teacher": {
+        "max_abs": 0.0,
+        "rms": 0.0,
+        "relative_rms": 0.0,
+        "argmax_agreement": 1.0
+      },
+      "cached_teacher": {
+        "max_abs": 0.3125,
+        "rms": 0.030649151653051376,
+        "relative_rms": 0.01700018160045147,
+        "argmax_agreement": 1.0
+      },
+      "mixed": {
+        "max_abs": 0.0010190308094024658,
+        "rms": 1.337527123723703e-06,
+        "relative_rms": 0.0005168562056496739,
+        "argmax_agreement": 1.0
+      }
+    }
+  ],
+  "legacy_generation_equal": true,
+  "gradient_matrices": [
+    {
+      "query_id": "apigen:2286",
+      "loss_by_module": {
+        "answer": {
+          "loss": 0.6847390532493591,
+          "norms": {
+            "lora": 14.54248439180399,
+            "bind_q": 0.0007771300307524161,
+            "field_encode": 1.8362566731372587,
+            "router": 0.0,
+            "inclusion": 0.0,
+            "expert_infer": 0.6872848911149924,
+            "expert_inclusion": 1.3658326765799365,
+            "expert_transform": 0.0,
+            "copy_key": 0.0,
+            "copy_query": 0.0,
+            "copy_gate": 0.0,
+            "presence_encode": 0.0,
+            "presence_context": 0.0,
+            "copy_mix": 0.0
+          }
+        },
+        "router": {
+          "loss": 2.1887173652648926,
+          "norms": {
+            "lora": 0.3190147300269663,
+            "bind_q": 0.00026713354853707787,
+            "field_encode": 0.4388638593465173,
+            "router": 1.202442173588518,
+            "inclusion": 0.0,
+            "expert_infer": 0.0,
+            "expert_inclusion": 0.0,
+            "expert_transform": 0.0,
+            "copy_key": 0.0,
+            "copy_query": 0.0,
+            "copy_gate": 0.0,
+            "presence_encode": 0.0,
+            "presence_context": 0.0,
+            "copy_mix": 0.0
+          }
+        },
+        "presence": {
+          "loss": 0.5522019863128662,
+          "norms": {
+            "lora": 0.0,
+            "bind_q": 0.0,
+            "field_encode": 0.0,
+            "router": 0.0,
+            "inclusion": 0.3136250747218372,
+            "expert_infer": 0.0,
+            "expert_inclusion": 0.0,
+            "expert_transform": 0.0,
+            "copy_key": 0.0,
+            "copy_query": 0.0,
+            "copy_gate": 0.0,
+            "presence_encode": 0.13384773193161295,
+            "presence_context": 0.1741863160669711,
+            "copy_mix": 0.0
+          }
+        },
+        "binding": {
+          "loss": 2.6387476921081543,
+          "norms": {
+            "lora": 0.0,
+            "bind_q": 0.004133678634894592,
+            "field_encode": 0.03610096313909384,
+            "router": 0.0,
+            "inclusion": 0.0,
+            "expert_infer": 0.0,
+            "expert_inclusion": 0.0,
+            "expert_transform": 0.0,
+            "copy_key": 0.0,
+            "copy_query": 0.0,
+            "copy_gate": 0.0,
+            "presence_encode": 0.0,
+            "presence_context": 0.0,
+            "copy_mix": 0.0
+          }
+        },
+        "copy_target": {
+          "loss": 0.5849201679229736,
+          "norms": {
+            "lora": 7.155139714801971,
+            "bind_q": 0.0002449583827537853,
+            "field_encode": 0.6074584263049392,
+            "router": 0.0,
+            "inclusion": 0.0,
+            "expert_infer": 0.29659654709278094,
+            "expert_inclusion": 0.43887163473200963,
+            "expert_transform": 0.0,
+            "copy_key": 11.856508011491515,
+            "copy_query": 5.767866489785815,
+            "copy_gate": 0.0,
+            "presence_encode": 0.0,
+            "presence_context": 0.0,
+            "copy_mix": 0.0
+          }
+        },
+        "copy_activation": {
+          "loss": 2.6158342361450195,
+          "norms": {
+            "lora": 8.506140323426857e-05,
+            "bind_q": 4.070760111120172e-09,
+            "field_encode": 1.017591122402111e-05,
+            "router": 0.0,
+            "inclusion": 0.0,
+            "expert_infer": 4.405238276980847e-06,
+            "expert_inclusion": 7.740527552591544e-06,
+            "expert_transform": 0.0,
+            "copy_key": 0.0,
+            "copy_query": 0.0,
+            "copy_gate": 7.671613024702928e-05,
+            "presence_encode": 0.0,
+            "presence_context": 0.0,
+            "copy_mix": 13.678606043952874
+          }
+        },
+        "value_infer": {
+          "loss": 1.0212961435317993,
+          "norms": {
+            "lora": 11.535118877746447,
+            "bind_q": 0.0005016245598823089,
+            "field_encode": 1.3313633203406936,
+            "router": 0.0,
+            "inclusion": 0.0,
+            "expert_infer": 0.576114250792962,
+            "expert_inclusion": 1.0211821887733092,
+            "expert_transform": 0.0,
+            "copy_key": 0.0,
+            "copy_query": 0.0,
+            "copy_gate": 0.0,
+            "presence_encode": 0.0,
+            "presence_context": 0.0,
+            "copy_mix": 0.0
+          }
+        },
+        "value_nested": {
+          "loss": 0.0,
+          "norms": {
+            "lora": 0.0,
+            "bind_q": 0.0,
+            "field_encode": 0.0,
+            "router": 0.0,
+            "inclusion": 0.0,
+            "expert_infer": 0.0,
+            "expert_inclusion": 0.0,
+            "expert_transform": 0.0,
+            "copy_key": 0.0,
+            "copy_query": 0.0,
+            "copy_gate": 0.0,
+            "presence_encode": 0.0,
+            "presence_context": 0.0,
+            "copy_mix": 0.0
+          }
+        },
+        "value_transform": {
+          "loss": 0.0,
+          "norms": {
+            "lora": 0.0,
+            "bind_q": 0.0,
+            "field_encode": 0.0,
+            "router": 0.0,
+            "inclusion": 0.0,
+            "expert_infer": 0.0,
+            "expert_inclusion": 0.0,
+            "expert_transform": 0.0,
+            "copy_key": 0.0,
+            "copy_query": 0.0,
+            "copy_gate": 0.0,
+            "presence_encode": 0.0,
+            "presence_context": 0.0,
+            "copy_mix": 0.0
+          }
+        }
+      }
+    }
+  ]
+}

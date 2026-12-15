@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "adapted": {
+      "n": 192,
+      "correct": 156,
+      "structural": 189,
+      "caps": 0
+    }
+  },
+  "seconds": 62.96973963594064,
+  "peak_reserved_gib": 6.328125
+}

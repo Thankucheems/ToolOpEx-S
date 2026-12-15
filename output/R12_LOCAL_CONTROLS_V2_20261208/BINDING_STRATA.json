@@ -1,0 +1,53 @@
+{
+  "semantic": {
+    "all_planned": {
+      "add": 45,
+      "subtract": 46,
+      "percent": 13
+    },
+    "target_planned": {
+      "add": 48,
+      "subtract": 47,
+      "percent": 40
+    },
+    "other_experts_off": {
+      "add": 24,
+      "subtract": 23,
+      "percent": 19
+    }
+  },
+  "shared": {
+    "all_planned": {
+      "percent": 31,
+      "add": 11,
+      "subtract": 9
+    },
+    "target_planned": {
+      "add": 41,
+      "subtract": 35,
+      "percent": 35
+    },
+    "other_experts_off": {
+      "add": 34,
+      "subtract": 24,
+      "percent": 29
+    }
+  },
+  "shuffled": {
+    "all_planned": {
+      "add": 29,
+      "percent": 15,
+      "subtract": 7
+    },
+    "target_planned": {
+      "add": 43,
+      "subtract": 35,
+      "percent": 16
+    },
+    "other_experts_off": {
+      "add": 45,
+      "subtract": 37,
+      "percent": 7
+    }
+  }
+}

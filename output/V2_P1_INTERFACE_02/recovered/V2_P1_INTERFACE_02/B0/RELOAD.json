@@ -1,0 +1,29 @@
+{
+  "logits": {
+    "candidates": null,
+    "max_abs": 0.0,
+    "rel_rms": 0.0,
+    "same_argmax": true
+  },
+  "replay": {
+    "fallback": false,
+    "finish": "eos",
+    "ids": [
+      5018,
+      1889,
+      794,
+      330,
+      32,
+      498,
+      330,
+      4816,
+      794,
+      220,
+      5313,
+      92,
+      128009
+    ],
+    "raw": "{\"code\": \"A\", \"net\": 85}",
+    "trace": []
+  }
+}

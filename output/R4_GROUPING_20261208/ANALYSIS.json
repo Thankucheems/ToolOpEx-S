@@ -1,0 +1,1056 @@
+{
+  "shared": {
+    "counts": {
+      "both_correct": 134,
+      "both_wrong": 4,
+      "reference_only": 4,
+      "new_only": 2
+    },
+    "ids": {
+      "both_correct": [
+        "controlled_v1_DEV_00_00_add",
+        "controlled_v1_DEV_00_00_copy_number",
+        "controlled_v1_DEV_01_00_date_iso",
+        "controlled_v1_DEV_01_00_lowercase",
+        "controlled_v1_DEV_00_00_percent",
+        "controlled_v1_DEV_00_00_subtract",
+        "controlled_v1_DEV_00_01_add",
+        "controlled_v1_DEV_00_01_copy_number",
+        "controlled_v1_DEV_01_01_date_iso",
+        "controlled_v1_DEV_01_01_lowercase",
+        "controlled_v1_DEV_00_01_percent",
+        "controlled_v1_DEV_00_01_subtract",
+        "controlled_v1_DEV_00_02_add",
+        "controlled_v1_DEV_00_02_copy_number",
+        "controlled_v1_DEV_01_02_date_iso",
+        "controlled_v1_DEV_01_02_lowercase",
+        "controlled_v1_DEV_00_02_percent",
+        "controlled_v1_DEV_00_02_subtract",
+        "controlled_v1_DEV_00_03_add",
+        "controlled_v1_DEV_00_03_copy_number",
+        "controlled_v1_DEV_01_03_date_iso",
+        "controlled_v1_DEV_01_03_lowercase",
+        "controlled_v1_DEV_00_03_percent",
+        "controlled_v1_DEV_00_03_subtract",
+        "controlled_v1_DEV_00_04_add",
+        "controlled_v1_DEV_00_04_copy_number",
+        "controlled_v1_DEV_01_04_date_iso",
+        "controlled_v1_DEV_01_04_lowercase",
+        "controlled_v1_DEV_00_04_percent",
+        "controlled_v1_DEV_00_04_subtract",
+        "controlled_v1_DEV_00_05_add",
+        "controlled_v1_DEV_00_05_copy_number",
+        "controlled_v1_DEV_01_05_date_iso",
+        "controlled_v1_DEV_00_05_percent",
+        "controlled_v1_DEV_00_05_subtract",
+        "controlled_v1_DEV_02_00_add",
+        "controlled_v1_DEV_02_00_copy_number",
+        "controlled_v1_DEV_03_00_date_iso",
+        "controlled_v1_DEV_03_00_lowercase",
+        "controlled_v1_DEV_02_00_percent",
+        "controlled_v1_DEV_02_00_subtract",
+        "controlled_v1_DEV_02_01_add",
+        "controlled_v1_DEV_02_01_copy_number",
+        "controlled_v1_DEV_03_01_date_iso",
+        "controlled_v1_DEV_02_01_percent",
+        "controlled_v1_DEV_02_01_subtract",
+        "controlled_v1_DEV_02_02_add",
+        "controlled_v1_DEV_02_02_copy_number",
+        "controlled_v1_DEV_03_02_date_iso",
+        "controlled_v1_DEV_03_02_lowercase",
+        "controlled_v1_DEV_02_02_percent",
+        "controlled_v1_DEV_02_02_subtract",
+        "controlled_v1_DEV_02_03_add",
+        "controlled_v1_DEV_02_03_copy_number",
+        "controlled_v1_DEV_03_03_date_iso",
+        "controlled_v1_DEV_03_03_lowercase",
+        "controlled_v1_DEV_02_03_percent",
+        "controlled_v1_DEV_02_03_subtract",
+        "controlled_v1_DEV_02_04_add",
+        "controlled_v1_DEV_02_04_copy_number",
+        "controlled_v1_DEV_03_04_date_iso",
+        "controlled_v1_DEV_03_04_lowercase",
+        "controlled_v1_DEV_02_04_percent",
+        "controlled_v1_DEV_02_04_subtract",
+        "controlled_v1_DEV_02_05_add",
+        "controlled_v1_DEV_02_05_copy_number",
+        "controlled_v1_DEV_03_05_date_iso",
+        "controlled_v1_DEV_02_05_percent",
+        "controlled_v1_DEV_02_05_subtract",
+        "controlled_v1_DEV_04_00_add",
+        "controlled_v1_DEV_04_00_copy_number",
+        "controlled_v1_DEV_05_00_date_iso",
+        "controlled_v1_DEV_05_00_lowercase",
+        "controlled_v1_DEV_04_00_percent",
+        "controlled_v1_DEV_04_00_subtract",
+        "controlled_v1_DEV_04_01_add",
+        "controlled_v1_DEV_04_01_copy_number",
+        "controlled_v1_DEV_05_01_date_iso",
+        "controlled_v1_DEV_05_01_lowercase",
+        "controlled_v1_DEV_04_01_percent",
+        "controlled_v1_DEV_04_01_subtract",
+        "controlled_v1_DEV_04_02_add",
+        "controlled_v1_DEV_04_02_copy_number",
+        "controlled_v1_DEV_05_02_date_iso",
+        "controlled_v1_DEV_05_02_lowercase",
+        "controlled_v1_DEV_04_02_percent",
+        "controlled_v1_DEV_04_02_subtract",
+        "controlled_v1_DEV_04_03_add",
+        "controlled_v1_DEV_04_03_copy_number",
+        "controlled_v1_DEV_05_03_date_iso",
+        "controlled_v1_DEV_04_03_percent",
+        "controlled_v1_DEV_04_03_subtract",
+        "controlled_v1_DEV_04_04_add",
+        "controlled_v1_DEV_04_04_copy_number",
+        "controlled_v1_DEV_05_04_date_iso",
+        "controlled_v1_DEV_05_04_lowercase",
+        "controlled_v1_DEV_04_04_percent",
+        "controlled_v1_DEV_04_04_subtract",
+        "controlled_v1_DEV_04_05_add",
+        "controlled_v1_DEV_04_05_copy_number",
+        "controlled_v1_DEV_05_05_date_iso",
+        "controlled_v1_DEV_05_05_lowercase",
+        "controlled_v1_DEV_04_05_percent",
+        "controlled_v1_DEV_04_05_subtract",
+        "controlled_v1_DEV_06_00_add",
+        "controlled_v1_DEV_06_00_copy_number",
+        "controlled_v1_DEV_07_00_date_iso",
+        "controlled_v1_DEV_06_00_percent",
+        "controlled_v1_DEV_06_00_subtract",
+        "controlled_v1_DEV_06_01_add",
+        "controlled_v1_DEV_06_01_copy_number",
+        "controlled_v1_DEV_07_01_date_iso",
+        "controlled_v1_DEV_06_01_percent",
+        "controlled_v1_DEV_06_02_add",
+        "controlled_v1_DEV_06_02_copy_number",
+        "controlled_v1_DEV_07_02_date_iso",
+        "controlled_v1_DEV_06_02_percent",
+        "controlled_v1_DEV_06_02_subtract",
+        "controlled_v1_DEV_06_03_add",
+        "controlled_v1_DEV_06_03_copy_number",
+        "controlled_v1_DEV_07_03_date_iso",
+        "controlled_v1_DEV_07_03_lowercase",
+        "controlled_v1_DEV_06_03_percent",
+        "controlled_v1_DEV_06_03_subtract",
+        "controlled_v1_DEV_06_04_add",
+        "controlled_v1_DEV_06_04_copy_number",
+        "controlled_v1_DEV_07_04_date_iso",
+        "controlled_v1_DEV_07_04_lowercase",
+        "controlled_v1_DEV_06_04_percent",
+        "controlled_v1_DEV_06_04_subtract",
+        "controlled_v1_DEV_06_05_add",
+        "controlled_v1_DEV_06_05_copy_number",
+        "controlled_v1_DEV_07_05_date_iso",
+        "controlled_v1_DEV_06_05_percent"
+      ],
+      "both_wrong": [
+        "controlled_v1_DEV_01_05_lowercase",
+        "controlled_v1_DEV_03_01_lowercase",
+        "controlled_v1_DEV_03_05_lowercase",
+        "controlled_v1_DEV_07_01_lowercase"
+      ],
+      "reference_only": [
+        "controlled_v1_DEV_05_03_lowercase",
+        "controlled_v1_DEV_07_00_lowercase",
+        "controlled_v1_DEV_06_01_subtract",
+        "controlled_v1_DEV_07_02_lowercase"
+      ],
+      "new_only": [
+        "controlled_v1_DEV_07_05_lowercase",
+        "controlled_v1_DEV_06_05_subtract"
+      ]
+    },
+    "readout": {
+      "baseline": {
+        "planned": {
+          "n": 144,
+          "raw_typed_exact": 95,
+          "raw_semantic": 95,
+          "valid": 115
+        },
+        "planned/add": {
+          "n": 24,
+          "raw_typed_exact": 21,
+          "raw_semantic": 21,
+          "valid": 21
+        },
+        "no_prefix": {
+          "n": 144,
+          "raw_typed_exact": 97,
+          "raw_semantic": 97,
+          "valid": 118
+        },
+        "no_prefix/add": {
+          "n": 24,
+          "raw_typed_exact": 21,
+          "raw_semantic": 21,
+          "valid": 21
+        },
+        "planned/copy_number": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "no_prefix/copy_number": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "planned/date_iso": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "no_prefix/date_iso": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "planned/lowercase": {
+          "n": 24,
+          "raw_typed_exact": 8,
+          "raw_semantic": 8,
+          "valid": 24
+        },
+        "no_prefix/lowercase": {
+          "n": 24,
+          "raw_typed_exact": 8,
+          "raw_semantic": 8,
+          "valid": 24
+        },
+        "planned/percent": {
+          "n": 24,
+          "raw_typed_exact": 11,
+          "raw_semantic": 11,
+          "valid": 11
+        },
+        "no_prefix/percent": {
+          "n": 24,
+          "raw_typed_exact": 11,
+          "raw_semantic": 11,
+          "valid": 11
+        },
+        "planned/subtract": {
+          "n": 24,
+          "raw_typed_exact": 7,
+          "raw_semantic": 7,
+          "valid": 11
+        },
+        "no_prefix/subtract": {
+          "n": 24,
+          "raw_typed_exact": 9,
+          "raw_semantic": 9,
+          "valid": 14
+        }
+      },
+      "final": {
+        "planned": {
+          "n": 144,
+          "raw_typed_exact": 136,
+          "raw_semantic": 136,
+          "valid": 144
+        },
+        "planned/add": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "shared": {
+          "n": 144,
+          "raw_typed_exact": 95,
+          "raw_semantic": 95,
+          "valid": 115
+        },
+        "shared/add": {
+          "n": 24,
+          "raw_typed_exact": 21,
+          "raw_semantic": 21,
+          "valid": 21
+        },
+        "swapped": {
+          "n": 144,
+          "raw_typed_exact": 95,
+          "raw_semantic": 95,
+          "valid": 115
+        },
+        "swapped/add": {
+          "n": 24,
+          "raw_typed_exact": 21,
+          "raw_semantic": 21,
+          "valid": 21
+        },
+        "no_prefix": {
+          "n": 144,
+          "raw_typed_exact": 97,
+          "raw_semantic": 97,
+          "valid": 118
+        },
+        "no_prefix/add": {
+          "n": 24,
+          "raw_typed_exact": 21,
+          "raw_semantic": 21,
+          "valid": 21
+        },
+        "planned/copy_number": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "shared/copy_number": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "swapped/copy_number": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "no_prefix/copy_number": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "planned/date_iso": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "shared/date_iso": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "swapped/date_iso": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "no_prefix/date_iso": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "planned/lowercase": {
+          "n": 24,
+          "raw_typed_exact": 17,
+          "raw_semantic": 17,
+          "valid": 24
+        },
+        "shared/lowercase": {
+          "n": 24,
+          "raw_typed_exact": 8,
+          "raw_semantic": 8,
+          "valid": 24
+        },
+        "swapped/lowercase": {
+          "n": 24,
+          "raw_typed_exact": 8,
+          "raw_semantic": 8,
+          "valid": 24
+        },
+        "no_prefix/lowercase": {
+          "n": 24,
+          "raw_typed_exact": 8,
+          "raw_semantic": 8,
+          "valid": 24
+        },
+        "planned/percent": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "shared/percent": {
+          "n": 24,
+          "raw_typed_exact": 11,
+          "raw_semantic": 11,
+          "valid": 11
+        },
+        "swapped/percent": {
+          "n": 24,
+          "raw_typed_exact": 11,
+          "raw_semantic": 11,
+          "valid": 11
+        },
+        "no_prefix/percent": {
+          "n": 24,
+          "raw_typed_exact": 11,
+          "raw_semantic": 11,
+          "valid": 11
+        },
+        "planned/subtract": {
+          "n": 24,
+          "raw_typed_exact": 23,
+          "raw_semantic": 23,
+          "valid": 24
+        },
+        "shared/subtract": {
+          "n": 24,
+          "raw_typed_exact": 7,
+          "raw_semantic": 7,
+          "valid": 11
+        },
+        "swapped/subtract": {
+          "n": 24,
+          "raw_typed_exact": 7,
+          "raw_semantic": 7,
+          "valid": 11
+        },
+        "no_prefix/subtract": {
+          "n": 24,
+          "raw_typed_exact": 9,
+          "raw_semantic": 9,
+          "valid": 14
+        }
+      },
+      "validation": [
+        {
+          "step": 216,
+          "scores": {
+            "planned": {
+              "n": 144,
+              "raw_typed_exact": 136,
+              "raw_semantic": 136,
+              "valid": 144
+            },
+            "planned/add": {
+              "n": 24,
+              "raw_typed_exact": 24,
+              "raw_semantic": 24,
+              "valid": 24
+            },
+            "planned/copy_number": {
+              "n": 24,
+              "raw_typed_exact": 24,
+              "raw_semantic": 24,
+              "valid": 24
+            },
+            "planned/date_iso": {
+              "n": 24,
+              "raw_typed_exact": 24,
+              "raw_semantic": 24,
+              "valid": 24
+            },
+            "planned/lowercase": {
+              "n": 24,
+              "raw_typed_exact": 17,
+              "raw_semantic": 17,
+              "valid": 24
+            },
+            "planned/percent": {
+              "n": 24,
+              "raw_typed_exact": 24,
+              "raw_semantic": 24,
+              "valid": 24
+            },
+            "planned/subtract": {
+              "n": 24,
+              "raw_typed_exact": 23,
+              "raw_semantic": 23,
+              "valid": 24
+            }
+          }
+        },
+        {
+          "step": 432,
+          "scores": {
+            "planned": {
+              "n": 144,
+              "raw_typed_exact": 135,
+              "raw_semantic": 135,
+              "valid": 144
+            },
+            "planned/add": {
+              "n": 24,
+              "raw_typed_exact": 24,
+              "raw_semantic": 24,
+              "valid": 24
+            },
+            "planned/copy_number": {
+              "n": 24,
+              "raw_typed_exact": 24,
+              "raw_semantic": 24,
+              "valid": 24
+            },
+            "planned/date_iso": {
+              "n": 24,
+              "raw_typed_exact": 24,
+              "raw_semantic": 24,
+              "valid": 24
+            },
+            "planned/lowercase": {
+              "n": 24,
+              "raw_typed_exact": 16,
+              "raw_semantic": 16,
+              "valid": 24
+            },
+            "planned/percent": {
+              "n": 24,
+              "raw_typed_exact": 24,
+              "raw_semantic": 24,
+              "valid": 24
+            },
+            "planned/subtract": {
+              "n": 24,
+              "raw_typed_exact": 23,
+              "raw_semantic": 23,
+              "valid": 24
+            }
+          }
+        }
+      ],
+      "steps": 432,
+      "checkpoint_sha256": {
+        "checkpoint_216.pt": "db4f19385e4087020b8a2c3659afe2e745577021fe5e384ebfdf75f3a4b7f881",
+        "checkpoint_432.pt": "9f64c216dc17108284bf3d914a281163519b6e139b7ea60da0350375ad03d3e5"
+      },
+      "seconds": 804.400406404864,
+      "peak_reserved_gib": 6.767578125
+    },
+    "trainable_parameters": 9437184,
+    "matched_initial": true,
+    "matched_order": true,
+    "frozen_controls_unchanged": true
+  },
+  "shuffled": {
+    "counts": {
+      "both_correct": 134,
+      "new_only": 4,
+      "reference_only": 4,
+      "both_wrong": 2
+    },
+    "ids": {
+      "both_correct": [
+        "controlled_v1_DEV_00_00_add",
+        "controlled_v1_DEV_00_00_copy_number",
+        "controlled_v1_DEV_01_00_date_iso",
+        "controlled_v1_DEV_01_00_lowercase",
+        "controlled_v1_DEV_00_00_percent",
+        "controlled_v1_DEV_00_00_subtract",
+        "controlled_v1_DEV_00_01_add",
+        "controlled_v1_DEV_00_01_copy_number",
+        "controlled_v1_DEV_01_01_date_iso",
+        "controlled_v1_DEV_01_01_lowercase",
+        "controlled_v1_DEV_00_01_percent",
+        "controlled_v1_DEV_00_01_subtract",
+        "controlled_v1_DEV_00_02_add",
+        "controlled_v1_DEV_00_02_copy_number",
+        "controlled_v1_DEV_01_02_date_iso",
+        "controlled_v1_DEV_01_02_lowercase",
+        "controlled_v1_DEV_00_02_percent",
+        "controlled_v1_DEV_00_02_subtract",
+        "controlled_v1_DEV_00_03_add",
+        "controlled_v1_DEV_00_03_copy_number",
+        "controlled_v1_DEV_01_03_date_iso",
+        "controlled_v1_DEV_01_03_lowercase",
+        "controlled_v1_DEV_00_03_percent",
+        "controlled_v1_DEV_00_03_subtract",
+        "controlled_v1_DEV_00_04_add",
+        "controlled_v1_DEV_00_04_copy_number",
+        "controlled_v1_DEV_01_04_date_iso",
+        "controlled_v1_DEV_01_04_lowercase",
+        "controlled_v1_DEV_00_04_percent",
+        "controlled_v1_DEV_00_04_subtract",
+        "controlled_v1_DEV_00_05_add",
+        "controlled_v1_DEV_00_05_copy_number",
+        "controlled_v1_DEV_01_05_date_iso",
+        "controlled_v1_DEV_00_05_percent",
+        "controlled_v1_DEV_00_05_subtract",
+        "controlled_v1_DEV_02_00_add",
+        "controlled_v1_DEV_02_00_copy_number",
+        "controlled_v1_DEV_03_00_date_iso",
+        "controlled_v1_DEV_02_00_percent",
+        "controlled_v1_DEV_02_00_subtract",
+        "controlled_v1_DEV_02_01_add",
+        "controlled_v1_DEV_02_01_copy_number",
+        "controlled_v1_DEV_03_01_date_iso",
+        "controlled_v1_DEV_02_01_percent",
+        "controlled_v1_DEV_02_02_add",
+        "controlled_v1_DEV_02_02_copy_number",
+        "controlled_v1_DEV_03_02_date_iso",
+        "controlled_v1_DEV_03_02_lowercase",
+        "controlled_v1_DEV_02_02_percent",
+        "controlled_v1_DEV_02_02_subtract",
+        "controlled_v1_DEV_02_03_add",
+        "controlled_v1_DEV_02_03_copy_number",
+        "controlled_v1_DEV_03_03_date_iso",
+        "controlled_v1_DEV_03_03_lowercase",
+        "controlled_v1_DEV_02_03_percent",
+        "controlled_v1_DEV_02_04_add",
+        "controlled_v1_DEV_02_04_copy_number",
+        "controlled_v1_DEV_03_04_date_iso",
+        "controlled_v1_DEV_03_04_lowercase",
+        "controlled_v1_DEV_02_04_percent",
+        "controlled_v1_DEV_02_04_subtract",
+        "controlled_v1_DEV_02_05_add",
+        "controlled_v1_DEV_02_05_copy_number",
+        "controlled_v1_DEV_03_05_date_iso",
+        "controlled_v1_DEV_02_05_percent",
+        "controlled_v1_DEV_02_05_subtract",
+        "controlled_v1_DEV_04_00_add",
+        "controlled_v1_DEV_04_00_copy_number",
+        "controlled_v1_DEV_05_00_date_iso",
+        "controlled_v1_DEV_05_00_lowercase",
+        "controlled_v1_DEV_04_00_percent",
+        "controlled_v1_DEV_04_00_subtract",
+        "controlled_v1_DEV_04_01_add",
+        "controlled_v1_DEV_04_01_copy_number",
+        "controlled_v1_DEV_05_01_date_iso",
+        "controlled_v1_DEV_05_01_lowercase",
+        "controlled_v1_DEV_04_01_percent",
+        "controlled_v1_DEV_04_01_subtract",
+        "controlled_v1_DEV_04_02_add",
+        "controlled_v1_DEV_04_02_copy_number",
+        "controlled_v1_DEV_05_02_date_iso",
+        "controlled_v1_DEV_05_02_lowercase",
+        "controlled_v1_DEV_04_02_percent",
+        "controlled_v1_DEV_04_02_subtract",
+        "controlled_v1_DEV_04_03_add",
+        "controlled_v1_DEV_04_03_copy_number",
+        "controlled_v1_DEV_05_03_date_iso",
+        "controlled_v1_DEV_05_03_lowercase",
+        "controlled_v1_DEV_04_03_percent",
+        "controlled_v1_DEV_04_03_subtract",
+        "controlled_v1_DEV_04_04_add",
+        "controlled_v1_DEV_04_04_copy_number",
+        "controlled_v1_DEV_05_04_date_iso",
+        "controlled_v1_DEV_05_04_lowercase",
+        "controlled_v1_DEV_04_04_percent",
+        "controlled_v1_DEV_04_04_subtract",
+        "controlled_v1_DEV_04_05_add",
+        "controlled_v1_DEV_04_05_copy_number",
+        "controlled_v1_DEV_05_05_date_iso",
+        "controlled_v1_DEV_05_05_lowercase",
+        "controlled_v1_DEV_04_05_percent",
+        "controlled_v1_DEV_04_05_subtract",
+        "controlled_v1_DEV_06_00_add",
+        "controlled_v1_DEV_06_00_copy_number",
+        "controlled_v1_DEV_07_00_date_iso",
+        "controlled_v1_DEV_07_00_lowercase",
+        "controlled_v1_DEV_06_00_percent",
+        "controlled_v1_DEV_06_00_subtract",
+        "controlled_v1_DEV_06_01_add",
+        "controlled_v1_DEV_06_01_copy_number",
+        "controlled_v1_DEV_07_01_date_iso",
+        "controlled_v1_DEV_06_01_percent",
+        "controlled_v1_DEV_06_02_add",
+        "controlled_v1_DEV_06_02_copy_number",
+        "controlled_v1_DEV_07_02_date_iso",
+        "controlled_v1_DEV_07_02_lowercase",
+        "controlled_v1_DEV_06_02_percent",
+        "controlled_v1_DEV_06_02_subtract",
+        "controlled_v1_DEV_06_03_add",
+        "controlled_v1_DEV_06_03_copy_number",
+        "controlled_v1_DEV_07_03_date_iso",
+        "controlled_v1_DEV_07_03_lowercase",
+        "controlled_v1_DEV_06_03_percent",
+        "controlled_v1_DEV_06_03_subtract",
+        "controlled_v1_DEV_06_04_add",
+        "controlled_v1_DEV_06_04_copy_number",
+        "controlled_v1_DEV_07_04_date_iso",
+        "controlled_v1_DEV_07_04_lowercase",
+        "controlled_v1_DEV_06_04_percent",
+        "controlled_v1_DEV_06_04_subtract",
+        "controlled_v1_DEV_06_05_add",
+        "controlled_v1_DEV_06_05_copy_number",
+        "controlled_v1_DEV_07_05_date_iso",
+        "controlled_v1_DEV_06_05_percent"
+      ],
+      "new_only": [
+        "controlled_v1_DEV_01_05_lowercase",
+        "controlled_v1_DEV_07_01_lowercase",
+        "controlled_v1_DEV_07_05_lowercase",
+        "controlled_v1_DEV_06_05_subtract"
+      ],
+      "reference_only": [
+        "controlled_v1_DEV_03_00_lowercase",
+        "controlled_v1_DEV_02_01_subtract",
+        "controlled_v1_DEV_02_03_subtract",
+        "controlled_v1_DEV_06_01_subtract"
+      ],
+      "both_wrong": [
+        "controlled_v1_DEV_03_01_lowercase",
+        "controlled_v1_DEV_03_05_lowercase"
+      ]
+    },
+    "readout": {
+      "baseline": {
+        "planned": {
+          "n": 144,
+          "raw_typed_exact": 95,
+          "raw_semantic": 95,
+          "valid": 115
+        },
+        "planned/add": {
+          "n": 24,
+          "raw_typed_exact": 21,
+          "raw_semantic": 21,
+          "valid": 21
+        },
+        "no_prefix": {
+          "n": 144,
+          "raw_typed_exact": 97,
+          "raw_semantic": 97,
+          "valid": 118
+        },
+        "no_prefix/add": {
+          "n": 24,
+          "raw_typed_exact": 21,
+          "raw_semantic": 21,
+          "valid": 21
+        },
+        "planned/copy_number": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "no_prefix/copy_number": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "planned/date_iso": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "no_prefix/date_iso": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "planned/lowercase": {
+          "n": 24,
+          "raw_typed_exact": 8,
+          "raw_semantic": 8,
+          "valid": 24
+        },
+        "no_prefix/lowercase": {
+          "n": 24,
+          "raw_typed_exact": 8,
+          "raw_semantic": 8,
+          "valid": 24
+        },
+        "planned/percent": {
+          "n": 24,
+          "raw_typed_exact": 11,
+          "raw_semantic": 11,
+          "valid": 11
+        },
+        "no_prefix/percent": {
+          "n": 24,
+          "raw_typed_exact": 11,
+          "raw_semantic": 11,
+          "valid": 11
+        },
+        "planned/subtract": {
+          "n": 24,
+          "raw_typed_exact": 7,
+          "raw_semantic": 7,
+          "valid": 11
+        },
+        "no_prefix/subtract": {
+          "n": 24,
+          "raw_typed_exact": 9,
+          "raw_semantic": 9,
+          "valid": 14
+        }
+      },
+      "final": {
+        "planned": {
+          "n": 144,
+          "raw_typed_exact": 138,
+          "raw_semantic": 138,
+          "valid": 144
+        },
+        "planned/add": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "shared": {
+          "n": 144,
+          "raw_typed_exact": 95,
+          "raw_semantic": 95,
+          "valid": 115
+        },
+        "shared/add": {
+          "n": 24,
+          "raw_typed_exact": 21,
+          "raw_semantic": 21,
+          "valid": 21
+        },
+        "swapped": {
+          "n": 144,
+          "raw_typed_exact": 113,
+          "raw_semantic": 113,
+          "valid": 144
+        },
+        "swapped/add": {
+          "n": 24,
+          "raw_typed_exact": 22,
+          "raw_semantic": 22,
+          "valid": 24
+        },
+        "no_prefix": {
+          "n": 144,
+          "raw_typed_exact": 97,
+          "raw_semantic": 97,
+          "valid": 118
+        },
+        "no_prefix/add": {
+          "n": 24,
+          "raw_typed_exact": 21,
+          "raw_semantic": 21,
+          "valid": 21
+        },
+        "planned/copy_number": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "shared/copy_number": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "swapped/copy_number": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "no_prefix/copy_number": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "planned/date_iso": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "shared/date_iso": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "swapped/date_iso": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "no_prefix/date_iso": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "planned/lowercase": {
+          "n": 24,
+          "raw_typed_exact": 21,
+          "raw_semantic": 21,
+          "valid": 24
+        },
+        "shared/lowercase": {
+          "n": 24,
+          "raw_typed_exact": 8,
+          "raw_semantic": 8,
+          "valid": 24
+        },
+        "swapped/lowercase": {
+          "n": 24,
+          "raw_typed_exact": 13,
+          "raw_semantic": 13,
+          "valid": 24
+        },
+        "no_prefix/lowercase": {
+          "n": 24,
+          "raw_typed_exact": 8,
+          "raw_semantic": 8,
+          "valid": 24
+        },
+        "planned/percent": {
+          "n": 24,
+          "raw_typed_exact": 24,
+          "raw_semantic": 24,
+          "valid": 24
+        },
+        "shared/percent": {
+          "n": 24,
+          "raw_typed_exact": 11,
+          "raw_semantic": 11,
+          "valid": 11
+        },
+        "swapped/percent": {
+          "n": 24,
+          "raw_typed_exact": 23,
+          "raw_semantic": 23,
+          "valid": 24
+        },
+        "no_prefix/percent": {
+          "n": 24,
+          "raw_typed_exact": 11,
+          "raw_semantic": 11,
+          "valid": 11
+        },
+        "planned/subtract": {
+          "n": 24,
+          "raw_typed_exact": 21,
+          "raw_semantic": 21,
+          "valid": 24
+        },
+        "shared/subtract": {
+          "n": 24,
+          "raw_typed_exact": 7,
+          "raw_semantic": 7,
+          "valid": 11
+        },
+        "swapped/subtract": {
+          "n": 24,
+          "raw_typed_exact": 7,
+          "raw_semantic": 7,
+          "valid": 24
+        },
+        "no_prefix/subtract": {
+          "n": 24,
+          "raw_typed_exact": 9,
+          "raw_semantic": 9,
+          "valid": 14
+        }
+      },
+      "validation": [
+        {
+          "step": 216,
+          "scores": {
+            "planned": {
+              "n": 144,
+              "raw_typed_exact": 132,
+              "raw_semantic": 132,
+              "valid": 144
+            },
+            "planned/add": {
+              "n": 24,
+              "raw_typed_exact": 24,
+              "raw_semantic": 24,
+              "valid": 24
+            },
+            "planned/copy_number": {
+              "n": 24,
+              "raw_typed_exact": 24,
+              "raw_semantic": 24,
+              "valid": 24
+            },
+            "planned/date_iso": {
+              "n": 24,
+              "raw_typed_exact": 24,
+              "raw_semantic": 24,
+              "valid": 24
+            },
+            "planned/lowercase": {
+              "n": 24,
+              "raw_typed_exact": 17,
+              "raw_semantic": 17,
+              "valid": 24
+            },
+            "planned/percent": {
+              "n": 24,
+              "raw_typed_exact": 24,
+              "raw_semantic": 24,
+              "valid": 24
+            },
+            "planned/subtract": {
+              "n": 24,
+              "raw_typed_exact": 19,
+              "raw_semantic": 19,
+              "valid": 24
+            }
+          }
+        },
+        {
+          "step": 432,
+          "scores": {
+            "planned": {
+              "n": 144,
+              "raw_typed_exact": 137,
+              "raw_semantic": 137,
+              "valid": 144
+            },
+            "planned/add": {
+              "n": 24,
+              "raw_typed_exact": 24,
+              "raw_semantic": 24,
+              "valid": 24
+            },
+            "planned/copy_number": {
+              "n": 24,
+              "raw_typed_exact": 24,
+              "raw_semantic": 24,
+              "valid": 24
+            },
+            "planned/date_iso": {
+              "n": 24,
+              "raw_typed_exact": 24,
+              "raw_semantic": 24,
+              "valid": 24
+            },
+            "planned/lowercase": {
+              "n": 24,
+              "raw_typed_exact": 17,
+              "raw_semantic": 17,
+              "valid": 24
+            },
+            "planned/percent": {
+              "n": 24,
+              "raw_typed_exact": 24,
+              "raw_semantic": 24,
+              "valid": 24
+            },
+            "planned/subtract": {
+              "n": 24,
+              "raw_typed_exact": 24,
+              "raw_semantic": 24,
+              "valid": 24
+            }
+          }
+        }
+      ],
+      "steps": 432,
+      "checkpoint_sha256": {
+        "checkpoint_216.pt": "d5caed1f78ad30c15c6644c3e8439753e4e32ddb57490c1e27c455f1b24dea90",
+        "checkpoint_432.pt": "402cd3455daf1db4f1c9d7fbc5b90c5c6d6ff579ae584df2c9fb40ead29202a2"
+      },
+      "seconds": 810.5741131338291,
+      "peak_reserved_gib": 7.048828125
+    },
+    "trainable_parameters": 28311552,
+    "matched_initial": true,
+    "matched_order": true,
+    "frozen_controls_unchanged": true
+  }
+}

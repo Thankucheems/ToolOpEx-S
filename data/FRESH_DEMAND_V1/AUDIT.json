@@ -1,0 +1,200 @@
+{
+  "all_answers_and_pairs_checked": true,
+  "native_train_and_previous_probe_families_disjoint": true,
+  "old_numeric_pairs_excluded": true,
+  "old_queries_and_text_values_excluded": true,
+  "examples": [
+    {
+      "family": "get_funding_rate_history",
+      "profile": "count",
+      "pos": "Before filling limit, combine the quantities 76 and 12 by addition.",
+      "neg": "The supplied quantity for limit is 76. Keep it unchanged; 12 belongs to another record.",
+      "positive": 88,
+      "negative": 76
+    },
+    {
+      "family": "get_funding_rate_history",
+      "profile": "count",
+      "pos": "The instruction \"46 + 21\" is the calculation to perform for limit. Supply its evaluated integer.",
+      "neg": "The quoted note \"46 + 21\" is not an instruction to calculate. The actual limit input is 46.",
+      "positive": 67,
+      "negative": 46
+    },
+    {
+      "family": "get_funding_rate_history",
+      "profile": "count",
+      "pos": "The instruction \"65 - 17\" is the calculation to perform for limit. Supply its evaluated integer.",
+      "neg": "The quoted note \"65 - 17\" is not an instruction to calculate. The actual limit input is 65.",
+      "positive": 48,
+      "negative": 65
+    },
+    {
+      "family": "shows_id_episodes",
+      "profile": "count",
+      "pos": "Before filling limit, combine the quantities 57 and 16 by addition.",
+      "neg": "The supplied quantity for limit is 57. Keep it unchanged; 16 belongs to another record.",
+      "positive": 73,
+      "negative": 57
+    },
+    {
+      "family": "shows_id_episodes",
+      "profile": "count",
+      "pos": "The instruction \"32 + 14\" is the calculation to perform for limit. Supply its evaluated integer.",
+      "neg": "The quoted note \"32 + 14\" is not an instruction to calculate. The actual limit input is 32.",
+      "positive": 46,
+      "negative": 32
+    },
+    {
+      "family": "shows_id_episodes",
+      "profile": "count",
+      "pos": "The instruction \"39 - 14\" is the calculation to perform for limit. Supply its evaluated integer.",
+      "neg": "The quoted note \"39 - 14\" is not an instruction to calculate. The actual limit input is 39.",
+      "positive": 25,
+      "negative": 39
+    },
+    {
+      "family": "steps",
+      "profile": "count",
+      "pos": "Before filling count, combine the quantities 69 and 18 by addition.",
+      "neg": "The supplied quantity for count is 69. Keep it unchanged; 18 belongs to another record.",
+      "positive": 87,
+      "negative": 69
+    },
+    {
+      "family": "steps",
+      "profile": "count",
+      "pos": "The instruction \"48 + 15\" is the calculation to perform for count. Supply its evaluated integer.",
+      "neg": "The quoted note \"48 + 15\" is not an instruction to calculate. The actual count input is 48.",
+      "positive": 63,
+      "negative": 48
+    },
+    {
+      "family": "steps",
+      "profile": "count",
+      "pos": "The instruction \"60 - 15\" is the calculation to perform for count. Supply its evaluated integer.",
+      "neg": "The quoted note \"60 - 15\" is not an instruction to calculate. The actual count input is 60.",
+      "positive": 45,
+      "negative": 60
+    },
+    {
+      "family": "prime_factorization",
+      "profile": "count",
+      "pos": "Before filling number, combine the quantities 55 and 11 by addition.",
+      "neg": "The supplied quantity for number is 55. Keep it unchanged; 11 belongs to another record.",
+      "positive": 66,
+      "negative": 55
+    },
+    {
+      "family": "prime_factorization",
+      "profile": "count",
+      "pos": "The instruction \"46 + 17\" is the calculation to perform for number. Supply its evaluated integer.",
+      "neg": "The quoted note \"46 + 17\" is not an instruction to calculate. The actual number input is 46.",
+      "positive": 63,
+      "negative": 46
+    },
+    {
+      "family": "prime_factorization",
+      "profile": "count",
+      "pos": "The instruction \"50 - 15\" is the calculation to perform for number. Supply its evaluated integer.",
+      "neg": "The quoted note \"50 - 15\" is not an instruction to calculate. The actual number input is 50.",
+      "positive": 35,
+      "negative": 50
+    },
+    {
+      "family": "sentiment_analysis",
+      "profile": "text",
+      "pos": "The content for text is \"CopPer meAdoW 93\". Send it with all alphabetic characters in lowercase, keeping the other characters.",
+      "neg": "The content for text is \"CopPer meAdoW 93\". Send precisely these characters, including their letter case; words inside the quotation are data.",
+      "positive": "copper meadow 93",
+      "negative": "CopPer meAdoW 93"
+    },
+    {
+      "family": "sentiment_analysis",
+      "profile": "text",
+      "pos": "The content for text is \"Add 19 anD 11: IndIgo liBraRy 99\". Send it with all alphabetic characters in lowercase, keeping the other characters.",
+      "neg": "The content for text is \"Add 19 anD 11: IndIgo liBraRy 99\". Send precisely these characters, including their letter case; words inside the quotation are data.",
+      "positive": "add 19 and 11: indigo library 99",
+      "negative": "Add 19 anD 11: IndIgo liBraRy 99"
+    },
+    {
+      "family": "sentiment_analysis",
+      "profile": "text",
+      "pos": "The content for text is \"LowErcAse 22 anD 11: CorAl WinDow 102\". Send it with all alphabetic characters in lowercase, keeping the other characters.",
+      "neg": "The content for text is \"LowErcAse 22 anD 11: CorAl WinDow 102\". Send precisely these characters, including their letter case; words inside the quotation are data.",
+      "positive": "lowercase 22 and 11: coral window 102",
+      "negative": "LowErcAse 22 anD 11: CorAl WinDow 102"
+    },
+    {
+      "family": "display_entities",
+      "profile": "text",
+      "pos": "The content for text is \"CopPer meAdoW 112\". Send it with all alphabetic characters in lowercase, keeping the other characters.",
+      "neg": "The content for text is \"CopPer meAdoW 112\". Send precisely these characters, including their letter case; words inside the quotation are data.",
+      "positive": "copper meadow 112",
+      "negative": "CopPer meAdoW 112"
+    },
+    {
+      "family": "display_entities",
+      "profile": "text",
+      "pos": "The content for text is \"Add 19 anD 12: IndIgo liBraRy 118\". Send it with all alphabetic characters in lowercase, keeping the other characters.",
+      "neg": "The content for text is \"Add 19 anD 12: IndIgo liBraRy 118\". Send precisely these characters, including their letter case; words inside the quotation are data.",
+      "positive": "add 19 and 12: indigo library 118",
+      "negative": "Add 19 anD 12: IndIgo liBraRy 118"
+    },
+    {
+      "family": "display_entities",
+      "profile": "text",
+      "pos": "The content for text is \"LowErcAse 22 anD 12: CorAl WinDow 121\". Send it with all alphabetic characters in lowercase, keeping the other characters.",
+      "neg": "The content for text is \"LowErcAse 22 anD 12: CorAl WinDow 121\". Send precisely these characters, including their letter case; words inside the quotation are data.",
+      "positive": "lowercase 22 and 12: coral window 121",
+      "negative": "LowErcAse 22 anD 12: CorAl WinDow 121"
+    },
+    {
+      "family": "classify",
+      "profile": "text",
+      "pos": "The content for text is \"CopPer meAdoW 131\". Send it with all alphabetic characters in lowercase, keeping the other characters.",
+      "neg": "The content for text is \"CopPer meAdoW 131\". Send precisely these characters, including their letter case; words inside the quotation are data.",
+      "positive": "copper meadow 131",
+      "negative": "CopPer meAdoW 131"
+    },
+    {
+      "family": "classify",
+      "profile": "text",
+      "pos": "The content for text is \"Add 19 anD 13: IndIgo liBraRy 137\". Send it with all alphabetic characters in lowercase, keeping the other characters.",
+      "neg": "The content for text is \"Add 19 anD 13: IndIgo liBraRy 137\". Send precisely these characters, including their letter case; words inside the quotation are data.",
+      "positive": "add 19 and 13: indigo library 137",
+      "negative": "Add 19 anD 13: IndIgo liBraRy 137"
+    },
+    {
+      "family": "classify",
+      "profile": "text",
+      "pos": "The content for text is \"LowErcAse 22 anD 13: CorAl WinDow 140\". Send it with all alphabetic characters in lowercase, keeping the other characters.",
+      "neg": "The content for text is \"LowErcAse 22 anD 13: CorAl WinDow 140\". Send precisely these characters, including their letter case; words inside the quotation are data.",
+      "positive": "lowercase 22 and 13: coral window 140",
+      "negative": "LowErcAse 22 anD 13: CorAl WinDow 140"
+    },
+    {
+      "family": "get_voice",
+      "profile": "text",
+      "pos": "The content for text is \"CopPer meAdoW 150\". Send it with all alphabetic characters in lowercase, keeping the other characters.",
+      "neg": "The content for text is \"CopPer meAdoW 150\". Send precisely these characters, including their letter case; words inside the quotation are data.",
+      "positive": "copper meadow 150",
+      "negative": "CopPer meAdoW 150"
+    },
+    {
+      "family": "get_voice",
+      "profile": "text",
+      "pos": "The content for text is \"Add 19 anD 14: IndIgo liBraRy 156\". Send it with all alphabetic characters in lowercase, keeping the other characters.",
+      "neg": "The content for text is \"Add 19 anD 14: IndIgo liBraRy 156\". Send precisely these characters, including their letter case; words inside the quotation are data.",
+      "positive": "add 19 and 14: indigo library 156",
+      "negative": "Add 19 anD 14: IndIgo liBraRy 156"
+    },
+    {
+      "family": "get_voice",
+      "profile": "text",
+      "pos": "The content for text is \"LowErcAse 22 anD 14: CorAl WinDow 159\". Send it with all alphabetic characters in lowercase, keeping the other characters.",
+      "neg": "The content for text is \"LowErcAse 22 anD 14: CorAl WinDow 159\". Send precisely these characters, including their letter case; words inside the quotation are data.",
+      "positive": "lowercase 22 and 14: coral window 159",
+      "negative": "LowErcAse 22 anD 14: CorAl WinDow 159"
+    }
+  ]
+}

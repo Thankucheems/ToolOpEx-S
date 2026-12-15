@@ -1,0 +1,29 @@
+{
+  "seconds": 74.96262827888131,
+  "sha256": "ea2e0de1974bc62e4169104c037d9b3b516c0906e3a1af10c5c85e563073dc90",
+  "counts": {
+    "TRAIN": 1728,
+    "CALIB": 144,
+    "DEV": 144,
+    "COMPOSITION": 288
+  },
+  "timing_by_split": {
+    "TRAIN": {
+      "bag": 3.1943688448518515,
+      "contextual": 51.87107382249087
+    },
+    "CALIB": {
+      "bag": 0.20361728873103857,
+      "contextual": 4.133819984272122
+    },
+    "DEV": {
+      "bag": 0.20194106549024582,
+      "contextual": 4.113312916830182
+    },
+    "COMPOSITION": {
+      "bag": 0.24456269945949316,
+      "contextual": 8.965045298449695
+    }
+  },
+  "input_contract": "schema/request/target field only; operation labels stored separately as targets"
+}

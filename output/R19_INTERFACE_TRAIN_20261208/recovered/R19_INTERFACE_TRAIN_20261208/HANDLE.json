@@ -1,0 +1,10 @@
+{
+  "run_id": "R19_INTERFACE_TRAIN_20261208",
+  "pid": 2800428,
+  "start_ticks": "249167965",
+  "uid": 1007,
+  "gpus": [
+    "1",
+    "0"
+  ]
+}

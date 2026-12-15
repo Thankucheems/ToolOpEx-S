@@ -1,0 +1,40 @@
+{"id": "b187c4cfe4fa438c", "query": "Payments: Nora is the sender and Noor is the recipient. Log only the sender’s name.", "issue": null}
+{"id": "dff62b2be0a3d5ec", "query": "Payments: Nora is the sender and Noor is the recipient. Log only the recipient’s name.", "issue": null}
+{"id": "f3aa3c32042047c6", "query": "Could you record the appointment rate of 44% as numeric percentage points?", "issue": null}
+{"id": "41f4f1ef3ff0c912", "query": "Could you record the appointment rate of 44% as a decimal fraction?", "issue": null}
+{"id": "f4d4ed3e571a846d", "query": "Nora is the sender and Noor is the recipient. Could you log just the sender’s name for the workshop?", "issue": null}
+{"id": "5e986e783141e6c8", "query": "Nora is the sender and Noor is the recipient. Could you log just the recipient’s name for the workshop?", "issue": null}
+{"id": "af73db8856414649", "query": "Catalog ticket Qa-854/X: do not send notifications. Record that decision.", "issue": null}
+{"id": "ff92f5b923c8645f", "query": "Catalog ticket Qa-854/X: send notifications. Record that decision.", "issue": null}
+{"id": "4db0ed0cd3a617bb", "query": "Please create the transit record without any optional fields; Hu-842/X is background, so omit the note.", "issue": null}
+{"id": "43c8de01a07c078b", "query": "Please create the transit record with the reference note Hu-842/X exactly as written.", "issue": null}
+{"id": "e66caf0ddd69d9e0", "query": "Please create the appointment record without any optional fields; Zk-837/B is background, so omit the note.", "issue": null}
+{"id": "0c15d750aa94dd4f", "query": "Please create the appointment record with the reference note Zk-837/B exactly as written.", "issue": null}
+{"id": "9ed41d96f8298045", "query": "Rental: record November 9, 2026 in YYYYMMDD format.", "issue": null}
+{"id": "de95a7ca340dc846", "query": "Rental: record 2026-11-09 exactly as written; the report will convert it to YYYYMMDD later.", "issue": null}
+{"id": "0204374fe43dbb3f", "query": "Contacts ticket Hw-810/X: send notifications. Record that decision.", "issue": null}
+{"id": "0527758629bacdc4", "query": "Contacts ticket Hw-810/X: do not send notifications. Record that decision.", "issue": null}
+{"id": "2d9314bee10f1545", "query": "Warehouse: Finn is the sender and Pia is the recipient. Log only the recipient’s name.", "issue": null}
+{"id": "0aa12ab474a711c4", "query": "Warehouse: Finn is the sender and Pia is the recipient. Log only the sender’s name.", "issue": null}
+{"id": "17707fe5c8dbc7ce", "query": "Calendar: Nora is the sender and Noor is the recipient. Log only the recipient’s name.", "issue": null}
+{"id": "58e8510f4cdac840", "query": "Calendar: Nora is the sender and Noor is the recipient. Log only the sender’s name.", "issue": null}
+{"id": "7ad4e39e4230b8cd", "query": "Could you save the rental identifier Pb-447/X in lowercase?", "issue": null}
+{"id": "177d8012c027a501", "query": "Could you save the rental identifier Pb-447/X exactly as written? Lowercase is used elsewhere.", "issue": null}
+{"id": "6d7116fbff0e8227", "query": "Calendar: log the remainder after a refund of 86 from 349.", "issue": null}
+{"id": "1c97a7a1e51a2350", "query": "Calendar: log the initial amount of 349; a separate service handles the refund of 86.", "issue": null}
+{"id": "9ecd3dae430a3742", "query": "The payments rate is 86%. Record it as numeric percentage points.", "issue": null}
+{"id": "461ced32b7b26df1", "query": "The payments rate is 86%. Record it as a decimal fraction.", "issue": null}
+{"id": "717c4bc543e5b715", "query": "Record January 10, 2027 in YYYYMMDD format in the transit log.", "issue": null}
+{"id": "501bd5661e3f8bc3", "query": "Record 2027-01-10 exactly as written in the transit log; a report will convert it to YYYYMMDD later.", "issue": null}
+{"id": "a0476f558d260e3c", "query": "The invoice starts at 139 and has a refund of 15. Could you log the initial amount for the separate service that processes the refund?", "issue": null}
+{"id": "44af5e8617f25185", "query": "The invoice starts at 139 and has a refund of 15. Could you log the amount remaining after the refund?", "issue": null}
+{"id": "71198175d52035fa", "query": "Please create the payments record without any optional fields; El-883/B is background, so omit the note.", "issue": null}
+{"id": "5d2ffaadea094eb5", "query": "Please create the payments record with the reference note El-883/B exactly as written.", "issue": null}
+{"id": "8faafa516dc1fe27", "query": "Payments: log Qz-778/B in lowercase.", "issue": null}
+{"id": "1c344d4097a9d3c2", "query": "Payments: log Qz-778/B exactly as written; lowercase is used elsewhere.", "issue": null}
+{"id": "87f55badef17438b", "query": "Invoice ticket Ry-625/X: do not send notifications. Record that decision.", "issue": null}
+{"id": "63c8cb6c0f88d90b", "query": "Invoice ticket Ry-625/X: send notifications. Record that decision.", "issue": null}
+{"id": "09c5ed2078980483", "query": "Create the ticket record without optional fields. Hd-623/a is background; omit the note.", "issue": null}
+{"id": "6d4e9529e61baa46", "query": "Create the ticket record with the reference note Hd-623/a exactly as written.", "issue": null}
+{"id": "d577e31837a1029e", "query": "The library amount is 355 with a refund of 14. Record the amount remaining after the refund.", "issue": null}
+{"id": "374b68bf34725cf2", "query": "The library amount is 355 with a refund of 14. Record the initial amount for the separate service that processes the refund.", "issue": null}

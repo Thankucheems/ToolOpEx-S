@@ -1,0 +1,3 @@
+* -text filter=serverinfo
+*.png -filter
+*.pdf -filter

@@ -1,0 +1,42 @@
+[
+  {
+    "query_id": "apigen:2286",
+    "field": "categories",
+    "exact_text": true
+  },
+  {
+    "query_id": "apigen:2286",
+    "field": "country",
+    "exact_text": true
+  },
+  {
+    "query_id": "apigen:2286",
+    "field": "currentpage",
+    "exact_text": true
+  },
+  {
+    "query_id": "apigen:2286",
+    "field": "lang",
+    "exact_text": true
+  },
+  {
+    "query_id": "apigen:2286",
+    "field": "pagesize",
+    "exact_text": true
+  },
+  {
+    "query_id": "apigen:2286",
+    "field": "qualities",
+    "exact_text": true
+  },
+  {
+    "query_id": "apigen:2286",
+    "field": "sizes",
+    "exact_text": true
+  },
+  {
+    "query_id": "apigen:2286",
+    "field": "sortby",
+    "exact_text": true
+  }
+]

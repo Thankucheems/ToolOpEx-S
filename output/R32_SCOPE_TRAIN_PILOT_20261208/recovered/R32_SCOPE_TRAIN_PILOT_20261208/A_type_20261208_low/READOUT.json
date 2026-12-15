@@ -1,0 +1,106 @@
+{
+  "validation": [
+    {
+      "step": 2,
+      "scores": {
+        "all": {
+          "n": 17,
+          "strict_correct": 16,
+          "caps": 0
+        },
+        "copy_number": {
+          "n": 1,
+          "strict_correct": true,
+          "caps": false
+        },
+        "add": {
+          "n": 1,
+          "strict_correct": true,
+          "caps": false
+        },
+        "subtract": {
+          "n": 1,
+          "strict_correct": true,
+          "caps": false
+        },
+        "percent": {
+          "n": 1,
+          "strict_correct": true,
+          "caps": false
+        },
+        "date_iso": {
+          "n": 1,
+          "strict_correct": true,
+          "caps": false
+        },
+        "lowercase": {
+          "n": 1,
+          "strict_correct": false,
+          "caps": false
+        },
+        "text": {
+          "n": 1,
+          "strict_correct": true,
+          "caps": false
+        },
+        "api_numeric": {
+          "n": 1,
+          "strict_correct": true,
+          "caps": false
+        },
+        "schema_add": {
+          "n": 1,
+          "strict_correct": true,
+          "caps": false
+        },
+        "schema_copy_number": {
+          "n": 1,
+          "strict_correct": true,
+          "caps": false
+        },
+        "schema_subtract": {
+          "n": 1,
+          "strict_correct": true,
+          "caps": false
+        },
+        "schema_percent": {
+          "n": 1,
+          "strict_correct": true,
+          "caps": false
+        },
+        "schema_copy_decimal": {
+          "n": 1,
+          "strict_correct": true,
+          "caps": false
+        },
+        "schema_lowercase": {
+          "n": 1,
+          "strict_correct": true,
+          "caps": false
+        },
+        "schema_copy_text": {
+          "n": 1,
+          "strict_correct": true,
+          "caps": false
+        },
+        "schema_date_iso": {
+          "n": 1,
+          "strict_correct": true,
+          "caps": false
+        },
+        "schema_copy_date": {
+          "n": 1,
+          "strict_correct": true,
+          "caps": false
+        }
+      }
+    }
+  ],
+  "steps": 2,
+  "dev_evaluated": false,
+  "seconds": 61.62682228209451,
+  "peak_reserved_gib": 6.81640625,
+  "checkpoint_sha256": {
+    "checkpoint_2.pt": "d91d7b3c433e73c4c5045416d5c7ad7f11ddb8b3963309b4835224ade67721a6"
+  }
+}

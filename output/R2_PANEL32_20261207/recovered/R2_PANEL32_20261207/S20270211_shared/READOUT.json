@@ -1,0 +1,78 @@
+{
+  "counts": {
+    "A": {
+      "n": 32,
+      "semantic": 28,
+      "valid": 32,
+      "filtered": 28
+    },
+    "shared_fields": {
+      "n": 32,
+      "semantic": 28,
+      "valid": 32,
+      "filtered": 28
+    },
+    "soft": {
+      "n": 32,
+      "semantic": 28,
+      "valid": 32,
+      "filtered": 28
+    },
+    "predicted": {
+      "n": 32,
+      "semantic": 28,
+      "valid": 32,
+      "filtered": 28
+    },
+    "gold_legacy": {
+      "n": 32,
+      "semantic": 28,
+      "valid": 32,
+      "filtered": 28
+    },
+    "gold_router": {
+      "n": 32,
+      "semantic": 28,
+      "valid": 32,
+      "filtered": 28
+    },
+    "infer": {
+      "n": 32,
+      "semantic": 28,
+      "valid": 32,
+      "filtered": 28
+    },
+    "inclusion": {
+      "n": 32,
+      "semantic": 27,
+      "valid": 32,
+      "filtered": 28
+    },
+    "transform": {
+      "n": 32,
+      "semantic": 28,
+      "valid": 32,
+      "filtered": 28
+    },
+    "gold_quarter": {
+      "n": 32,
+      "semantic": 28,
+      "valid": 32,
+      "filtered": 28
+    },
+    "zero": {
+      "n": 32,
+      "semantic": 22,
+      "valid": 32,
+      "filtered": 23
+    },
+    "masked": {
+      "n": 32,
+      "semantic": 28,
+      "valid": 32,
+      "filtered": 28
+    }
+  },
+  "seconds": 212.0603339280933,
+  "peak_reserved_gib": 7.978515625
+}

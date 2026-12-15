@@ -1,0 +1,79 @@
+{
+  "affected": {},
+  "by_batch": {
+    "r000.jsonl": {
+      "agree": 50
+    },
+    "r001.jsonl": {
+      "agree": 50
+    },
+    "r002.jsonl": {
+      "agree": 50
+    },
+    "r003.jsonl": {
+      "agree": 50
+    },
+    "r004.jsonl": {
+      "agree": 50
+    },
+    "r005.jsonl": {
+      "agree": 50
+    },
+    "r006.jsonl": {
+      "agree": 50
+    },
+    "r007.jsonl": {
+      "agree": 50
+    },
+    "r008.jsonl": {
+      "agree": 50
+    },
+    "r009.jsonl": {
+      "agree": 50
+    },
+    "r010.jsonl": {
+      "agree": 50
+    },
+    "r011.jsonl": {
+      "agree": 50
+    },
+    "r012.jsonl": {
+      "agree": 50
+    },
+    "r013.jsonl": {
+      "agree": 50
+    },
+    "r014.jsonl": {
+      "agree": 50
+    },
+    "r015.jsonl": {
+      "agree": 10
+    }
+  },
+  "groups_flagged": 0,
+  "partition": "CALIB",
+  "reviews": {
+    "REVIEW_LOG.json": "29a6424c33c4705b9812f4428b802fadbf2680e1ba3872b64674bcaa1ad4a3ea",
+    "r000.jsonl": "852782cf14ac32254d1a5ec1162353f35cbdc401012f7d0000d98b0f3c12962a",
+    "r001.jsonl": "57fba6563b678b3aae262f37d583934855f38796b63afd3934fef1344aa3305d",
+    "r002.jsonl": "076bee2b2b946e458f98a9431293404ebd7b73714bc28049d3a4f7a2c1f579b9",
+    "r003.jsonl": "2204d51e9e9878d071a2394870cedb852867e0fbdfa5477918beb3297b34c44c",
+    "r004.jsonl": "9fedfc39f6af83df828ba6cece4bfab754c2f2db099202d619907637d9ff8e4f",
+    "r005.jsonl": "1f60175eadcca4417bddac1e54c8c0dca5acb6369bd5e4e7d537cca49be0af81",
+    "r006.jsonl": "797364bc7812e2011292a297b4aa889c8b2d285b46d8809cedd811a23e90f7b5",
+    "r007.jsonl": "dfb0ab57513a8cc7fffa923152845ef04be0a13a866f4c35e013a72b7e6a1002",
+    "r008.jsonl": "a57f9bc13eff829662fbd5486059e00954887370454ca4a037a3d90a5ebb78bb",
+    "r009.jsonl": "9ee6b17741728a26e2f181ed59394f49d91710db1e9d6ff04056c7195b911482",
+    "r010.jsonl": "30998bb6e50a0af498b9280cf63c7c4098db847124d50fd61ec94e439ed3f686",
+    "r011.jsonl": "6735db2cb66495cf8bcf46c4889138a375d933ddbc5cc88309ea20789836206c",
+    "r012.jsonl": "7ce8d782761fd5470e38e6984aec89c0e599b202bbfd217f2ac01ef36c6f8da2",
+    "r013.jsonl": "51230d853b34bae19899d5ad05f58534f129b7266d76bc5f0ad3bf5b5ee0148a",
+    "r014.jsonl": "11df989a3ace7759b5a9e5e69154f2c20d55855760b58fd7c6709e90e1a3d441",
+    "r015.jsonl": "56bbb6da1f116582efeacba9f4c5d624a0bf1c199c3a75b9a3c447d3c6b683a0"
+  },
+  "summary": {
+    "agree": 760,
+    "number_form": 1
+  },
+  "total": 760
+}

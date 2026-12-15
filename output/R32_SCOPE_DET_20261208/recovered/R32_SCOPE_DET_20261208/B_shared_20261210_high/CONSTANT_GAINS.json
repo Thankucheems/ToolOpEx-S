@@ -1,0 +1,16 @@
+{
+  "gains": [
+    2465.921735127767,
+    1.0,
+    1.0
+  ],
+  "counts": [
+    1728,
+    0,
+    0
+  ],
+  "fit_partition": "TRAIN",
+  "definition": "Mean L1 norm of RMS-normalized frozen evidence states; approximate first Adam residual-step matching only",
+  "reused_from": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R32_SCOPE_TRAIN_PILOT_20261208/A_shared_20261208_low/CONSTANT_GAINS.json",
+  "source_sha256": "6a06d083967966af996cdb6ea566328fd00e14677e9d3c8faa2bb4d9983db7f0"
+}

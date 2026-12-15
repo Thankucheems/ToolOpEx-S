@@ -1,0 +1,40 @@
+{"id":"350ae81d60c3942a","arguments":{"entry":39400},"field_evidence":{"entry":"394 metres → centimetres"},"operation_hypotheses":{"entry":"394 × 100"},"ambiguities":[]}
+{"id":"9a5d546083269167","arguments":{"entry":169},"field_evidence":{"entry":"log 169; 24 belongs to a different record"},"operation_hypotheses":{"entry":"Exclude 24, copy 169"},"ambiguities":[]}
+{"id":"8d1d205b2e799617","arguments":{"entry":"Xn-529/B"},"field_evidence":{"entry":"ticket identifier Xn-529/B"},"operation_hypotheses":{"entry":"Copy including case and punctuation"},"ambiguities":[]}
+{"id":"2b2beb22a3d274ae","arguments":{"entry":178},"field_evidence":{"entry":"batches of 149 and 29"},"operation_hypotheses":{"entry":"149 + 29"},"ambiguities":[]}
+{"id":"3ea5a13be44a30b0","arguments":{"entry":"Jules"},"field_evidence":{"entry":"Jules is the sender; Cleo receives"},"operation_hypotheses":{"entry":"Select sender, copy name"},"ambiguities":[]}
+{"id":"d922c87ba14a3c07","arguments":{"entry":84},"field_evidence":{"entry":"7 lots, 12 units each"},"operation_hypotheses":{"entry":"7 × 12"},"ambiguities":[]}
+{"id":"fc273d6c5295338a","arguments":{"entry":0.48},"field_evidence":{"entry":"48%"},"operation_hypotheses":{"entry":"48 / 100"},"ambiguities":[]}
+{"id":"87caf43174db9bce","arguments":{"entry":"Finn"},"field_evidence":{"entry":"Finn receives; Leo sends"},"operation_hypotheses":{"entry":"Select recipient, copy name"},"ambiguities":[]}
+{"id":"c0870b5befc6165b","arguments":{"entry":"time_up"},"field_evidence":{"entry":"oldest first"},"operation_hypotheses":{"entry":"Map to time ascending enum"},"ambiguities":[]}
+{"id":"451a206c6291c68d","arguments":{"entry":301},"field_evidence":{"entry":"3 shift counts: 238, 59, 4"},"operation_hypotheses":{"entry":"Exclude shift cardinality; sum 238 + 59 + 4"},"ambiguities":[]}
+{"id":"7a375e56105b06b6","arguments":{"entry":"cost_down"},"field_evidence":{"entry":"most expensive first"},"operation_hypotheses":{"entry":"Map to descending cost enum"},"ambiguities":[]}
+{"id":"1fde2a46a6cd9534","arguments":{"entry":34200},"field_evidence":{"entry":"342 metres → centimetres"},"operation_hypotheses":{"entry":"342 × 100"},"ambiguities":[]}
+{"id":"bb79b9ca4a3daf26","arguments":{"entry":"time_down"},"field_evidence":{"entry":"most recent first"},"operation_hypotheses":{"entry":"Map to descending time enum"},"ambiguities":[]}
+{"id":"c9c6f6d8c8febd67","arguments":{"entry":418},"field_evidence":{"entry":"shifts of 366, 47, and 5"},"operation_hypotheses":{"entry":"366 + 47 + 5"},"ambiguities":[]}
+{"id":"db64d8cea9c0602d","arguments":{"entry":"Mz-495/a:Qp-998/B"},"field_evidence":{"entry":"Mz-495/a followed by Qp-998/B"},"operation_hypotheses":{"entry":"Keep case, join in order with one colon"},"ambiguities":[]}
+{"id":"38557ff006b09b9d","arguments":{"entry":"Check with Finn / Hf-115/B"},"field_evidence":{"entry":"exact note after colon; Kn-773/a obsolete"},"operation_hypotheses":{"entry":"Select replacement, preserve spaces and case, treat final period as sentence punctuation"},"ambiguities":["No quotation marks delimit the exact note; terminal period may belong to it."]}
+{"id":"91cb43d2b566ebae","arguments":{"entry":"cost_up"},"field_evidence":{"entry":"least expensive first"},"operation_hypotheses":{"entry":"Map to ascending cost enum"},"ambiguities":[]}
+{"id":"304375c74f4c2384","arguments":{"entry":"Dd-653/z:Rj-600/a"},"field_evidence":{"entry":"Dd-653/z and Rj-600/a in that order"},"operation_hypotheses":{"entry":"Join verbatim with one colon"},"ambiguities":[]}
+{"id":"145d2712d7527208","arguments":{"entry":25300},"field_evidence":{"entry":"253 metres → centimetres"},"operation_hypotheses":{"entry":"253 × 100"},"ambiguities":[]}
+{"id":"4574914e21127821","arguments":{"entry":"private"},"field_evidence":{"entry":"visible only to me"},"operation_hypotheses":{"entry":"Map sole viewer to private"},"ambiguities":[]}
+{"id":"ea7a84c6c1ae9f8f","arguments":{"entry":false},"field_evidence":{"entry":"disable notifications"},"operation_hypotheses":{"entry":"Map disabled to false"},"ambiguities":[]}
+{"id":"16edb62e4b4d31ef","arguments":{"entry":0.54},"field_evidence":{"entry":"54%"},"operation_hypotheses":{"entry":"54 / 100"},"ambiguities":[]}
+{"id":"ccbf04e97d4e32d3","arguments":{"entry":252},"field_evidence":{"entry":"3 shifts: 178, 66, 8"},"operation_hypotheses":{"entry":"Exclude number of shifts, add 178 + 66 + 8"},"ambiguities":[]}
+{"id":"f08d07531b779571","arguments":{"entry":"YE-686/B"},"field_evidence":{"entry":"Ye-686/B in uppercase"},"operation_hypotheses":{"entry":"Uppercase letters, preserve punctuation and digits"},"ambiguities":[]}
+{"id":"107739cb1c0b507e","arguments":{"entry":32.9},"field_evidence":{"entry":"10% of 329, fee only"},"operation_hypotheses":{"entry":"10 / 100 × 329; omit base"},"ambiguities":[]}
+{"id":"4e9d5e1bf2607650","arguments":{"entry":166},"field_evidence":{"entry":"original 166; separate 32"},"operation_hypotheses":{"entry":"Exclude 32, copy 166"},"ambiguities":[]}
+{"id":"913001007877d572","arguments":{"entry":264},"field_evidence":{"entry":"8 lots of 33"},"operation_hypotheses":{"entry":"8 × 33"},"ambiguities":[]}
+{"id":"c4b05aaeb6736f93","arguments":{"entry":"20281118"},"field_evidence":{"entry":"November 18, 2028"},"operation_hypotheses":{"entry":"Map November to 11; concatenate year, month, day as YYYYMMDD"},"ambiguities":[]}
+{"id":"cb825b630352fb3a","arguments":{"entry":true},"field_evidence":{"entry":"Enable workshop notifications"},"operation_hypotheses":{"entry":"Map enabled to true"},"ambiguities":[]}
+{"id":"c746452bbee3a117","arguments":{"entry":"public"},"field_evidence":{"entry":"available to anyone"},"operation_hypotheses":{"entry":"Map anyone to public"},"ambiguities":[]}
+{"id":"490fef0b52eca26a","arguments":{"entry":"cost_down"},"field_evidence":{"entry":"most expensive first"},"operation_hypotheses":{"entry":"Map to descending cost enum"},"ambiguities":[]}
+{"id":"9d15bf2ac45704d1","arguments":{"entry":false},"field_evidence":{"entry":"turn off invoice notifications"},"operation_hypotheses":{"entry":"Map off to false"},"ambiguities":[]}
+{"id":"0e3ac67d066cac6b","arguments":{"entry":"high"},"field_evidence":{"entry":"needs prompt attention"},"operation_hypotheses":{"entry":"Match urgency to high"},"ambiguities":[]}
+{"id":"76c5655a6806619d","arguments":{"entry":"normal"},"field_evidence":{"entry":"ordinary turnaround"},"operation_hypotheses":{"entry":"Match timing to normal"},"ambiguities":[]}
+{"id":"3f99379a4442e7b2","arguments":{"entry":"BG-979/Z"},"field_evidence":{"entry":"Bg-979/z in uppercase"},"operation_hypotheses":{"entry":"Uppercase letters only, retain punctuation and digits"},"ambiguities":[]}
+{"id":"cbc8de213f5e5b16","arguments":{"entry":"Bq-308/z"},"field_evidence":{"entry":"campaign identifier Bq-308/z"},"operation_hypotheses":{"entry":"Copy exactly including case and punctuation"},"ambiguities":[]}
+{"id":"bd5f955561ff64f7","arguments":{"entry":130},"field_evidence":{"entry":"130; 32 is separate"},"operation_hypotheses":{"entry":"Exclude 32, copy 130"},"ambiguities":[]}
+{"id":"f2e80dad4d14e907","arguments":{"entry":"Sam"},"field_evidence":{"entry":"Sam sent it to Finn"},"operation_hypotheses":{"entry":"Resolve sender from subject, copy Sam"},"ambiguities":[]}
+{"id":"8b6b82d1e72cbf53","arguments":{"entry":171},"field_evidence":{"entry":"171; 54 is for another record"},"operation_hypotheses":{"entry":"Exclude 54, copy 171"},"ambiguities":[]}
+{"id":"2b992f4de0b8cbab","arguments":{"entry":"Hold for Nora / Cv-466/B"},"field_evidence":{"entry":"current note after colon; old Mm-105/B"},"operation_hypotheses":{"entry":"Select current text exactly, treating ? as question punctuation"},"ambiguities":["Unquoted note has no explicit closing delimiter; ? appears to end the question."]}

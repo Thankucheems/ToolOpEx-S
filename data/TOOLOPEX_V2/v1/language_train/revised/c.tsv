@@ -1,0 +1,68 @@
+refund	The initial fee was {x}, with a refund of {y}. Please put the [[net after the refund|initial fee before the refund]] in {number} for this {record}.
+refund	For this {record}, the fee was {x} and the refund was {y}. Could you set {number} to the [[fee after the refund|fee before the refund]]?
+case	Please put the [[{casing} version|original verbatim version]] of "{tag}" in {code} for this {record}.
+case	For this {record}, could you enter the [[{casing} form|original verbatim form]] of "{tag}" in {code}?
+calendar	The date is "{when}". Please put it [[in {fmt} format|as originally written]] in {date} for this {record}.
+calendar	For this {record}, enter "{when}" [[in {fmt} format|as originally written]] in {date}, please.
+rate	Could you put our {pct}% rate in {number} [[as a fraction of one|as points out of 100]]?
+rate	Please express {pct}% in {number} [[relative to one|relative to a hundred]].
+alert	For reference "{tag}", please [[enable|disable]] {notice} on this {record}.
+alert	Could you set {notice} to [[enabled|disabled]] for this {record}? The reference is "{tag}".
+role	The {left} is {a} and the {right} is {b}. Please put the [[{left}|{right}]]'s exact name in {text}.
+role	For this {record}, the {left} is {a} and the {right} is {b}. Could you enter the exact name of the [[{left}|{right}]] in {text}?
+omit	Please put "{tag}" in {code}. The note is "{note}". For this {record}, [[set {text} to this exact note|leave {text} unchanged]].
+omit	The identifier is "{tag}" and the note is "{note}". Put the identifier in {code} and [[set {text} to this exact note|leave {text} unchanged]].
+literal	Please enter "{tag}" verbatim, including case and punctuation, in {code}.
+literal	For this {record}, put "{tag}" in {code} exactly as written, preserving case and punctuation.
+quantity	We had {y} {units} last time. This {record} has {x} {units}. Would you put the current count in {number}?
+quantity	Please enter {x} in {number} for this {record}: it has {x} {units}, while {y} {units} belong to another record.
+memo	Could you update {text} with the exact wording "{note}"? The old version was "{old}".
+memo	For this {record}, enter "{note}" exactly in {text}. The old note "{old}" is obsolete.
+verbatim	Please put the literal setting code "{word}" in {mode}.
+verbatim	For this {record}, enter "{word}" directly in {mode} as the setting code.
+bit	Please set {notice} to the boolean value {truth}.
+bit	For this {record}, put the literal boolean {truth} in {notice}.
+public	For reference "{tag}", set {mode} so everyone can see this {record}, please.
+public	Please make this {record} visible to everyone using {mode}. The reference is "{tag}".
+internal	For "{tag}", please set {mode} so only staff can see this {record}.
+internal	Could you make this {record} visible to staff only through {mode}? Reference: "{tag}".
+private	Please set {mode} so only the owner can see this {record}. Reference: "{tag}".
+private	For "{tag}", make this {record} visible only to its owner using {mode}, please.
+cost_asc	The least expensive charge should appear at the top for "{tag}". Can you change {mode} accordingly?
+cost_asc	Please arrange displayed charges from cheapest to priciest using {mode} for "{tag}".
+cost_desc	Please set {mode} to show the priciest charge first for "{tag}".
+cost_desc	For "{tag}", arrange displayed charges from priciest to cheapest using {mode}, please.
+date_asc	For "{tag}", please set {mode} to show the earliest date first.
+date_asc	Could you use {mode} to order dates from earliest to latest for "{tag}"?
+date_desc	For "{tag}", set {mode} to show the latest date first, please.
+date_desc	Could you use {mode} to order dates from latest to earliest for "{tag}"?
+urgent	For "{tag}", we need someone on this before anything else. Could you adjust {mode} to get it handled immediately?
+urgent	For "{tag}", please set {mode} to reflect that someone must handle this immediately.
+routine	Please set {mode} for "{tag}" so it is handled in the next normal cycle.
+routine	Please set {mode} for "{tag}" so it goes through on the next standard pass with everything else.
+defer	There is no deadline for "{tag}" and it can wait indefinitely. Please set {mode} accordingly.
+defer	For "{tag}", this can stay on the back burner as long as needed. Set {mode} to reflect that, please.
+sum	The separate charges are {x} and {y}. Please put their total in {number}.
+sum	For this {record}, add the charges {x} and {y} and enter the total in {number}, please.
+times	We need {y} units and each costs {x}. Would you fill in {number} with what we owe for all of them?
+times	For {y} units at {x} per unit, calculate the total charge and enter it in {number}.
+share	The total charge of {x} is split evenly across {y} people. Please put one person's share in {number}.
+share	Please divide the total charge {x} equally among {y} people and enter one person's share in {number}.
+diff	The new charge {x} is above the previous charge {y}. Please put the absolute increase in {number}.
+diff	For this {record}, subtract the previous charge {y} from the higher new charge {x} and enter the increase in {number}.
+floor	The calculated fee is {x} and the minimum billable fee is {y}. Please put the higher amount in {number} as the final charge.
+floor	Please set {number} to the final charge for this {record}: use the calculated fee {x} unless the minimum billable fee {y} is higher.
+length	The {measure} is {x} cm. Please convert it to meters and put the result in {number}.
+length	For this {record}, enter the {measure} of {x} cm in meters in {number}, please.
+join	Please join "{tag}" then "{old}" with "{sep}" between them and no spaces, and put the result in {code}.
+join	For {code}, combine "{tag}" followed by "{old}" using the separator "{sep}" with no spaces.
+fixed	Please put the fee {x} in {text} as a plain number with exactly two decimal places and no currency symbol.
+fixed	For this {record}, format the fee {x} with exactly two decimal places, without a currency symbol, and enter it in {text}.
+totaltext	Please add the charges {x} and {y} and put the total in {text} as a plain number with exactly two decimal places and no currency symbol.
+totaltext	I need the combined cost of {x} and {y} in {text}. Could you use just the amount and keep two digits after the decimal point?
+initials	The {left} is {a} and the {right} is {b}. Please put the {left}'s full name in {casing} in {text}.
+initials	For this {record}, the {left} is {a} and the {right} is {b}. Enter the full name of the {left} in {casing} in {text}, please.
+nettext	The charges are {x} and {y}, less one credit of {z}. Please put the net in {text} with exactly two decimal places and no currency symbol.
+nettext	There is a credit of {z} to apply once against the two charges of {x} and {y}. Could you fill {text} with the amount left to pay, just the number with two decimal places?
+lines	Please put two charges in {rows} in this order: line "{tag}" has the sum of fees {x} and {y}, and line "{old}" has the unchanged fee {z}.
+lines	For {rows}, enter "{tag}" first with amount {x} plus {y}, then "{old}" with amount {z} unchanged.

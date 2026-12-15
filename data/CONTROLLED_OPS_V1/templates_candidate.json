@@ -1,0 +1,290 @@
+[
+  {
+    "id": "copy_number_01",
+    "operation": "copy_number",
+    "template": "Put the number {a} in {field}.",
+    "split": "train"
+  },
+  {
+    "id": "copy_number_02",
+    "operation": "copy_number",
+    "template": "Set {field} to the number {a}.",
+    "split": "train"
+  },
+  {
+    "id": "copy_number_03",
+    "operation": "copy_number",
+    "template": "Use {a} as the value of {field}.",
+    "split": "train"
+  },
+  {
+    "id": "copy_number_04",
+    "operation": "copy_number",
+    "template": "For {field}, provide the number {a}.",
+    "split": "train"
+  },
+  {
+    "id": "copy_number_05",
+    "operation": "copy_number",
+    "template": "Copy the number {a} into {field}.",
+    "split": "train"
+  },
+  {
+    "id": "copy_number_06",
+    "operation": "copy_number",
+    "template": "Assign the value {a} to {field}.",
+    "split": "train"
+  },
+  {
+    "id": "copy_number_07",
+    "operation": "copy_number",
+    "template": "The value requested for {field} is {a}.",
+    "split": "dev"
+  },
+  {
+    "id": "copy_number_08",
+    "operation": "copy_number",
+    "template": "Return {a} as the value of {field}.",
+    "split": "dev"
+  },
+  {
+    "id": "add_01",
+    "operation": "add",
+    "template": "Set {field} to the sum of {a} and {b}.",
+    "split": "train"
+  },
+  {
+    "id": "add_02",
+    "operation": "add",
+    "template": "Add {a} and {b}, and put the result in {field}.",
+    "split": "train"
+  },
+  {
+    "id": "add_03",
+    "operation": "add",
+    "template": "For {field}, calculate {a} plus {b}.",
+    "split": "train"
+  },
+  {
+    "id": "add_04",
+    "operation": "add",
+    "template": "Give the total of {a} and {b} in {field}.",
+    "split": "train"
+  },
+  {
+    "id": "add_05",
+    "operation": "add",
+    "template": "Put the result of adding {a} to {b} in {field}.",
+    "split": "train"
+  },
+  {
+    "id": "add_06",
+    "operation": "add",
+    "template": "Use {field} for the sum obtained by adding {a} and {b}.",
+    "split": "train"
+  },
+  {
+    "id": "add_07",
+    "operation": "add",
+    "template": "What is {a} plus {b}? Put the result in {field}.",
+    "split": "dev"
+  },
+  {
+    "id": "add_08",
+    "operation": "add",
+    "template": "Compute the sum of {a} and {b} for {field}.",
+    "split": "dev"
+  },
+  {
+    "id": "subtract_01",
+    "operation": "subtract",
+    "template": "Set {field} to {a} minus {b}.",
+    "split": "train"
+  },
+  {
+    "id": "subtract_02",
+    "operation": "subtract",
+    "template": "Subtract {b} from {a} and put the result in {field}.",
+    "split": "train"
+  },
+  {
+    "id": "subtract_03",
+    "operation": "subtract",
+    "template": "For {field}, calculate {a} less {b}.",
+    "split": "train"
+  },
+  {
+    "id": "subtract_04",
+    "operation": "subtract",
+    "template": "Put the result of taking {b} away from {a} in {field}.",
+    "split": "train"
+  },
+  {
+    "id": "subtract_05",
+    "operation": "subtract",
+    "template": "Use {field} for the difference when {b} is subtracted from {a}.",
+    "split": "train"
+  },
+  {
+    "id": "subtract_06",
+    "operation": "subtract",
+    "template": "Calculate {a} minus {b} and assign the result to {field}.",
+    "split": "train"
+  },
+  {
+    "id": "subtract_07",
+    "operation": "subtract",
+    "template": "What remains when {b} is subtracted from {a}? Give it in {field}.",
+    "split": "dev"
+  },
+  {
+    "id": "subtract_08",
+    "operation": "subtract",
+    "template": "Compute the difference of {a} and {b}, in that order, for {field}.",
+    "split": "dev"
+  },
+  {
+    "id": "percent_01",
+    "operation": "percent",
+    "template": "Convert {a} percent to a decimal by dividing {a} by 100, and put it in {field}.",
+    "split": "train"
+  },
+  {
+    "id": "percent_02",
+    "operation": "percent",
+    "template": "Set {field} to the decimal form of {a} percent, obtained by dividing {a} by 100.",
+    "split": "train"
+  },
+  {
+    "id": "percent_03",
+    "operation": "percent",
+    "template": "For {field}, express {a} percent as a decimal: divide {a} by 100.",
+    "split": "train"
+  },
+  {
+    "id": "percent_04",
+    "operation": "percent",
+    "template": "Divide {a} by 100 to convert {a} percent to a decimal, and give the result in {field}.",
+    "split": "train"
+  },
+  {
+    "id": "percent_05",
+    "operation": "percent",
+    "template": "Put the decimal equivalent of {a} percent in {field}; calculate it as {a} divided by 100.",
+    "split": "train"
+  },
+  {
+    "id": "percent_06",
+    "operation": "percent",
+    "template": "Use {field} for {a} percent expressed as a decimal, with {a} divided by 100.",
+    "split": "train"
+  },
+  {
+    "id": "percent_07",
+    "operation": "percent",
+    "template": "What is {a} percent in decimal form? Divide {a} by 100 and return it in {field}.",
+    "split": "dev"
+  },
+  {
+    "id": "percent_08",
+    "operation": "percent",
+    "template": "For the value of {field}, turn {a} percent into a decimal by dividing {a} by 100.",
+    "split": "dev"
+  },
+  {
+    "id": "date_iso_01",
+    "operation": "date_iso",
+    "template": "Convert the date {month} {day}, {year}, with {month} as an English month name, to YYYY-MM-DD and put it in {field}.",
+    "split": "train"
+  },
+  {
+    "id": "date_iso_02",
+    "operation": "date_iso",
+    "template": "Set {field} to the YYYY-MM-DD form of {month} {day}, {year}; {month} is an English month name.",
+    "split": "train"
+  },
+  {
+    "id": "date_iso_03",
+    "operation": "date_iso",
+    "template": "For {field}, format the date {month} {day}, {year} as YYYY-MM-DD, using the English month name {month}.",
+    "split": "train"
+  },
+  {
+    "id": "date_iso_04",
+    "operation": "date_iso",
+    "template": "Write {month} {day}, {year} in YYYY-MM-DD format in {field}; {month} is the English month name.",
+    "split": "train"
+  },
+  {
+    "id": "date_iso_05",
+    "operation": "date_iso",
+    "template": "Given the date {month} {day}, {year}, where {month} is an English month name, provide YYYY-MM-DD in {field}.",
+    "split": "train"
+  },
+  {
+    "id": "date_iso_06",
+    "operation": "date_iso",
+    "template": "Put the date {month} {day}, {year} into {field} in YYYY-MM-DD format, interpreting {month} as an English month name.",
+    "split": "train"
+  },
+  {
+    "id": "date_iso_07",
+    "operation": "date_iso",
+    "template": "Express {month} {day}, {year} as YYYY-MM-DD for {field}, with {month} denoting the month in English.",
+    "split": "dev"
+  },
+  {
+    "id": "date_iso_08",
+    "operation": "date_iso",
+    "template": "For the date {month} {day}, {year}, use the English month name {month} and return YYYY-MM-DD in {field}.",
+    "split": "dev"
+  },
+  {
+    "id": "lowercase_01",
+    "operation": "lowercase",
+    "template": "Put the lowercase form of the ASCII word {word} in {field}.",
+    "split": "train"
+  },
+  {
+    "id": "lowercase_02",
+    "operation": "lowercase",
+    "template": "Convert the ASCII word {word} to lowercase and set {field} to the result.",
+    "split": "train"
+  },
+  {
+    "id": "lowercase_03",
+    "operation": "lowercase",
+    "template": "For {field}, write the ASCII word {word} in lowercase.",
+    "split": "train"
+  },
+  {
+    "id": "lowercase_04",
+    "operation": "lowercase",
+    "template": "Set {field} to {word} with its ASCII letters in lowercase.",
+    "split": "train"
+  },
+  {
+    "id": "lowercase_05",
+    "operation": "lowercase",
+    "template": "Use the lowercase version of the ASCII word {word} as {field}.",
+    "split": "train"
+  },
+  {
+    "id": "lowercase_06",
+    "operation": "lowercase",
+    "template": "Turn the ASCII word {word} into lowercase and place it in {field}.",
+    "split": "train"
+  },
+  {
+    "id": "lowercase_07",
+    "operation": "lowercase",
+    "template": "What is the ASCII word {word} in lowercase? Give it in {field}.",
+    "split": "dev"
+  },
+  {
+    "id": "lowercase_08",
+    "operation": "lowercase",
+    "template": "Return {word}, an ASCII word, in lowercase as the value of {field}.",
+    "split": "dev"
+  }
+]

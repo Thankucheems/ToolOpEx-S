@@ -1,0 +1,42 @@
+[
+  {
+    "query_id": "binding_v1_controlled_v1_DEV_00_00_add_0",
+    "field": "value_0",
+    "exact_text": true
+  },
+  {
+    "query_id": "binding_v1_controlled_v1_DEV_00_00_add_0",
+    "field": "value_1",
+    "exact_text": true
+  },
+  {
+    "query_id": "binding_v1_controlled_v1_DEV_00_00_add_1",
+    "field": "value_0",
+    "exact_text": true
+  },
+  {
+    "query_id": "binding_v1_controlled_v1_DEV_00_00_add_1",
+    "field": "value_1",
+    "exact_text": true
+  },
+  {
+    "query_id": "binding_v1_controlled_v1_DEV_00_00_subtract_0",
+    "field": "value_0",
+    "exact_text": true
+  },
+  {
+    "query_id": "binding_v1_controlled_v1_DEV_00_00_subtract_0",
+    "field": "value_1",
+    "exact_text": true
+  },
+  {
+    "query_id": "binding_v1_controlled_v1_DEV_00_00_subtract_1",
+    "field": "value_0",
+    "exact_text": true
+  },
+  {
+    "query_id": "binding_v1_controlled_v1_DEV_00_00_subtract_1",
+    "field": "value_1",
+    "exact_text": true
+  }
+]

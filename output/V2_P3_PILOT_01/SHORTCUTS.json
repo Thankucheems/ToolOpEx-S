@@ -1,0 +1,287 @@
+{
+  "all": {
+    "counts": {
+      "E1": 103,
+      "E1+E2+E3": 12,
+      "E1+E2+E3+E4": 12,
+      "E1+E3": 48,
+      "E1+E4": 18,
+      "E2": 54,
+      "E3": 52,
+      "E3+E4": 30,
+      "E4": 66,
+      "absent": 5
+    },
+    "metrics": {
+      "batch": {
+        "accuracy": 0.3875,
+        "group_all": 102,
+        "n_groups": 340
+      },
+      "full": {
+        "accuracy": 0.985,
+        "group_all": 334,
+        "n_groups": 340
+      },
+      "majority": {
+        "accuracy": 0.2575,
+        "group_all": 50,
+        "n_groups": 340
+      },
+      "names": {
+        "accuracy": 0.4375,
+        "group_all": 122,
+        "n_groups": 340
+      },
+      "query": {
+        "accuracy": 0.95,
+        "group_all": 320,
+        "n_groups": 340
+      },
+      "schema": {
+        "accuracy": 0.8925,
+        "group_all": 297,
+        "n_groups": 340
+      },
+      "surface": {
+        "accuracy": 0.645,
+        "group_all": 208,
+        "n_groups": 340
+      },
+      "tool": {
+        "accuracy": 0.1875,
+        "group_all": 33,
+        "n_groups": 340
+      },
+      "writer": {
+        "accuracy": 0.2575,
+        "group_all": 50,
+        "n_groups": 340
+      }
+    }
+  },
+  "atomic": {
+    "counts": {
+      "E1": 40,
+      "E2": 40,
+      "E3": 40,
+      "E4": 40
+    },
+    "metrics": {
+      "batch": {
+        "accuracy": 0.24375,
+        "group_all": 39,
+        "n_groups": 160
+      },
+      "full": {
+        "accuracy": 1.0,
+        "group_all": 160,
+        "n_groups": 160
+      },
+      "majority": {
+        "accuracy": 0.19375,
+        "group_all": 31,
+        "n_groups": 160
+      },
+      "names": {
+        "accuracy": 0.19375,
+        "group_all": 31,
+        "n_groups": 160
+      },
+      "query": {
+        "accuracy": 0.99375,
+        "group_all": 159,
+        "n_groups": 160
+      },
+      "schema": {
+        "accuracy": 1.0,
+        "group_all": 160,
+        "n_groups": 160
+      },
+      "surface": {
+        "accuracy": 0.75,
+        "group_all": 120,
+        "n_groups": 160
+      },
+      "tool": {
+        "accuracy": 0.05625,
+        "group_all": 9,
+        "n_groups": 160
+      },
+      "writer": {
+        "accuracy": 0.19375,
+        "group_all": 31,
+        "n_groups": 160
+      }
+    }
+  },
+  "different_label_pairs": {
+    "counts": {
+      "E1": 43,
+      "E3": 12,
+      "E4": 26,
+      "absent": 5
+    },
+    "metrics": {
+      "batch": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 43
+      },
+      "full": {
+        "accuracy": 0.9418604651162791,
+        "group_all": 38,
+        "n_groups": 43
+      },
+      "majority": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 43
+      },
+      "names": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 43
+      },
+      "query": {
+        "accuracy": 0.9767441860465116,
+        "group_all": 41,
+        "n_groups": 43
+      },
+      "schema": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 43
+      },
+      "surface": {
+        "accuracy": 0.8023255813953488,
+        "group_all": 26,
+        "n_groups": 43
+      },
+      "tool": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 43
+      },
+      "writer": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 43
+      }
+    }
+  },
+  "dominant_shapes": [
+    [
+      "the DOMAIN amount is NUM, with a refund of NUM handled by a separate service. log the initial amount for that service.",
+      6
+    ],
+    [
+      "the DOMAIN amount is NUM, with a refund of NUM handled by a separate service. log the amount remaining after the refund.",
+      6
+    ],
+    [
+      "log DOMAIN reference CODE exactly and the balance after a credit of NUM against NUM.",
+      5
+    ],
+    [
+      "record the DOMAIN rate of NUM% as a decimal fraction.",
+      4
+    ],
+    [
+      "in the DOMAIN log, save CODE in lowercase.",
+      4
+    ],
+    [
+      "in the DOMAIN log, save CODE exactly as supplied; lowercase is used elsewhere.",
+      4
+    ],
+    [
+      "DOMAIN ticket CODE: do not send notifications. record that decision.",
+      3
+    ],
+    [
+      "DOMAIN ticket CODE: send notifications. record that decision.",
+      3
+    ],
+    [
+      "please create the DOMAIN record without any optional fields; CODE is background, so omit the note.",
+      3
+    ],
+    [
+      "please create the DOMAIN record with the reference note CODE exactly as written.",
+      3
+    ],
+    [
+      "the DOMAIN rate is NUM%. record it as numeric percentage points.",
+      3
+    ],
+    [
+      "log these DOMAIN records in order: CODE, NUM less a credit of NUM; CODE, NUM less a credit of NUM. preserve each reference.",
+      3
+    ]
+  ],
+  "normalized_repeated_rows": 78,
+  "normalized_unique": 348,
+  "openings": [
+    [
+      "could you record",
+      21
+    ],
+    [
+      "could you log",
+      19
+    ],
+    [
+      "please create the",
+      6
+    ],
+    [
+      "sam is the",
+      5
+    ],
+    [
+      "pia is the",
+      4
+    ],
+    [
+      "finn is the",
+      4
+    ],
+    [
+      "log the total",
+      4
+    ],
+    [
+      "log the campaign",
+      3
+    ],
+    [
+      "record ordinary turnaround",
+      3
+    ],
+    [
+      "in the invoice",
+      3
+    ],
+    [
+      "could you save",
+      3
+    ],
+    [
+      "cleo is the",
+      3
+    ],
+    [
+      "in the calendar",
+      3
+    ],
+    [
+      "nora is the",
+      3
+    ],
+    [
+      "the library amount",
+      3
+    ]
+  ]
+}

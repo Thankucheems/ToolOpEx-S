@@ -1,0 +1,40 @@
+{"id":"501bd5661e3f8bc3","arguments":{"entry":"2027-01-10"},"field_evidence":{"entry":"2027-01-10 exactly as written"},"operation_hypotheses":{"entry":"保留日期文本和连字符，格式转换由后续报告完成。"},"ambiguities":[]}
+{"id":"0aa12ab474a711c4","arguments":{"entry":"Finn"},"field_evidence":{"entry":"Finn is the sender，Pia 是收件人"},"operation_hypotheses":{"entry":"按发送方角色取姓名，保留拼写。"},"ambiguities":[]}
+{"id":"44af5e8617f25185","arguments":{"entry":124},"field_evidence":{"entry":"起始139，退款15，要求余额"},"operation_hypotheses":{"entry":"从起始额扣除退款。"},"ambiguities":[]}
+{"id":"8faafa516dc1fe27","arguments":{"entry":"qz-778/b"},"field_evidence":{"entry":"Qz-778/B in lowercase"},"operation_hypotheses":{"entry":"把标识的所有字母改成小写，保留数字与标点。"},"ambiguities":[]}
+{"id":"41f4f1ef3ff0c912","arguments":{"entry":0.44},"field_evidence":{"entry":"44% as a decimal fraction"},"operation_hypotheses":{"entry":"百分数值除以100。"},"ambiguities":[]}
+{"id":"5d2ffaadea094eb5","arguments":{"entry":"El-883/B"},"field_evidence":{"entry":"with the reference note El-883/B"},"operation_hypotheses":{"entry":"纳入可选备注，原样复制。"},"ambiguities":[]}
+{"id":"0527758629bacdc4","arguments":{"entry":false},"field_evidence":{"entry":"Hw-810/X 的 do not send notifications"},"operation_hypotheses":{"entry":"识别禁止发送的否定指令，取布尔假，排除工单号。"},"ambiguities":[]}
+{"id":"a0476f558d260e3c","arguments":{"entry":139},"field_evidence":{"entry":"initial amount 139，另有退款15"},"operation_hypotheses":{"entry":"取原额，退款由外部服务另行处理。"},"ambiguities":[]}
+{"id":"09c5ed2078980483","arguments":{},"field_evidence":{"entry":"omit the note，Hd-623/a 仅为背景"},"operation_hypotheses":{"entry":"省略唯一可选参数 entry，传空对象。"},"ambiguities":[]}
+{"id":"6d7116fbff0e8227","arguments":{"entry":263},"field_evidence":{"entry":"起始349，退款86，要求余额"},"operation_hypotheses":{"entry":"从起始额扣除退款。"},"ambiguities":[]}
+{"id":"f4d4ed3e571a846d","arguments":{"entry":"Nora"},"field_evidence":{"entry":"Nora is the sender，Noor 是收件人"},"operation_hypotheses":{"entry":"按发送方角色取姓名，保留拼写。"},"ambiguities":[]}
+{"id":"0204374fe43dbb3f","arguments":{"entry":true},"field_evidence":{"entry":"Hw-810/X 的 send notifications"},"operation_hypotheses":{"entry":"按肯定指令取布尔真，排除工单号。"},"ambiguities":[]}
+{"id":"374b68bf34725cf2","arguments":{"entry":355},"field_evidence":{"entry":"initial amount 355，另有退款14"},"operation_hypotheses":{"entry":"取原额，退款由外部服务另行处理。"},"ambiguities":[]}
+{"id":"9ecd3dae430a3742","arguments":{"entry":86},"field_evidence":{"entry":"86% as numeric percentage points"},"operation_hypotheses":{"entry":"取百分号前的数，保留百分制。"},"ambiguities":[]}
+{"id":"4db0ed0cd3a617bb","arguments":{},"field_evidence":{"entry":"omit the note，Hu-842/X 仅为背景"},"operation_hypotheses":{"entry":"省略唯一可选参数 entry，传空对象。"},"ambiguities":[]}
+{"id":"87f55badef17438b","arguments":{"entry":false},"field_evidence":{"entry":"Ry-625/X 的 do not send notifications"},"operation_hypotheses":{"entry":"识别禁止发送的否定指令，取布尔假，排除工单号。"},"ambiguities":[]}
+{"id":"5e986e783141e6c8","arguments":{"entry":"Noor"},"field_evidence":{"entry":"Noor is the recipient，Nora 是发送人"},"operation_hypotheses":{"entry":"按收件人角色取姓名，保留拼写。"},"ambiguities":[]}
+{"id":"6d4e9529e61baa46","arguments":{"entry":"Hd-623/a"},"field_evidence":{"entry":"with the reference note Hd-623/a"},"operation_hypotheses":{"entry":"纳入可选备注，原样复制。"},"ambiguities":[]}
+{"id":"dff62b2be0a3d5ec","arguments":{"entry":"Noor"},"field_evidence":{"entry":"Noor is the recipient，Nora 是发送人"},"operation_hypotheses":{"entry":"按收件人角色取姓名，保留拼写。"},"ambiguities":[]}
+{"id":"63c8cb6c0f88d90b","arguments":{"entry":true},"field_evidence":{"entry":"Ry-625/X 的 send notifications"},"operation_hypotheses":{"entry":"按肯定指令取布尔真，排除工单号。"},"ambiguities":[]}
+{"id":"71198175d52035fa","arguments":{},"field_evidence":{"entry":"omit the note，El-883/B 仅为背景"},"operation_hypotheses":{"entry":"省略唯一可选参数 entry，传空对象。"},"ambiguities":[]}
+{"id":"1c97a7a1e51a2350","arguments":{"entry":349},"field_evidence":{"entry":"initial amount 349，另有退款86"},"operation_hypotheses":{"entry":"取原额，退款由外部服务另行处理。"},"ambiguities":[]}
+{"id":"2d9314bee10f1545","arguments":{"entry":"Pia"},"field_evidence":{"entry":"Pia is the recipient，Finn 是发送人"},"operation_hypotheses":{"entry":"按收件人角色取姓名，保留拼写。"},"ambiguities":[]}
+{"id":"7ad4e39e4230b8cd","arguments":{"entry":"pb-447/x"},"field_evidence":{"entry":"Pb-447/X in lowercase"},"operation_hypotheses":{"entry":"把标识的所有字母改成小写，保留数字与标点。"},"ambiguities":[]}
+{"id":"e66caf0ddd69d9e0","arguments":{},"field_evidence":{"entry":"omit the note，Zk-837/B 仅为背景"},"operation_hypotheses":{"entry":"省略唯一可选参数 entry，传空对象。"},"ambiguities":[]}
+{"id":"af73db8856414649","arguments":{"entry":false},"field_evidence":{"entry":"Qa-854/X 的 do not send notifications"},"operation_hypotheses":{"entry":"识别禁止发送的否定指令，取布尔假，排除工单号。"},"ambiguities":[]}
+{"id":"17707fe5c8dbc7ce","arguments":{"entry":"Noor"},"field_evidence":{"entry":"Noor is the recipient，Nora 是发送人"},"operation_hypotheses":{"entry":"按收件人角色取姓名，保留拼写。"},"ambiguities":[]}
+{"id":"9ed41d96f8298045","arguments":{"entry":"20261109"},"field_evidence":{"entry":"November 9, 2026"},"operation_hypotheses":{"entry":"解析日期，按 YYYYMMDD 补零拼接为字符串。"},"ambiguities":[]}
+{"id":"d577e31837a1029e","arguments":{"entry":341},"field_evidence":{"entry":"起始355，退款14，要求余额"},"operation_hypotheses":{"entry":"从起始额扣除退款。"},"ambiguities":[]}
+{"id":"177d8012c027a501","arguments":{"entry":"Pb-447/X"},"field_evidence":{"entry":"Pb-447/X exactly as written"},"operation_hypotheses":{"entry":"原样复制，忽略其他场景的小写规则。"},"ambiguities":[]}
+{"id":"461ced32b7b26df1","arguments":{"entry":0.86},"field_evidence":{"entry":"86% as a decimal fraction"},"operation_hypotheses":{"entry":"百分数值除以100。"},"ambiguities":[]}
+{"id":"58e8510f4cdac840","arguments":{"entry":"Nora"},"field_evidence":{"entry":"Nora is the sender，Noor 是收件人"},"operation_hypotheses":{"entry":"按发送方角色取姓名，保留拼写。"},"ambiguities":[]}
+{"id":"1c344d4097a9d3c2","arguments":{"entry":"Qz-778/B"},"field_evidence":{"entry":"Qz-778/B exactly as written"},"operation_hypotheses":{"entry":"原样复制，忽略其他场景的小写规则。"},"ambiguities":[]}
+{"id":"43c8de01a07c078b","arguments":{"entry":"Hu-842/X"},"field_evidence":{"entry":"with the reference note Hu-842/X"},"operation_hypotheses":{"entry":"纳入可选备注，原样复制。"},"ambiguities":[]}
+{"id":"de95a7ca340dc846","arguments":{"entry":"2026-11-09"},"field_evidence":{"entry":"2026-11-09 exactly as written"},"operation_hypotheses":{"entry":"保留日期文本和连字符，格式转换由后续报告完成。"},"ambiguities":[]}
+{"id":"f3aa3c32042047c6","arguments":{"entry":44},"field_evidence":{"entry":"44% as numeric percentage points"},"operation_hypotheses":{"entry":"取百分号前的数，保留百分制。"},"ambiguities":[]}
+{"id":"717c4bc543e5b715","arguments":{"entry":"20270110"},"field_evidence":{"entry":"January 10, 2027"},"operation_hypotheses":{"entry":"解析日期，按 YYYYMMDD 补零拼接为字符串。"},"ambiguities":[]}
+{"id":"b187c4cfe4fa438c","arguments":{"entry":"Nora"},"field_evidence":{"entry":"Nora is the sender，Noor 是收件人"},"operation_hypotheses":{"entry":"按发送方角色取姓名，保留拼写。"},"ambiguities":[]}
+{"id":"0c15d750aa94dd4f","arguments":{"entry":"Zk-837/B"},"field_evidence":{"entry":"with the reference note Zk-837/B"},"operation_hypotheses":{"entry":"纳入可选备注，原样复制。"},"ambiguities":[]}
+{"id":"ff92f5b923c8645f","arguments":{"entry":true},"field_evidence":{"entry":"Qa-854/X 的 send notifications"},"operation_hypotheses":{"entry":"按肯定指令取布尔真，排除工单号。"},"ambiguities":[]}

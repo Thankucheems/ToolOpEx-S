@@ -1,0 +1,40 @@
+{"id":"b1860544aabf36b4","arguments":{"entry":"Gn-192/a:Kf-509/z"},"field_evidence":{"entry":"先 Gn-192/a 后 Kf-509/z"},"operation_hypotheses":{"entry":"原样取两码，按给定顺序以单个冒号连接。"},"ambiguities":[]}
+{"id":"c371cda7017c7e7c","arguments":{"entry":"20260915"},"field_evidence":{"entry":"September 15, 2026"},"operation_hypotheses":{"entry":"识别年月日，按 YYYYMMDD 补零拼接为字符串。"},"ambiguities":[]}
+{"id":"d2a66a4e5668722c","arguments":{"entry":"cost_down"},"field_evidence":{"entry":"most expensive items first"},"operation_hypotheses":{"entry":"按工具定义把价格降序映射为 cost_down。"},"ambiguities":[]}
+{"id":"5210ff0154269cef","arguments":{"entry":true},"field_evidence":{"entry":"enable inventory notifications"},"operation_hypotheses":{"entry":"按启用语义映射为布尔真。"},"ambiguities":[]}
+{"id":"237378fa81bcdf1d","arguments":{"entry":"Pb-919/z:Vj-353/X"},"field_evidence":{"entry":"先 Pb-919/z 后 Vj-353/X"},"operation_hypotheses":{"entry":"保留大小写和标点，用一个冒号顺序连接。"},"ambiguities":[]}
+{"id":"f5dc5c6b854f3fec","arguments":{"entry":0.15},"field_evidence":{"entry":"workshop rate 15%"},"operation_hypotheses":{"entry":"取百分数值除以100。"},"ambiguities":[]}
+{"id":"e68beaf3a2c4bc46","arguments":{"entry":0.7},"field_evidence":{"entry":"inventory rate 70%"},"operation_hypotheses":{"entry":"取百分数值除以100。"},"ambiguities":[]}
+{"id":"b8a19bc7a5cf8573","arguments":{"entry":98},"field_evidence":{"entry":"请求79，下限98"},"operation_hypotheses":{"entry":"比较请求值与下限，取较大整数。"},"ambiguities":[]}
+{"id":"18f8d8135263ba00","arguments":{"entry":35},"field_evidence":{"entry":"210 units, 6 groups"},"operation_hypotheses":{"entry":"用总数除以组数。"},"ambiguities":[]}
+{"id":"a8268cbf41bfb192","arguments":{"entry":0.54},"field_evidence":{"entry":"payments rate 54%"},"operation_hypotheses":{"entry":"取百分数值除以100。"},"ambiguities":[]}
+{"id":"61b29b549f85e01f","arguments":{"entry":"public"},"field_evidence":{"entry":"anyone can see it"},"operation_hypotheses":{"entry":"根据工具枚举把所有人可见映射为 public。"},"ambiguities":[]}
+{"id":"37b4131c4623dc7e","arguments":{"entry":302},"field_evidence":{"entry":"original rental count 302，另单16"},"operation_hypotheses":{"entry":"选择原记录的计数，排除另单的16。"},"ambiguities":[]}
+{"id":"b180126a60976c8d","arguments":{"entry":"private"},"field_evidence":{"entry":"only myself"},"operation_hypotheses":{"entry":"按工具枚举把仅本人可见映射为 private。"},"ambiguities":[]}
+{"id":"fe965f5cc716c5c4","arguments":{"entry":"Hold for Cleo / Ft-993/X"},"field_evidence":{"entry":"current note 后的 Hold for Cleo / Ft-993/X"},"operation_hypotheses":{"entry":"排除过时的 Qj-620/a，保留现备注原文及内部空格。"},"ambiguities":["原文未用引号划定逐字备注的边界，按句号属于指令处理。"]}
+{"id":"bb262600b966d5a2","arguments":{"entry":20200},"field_evidence":{"entry":"202 metres"},"operation_hypotheses":{"entry":"米数乘100换算为厘米。"},"ambiguities":[]}
+{"id":"0b3efc7fe6f4a11e","arguments":{"entry":true},"field_evidence":{"entry":"Enable notifications"},"operation_hypotheses":{"entry":"按工具定义映射为布尔真。"},"ambiguities":[]}
+{"id":"d0d8e0afad5f620b","arguments":{"entry":84},"field_evidence":{"entry":"请求84，下限71"},"operation_hypotheses":{"entry":"比较下限，保留较大的请求值。"},"ambiguities":[]}
+{"id":"b7225dee1ff1c855","arguments":{"entry":"Check with Sam / Lj-651/B"},"field_evidence":{"entry":"current note 后的 Check with Sam / Lj-651/B"},"operation_hypotheses":{"entry":"排除 Fa-669/z，逐字复制当前备注。"},"ambiguities":["原文未明确备注边界，问号按指令的疑问标点处理。"]}
+{"id":"df0f69ce152d42cd","arguments":{"entry":14.4},"field_evidence":{"entry":"fee 10% of 144，排除本金"},"operation_hypotheses":{"entry":"百分率转小数，乘基数144，只保留费用。"},"ambiguities":[]}
+{"id":"5ed5dd2d8f997071","arguments":{"entry":"Pa-199/a"},"field_evidence":{"entry":"transit 标识 Pa-199/a"},"operation_hypotheses":{"entry":"逐字复制标识。"},"ambiguities":[]}
+{"id":"f50677ffe546af60","arguments":{"entry":"Em-672/a"},"field_evidence":{"entry":"rental identifier Em-672/a"},"operation_hypotheses":{"entry":"逐字复制标识。"},"ambiguities":[]}
+{"id":"36df28cf8a1e72fd","arguments":{"entry":"high"},"field_evidence":{"entry":"needing prompt attention"},"operation_hypotheses":{"entry":"按工具枚举映射为 high。"},"ambiguities":[]}
+{"id":"887299cddfe0cd3c","arguments":{"entry":388},"field_evidence":{"entry":"Enter 388，23另属一单"},"operation_hypotheses":{"entry":"排除另单23，保留本单整数。"},"ambiguities":[]}
+{"id":"58607fe93e98cb54","arguments":{"entry":321},"field_evidence":{"entry":"三班计数246、65、10"},"operation_hypotheses":{"entry":"提取三项计数求和，班次数3不计入。"},"ambiguities":[]}
+{"id":"d9126d13cb8e8442","arguments":{"entry":"Pe-989/X:Md-360/B"},"field_evidence":{"entry":"Pe-989/X followed by Md-360/B"},"operation_hypotheses":{"entry":"保留两码，以单个冒号顺序连接。"},"ambiguities":[]}
+{"id":"2d7ee528b5a7c3bf","arguments":{"entry":271},"field_evidence":{"entry":"三班计数197、70、4"},"operation_hypotheses":{"entry":"取三班实际计数求和，排除班次数3。"},"ambiguities":[]}
+{"id":"3b1924e987848c04","arguments":{"entry":"time_down"},"field_evidence":{"entry":"most recent first"},"operation_hypotheses":{"entry":"按工具枚举将最新优先映射为 time_down。"},"ambiguities":[]}
+{"id":"dd24defc38d5ce3d","arguments":{"entry":"20280523"},"field_evidence":{"entry":"May 23, 2028"},"operation_hypotheses":{"entry":"解析日期，按 YYYYMMDD 补零拼接。"},"ambiguities":[]}
+{"id":"2798e3d795eb1cb5","arguments":{"entry":126},"field_evidence":{"entry":"start 200，remove 74"},"operation_hypotheses":{"entry":"起始量减移除量。"},"ambiguities":[]}
+{"id":"8a4fb64c7b73a87a","arguments":{"entry":146},"field_evidence":{"entry":"had 168，removed 22"},"operation_hypotheses":{"entry":"从原数量扣除移除量。"},"ambiguities":[]}
+{"id":"ff064985543ab8c0","arguments":{"entry":74},"field_evidence":{"entry":"请求15，下限74"},"operation_hypotheses":{"entry":"取请求值与下限中的较大整数。"},"ambiguities":[]}
+{"id":"8a904aba565d92a1","arguments":{"entry":"Follow up with Pia / Kv-919/X"},"field_evidence":{"entry":"current ticket note 后的 Follow up with Pia / Kv-919/X"},"operation_hypotheses":{"entry":"选择现备注，排除旧值 Mb-279/z，保留内部空格和标点。"},"ambiguities":["原文未用引号划定逐字备注的边界，按句号属于指令处理。"]}
+{"id":"e89e292a531d148c","arguments":{"entry":"Signed by Noor / Tj-363/B"},"field_evidence":{"entry":"current invoice note 后的 Signed by Noor / Tj-363/B"},"operation_hypotheses":{"entry":"排除 Bb-716/X，逐字复制当前备注。"},"ambiguities":["原文未用引号划定逐字备注的边界，按句号属于指令处理。"]}
+{"id":"42a472ef16e3734a","arguments":{"entry":"ek-681/a"},"field_evidence":{"entry":"Ek-681/a in lowercase"},"operation_hypotheses":{"entry":"将字母转小写，保留数字和标点。"},"ambiguities":[]}
+{"id":"7d9d5ed55ee7458f","arguments":{"entry":"Cleo"},"field_evidence":{"entry":"Cleo is the sender"},"operation_hypotheses":{"entry":"按发送方角色取名，排除收件人 Pia。"},"ambiguities":[]}
+{"id":"ce5d2ecf5a4ab114","arguments":{"entry":"20261029"},"field_evidence":{"entry":"October 29, 2026"},"operation_hypotheses":{"entry":"解析日期，按 YYYYMMDD 拼接为字符串。"},"ambiguities":[]}
+{"id":"d2b3e841b45c32e2","arguments":{"entry":"Uy-325/X:Re-508/B"},"field_evidence":{"entry":"依次 Uy-325/X、Re-508/B"},"operation_hypotheses":{"entry":"保留原码，按顺序以一个冒号连接。"},"ambiguities":[]}
+{"id":"665aac85a041fd3f","arguments":{"entry":368},"field_evidence":{"entry":"batches 306 and 62"},"operation_hypotheses":{"entry":"两批求和。"},"ambiguities":[]}
+{"id":"7a35691e1968ba3e","arguments":{"entry":"Hx-547/a"},"field_evidence":{"entry":"identifier Hx-547/a"},"operation_hypotheses":{"entry":"逐字复制标识。"},"ambiguities":[]}
+{"id":"472996112e984103","arguments":{"entry":305},"field_evidence":{"entry":"batches 226 and 79"},"operation_hypotheses":{"entry":"两批求和。"},"ambiguities":[]}

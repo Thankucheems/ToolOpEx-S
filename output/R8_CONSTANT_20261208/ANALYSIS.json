@@ -1,0 +1,356 @@
+{
+  "semantic": {
+    "parameters": 9216,
+    "gains": {
+      "gains": [
+        2462.300515068902,
+        2463.368002432364,
+        2458.715143839518
+      ],
+      "counts": [
+        288,
+        864,
+        576
+      ],
+      "fit_partition": "TRAIN",
+      "definition": "Mean L1 norm of RMS-normalized frozen evidence states; approximate first Adam residual-step matching only"
+    },
+    "datasets": {
+      "single": {
+        "counts": {
+          "n": 144,
+          "constant": 135,
+          "dense": 138,
+          "valid": 144,
+          "correct_fields": 135
+        },
+        "cases": {
+          "fixes": [
+            "controlled_v1_DEV_07_01_lowercase",
+            "controlled_v1_DEV_06_05_subtract"
+          ],
+          "harms": [
+            "controlled_v1_DEV_00_02_subtract",
+            "controlled_v1_DEV_00_05_subtract",
+            "controlled_v1_DEV_02_01_subtract",
+            "controlled_v1_DEV_05_01_lowercase",
+            "controlled_v1_DEV_04_05_subtract"
+          ]
+        }
+      },
+      "composition": {
+        "counts": {
+          "n": 144,
+          "constant": 109,
+          "dense": 107,
+          "valid": 144,
+          "correct_fields": 248
+        },
+        "cases": {
+          "fixes": [
+            "composition_v1_add_copy_number_2",
+            "composition_v1_copy_number_subtract_1",
+            "composition_v1_date_iso_lowercase_2",
+            "composition_v1_lowercase_add_3",
+            "composition_v1_lowercase_copy_number_1",
+            "composition_v1_lowercase_percent_3",
+            "composition_v1_percent_add_2",
+            "composition_v1_percent_subtract_3",
+            "composition_v1_subtract_copy_number_1",
+            "composition_v1_subtract_copy_number_2",
+            "composition_v1_subtract_copy_number_3",
+            "composition_v1_subtract_lowercase_0",
+            "composition_v1_subtract_subtract_2"
+          ],
+          "harms": [
+            "composition_v1_copy_number_add_0",
+            "composition_v1_copy_number_copy_number_1",
+            "composition_v1_copy_number_copy_number_3",
+            "composition_v1_copy_number_lowercase_2",
+            "composition_v1_copy_number_lowercase_3",
+            "composition_v1_copy_number_percent_0",
+            "composition_v1_copy_number_subtract_2",
+            "composition_v1_lowercase_copy_number_2",
+            "composition_v1_percent_subtract_1",
+            "composition_v1_subtract_percent_2",
+            "composition_v1_subtract_subtract_1"
+          ]
+        }
+      }
+    },
+    "optimization": {
+      "steps": 432,
+      "first": {
+        "step": 1,
+        "epoch": 1,
+        "loss": 0.15462661460514937,
+        "grad_norm_before_clip": 808.9108276367188,
+        "lr": 1.388874198684543e-06,
+        "seconds": 129.0089655071497,
+        "shared_ce_same_batch": 0.15462661460514937
+      },
+      "last": {
+        "step": 432,
+        "epoch": 2,
+        "loss": 0.02704230966742216,
+        "grad_norm_before_clip": 35.54219055175781,
+        "lr": 6e-06,
+        "seconds": 566.1367571870796,
+        "shared_ce_same_batch": 0.05827306237733865
+      },
+      "quarter_mean_ce": [
+        0.06486161687440616,
+        0.028087882508145603,
+        0.018180344759203295,
+        0.019370918864855678
+      ]
+    }
+  },
+  "shared": {
+    "parameters": 3072,
+    "gains": {
+      "gains": [
+        2461.639135007505,
+        1.0,
+        1.0
+      ],
+      "counts": [
+        1728,
+        0,
+        0
+      ],
+      "fit_partition": "TRAIN",
+      "definition": "Mean L1 norm of RMS-normalized frozen evidence states; approximate first Adam residual-step matching only"
+    },
+    "datasets": {
+      "single": {
+        "counts": {
+          "n": 144,
+          "constant": 139,
+          "dense": 136,
+          "valid": 144,
+          "correct_fields": 139
+        },
+        "cases": {
+          "fixes": [
+            "controlled_v1_DEV_03_05_lowercase",
+            "controlled_v1_DEV_07_00_lowercase",
+            "controlled_v1_DEV_07_01_lowercase",
+            "controlled_v1_DEV_06_01_subtract",
+            "controlled_v1_DEV_07_02_lowercase"
+          ],
+          "harms": [
+            "controlled_v1_DEV_00_02_subtract",
+            "controlled_v1_DEV_02_01_subtract"
+          ]
+        }
+      },
+      "composition": {
+        "counts": {
+          "n": 144,
+          "constant": 104,
+          "dense": 80,
+          "valid": 144,
+          "correct_fields": 243
+        },
+        "cases": {
+          "fixes": [
+            "composition_v1_add_add_1",
+            "composition_v1_add_subtract_1",
+            "composition_v1_date_iso_add_1",
+            "composition_v1_date_iso_add_2",
+            "composition_v1_date_iso_lowercase_2",
+            "composition_v1_date_iso_percent_0",
+            "composition_v1_date_iso_percent_2",
+            "composition_v1_date_iso_subtract_0",
+            "composition_v1_lowercase_add_0",
+            "composition_v1_lowercase_add_1",
+            "composition_v1_lowercase_add_2",
+            "composition_v1_lowercase_add_3",
+            "composition_v1_lowercase_copy_number_0",
+            "composition_v1_lowercase_copy_number_1",
+            "composition_v1_lowercase_copy_number_2",
+            "composition_v1_lowercase_copy_number_3",
+            "composition_v1_lowercase_date_iso_0",
+            "composition_v1_lowercase_date_iso_1",
+            "composition_v1_lowercase_date_iso_2",
+            "composition_v1_lowercase_lowercase_0",
+            "composition_v1_lowercase_lowercase_2",
+            "composition_v1_lowercase_percent_0",
+            "composition_v1_lowercase_percent_2",
+            "composition_v1_lowercase_subtract_0",
+            "composition_v1_percent_subtract_0",
+            "composition_v1_percent_subtract_3",
+            "composition_v1_subtract_add_1",
+            "composition_v1_subtract_add_3",
+            "composition_v1_subtract_copy_number_1",
+            "composition_v1_subtract_subtract_3"
+          ],
+          "harms": [
+            "composition_v1_date_iso_add_0",
+            "composition_v1_date_iso_percent_3",
+            "composition_v1_percent_add_2",
+            "composition_v1_percent_copy_number_3",
+            "composition_v1_percent_subtract_2",
+            "composition_v1_subtract_date_iso_2"
+          ]
+        }
+      }
+    },
+    "optimization": {
+      "steps": 432,
+      "first": {
+        "step": 1,
+        "epoch": 1,
+        "loss": 0.15462661460514937,
+        "grad_norm_before_clip": 815.8782958984375,
+        "lr": 1.388874198684543e-06,
+        "seconds": 130.81507251085714,
+        "shared_ce_same_batch": 0.15462661460514937
+      },
+      "last": {
+        "step": 432,
+        "epoch": 2,
+        "loss": 0.022114785383109847,
+        "grad_norm_before_clip": 27.548803329467773,
+        "lr": 6e-06,
+        "seconds": 565.0064750937745,
+        "shared_ce_same_batch": 0.05827306237733865
+      },
+      "quarter_mean_ce": [
+        0.058146260446668055,
+        0.028504121235681832,
+        0.01967163580179574,
+        0.021378405387565108
+      ]
+    }
+  },
+  "shuffled": {
+    "parameters": 9216,
+    "gains": {
+      "gains": [
+        2461.6670693291558,
+        2461.4570453785086,
+        2461.898302290175
+      ],
+      "counts": [
+        288,
+        864,
+        576
+      ],
+      "fit_partition": "TRAIN",
+      "definition": "Mean L1 norm of RMS-normalized frozen evidence states; approximate first Adam residual-step matching only"
+    },
+    "datasets": {
+      "single": {
+        "counts": {
+          "n": 144,
+          "constant": 112,
+          "dense": 138,
+          "valid": 144,
+          "correct_fields": 112
+        },
+        "cases": {
+          "fixes": [
+            "controlled_v1_DEV_03_05_lowercase"
+          ],
+          "harms": [
+            "controlled_v1_DEV_00_00_subtract",
+            "controlled_v1_DEV_00_01_subtract",
+            "controlled_v1_DEV_00_02_subtract",
+            "controlled_v1_DEV_00_03_subtract",
+            "controlled_v1_DEV_00_04_subtract",
+            "controlled_v1_DEV_01_05_lowercase",
+            "controlled_v1_DEV_00_05_subtract",
+            "controlled_v1_DEV_02_00_subtract",
+            "controlled_v1_DEV_02_02_subtract",
+            "controlled_v1_DEV_02_04_subtract",
+            "controlled_v1_DEV_02_05_subtract",
+            "controlled_v1_DEV_04_00_subtract",
+            "controlled_v1_DEV_05_01_lowercase",
+            "controlled_v1_DEV_04_01_subtract",
+            "controlled_v1_DEV_05_02_lowercase",
+            "controlled_v1_DEV_04_02_subtract",
+            "controlled_v1_DEV_05_03_lowercase",
+            "controlled_v1_DEV_04_03_subtract",
+            "controlled_v1_DEV_04_04_subtract",
+            "controlled_v1_DEV_04_05_subtract",
+            "controlled_v1_DEV_06_00_subtract",
+            "controlled_v1_DEV_07_01_lowercase",
+            "controlled_v1_DEV_07_02_lowercase",
+            "controlled_v1_DEV_06_02_subtract",
+            "controlled_v1_DEV_06_03_subtract",
+            "controlled_v1_DEV_06_04_subtract",
+            "controlled_v1_DEV_06_05_subtract"
+          ]
+        }
+      },
+      "composition": {
+        "counts": {
+          "n": 144,
+          "constant": 90,
+          "dense": 96,
+          "valid": 144,
+          "correct_fields": 225
+        },
+        "cases": {
+          "fixes": [
+            "composition_v1_add_add_2",
+            "composition_v1_add_subtract_1",
+            "composition_v1_copy_number_subtract_1",
+            "composition_v1_lowercase_add_1",
+            "composition_v1_lowercase_copy_number_1",
+            "composition_v1_lowercase_percent_1",
+            "composition_v1_lowercase_subtract_0",
+            "composition_v1_lowercase_subtract_3",
+            "composition_v1_subtract_lowercase_0"
+          ],
+          "harms": [
+            "composition_v1_add_add_0",
+            "composition_v1_add_add_1",
+            "composition_v1_add_add_3",
+            "composition_v1_add_lowercase_2",
+            "composition_v1_copy_number_percent_0",
+            "composition_v1_date_iso_add_0",
+            "composition_v1_lowercase_lowercase_0",
+            "composition_v1_lowercase_lowercase_2",
+            "composition_v1_lowercase_subtract_2",
+            "composition_v1_percent_subtract_2",
+            "composition_v1_percent_subtract_3",
+            "composition_v1_subtract_lowercase_2",
+            "composition_v1_subtract_percent_0",
+            "composition_v1_subtract_percent_1",
+            "composition_v1_subtract_subtract_0"
+          ]
+        }
+      }
+    },
+    "optimization": {
+      "steps": 432,
+      "first": {
+        "step": 1,
+        "epoch": 1,
+        "loss": 0.15462661460514937,
+        "grad_norm_before_clip": 813.8824462890625,
+        "lr": 1.388874198684543e-06,
+        "seconds": 137.72472895495594,
+        "shared_ce_same_batch": 0.15462661460514937
+      },
+      "last": {
+        "step": 432,
+        "epoch": 2,
+        "loss": 0.07738579582996863,
+        "grad_norm_before_clip": 30.9035701751709,
+        "lr": 6e-06,
+        "seconds": 569.5890638385899,
+        "shared_ce_same_batch": 0.05827306237733865
+      },
+      "quarter_mean_ce": [
+        0.21908384113890142,
+        0.13884052431151556,
+        0.11937638899662194,
+        0.1034301649629599
+      ]
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "version": "demand_scope_v2",
+  "revision": 1,
+  "sha256": {
+    "TRAIN.jsonl": "86f5be78360e511ca8e71904a96b0d1584f6c0c92cf524a6e5e996260b09b33d",
+    "CALIB.jsonl": "07ac8d3d30658fd024aee1dde92f0443a993dfe5ea75535feaa0cef307b89bf9",
+    "DEV.jsonl": "0dc0339d4221a874459b2a1e80d525a00b575781081ce255c2289bcbf0df96c5"
+  },
+  "source_sha256": {
+    "TRAIN.jsonl": "a0162d146f386725b712661b3cc9730aba46247e8c0ad5897c6df271593d7c13",
+    "CALIB.jsonl": "9191a603f4451207d26925d5b24dfa7cc8e7dc9391530569cf049fa44bb9251d",
+    "DEV.jsonl": "0dc0339d4221a874459b2a1e80d525a00b575781081ce255c2289bcbf0df96c5"
+  },
+  "selected_schemas_sha256": "247053f47c91ecd5646cd020bb31d981e9fae9ea0c47de9d1d95d41a062127fd",
+  "counts": {
+    "TRAIN": {
+      "n": 2880,
+      "added": 576,
+      "pairs": 288,
+      "classes": {
+        "0": 1152,
+        "1": 1008,
+        "2": 720
+      },
+      "added_subtypes": {
+        "schema_add": 60,
+        "schema_copy_number": 120,
+        "schema_subtract": 60,
+        "schema_percent": 24,
+        "schema_copy_decimal": 24,
+        "schema_lowercase": 96,
+        "schema_copy_text": 96,
+        "schema_date_iso": 48,
+        "schema_copy_date": 48
+      }
+    },
+    "CALIB": {
+      "n": 288,
+      "added": 96,
+      "pairs": 48,
+      "classes": {
+        "0": 120,
+        "1": 96,
+        "2": 72
+      },
+      "added_subtypes": {
+        "schema_add": 9,
+        "schema_copy_number": 18,
+        "schema_subtract": 9,
+        "schema_percent": 6,
+        "schema_copy_decimal": 6,
+        "schema_lowercase": 12,
+        "schema_copy_text": 12,
+        "schema_date_iso": 12,
+        "schema_copy_date": 12
+      }
+    },
+    "DEV": {
+      "n": 192,
+      "added": 0,
+      "pairs": 0,
+      "classes": {
+        "1": 72,
+        "2": 48,
+        "0": 72
+      },
+      "added_subtypes": {}
+    }
+  },
+  "templates": {
+    "TRAIN": {
+      "add": [
+        "For {field}, use the total obtained by adding {a} and {b}.",
+        "The {field} parameter should equal {a} plus {b}."
+      ],
+      "subtract": [
+        "For {field}, use the value left after subtracting {b} from {a}.",
+        "The {field} parameter should equal {a} minus {b}."
+      ],
+      "copy_number": [
+        "For {field}, pass {a} as given; {b} is only a reference number.",
+        "Use {a} directly as {field}, leaving the reference value {b} unused."
+      ],
+      "percent": [
+        "Set {field} to the decimal fraction equivalent to {a} percent.",
+        "Express {a} percent as a decimal for the {field} parameter."
+      ],
+      "copy_decimal": [
+        "Set {field} to the decimal value {decimal} as supplied.",
+        "Pass the supplied decimal {decimal} directly in {field}."
+      ],
+      "lowercase": [
+        "Use a lowercase version of {word} as {field}, retaining spaces.",
+        "For {field}, change every uppercase letter in {word} to lowercase."
+      ],
+      "copy_text": [
+        "Use {word} as {field}, retaining its original spelling and case.",
+        "Pass {word} directly in {field} without changing its letters."
+      ],
+      "date_iso": [
+        "Write {human_date} in ISO YYYY-MM-DD form in {field}.",
+        "For {field}, convert {human_date} to a year-month-day date with hyphens."
+      ],
+      "copy_date": [
+        "Use the supplied date string {iso_date} directly for {field}.",
+        "Pass {iso_date} as {field}; its date format is already correct."
+      ]
+    },
+    "CALIB": {
+      "add": [
+        "Assign the sum of {a} together with {b} to {field}."
+      ],
+      "subtract": [
+        "Assign the difference {a} minus {b} to {field}."
+      ],
+      "copy_number": [
+        "The desired {field} input is {a}, unchanged; disregard the comparison number {b}."
+      ],
+      "percent": [
+        "For {field}, turn the percentage {a} into its fractional decimal representation."
+      ],
+      "copy_decimal": [
+        "The requested numeric input for {field} is already {decimal}; keep that value."
+      ],
+      "lowercase": [
+        "Populate {field} with {word} after lowercasing the letters, preserving spaces."
+      ],
+      "copy_text": [
+        "Populate {field} with the exact text {word}, including the existing capitalization."
+      ],
+      "date_iso": [
+        "Populate {field} with the ISO calendar-date representation of {human_date}."
+      ],
+      "copy_date": [
+        "The ISO date to place in {field} is {iso_date}; preserve this supplied string."
+      ]
+    }
+  },
+  "scope": "Native TRAIN schemas only; target-demand pairs, not complete callable records; frozen R25 inherited data"
+}

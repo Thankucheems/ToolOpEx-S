@@ -1,0 +1,40 @@
+{"id": "f35637e3656b12ab", "query": "The workshop has 176 items to divide evenly among 8 groups. Log the number per group.", "issue": null}
+{"id": "577d7e1dad1408ee", "query": "Turn on rental notifications and record that setting.", "issue": null}
+{"id": "aae5a0bee2000f5e", "query": "Divide 70 equally among 5 appointment groups and log the number per group.", "issue": null}
+{"id": "1c6062a2b219e0c4", "query": "Warehouse note: record the 83% rate as a decimal fraction.", "issue": null}
+{"id": "a2a099ff26f4dc63", "query": "Finn is the sender and Noor is the recipient. Could you put just the recipient’s name in the contacts log?", "issue": null}
+{"id": "bacb0135a3320761", "query": "Record the rate as a decimal fraction in the transit log; the rate is 21%.", "issue": null}
+{"id": "dc92c37f44f0c147", "query": "For the rental log, the requested count is 59 and the minimum is 92. Could you record the count after applying that minimum?", "issue": null}
+{"id": "cd23c40a00a69251", "query": "Warehouse note: enter the original count of 310. The 47 belongs to a separate record.", "issue": null}
+{"id": "e69abf7249a57e6b", "query": "Log workshop identifier Ke-912/X exactly as written.", "issue": null}
+{"id": "a1f542f6f02c97e1", "query": "The old workshop note was Zk-473/X. Please log the current note exactly: Hold for Zain / Gw-539/a", "issue": null}
+{"id": "993b863dc75c092d", "query": "Log October 24, 2027 in the weather record as YYYYMMDD.", "issue": null}
+{"id": "8c8d400a164ec055", "query": "This warehouse item is routine and there’s no rush. Please record that priority.", "issue": null}
+{"id": "90610152d6873845", "query": "Record ordinary turnaround for the weather item.", "issue": null}
+{"id": "c717f19c7bba640d", "query": "Appointment log: enter identifier Vh-338/a exactly as written.", "issue": null}
+{"id": "e795f07268b30218", "query": "This contact needs prompt attention. Could you record that priority?", "issue": null}
+{"id": "e04634b88afb29ac", "query": "Inventory log: record Ux-891/B exactly as written.", "issue": null}
+{"id": "a31dd1851e875e81", "query": "Jules is the sender and Cleo is the recipient. Log only the recipient’s name for the appointment.", "issue": null}
+{"id": "ba6ad9ba852bfbc8", "query": "Make the transit record visible only to me.", "issue": null}
+{"id": "0f96d725b8fb29d3", "query": "The campaign needs prompt attention. Please record that priority.", "issue": null}
+{"id": "7690f464f709cbe8", "query": "Contacts log: arrange entries with the most recent first.", "issue": null}
+{"id": "6139e91452414447", "query": "There are 142 items in one weather batch and 21 in another. Log their combined quantity.", "issue": null}
+{"id": "e407ea90bb59f1f8", "query": "Library record: make it visible only to me.", "issue": null}
+{"id": "0cfed2fb6f3339c8", "query": "Set the catalog order to oldest first.", "issue": null}
+{"id": "b36a8c32128011cb", "query": "Enter Dv-911/X in the contacts log in lowercase, keeping its punctuation.", "issue": null}
+{"id": "535ec440a8ff763d", "query": "Could you log just the calendar fee? It’s 25% of a base of 257, excluding the base itself.", "issue": null}
+{"id": "b04cca9ea49dd12d", "query": "Enter November 3, 2028 in the tickets log as YYYYMMDD.", "issue": null}
+{"id": "9708cbc762225d39", "query": "Log Jg-442/X in uppercase in the library record, keeping the punctuation.", "issue": null}
+{"id": "23c02e9e03c6b562", "query": "Turn off notifications for the catalog record.", "issue": null}
+{"id": "05a46cbdc379b787", "query": "The old payments note was Qc-561/X. Log the current note verbatim: Signed by Inez / Ec-817/a", "issue": null}
+{"id": "6a53d1270ecef136", "query": "Could you record a length of 211 metres in the campaign log, in centimetres?", "issue": null}
+{"id": "bab665b09834fe91", "query": "The library fee is 25% of a base of 322. Log the fee alone, without the base.", "issue": null}
+{"id": "5d7db1e58a38bfc9", "query": "We have 42 rental items for 3 equal groups. Could you log the number in each group?", "issue": null}
+{"id": "d447735207596bcf", "query": "Make the invoice record visible to anyone.", "issue": null}
+{"id": "7ad1a52128d1d54b", "query": "The library item can have ordinary turnaround. Please record that priority.", "issue": null}
+{"id": "827d4263b38273fb", "query": "Record the invoice rate of 62% as a decimal fraction.", "issue": null}
+{"id": "473ab561c55e41b9", "query": "Log only the sender’s name for the weather record. Inez is the sender and Pia is the recipient.", "issue": null}
+{"id": "82ff1b62d927cd0d", "query": "Log the combined transit quantity from batches of 225 and 30.", "issue": null}
+{"id": "ca55e130b07d04b0", "query": "Log the payments count after applying the minimum: 24 was requested, with a minimum of 82.", "issue": null}
+{"id": "9782a352de588266", "query": "Make the campaign record visible only to me.", "issue": null}
+{"id": "c23eb9819caf97fd", "query": "Log the invoice quantity remaining after removing 34 from 241.", "issue": null}

@@ -1,0 +1,15 @@
+{
+  "data/CYCLE3_DATA/SPLIT.json": "ca3e0495124d41658a78d22070e57af88070985b920686d0b3d7f8c4fd27cd92",
+  "data/TOOLOPEX_V2/v1/contracts/OPERATORS.json": "a05cc9ccf6dac3e33059bb55706cbe35a52222db250c4b7e71b08183fd03ebf7",
+  "data/TOOLOPEX_V2/v1/contracts/PROTOCOL.json": "3786990279f80ce30346a269c00d03f86f983ba611fac3278b451d166f2caae2",
+  "data/TOOLOPEX_V2/v1/contracts/SPLIT_PLAN.json": "8329c0399b8a390ab7f88bd3e5cb4cd97a20ad981e56da02b54570a159231ea9",
+  "docs/TOOLOPEX_V2_PHASE1_PROTOCOL_ZH.md": "b4912193eb26f065e996c72656352fd2a11efbe02dcc0d2746a57f2bdc0b672a",
+  "output/V2_P0_20261213/D1_ASSIGNMENTS.jsonl": "4b9b7b92a4695402958c575237a7094b69d46c372f0765c412451f44a893e5df",
+  "output/V2_P0_20261213/D1_INVENTORY.json": "7de9094750716495e9b04b83654d93e6d4480965dc769d726ce0773ae29e1b5e",
+  "output/V2_P0_20261213/ENV_SYSTEM.json": "eabd1f996a59eb1d7eb84676ba703d603e3fe32e330d22a447ae24fa9a2da667",
+  "repo/opex_v2/__init__.py": "6c198e2dafec32e0bd772cee0975c2741775f9f3670fde4730114e4be428d5b9",
+  "repo/opex_v2/io.py": "ed5d1d98b06e1248163893a787fd746695d4ff9d8898150479e827114abdd21c",
+  "tools/opex_v2/freeze.py": "6283cec5c45eaafa83edb5c489dbf3660eea84c41ca6cfa76df759638a2a4f90",
+  "tools/opex_v2/inventory.py": "b03c4bd4ce3023b38520291e7b1650c8ad310da9eef9d51dcf8139e6e180cad5",
+  "tools/opex_v2/probe_environment.py": "2bcc5227e769317b331e8b5712fb7573a7f7a3ae87619f2b603932a02af3aef1"
+}

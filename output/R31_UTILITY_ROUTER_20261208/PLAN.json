@@ -1,0 +1,58 @@
+{
+  "seeds": [
+    20261208,
+    20261209,
+    20261210
+  ],
+  "experts": [
+    "semantic_20261208",
+    "semantic_20261209",
+    "semantic_20261210"
+  ],
+  "thresholds": [
+    -2.0,
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    2.0
+  ],
+  "epochs": 100,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "batch": 64,
+  "labels_sha256": "2525b7b5239151a8d1a39c44e9a3cd2d8d6316a73b234d5b7a5006b59a417098",
+  "features": [
+    {
+      "file": "R26_FEATURES.pt",
+      "sha256": "7141418c3f56da6b2e89db883fb29cf0064bc288b5a396253f34b3fe4479d5c0",
+      "source": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R26_SCHEMA_DEMAND_20261208/routing/FEATURES.pt",
+      "metadata_path": "D:\\Project\\PaperMaker\\Tool-Use Agent Research\\ToolOpEx-Codex\\output\\R26_SCHEMA_DEMAND_20261208\\recovered\\R26_SCHEMA_DEMAND_20261208\\routing\\FEATURES.json"
+    },
+    {
+      "file": "R27_FRESH_FEATURES.pt",
+      "sha256": "aedf0d494568ff6a7dd0909a1187ee71220ee8b60d2ddc119f0846a3dd0438fd",
+      "source": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R27_FRESH_DEMAND_20261208/pair_semantic_20261208/ROUTING_FEATURES.pt",
+      "metadata_path": "D:\\Project\\PaperMaker\\Tool-Use Agent Research\\ToolOpEx-Codex\\output\\R27_FRESH_DEMAND_20261208\\recovered\\R27_FRESH_DEMAND_20261208\\pair_semantic_20261208\\FEATURES.json"
+    }
+  ],
+  "device": "cpu",
+  "pid": 12644,
+  "python": "3.11.9",
+  "torch": "2.3.0+cpu",
+  "selection": "max CALIB exact correct; fewer harms; fewer active; earlier epoch; higher threshold",
+  "class_order": [
+    "harm",
+    "tie",
+    "fix"
+  ],
+  "feature_contract": "unchanged R26 feature_raw, frozen contextual state",
+  "fit_splits": [
+    "TRAIN",
+    "CALIB"
+  ],
+  "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae"
+}

@@ -1,0 +1,10 @@
+{
+  "run_id": "R17_REPLICATION_READOUT_20261208",
+  "pid": 2716956,
+  "start_ticks": "248721789",
+  "uid": 1007,
+  "gpus": [
+    "1",
+    "0"
+  ]
+}

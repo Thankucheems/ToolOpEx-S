@@ -1,0 +1,40 @@
+{"id": "dc945905ee6f3daf", "query": "Transit log: enter these in order, keeping each reference as written and subtracting its own credit: Zw-308/a starts at 333 with a credit of 11; Tt-384/a starts at 184 with a credit of 50.", "issue": null}
+{"id": "d6741bc5e0b66988", "query": "Payments note: record reference Kn-624/X and the balance left from 167 after a credit of 89.", "issue": null}
+{"id": "bd4c3167f03ab720", "query": "There are 3 catalog units priced at 253 each, plus a fee of 78 per unit. Log the total due to 2 decimal places.", "issue": null}
+{"id": "a2014d1c5a7a8f9a", "query": "Bruno is the sender and Nora is the recipient. Log only the recipient’s name in all caps for the campaign.", "issue": null}
+{"id": "430e011a6ae6a91e", "query": "Calendar reference Tg-630/B has an initial balance of 132 and a credit of 24. Record the reference and remaining balance, and send a notice.", "issue": null}
+{"id": "647d70b41cce9a51", "query": "Could you log calendar reference Nx-400/X and the balance after a credit of 54 against 197? The effective date is July 17, 2026; enter it as YYYYMMDD and send a notice.", "issue": null}
+{"id": "6307cacb75263a63", "query": "Could you add these calendar records in order, keeping the references as written and applying each credit to its own amount: Xq-772/B, 347 less 61; Qj-716/B, 152 less 36?", "issue": null}
+{"id": "009727204c7f97a4", "query": "For the library log, could you record reference Ka-319/z and the balance after a credit of 88 against 199?", "issue": null}
+{"id": "f799398dd1faef5b", "query": "Maya sent this to Cleo. Could you put only the recipient’s name in all caps in the catalog log?", "issue": null}
+{"id": "123a2165d8975da2", "query": "Invoice Um-345/B starts at 224 with a credit of 26. Log the reference as written and the remaining balance.", "issue": null}
+{"id": "521aa92c1bd08f49", "query": "Log reference Tu-162/z and its remaining ticket balance: the initial amount is 275 and the credit is 23.", "issue": null}
+{"id": "cb3b7345792d63c0", "query": "Can you record rental reference Rn-483/a and the balance left after applying a credit of 67 to 200?", "issue": null}
+{"id": "4f6cced152d49d87", "query": "Transit note: initial amount 275, credit 31. Log the amount due with exactly 2 decimal places.", "issue": null}
+{"id": "7c6642a7e293495f", "query": "Log library reference Rz-441/a and the balance after a credit of 27 against 331.", "issue": null}
+{"id": "0f8c118529384d0c", "query": "Transit reference Vw-299/B starts at 291 and has a credit of 72. Record the reference and remaining balance; do not send a notice.", "issue": null}
+{"id": "8d89ea7e6b10317d", "query": "Sam is the sender and Finn is the recipient. Log only the sender’s name in all caps for the weather record.", "issue": null}
+{"id": "3c29772d61e4dc19", "query": "Could you put the transit amount due in the log with exactly 2 decimal places? The initial amount is 128 and the credit is 33.", "issue": null}
+{"id": "9a3d15814771a79e", "query": "For the catalog, the initial amount is 215 and the credit is 44. Could you log what’s due with exactly 2 decimal places?", "issue": null}
+{"id": "692bfdaf52a62ed4", "query": "Would you record the warehouse amount due to exactly 2 decimal places after applying a credit of 53 to 330?", "issue": null}
+{"id": "56bfc4c917d924d1", "query": "Could you log the calendar amount due with exactly 2 decimal places? Start with 224 and apply a credit of 25.", "issue": null}
+{"id": "06b4d24a91fcd6bb", "query": "Transit reference Km-576/B starts at 163, with a credit of 13, effective June 13, 2026. Log the reference, remaining balance and date as YYYYMMDD, and send a notice.", "issue": null}
+{"id": "454f8a7546d8ca99", "query": "Zain is the recipient and Sam is the sender. Could you enter only the sender’s name in all caps in the transit log?", "issue": null}
+{"id": "3c93a51e3e697580", "query": "Could you log warehouse reference Km-919/B and the balance after a credit of 68 against 367? Please don’t send a notice.", "issue": null}
+{"id": "8cb57276f8e60936", "query": "For campaign reference Rl-986/B, could you record the reference and the balance after applying a credit of 39 to 175?", "issue": null}
+{"id": "c2d25191098baa58", "query": "Log the total due for 2 campaign units at 172 each, plus a fee of 27 per unit, to 2 decimal places.", "issue": null}
+{"id": "bd20dcc5e3f9685b", "query": "Log the ticket amount due after a credit of 25 against 178, with exactly 2 decimal places.", "issue": null}
+{"id": "91d3d4977fe15766", "query": "Jules is the sender and Finn is the recipient. Log only the sender’s name in all caps in the weather record.", "issue": null}
+{"id": "ffe793ddf04f3f60", "query": "Shipping note: Bruno is the sender and Nora is the recipient. Enter only the recipient’s name in all caps.", "issue": null}
+{"id": "7bdb33ddf394b9b3", "query": "The weather charge starts at 220 and has a credit of 68. Record the amount due with exactly 2 decimal places.", "issue": null}
+{"id": "12b9440521a80639", "query": "Enter only the recipient’s name in all caps in the calendar log; Inez is the sender and Sam is the recipient.", "issue": null}
+{"id": "21350a3c5e8c7e1a", "query": "Could you log ticket reference Bq-404/X, the balance after a credit of 27 against 308, and the effective date November 5, 2026 as YYYYMMDD? Please do not send a notice.", "issue": null}
+{"id": "6226c6451fe017d7", "query": "Sam is the sender and Pia is the recipient. Log only the recipient’s name in all caps in the warehouse record.", "issue": null}
+{"id": "d337c5b98b08cbff", "query": "Record library reference Ku-783/B and its remaining balance, and send a notice. The initial amount is 115 with a credit of 85.", "issue": null}
+{"id": "60e6165a526ee0da", "query": "Rental note: reference Cq-380/B, initial balance 156, credit 24, effective June 6, 2026. Log the reference, remaining balance and date as YYYYMMDD; send a notice.", "issue": null}
+{"id": "64449213f9f171d7", "query": "Could you record ticket reference Lf-694/B and the balance left after a credit of 73 against 322?", "issue": null}
+{"id": "94647a6e61c69420", "query": "Shipping reference Cb-500/B starts at 199, with a credit of 75, effective July 19, 2026. Log the reference, remaining balance and date as YYYYMMDD, and send a notice.", "issue": null}
+{"id": "71e3caa901248b4d", "query": "Appointment reference Gp-887/z starts at 190 and has a credit of 53. Log the reference and remaining balance.", "issue": null}
+{"id": "31e79fe8887b138c", "query": "Could you log these shipping records in order, preserving the references and subtracting each credit from its own amount? La-494/B: 112 with a credit of 49; Ll-488/X: 248 with a credit of 44.", "issue": null}
+{"id": "50110e38c5ce1cd1", "query": "Log the total due for 2 rental units at 181 each, plus a fee of 26 per unit, to 2 decimal places.", "issue": null}
+{"id": "7e916a63d5d98fcf", "query": "Log payments reference Pc-503/a and the balance after a credit of 55 against 248. Record September 6, 2026 as YYYYMMDD and send a notice.", "issue": null}

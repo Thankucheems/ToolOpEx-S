@@ -1,0 +1,72 @@
+{
+  "gpus": [
+    2
+  ],
+  "jobs": [
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B0",
+        "--qualification"
+      ],
+      "gpu": 2,
+      "module": "opex_v2.probe",
+      "name": "B0"
+    },
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B1",
+        "--qualification"
+      ],
+      "gpu": 2,
+      "module": "opex_v2.probe",
+      "name": "B1"
+    },
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B2",
+        "--qualification"
+      ],
+      "gpu": 2,
+      "module": "opex_v2.probe",
+      "name": "B2"
+    },
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "E",
+        "--qualification"
+      ],
+      "gpu": 2,
+      "module": "opex_v2.probe",
+      "name": "E"
+    },
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "I",
+        "--qualification"
+      ],
+      "gpu": 2,
+      "module": "opex_v2.probe",
+      "name": "I"
+    }
+  ],
+  "minimum_free_mib": 16384,
+  "numerical_amendment": "Before any benchmark: disable BF16 reduced precision reductions and TF32 from initialization for all arms. Same 3% RMS bound. Previous BF16 peak 7334 MiB; no FP32 full-model pass here. B0 reload sequentially.",
+  "previous": "V2_P1_INTERFACE_02",
+  "purpose": "All five arms from initialization math SDPA with singleton row tiling and reduced BF16 reduction disabled. 3% max relative RMS unchanged; audit top1 and Top2, both receipt and previously unused nested array fixture. No performance selection.",
+  "run_id": "V2_P1_QUALIFY_01"
+}

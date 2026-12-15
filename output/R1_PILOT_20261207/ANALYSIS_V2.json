@@ -1,0 +1,110 @@
+{
+  "score_version": "opex-score-v2",
+  "design": "action-coverage DEV diagnostic; not population estimate",
+  "runs": {
+    "S20270211_shared": {
+      "A": {
+        "valid": 4,
+        "full_json_object": 4,
+        "raw_typed_exact": 3,
+        "raw_semantic": 3,
+        "p1_typed_exact": 2,
+        "p1_semantic": 3,
+        "field_set_exact": 3,
+        "n": 4,
+        "legacy_semantic": 3,
+        "mean_nll": 0.17003422044217587,
+        "family_macro": 0.75,
+        "paired_fixes": [],
+        "paired_harms": [],
+        "text_changes": [
+          "apigen:2286"
+        ],
+        "by_legacy_action": {
+          "unknown": {
+            "n": 12,
+            "mean_nll_delta": 0.054484044942000764,
+            "value_correct": 9,
+            "control_value_correct": 7
+          }
+        }
+      },
+      "shared_fields": {
+        "valid": 4,
+        "full_json_object": 4,
+        "raw_typed_exact": 3,
+        "raw_semantic": 3,
+        "p1_typed_exact": 2,
+        "p1_semantic": 3,
+        "field_set_exact": 3,
+        "n": 4,
+        "legacy_semantic": 3,
+        "mean_nll": 0.21419052011333406,
+        "family_macro": 0.75,
+        "paired_fixes": [],
+        "paired_harms": [],
+        "text_changes": [],
+        "by_legacy_action": {
+          "unknown": {
+            "n": 12,
+            "mean_nll_delta": 0.0,
+            "value_correct": 7,
+            "control_value_correct": 7
+          }
+        }
+      },
+      "soft": {
+        "valid": 4,
+        "full_json_object": 4,
+        "raw_typed_exact": 3,
+        "raw_semantic": 3,
+        "p1_typed_exact": 2,
+        "p1_semantic": 3,
+        "field_set_exact": 3,
+        "n": 4,
+        "legacy_semantic": 3,
+        "mean_nll": 0.2220519334077835,
+        "family_macro": 0.75,
+        "paired_fixes": [],
+        "paired_harms": [],
+        "text_changes": [
+          "apigen:2286"
+        ],
+        "by_legacy_action": {
+          "unknown": {
+            "n": 12,
+            "mean_nll_delta": 0.0031536049821928223,
+            "value_correct": 9,
+            "control_value_correct": 7
+          }
+        }
+      },
+      "gold_legacy": {
+        "valid": 4,
+        "full_json_object": 4,
+        "raw_typed_exact": 3,
+        "raw_semantic": 3,
+        "p1_typed_exact": 2,
+        "p1_semantic": 3,
+        "field_set_exact": 3,
+        "n": 4,
+        "legacy_semantic": 3,
+        "mean_nll": 0.2369602955877781,
+        "family_macro": 0.75,
+        "paired_fixes": [],
+        "paired_harms": [],
+        "text_changes": [
+          "apigen:2286"
+        ],
+        "by_legacy_action": {
+          "unknown": {
+            "n": 12,
+            "mean_nll_delta": 0.016142070725436497,
+            "value_correct": 8,
+            "control_value_correct": 7
+          }
+        }
+      }
+    }
+  }
+}

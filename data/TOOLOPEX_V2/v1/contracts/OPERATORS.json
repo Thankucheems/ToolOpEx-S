@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "paths": "RFC6901 instance pointers including array indices; wildcard only for schema lookup",
+  "labels": {
+    "E1": [
+      "copy",
+      "select_role"
+    ],
+    "E2": [
+      "enum_map",
+      "boolean"
+    ],
+    "E3": [
+      "add",
+      "subtract",
+      "multiply",
+      "divide",
+      "unit_scale",
+      "lower_bound"
+    ],
+    "E4": [
+      "fixed_decimal",
+      "percent_decimal",
+      "date_format",
+      "lowercase",
+      "uppercase",
+      "join"
+    ]
+  },
+  "semantics": {
+    "copy": "preserve JSON type and exact source",
+    "select_role": "bind unique role and preserve value",
+    "enum_map": "map declared intent to a member of explicit enum",
+    "boolean": "affirm/deny per stated polarity; no inference from mention",
+    "add": "x+y",
+    "subtract": "x-y",
+    "multiply": "x*y",
+    "divide": "x/y; nonzero denominator; finite decimal only",
+    "unit_scale": "x times declared positive exact conversion factor with unit pair",
+    "lower_bound": "max(x,minimum)",
+    "fixed_decimal": "string in fixed point, 0..6 digits, ROUND_HALF_EVEN",
+    "percent_decimal": "p/100 from explicit percentage points",
+    "date_format": "calendar-valid Gregorian date; explicit formats; no inferred time zone",
+    "lowercase": "ASCII lower only",
+    "uppercase": "ASCII upper only",
+    "join": "preserve declared string order with exact separator"
+  },
+  "number_policy": "finite Decimals from lexical strings; no intermediate rounding; reject nonterminating results or float round-trip loss",
+  "label_policy": "union per leaf; E1 requires actual preservation or independent binding, not every operand read. Unknown/absent/unsupported cannot supervise. API computes downstream result => retain requested inputs. Only A trusted. No forced routing."
+}

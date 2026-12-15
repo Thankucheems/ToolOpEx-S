@@ -1,0 +1,17 @@
+[
+  {
+    "query_id": "controlled_v1_TRAIN_00_00_copy_number",
+    "target_index": 0,
+    "bank": 0,
+    "gradient_norms": [
+      12.295428276062012,
+      0.0,
+      0.0
+    ],
+    "cached_relative_rms": 0.016672849655151367,
+    "cached_argmax_agreement": 1.0,
+    "prefix_fields": [
+      0
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "name": "binding",
+  "pid": 3483493,
+  "start_ticks": "251066388",
+  "uid": 1007,
+  "gpu_index": "1",
+  "gpu_uuid": "GPU_c17092ac6f",
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "-m",
+    "opex.base_chat_probe",
+    "--model",
+    "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+    "--checkpoint",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+    "--kind",
+    "binding",
+    "--data",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/binding_v1_c750e5bb0f3e/DEV_BINDING.jsonl",
+    "--replay-file",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R20_INTERFACE_READOUT_20261208/target_single_semantic_20261208/local_binding/FIELDS.jsonl",
+    "--replay-format",
+    "fields",
+    "--out",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R29_BASE_CHAT_20261208/binding"
+  ],
+  "run_id": "R29_BASE_CHAT_20261208",
+  "exit_code": 0
+}

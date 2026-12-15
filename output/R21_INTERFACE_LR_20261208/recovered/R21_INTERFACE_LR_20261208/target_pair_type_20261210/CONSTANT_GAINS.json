@@ -1,0 +1,14 @@
+{
+  "gains": [
+    1.0,
+    2461.8705630832246,
+    2459.224617852105
+  ],
+  "counts": [
+    0,
+    1152,
+    576
+  ],
+  "fit_partition": "TRAIN",
+  "definition": "Mean L1 norm of RMS-normalized frozen evidence states; approximate first Adam residual-step matching only"
+}

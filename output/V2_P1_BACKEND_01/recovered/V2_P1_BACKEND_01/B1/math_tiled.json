@@ -1,0 +1,2356 @@
+[
+  {
+    "cache": {
+      "candidates": [
+        {
+          "ids": [
+            5018,
+            517,
+            14196
+          ],
+          "values": [
+            19.625,
+            19.0,
+            15.875
+          ]
+        },
+        {
+          "ids": [
+            5018,
+            517,
+            14196
+          ],
+          "values": [
+            19.625,
+            19.0,
+            15.875
+          ]
+        }
+      ],
+      "max_abs": 0.0,
+      "rel_rms": 0.0,
+      "same_argmax": true
+    },
+    "i": 0,
+    "layers": {},
+    "recompute": {
+      "candidates": [
+        {
+          "ids": [
+            5018,
+            517,
+            14196
+          ],
+          "values": [
+            19.625,
+            19.0,
+            15.875
+          ]
+        },
+        {
+          "ids": [
+            5018,
+            517,
+            14196
+          ],
+          "values": [
+            19.625,
+            19.0,
+            15.875
+          ]
+        }
+      ],
+      "max_abs": 0.0,
+      "rel_rms": 0.0,
+      "same_argmax": true
+    },
+    "route": [
+      null,
+      null,
+      0
+    ],
+    "token": 5018
+  },
+  {
+    "cache": {
+      "candidates": [
+        {
+          "ids": [
+            1889,
+            14,
+            4816
+          ],
+          "values": [
+            19.375,
+            18.375,
+            15.5625
+          ]
+        },
+        {
+          "ids": [
+            1889,
+            14,
+            4816
+          ],
+          "values": [
+            19.25,
+            18.375,
+            15.4375
+          ]
+        }
+      ],
+      "max_abs": 0.15625,
+      "rel_rms": 0.021090900525450706,
+      "same_argmax": true
+    },
+    "i": 1,
+    "layers": {},
+    "recompute": {
+      "candidates": [
+        {
+          "ids": [
+            1889,
+            14,
+            4816
+          ],
+          "values": [
+            19.375,
+            18.375,
+            15.5625
+          ]
+        },
+        {
+          "ids": [
+            1889,
+            14,
+            4816
+          ],
+          "values": [
+            19.375,
+            18.375,
+            15.5625
+          ]
+        }
+      ],
+      "max_abs": 0.0,
+      "rel_rms": 0.0,
+      "same_argmax": true
+    },
+    "route": [
+      null,
+      null,
+      0
+    ],
+    "token": 1889
+  },
+  {
+    "cache": {
+      "candidates": [
+        {
+          "ids": [
+            794,
+            3332,
+            1
+          ],
+          "values": [
+            20.875,
+            18.5,
+            14.6875
+          ]
+        },
+        {
+          "ids": [
+            794,
+            3332,
+            1
+          ],
+          "values": [
+            20.875,
+            18.375,
+            14.75
+          ]
+        }
+      ],
+      "max_abs": 0.15625,
+      "rel_rms": 0.015863027423620224,
+      "same_argmax": true
+    },
+    "i": 2,
+    "layers": {},
+    "recompute": {
+      "candidates": [
+        {
+          "ids": [
+            794,
+            3332,
+            1
+          ],
+          "values": [
+            20.875,
+            18.5,
+            14.6875
+          ]
+        },
+        {
+          "ids": [
+            794,
+            3332,
+            1
+          ],
+          "values": [
+            20.875,
+            18.5,
+            14.6875
+          ]
+        }
+      ],
+      "max_abs": 0.0,
+      "rel_rms": 0.0,
+      "same_argmax": true
+    },
+    "route": [
+      null,
+      null,
+      0
+    ],
+    "token": 794
+  },
+  {
+    "cache": {
+      "candidates": [
+        {
+          "ids": [
+            330,
+            5324,
+            16277
+          ],
+          "values": [
+            23.75,
+            17.25,
+            15.25
+          ]
+        },
+        {
+          "ids": [
+            330,
+            5324,
+            16277
+          ],
+          "values": [
+            23.75,
+            17.375,
+            15.25
+          ]
+        }
+      ],
+      "max_abs": 0.1875,
+      "rel_rms": 0.025368859991431236,
+      "same_argmax": true
+    },
+    "i": 3,
+    "layers": {
+      "20": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "21": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "22": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "23": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "24": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "25": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "26": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "27": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      }
+    },
+    "recompute": {
+      "candidates": [
+        {
+          "ids": [
+            330,
+            5324,
+            16277
+          ],
+          "values": [
+            23.75,
+            17.25,
+            15.25
+          ]
+        },
+        {
+          "ids": [
+            330,
+            5324,
+            16277
+          ],
+          "values": [
+            23.75,
+            17.25,
+            15.25
+          ]
+        }
+      ],
+      "max_abs": 0.0,
+      "rel_rms": 0.0,
+      "same_argmax": true
+    },
+    "route": [
+      "/code",
+      "/code",
+      2
+    ],
+    "token": 330
+  },
+  {
+    "cache": {
+      "candidates": [
+        {
+          "ids": [
+            32,
+            65,
+            64
+          ],
+          "values": [
+            22.125,
+            20.25,
+            20.125
+          ]
+        },
+        {
+          "ids": [
+            32,
+            65,
+            64
+          ],
+          "values": [
+            22.0,
+            20.25,
+            20.0
+          ]
+        }
+      ],
+      "max_abs": 0.1875,
+      "rel_rms": 0.014955381862819195,
+      "same_argmax": true
+    },
+    "i": 4,
+    "layers": {
+      "20": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "21": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "22": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "23": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "24": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "25": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "26": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "27": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      }
+    },
+    "recompute": {
+      "candidates": [
+        {
+          "ids": [
+            32,
+            65,
+            64
+          ],
+          "values": [
+            22.125,
+            20.25,
+            20.125
+          ]
+        },
+        {
+          "ids": [
+            32,
+            65,
+            64
+          ],
+          "values": [
+            22.125,
+            20.25,
+            20.125
+          ]
+        }
+      ],
+      "max_abs": 0.0,
+      "rel_rms": 0.0,
+      "same_argmax": true
+    },
+    "route": [
+      "/code",
+      "/code",
+      10
+    ],
+    "token": 32
+  },
+  {
+    "cache": {
+      "candidates": [
+        {
+          "ids": [
+            498,
+            1481,
+            12
+          ],
+          "values": [
+            16.25,
+            13.5625,
+            13.5625
+          ]
+        },
+        {
+          "ids": [
+            498,
+            1481,
+            12
+          ],
+          "values": [
+            16.25,
+            13.625,
+            13.5625
+          ]
+        }
+      ],
+      "max_abs": 0.203125,
+      "rel_rms": 0.009583660401403904,
+      "same_argmax": true
+    },
+    "i": 5,
+    "layers": {
+      "20": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "21": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "22": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "23": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "24": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "25": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "26": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "27": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      }
+    },
+    "recompute": {
+      "candidates": [
+        {
+          "ids": [
+            498,
+            1481,
+            12
+          ],
+          "values": [
+            16.25,
+            13.5625,
+            13.5625
+          ]
+        },
+        {
+          "ids": [
+            498,
+            1481,
+            12
+          ],
+          "values": [
+            16.25,
+            13.5625,
+            13.5625
+          ]
+        }
+      ],
+      "max_abs": 0.0,
+      "rel_rms": 0.0,
+      "same_argmax": true
+    },
+    "route": [
+      "/code",
+      "/code",
+      10
+    ],
+    "token": 2153
+  },
+  {
+    "cache": {
+      "candidates": [
+        {
+          "ids": [
+            65,
+            12,
+            33
+          ],
+          "values": [
+            21.25,
+            18.625,
+            14.375
+          ]
+        },
+        {
+          "ids": [
+            65,
+            12,
+            33
+          ],
+          "values": [
+            21.25,
+            18.625,
+            14.25
+          ]
+        }
+      ],
+      "max_abs": 0.203125,
+      "rel_rms": 0.01615489460527897,
+      "same_argmax": true
+    },
+    "i": 6,
+    "layers": {
+      "20": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "21": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "22": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "23": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "24": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "25": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "26": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "27": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      }
+    },
+    "recompute": {
+      "candidates": [
+        {
+          "ids": [
+            65,
+            12,
+            33
+          ],
+          "values": [
+            21.25,
+            18.625,
+            14.375
+          ]
+        },
+        {
+          "ids": [
+            65,
+            12,
+            33
+          ],
+          "values": [
+            21.25,
+            18.625,
+            14.375
+          ]
+        }
+      ],
+      "max_abs": 0.0,
+      "rel_rms": 0.0,
+      "same_argmax": true
+    },
+    "route": [
+      "/code",
+      "/code",
+      10
+    ],
+    "token": 65
+  },
+  {
+    "cache": {
+      "candidates": [
+        {
+          "ids": [
+            12,
+            51442,
+            1114
+          ],
+          "values": [
+            25.625,
+            15.9375,
+            15.25
+          ]
+        },
+        {
+          "ids": [
+            12,
+            51442,
+            1114
+          ],
+          "values": [
+            25.5,
+            16.0,
+            15.25
+          ]
+        }
+      ],
+      "max_abs": 0.142578125,
+      "rel_rms": 0.017540737986564636,
+      "same_argmax": true
+    },
+    "i": 7,
+    "layers": {
+      "20": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "21": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "22": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "23": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "24": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "25": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "26": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "27": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      }
+    },
+    "recompute": {
+      "candidates": [
+        {
+          "ids": [
+            12,
+            51442,
+            1114
+          ],
+          "values": [
+            25.625,
+            15.9375,
+            15.25
+          ]
+        },
+        {
+          "ids": [
+            12,
+            51442,
+            1114
+          ],
+          "values": [
+            25.625,
+            15.9375,
+            15.25
+          ]
+        }
+      ],
+      "max_abs": 0.0,
+      "rel_rms": 0.0,
+      "same_argmax": true
+    },
+    "route": [
+      "/code",
+      "/code",
+      10
+    ],
+    "token": 12
+  },
+  {
+    "cache": {
+      "candidates": [
+        {
+          "ids": [
+            1114,
+            16,
+            845
+          ],
+          "values": [
+            28.625,
+            16.625,
+            15.875
+          ]
+        },
+        {
+          "ids": [
+            1114,
+            16,
+            845
+          ],
+          "values": [
+            28.5,
+            16.5,
+            15.8125
+          ]
+        }
+      ],
+      "max_abs": 0.140625,
+      "rel_rms": 0.024224000051617622,
+      "same_argmax": true
+    },
+    "i": 8,
+    "layers": {
+      "20": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "21": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "22": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "23": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "24": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "25": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "26": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "27": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      }
+    },
+    "recompute": {
+      "candidates": [
+        {
+          "ids": [
+            1114,
+            16,
+            845
+          ],
+          "values": [
+            28.625,
+            16.625,
+            15.875
+          ]
+        },
+        {
+          "ids": [
+            1114,
+            16,
+            845
+          ],
+          "values": [
+            28.625,
+            16.625,
+            15.875
+          ]
+        }
+      ],
+      "max_abs": 0.0,
+      "rel_rms": 0.0,
+      "same_argmax": true
+    },
+    "route": [
+      "/code",
+      "/code",
+      10
+    ],
+    "token": 1114
+  },
+  {
+    "cache": {
+      "candidates": [
+        {
+          "ids": [
+            498,
+            16613,
+            2153
+          ],
+          "values": [
+            18.125,
+            17.375,
+            15.5625
+          ]
+        },
+        {
+          "ids": [
+            498,
+            16613,
+            2153
+          ],
+          "values": [
+            18.0,
+            17.375,
+            15.625
+          ]
+        }
+      ],
+      "max_abs": 0.1875,
+      "rel_rms": 0.014384630136191845,
+      "same_argmax": true
+    },
+    "i": 9,
+    "layers": {
+      "20": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "21": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "22": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "23": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "24": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "25": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "26": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "27": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      }
+    },
+    "recompute": {
+      "candidates": [
+        {
+          "ids": [
+            498,
+            16613,
+            2153
+          ],
+          "values": [
+            18.125,
+            17.375,
+            15.5625
+          ]
+        },
+        {
+          "ids": [
+            498,
+            16613,
+            2153
+          ],
+          "values": [
+            18.125,
+            17.375,
+            15.5625
+          ]
+        }
+      ],
+      "max_abs": 0.0,
+      "rel_rms": 0.0,
+      "same_argmax": true
+    },
+    "route": [
+      "/code",
+      "/code",
+      10
+    ],
+    "token": 498
+  },
+  {
+    "cache": {
+      "candidates": [
+        {
+          "ids": [
+            330,
+            720,
+            220
+          ],
+          "values": [
+            26.125,
+            13.8125,
+            13.5625
+          ]
+        },
+        {
+          "ids": [
+            330,
+            720,
+            220
+          ],
+          "values": [
+            26.125,
+            13.875,
+            13.5625
+          ]
+        }
+      ],
+      "max_abs": 0.21875,
+      "rel_rms": 0.02658146619796753,
+      "same_argmax": true
+    },
+    "i": 10,
+    "layers": {},
+    "recompute": {
+      "candidates": [
+        {
+          "ids": [
+            330,
+            720,
+            220
+          ],
+          "values": [
+            26.125,
+            13.8125,
+            13.5625
+          ]
+        },
+        {
+          "ids": [
+            330,
+            720,
+            220
+          ],
+          "values": [
+            26.125,
+            13.8125,
+            13.5625
+          ]
+        }
+      ],
+      "max_abs": 0.0,
+      "rel_rms": 0.0,
+      "same_argmax": true
+    },
+    "route": [
+      null,
+      null,
+      0
+    ],
+    "token": 330
+  },
+  {
+    "cache": {
+      "candidates": [
+        {
+          "ids": [
+            4816,
+            44536,
+            1337
+          ],
+          "values": [
+            25.75,
+            17.125,
+            16.875
+          ]
+        },
+        {
+          "ids": [
+            4816,
+            44536,
+            1337
+          ],
+          "values": [
+            25.625,
+            17.125,
+            16.875
+          ]
+        }
+      ],
+      "max_abs": 0.1875,
+      "rel_rms": 0.011839653365314007,
+      "same_argmax": true
+    },
+    "i": 11,
+    "layers": {},
+    "recompute": {
+      "candidates": [
+        {
+          "ids": [
+            4816,
+            44536,
+            1337
+          ],
+          "values": [
+            25.75,
+            17.125,
+            16.875
+          ]
+        },
+        {
+          "ids": [
+            4816,
+            44536,
+            1337
+          ],
+          "values": [
+            25.75,
+            17.125,
+            16.875
+          ]
+        }
+      ],
+      "max_abs": 0.0,
+      "rel_rms": 0.0,
+      "same_argmax": true
+    },
+    "route": [
+      null,
+      null,
+      0
+    ],
+    "token": 4816
+  },
+  {
+    "cache": {
+      "candidates": [
+        {
+          "ids": [
+            794,
+            1,
+            3332
+          ],
+          "values": [
+            25.375,
+            15.3125,
+            14.1875
+          ]
+        },
+        {
+          "ids": [
+            794,
+            1,
+            3332
+          ],
+          "values": [
+            25.375,
+            15.1875,
+            14.1875
+          ]
+        }
+      ],
+      "max_abs": 0.328125,
+      "rel_rms": 0.01745540462434292,
+      "same_argmax": true
+    },
+    "i": 12,
+    "layers": {},
+    "recompute": {
+      "candidates": [
+        {
+          "ids": [
+            794,
+            1,
+            3332
+          ],
+          "values": [
+            25.375,
+            15.3125,
+            14.1875
+          ]
+        },
+        {
+          "ids": [
+            794,
+            1,
+            3332
+          ],
+          "values": [
+            25.375,
+            15.3125,
+            14.1875
+          ]
+        }
+      ],
+      "max_abs": 0.0,
+      "rel_rms": 0.0,
+      "same_argmax": true
+    },
+    "route": [
+      null,
+      null,
+      0
+    ],
+    "token": 794
+  },
+  {
+    "cache": {
+      "candidates": [
+        {
+          "ids": [
+            220,
+            330,
+            5324
+          ],
+          "values": [
+            24.75,
+            19.625,
+            15.6875
+          ]
+        },
+        {
+          "ids": [
+            220,
+            330,
+            5324
+          ],
+          "values": [
+            24.75,
+            19.5,
+            15.6875
+          ]
+        }
+      ],
+      "max_abs": 0.125,
+      "rel_rms": 0.010911169461905956,
+      "same_argmax": true
+    },
+    "i": 13,
+    "layers": {
+      "20": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "21": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "22": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "23": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "24": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "25": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "26": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "27": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      }
+    },
+    "recompute": {
+      "candidates": [
+        {
+          "ids": [
+            220,
+            330,
+            5324
+          ],
+          "values": [
+            24.75,
+            19.625,
+            15.6875
+          ]
+        },
+        {
+          "ids": [
+            220,
+            330,
+            5324
+          ],
+          "values": [
+            24.75,
+            19.625,
+            15.6875
+          ]
+        }
+      ],
+      "max_abs": 0.0,
+      "rel_rms": 0.0,
+      "same_argmax": true
+    },
+    "route": [
+      "/net",
+      "/net",
+      3
+    ],
+    "token": 220
+  },
+  {
+    "cache": {
+      "candidates": [
+        {
+          "ids": [
+            5313,
+            1758,
+            4364
+          ],
+          "values": [
+            26.375,
+            19.875,
+            19.5
+          ]
+        },
+        {
+          "ids": [
+            5313,
+            1758,
+            4364
+          ],
+          "values": [
+            26.5,
+            19.875,
+            19.375
+          ]
+        }
+      ],
+      "max_abs": 0.125,
+      "rel_rms": 0.016041619703173637,
+      "same_argmax": true
+    },
+    "i": 14,
+    "layers": {
+      "20": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "21": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "22": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "23": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "24": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "25": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "26": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "27": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      }
+    },
+    "recompute": {
+      "candidates": [
+        {
+          "ids": [
+            5313,
+            1758,
+            4364
+          ],
+          "values": [
+            26.375,
+            19.875,
+            19.5
+          ]
+        },
+        {
+          "ids": [
+            5313,
+            1758,
+            4364
+          ],
+          "values": [
+            26.375,
+            19.875,
+            19.5
+          ]
+        }
+      ],
+      "max_abs": 0.0,
+      "rel_rms": 0.0,
+      "same_argmax": true
+    },
+    "route": [
+      "/net",
+      "/net",
+      3
+    ],
+    "token": 5313
+  },
+  {
+    "cache": {
+      "candidates": [
+        {
+          "ids": [
+            92,
+            13,
+            10064
+          ],
+          "values": [
+            23.625,
+            20.375,
+            15.0625
+          ]
+        },
+        {
+          "ids": [
+            92,
+            13,
+            10064
+          ],
+          "values": [
+            23.625,
+            20.5,
+            15.0625
+          ]
+        }
+      ],
+      "max_abs": 0.1328125,
+      "rel_rms": 0.014438731595873833,
+      "same_argmax": true
+    },
+    "i": 15,
+    "layers": {
+      "20": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "21": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "22": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "23": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "24": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "25": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "26": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      },
+      "27": {
+        "full": [
+          0
+        ],
+        "full_p": null,
+        "gate_max": 0.0,
+        "kv": [
+          0
+        ],
+        "kv_p": null,
+        "recompute": [
+          0
+        ]
+      }
+    },
+    "recompute": {
+      "candidates": [
+        {
+          "ids": [
+            92,
+            13,
+            10064
+          ],
+          "values": [
+            23.625,
+            20.375,
+            15.0625
+          ]
+        },
+        {
+          "ids": [
+            92,
+            13,
+            10064
+          ],
+          "values": [
+            23.625,
+            20.375,
+            15.0625
+          ]
+        }
+      ],
+      "max_abs": 0.0,
+      "rel_rms": 0.0,
+      "same_argmax": true
+    },
+    "route": [
+      "/net",
+      "/net",
+      11
+    ],
+    "token": 92
+  },
+  {
+    "cache": {
+      "candidates": [
+        {
+          "ids": [
+            128009,
+            128008,
+            4815
+          ],
+          "values": [
+            29.0,
+            21.125,
+            16.125
+          ]
+        },
+        {
+          "ids": [
+            128009,
+            128008,
+            4815
+          ],
+          "values": [
+            29.0,
+            21.125,
+            16.25
+          ]
+        }
+      ],
+      "max_abs": 0.1875,
+      "rel_rms": 0.011258481070399284,
+      "same_argmax": true
+    },
+    "i": 16,
+    "layers": {},
+    "recompute": {
+      "candidates": [
+        {
+          "ids": [
+            128009,
+            128008,
+            4815
+          ],
+          "values": [
+            29.0,
+            21.125,
+            16.125
+          ]
+        },
+        {
+          "ids": [
+            128009,
+            128008,
+            4815
+          ],
+          "values": [
+            29.0,
+            21.125,
+            16.125
+          ]
+        }
+      ],
+      "max_abs": 0.0,
+      "rel_rms": 0.0,
+      "same_argmax": true
+    },
+    "route": [
+      null,
+      null,
+      0
+    ],
+    "token": 128009
+  }
+]

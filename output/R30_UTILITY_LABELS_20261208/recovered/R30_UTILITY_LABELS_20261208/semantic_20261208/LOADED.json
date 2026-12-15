@@ -1,0 +1,20 @@
+{
+  "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+  "experts_sha256": "3f841e9c32e96800b5d785d73743719728d55412114b81840f915db6c2405257",
+  "seed": 20261208,
+  "mode": "adapted",
+  "manifest_sha256": "6ab93238a8088c38ebdb52a415d112d33e1952266a8bfa25fd88701b13838224",
+  "data_sha256": {
+    "TRAIN": "86f5be78360e511ca8e71904a96b0d1584f6c0c92cf524a6e5e996260b09b33d",
+    "CALIB": "07ac8d3d30658fd024aee1dde92f0443a993dfe5ea75535feaa0cef307b89bf9"
+  },
+  "device": "0",
+  "trainable_parameters": 0,
+  "pilot": false,
+  "counts": {
+    "TRAIN": 2880,
+    "CALIB": 288
+  },
+  "max_tokens": 128,
+  "stop_token_id": 128009
+}

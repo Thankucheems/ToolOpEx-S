@@ -1,0 +1,18 @@
+{
+  "disk_free": 256410308608,
+  "init_seconds": 15.68921632412821,
+  "prior": {
+    "digest": "f9ef8a4f4e6934e9843edb1003e7d13ef753388216740a79e589ad187fa7e1b9",
+    "receipt": {
+      "contract": "ad7ced091fc7e88435a510cf8711ea2f58747badf60cd4b9d89de79a58aa4f79",
+      "log_bytes": 465075,
+      "log_sha": "f6028c40a788cdc464e667b7fdf4ae36754ebf73628cc0cde5a60e85ecd299a7",
+      "sha256": "8c8509cc7bfb750f4ee56034cdc1c45eb4580b100499bd2f7bc1523dbd885b86",
+      "slot": "slot_0.pt",
+      "step": 800
+    },
+    "source": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P8_AUG_001/E_20261213_3/STATE_000800.json"
+  },
+  "start_step": 800,
+  "trainable": "b0d8a184290e89f56c8752f5f503fb619db3e682bfd2f1d2f3d75f0c83101202"
+}

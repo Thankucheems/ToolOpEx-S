@@ -1,0 +1,62 @@
+{
+  "counts": {
+    "calibration": {
+      "A": 851,
+      "B": 409,
+      "C": 250,
+      "E1": 850,
+      "E4": 1,
+      "conflicting answers": 8,
+      "empty sentinel": 2,
+      "invalid_default": 151,
+      "rows": 964,
+      "schema conflict": 7,
+      "unanchored date": 2,
+      "unlabeled": 659,
+      "unseen entity code": 36,
+      "unseen numeric entity": 2
+    },
+    "quarantine": {
+      "A": 143,
+      "B": 310,
+      "C": 1003,
+      "E1": 118,
+      "E4": 25,
+      "conflicting answers": 18,
+      "empty sentinel": 12,
+      "invalid_default": 506,
+      "repeated input": 5,
+      "rows": 1078,
+      "schema conflict": 467,
+      "unanchored date": 19,
+      "unlabeled": 1313,
+      "unseen entity code": 431,
+      "unseen numeric entity": 126
+    },
+    "train": {
+      "A": 14698,
+      "B": 19415,
+      "C": 12464,
+      "E1": 13951,
+      "E2": 166,
+      "E3": 4,
+      "E3+E4": 3,
+      "E4": 574,
+      "invalid_default": 4347,
+      "rows": 17243,
+      "unlabeled": 31879
+    }
+  },
+  "files": {
+    "data/CYCLE3_DATA/TRAIN.jsonl": "d3f487f622449156865ee1eed294261dcf7bcaaa3fe5dc4d67025e69660e6724",
+    "data/TOOLOPEX_V2/v1/natural_candidate_01/blind/a.jsonl": "2f9767cfcbb244797acf36c40396b806738cca0e1c063d7cee1bd6e364f027a7",
+    "data/TOOLOPEX_V2/v1/natural_candidate_01/blind/b.jsonl": "897d740a45107bb8ebb6fc68e0764d41c6e1996ce2284b81978cb9dc10f97fda",
+    "data/TOOLOPEX_V2/v1/natural_candidate_01/blind/c.jsonl": "0b4b86d298aa2198945ef9b83ed2825619c4e92252560c6c670b244c4d8d3341",
+    "data/TOOLOPEX_V2/v1/natural_candidate_01/private.jsonl": "5fc5e54f359a4c6015b09ff4368940151e4165ac20fb3f04dabae36fe870a6f9",
+    "output/V2_P0_20261213/D1_ASSIGNMENTS.jsonl": "4b9b7b92a4695402958c575237a7094b69d46c372f0765c412451f44a893e5df",
+    "output/V2_P1_REACH_02/ISSUES.jsonl": "cf8ef6b43dc51968dd9ca78f0eb0b8e9db6a4869ab9c5015ce7e072c361a1c94",
+    "output/V2_P5_NATURAL_01/SAMPLING.json": "1204f90cb7c278c7ec1f48452f378188bd691a6f8b97bf4fe83ae7b2422c84ef",
+    "repo/opex_v2/natural.py": "43079c98d163c44f8d3a6f618635181d12fc6f3d6d4c7ea033ca18bd618e4ed0",
+    "tools/opex_v2/natural_corpus.py": "e795aaccdb09eb2bfe9b07ec2369dcd8fd70dec9a8dd63ee3a024663b5ebf6cc"
+  }
+}

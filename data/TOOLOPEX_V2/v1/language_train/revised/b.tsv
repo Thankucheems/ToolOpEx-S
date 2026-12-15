@@ -1,0 +1,68 @@
+refund	Initial fee {x}, refund {y}. Log the [[post-refund|pre-refund]] amount under {number}.
+refund	Refund of {y} against {x}. Set {number} to the amount [[after|before]] that adjustment.
+case	Ref "{tag}". Enter it in {code} [[in {casing}|as printed]].
+case	File the [[{casing}|unchanged]] form of "{tag}" under {code}.
+calendar	Source date "{when}". For {date}, [[use {fmt}|keep the source text]].
+calendar	Update {date} [[with the {fmt} equivalent of|with the exact text of]] "{when}".
+rate	Rate {pct}%. Log [[its decimal equivalent|its percentage points]] under {number}.
+rate	Enter the rate in {number} on a scale of [[0 to 1|0 to 100]]. Rate today is {pct}%.
+alert	Ref "{tag}". Turn {notice} [[on|off]].
+alert	The case reference is "{tag}". Set {notice} to [[enable|disable]] notifications for this {record}.
+role	The {left} is {a} and the {right} is {b}. Put the exact name of the [[{left}|{right}]] in {text}.
+role	{right} — {b}. {left} — {a}. File the [[{left}|{right}]] name under {text}.
+omit	Put "{tag}" in {code}. The note is "{note}". [[Set {text} to this exact note|Leave {text} unchanged]].
+omit	Set {code} to "{tag}". Note on file for review is "{note}". [[Copy it to {text}|Skip updating {text}]].
+literal	Keep the reference intact. Use "{tag}" for {code}.
+literal	For this {record}, enter "{tag}" verbatim in {code}.
+quantity	Enter {x} {units} in {number}. The {y} {units} belong to another record.
+quantity	Another record has {y} {units}. Set this {record}'s {number} to the actual count of {x} {units}.
+memo	Old wording "{old}". Replace {text} with "{note}" exactly.
+memo	Replace the obsolete note "{old}" with the full exact text "{note}" in {text}.
+verbatim	Use "{word}" for {mode} exactly as supplied.
+verbatim	Enter "{word}" directly in {mode} for this {record}.
+bit	Write {truth} into {notice}.
+bit	For this {record}, enter the boolean {truth} in {notice}.
+public	Open up access to everyone for "{tag}" via {mode}.
+public	For "{tag}", set {mode} so everyone can see the record.
+internal	For reference "{tag}", set {mode} to make the record visible only to staff.
+internal	Make this {record} staff-only in {mode}. Reference "{tag}".
+private	Set {mode} so only the owner can see this {record}. Reference "{tag}".
+private	For "{tag}", use {mode} to restrict visibility to the owner alone.
+cost_asc	For "{tag}", set {mode} to display the cheapest charge first.
+cost_asc	Order displayed charges by lowest price first in {mode}. Reference "{tag}".
+cost_desc	For "{tag}", set {mode} to display the priciest charge first.
+cost_desc	Order displayed charges by highest price first in {mode}. Reference "{tag}".
+date_asc	For "{tag}", use {mode} to show the earliest date first.
+date_asc	Set {mode} to order dates from earliest to latest. Reference "{tag}".
+date_desc	For "{tag}", use {mode} to show the latest date first.
+date_desc	Set {mode} to order dates from latest to earliest. Reference "{tag}".
+urgent	For "{tag}", set {mode} for attention right away.
+urgent	This {record} needs action now. Set {mode} accordingly. Reference "{tag}".
+routine	For "{tag}", set {mode} for the next normal cycle.
+routine	Handle this {record} in the next regular round. Set {mode} accordingly. Reference "{tag}".
+defer	For "{tag}", set {mode} to indicate it can wait indefinitely.
+defer	There is no deadline for "{tag}" and it can wait as long as needed. Set {mode} accordingly.
+sum	Bill components {x} and {y}. Log the grand total under {number}.
+sum	Set {number} to the combined total of charges {x} and {y} for this {record}.
+times	At {x} per unit for {y} units, calculate the total charge and enter it in {number}.
+times	Put the total charge for {y} units at {x} per unit in {number}.
+share	Group of {y}, bill of {x}. Use {number} for the per-person amount on an even split.
+share	Enter in {number} the share per person when {x} is divided equally among {y} people.
+diff	Previous charge {y}, current charge {x}. Record the size of the increase in {number}.
+diff	Subtract the previous charge {y} from the higher new charge {x} and enter the increase in {number}.
+floor	Minimum payable {y}. Our formula gives {x}. Apply the minimum and enter the amount due in {number}.
+floor	Set {number} to the greater of the calculated fee {x} and minimum billable fee {y}.
+length	Convert the {measure} of {x} cm to meters and enter it in {number}.
+length	Put {x} cm for the {measure} into {number} as meters.
+join	Join "{tag}" then "{old}" with one "{sep}" and no spaces. Put the result in {code}.
+join	Set {code} to "{tag}" followed by "{sep}" and "{old}", with no spaces.
+fixed	Fee {x}. Enter only the figure to two decimal places in {text}.
+fixed	Format {x} to exactly two decimal places in {text}, without a currency symbol.
+totaltext	Charges {x} and {y}. Use {text} for their total, bare amount to two places after the decimal point.
+totaltext	Enter the total of {x} and {y} in {text}, using exactly two decimal places and no currency symbol.
+initials	The {left} is {a} and the {right} is {b}. Put the full name of the {left} in {casing} in {text}.
+initials	{right} is {b}, {left} is {a}. Fill {text} with the name of the {left} in {casing}.
+nettext	One credit of {z} offsets charges of {x} and {y}. Log the balance under {text}, two decimal places and no currency sign.
+nettext	For the combined bill of {x} and {y}, deduct one {z} credit. Enter the net in {text} with exactly two decimal places and no currency symbol.
+lines	In {rows}, put "{tag}" first with the sum of fees {x} and {y}, then "{old}" with the unchanged fee {z}.
+lines	Set {rows} to two charges in order: "{tag}" with amount {x} plus {y}, followed by "{old}" with amount {z} unchanged.

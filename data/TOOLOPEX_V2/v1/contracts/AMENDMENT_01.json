@@ -1,0 +1,17 @@
+{
+  "changes": {
+    "allow_tf32": false,
+    "sdpa_backend": "math",
+    "tile_single_tokens": false,
+    "training.body": "float32"
+  },
+  "date": "2026-12-14",
+  "evidence": "output/V2_P1_QUALIFY_03/COMBINED_AUDIT.json",
+  "evidence_sha256": "02f86489b4c8c254ba38b3bb4868a5f503cc4da5633f6c4ce270cbdbe017ca06",
+  "parent_sha256": "3786990279f80ce30346a269c00d03f86f983ba611fac3278b451d166f2caae2",
+  "reason": "P1 nested examples exceeded registered BF16 cache-vs-teacher tolerance; keep tolerance and use the qualified FP32 reference. No benchmark-based selection.",
+  "rejected": "output/V2_P1_QUALIFY_01",
+  "requires": "P7 validate production batch sizes, padding, cache and replay, record actual costs and any change in new version",
+  "scope": "all V2 arms, qualification, training and evaluation",
+  "version": "v2-phase1.1-a1"
+}

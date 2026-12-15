@@ -1,0 +1,57 @@
+{
+  "arm": "E",
+  "base": {
+    "config.json": "39fb36dc5416f445ebc4e71cb71fbcf6727e80a35836d8ba1a1474c318467b7a",
+    "generation_config.json": "88effbb63300dbbc7390143fbbdd9d9fa50587b37e8bfd16c8c90d4970a74a36",
+    "model-00001-of-00002.safetensors": "13cbd6d16e927a0c5bad54102514e6e18b4a47b3a6eb911e39d678d328d19f55",
+    "model-00002-of-00002.safetensors": "7b770216613ac5c34d7c54bdff1fa616bc4e338a9d0b20af6303e48c295ee23c",
+    "model.safetensors.index.json": "0a57c30afc07c81610ae7fe013bea3b9d50365f9a8145ae98e8714220f3d7c7c",
+    "special_tokens_map.json": "6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec",
+    "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+    "tokenizer_config.json": "9823dcfdc1121869029da45192238e85cf44f0b232a6d9dc20e4fe6f4242a14e"
+  },
+  "freeze": "e691833d8e8e40066ed5dddf69f16c9f58872e534d92f15d0f08284579075080",
+  "hardware": "NVIDIA GeForce RTX 4090",
+  "implementation": {
+    "baseline.py": "0cb4b6aeb59ca1f83d1823d45979c1bd15857b149803c2c69fc785eae4856606",
+    "batch_generate.py": "ccba43e1f66da7acaa17acd9ff0c01266390df3d85a876e459a5705e7b7c0dfc",
+    "encoding.py": "81b310e145a13c623e0927a805ec2315151c31f35edf9d7e4a8130ea99f6c2ba",
+    "generate.py": "b612688c36fbb895cbdb9f7877448148712ba168e31498048872a91d63a8d667",
+    "io.py": "ed5d1d98b06e1248163893a787fd746695d4ff9d8898150479e827114abdd21c",
+    "material.py": "c546631c2bbb737a022c4136122cfe39eadcfb5a29e44ff5356f0ea6423e2c9f",
+    "prefix.py": "dc44358cf30252553e2475d4295a8c068e503174bdd2810ace5ca79ee44236a8",
+    "routing.py": "1bc9297b2adb76d9c6dea7ea371760af1906ea7be4bf4afdc8184c8c4980379c",
+    "schedule.py": "4eee800d0b487aa2f56d3393dbdc1cf711c40888f605a1a83ec626311d24e199",
+    "schema.py": "2e71563eedc1fa71a7417fd8ecb7d8365a6714ffe150adc86ac85b469df93153",
+    "short_run.py": "d3fbbc4a747b978e9f05c103294ed6f49f71a26328f55cc52ce2f08c7903b769",
+    "training.py": "3a3664552d17756db9afc0cccf6a8ea63ad0857837fbf50b56c2e9b0a6ebfb1c"
+  },
+  "manifest": "1686ac05638b41fb550747df857e3496df88d521cc6cb353261affc9a5f8e34e",
+  "micro": "e3aa9cd23ac58275c8837d1f2ce3b2ec189739f493b18f21ba52d0b37e05443f",
+  "opened": {
+    "native.routes.jsonl": "994e27ed97d0af5134a1c6e5d6bbbaaa9f28b58832e406cd8816abbd5c53c697",
+    "native.tokens.jsonl": "0c4423950abc0ba443de25bbd29ce8dcb59a4b654ac79f0f060140887666b466",
+    "native.trusted.jsonl": "011e9b46529f70e35bb2506e8746c9cf34bf5328be37957d080ff23c04ff26df",
+    "synthetic.routes.jsonl": "a91f7a888b1670728065d6d8ce7c9deb56fedc9f4f57a66e41a8f92ecc172a06",
+    "synthetic.tokens.jsonl": "6b3d798cd1289790f3c02985663b7798214eec9969929ee5bb622dc034cae400",
+    "synthetic.trusted.jsonl": "d799c67fec930369b22ddb0fa8e094ed8eb60e190e746e6eccd9cb9a36156250"
+  },
+  "order": "911c664cbdf7960c7f3c05e2a44a17dc5fb3ee0b8d8a31e7a95100687f6a8de8",
+  "packages": {
+    "accelerate": "1.14.0",
+    "huggingface_hub": "1.3.5",
+    "jsonschema": "4.23.0",
+    "numpy": "2.4.6",
+    "peft": "0.7.1",
+    "safetensors": "0.7.0",
+    "tokenizers": "0.22.2",
+    "torch": "2.9.1",
+    "transformers": "5.0.0"
+  },
+  "peak": 0.0001,
+  "precision": "FP32 math SDPA",
+  "recipe": "Augmented",
+  "runtime": "2.9.1+cu128",
+  "seed": 20261213,
+  "steps": 8058
+}

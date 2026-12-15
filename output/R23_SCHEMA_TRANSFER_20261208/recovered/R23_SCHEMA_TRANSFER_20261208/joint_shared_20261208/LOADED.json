@@ -1,0 +1,11 @@
+{
+  "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+  "experts_sha256": "73786e93313c61749a43e95f1e41a245c0d0e32cf4deaa9d34ca5b309d0ec5cb",
+  "data_sha256": "5b6be301b46a2e5aa019e896c1c5d343ca62817e28472c6809fcb9f707f36598",
+  "grouping": "shared",
+  "interface": "joint",
+  "seed": 20261208,
+  "device": "0",
+  "trainable_parameters": 0,
+  "scope": "Target field provided; no existence score; semantic planned uses oracle operation group; no gold values in model input"
+}

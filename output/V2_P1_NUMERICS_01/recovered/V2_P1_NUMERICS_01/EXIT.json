@@ -1,0 +1,10 @@
+{
+  "run_id": "V2_P1_NUMERICS_01",
+  "pid": 895999,
+  "start_ticks": "298588380",
+  "uid": 1007,
+  "exit_code": 1,
+  "error": "RuntimeError('Insufficient free memory: 0, GPU_94aca70534, 4524')",
+  "jobs": [],
+  "finished_at": 1797175134.0159113
+}

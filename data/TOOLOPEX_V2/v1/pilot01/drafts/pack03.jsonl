@@ -1,0 +1,40 @@
+{"id": "7a375e56105b06b6", "query": "Save the campaign preference with the most expensive first.", "issue": null}
+{"id": "bd5f955561ff64f7", "query": "Please record 130 in the transit log; 32 belongs to a separate record.", "issue": null}
+{"id": "f08d07531b779571", "query": "For the workshop, save Ye-686/B in uppercase, keeping its punctuation.", "issue": null}
+{"id": "8b6b82d1e72cbf53", "query": "Enter 171 in the contacts log. The 54 count is for another record.", "issue": null}
+{"id": "9d15bf2ac45704d1", "query": "Please turn off invoice notifications and record that setting.", "issue": null}
+{"id": "bb79b9ca4a3daf26", "query": "In the invoice log, put the most recent first.", "issue": null}
+{"id": "cb825b630352fb3a", "query": "Enable workshop notifications in the log.", "issue": null}
+{"id": "304375c74f4c2384", "query": "Could you combine Dd-653/z and Rj-600/a in that order with a single colon and save them in the library log?", "issue": null}
+{"id": "2b992f4de0b8cbab", "query": "The old weather note was Mm-105/B. Could you log the current note exactly: Hold for Nora / Cv-466/B?", "issue": null}
+{"id": "38557ff006b09b9d", "query": "Replace the obsolete shipping note Kn-773/a with this exact note in the log: Check with Finn / Hf-115/B.", "issue": null}
+{"id": "db64d8cea9c0602d", "query": "Inventory: record Mz-495/a followed by Qp-998/B as one identifier, separated by a single colon.", "issue": null}
+{"id": "2b2beb22a3d274ae", "query": "The catalog has batches of 149 and 29. Log their combined quantity.", "issue": null}
+{"id": "9a5d546083269167", "query": "Could you log 169 for inventory? The 24 belongs to a different record.", "issue": null}
+{"id": "4574914e21127821", "query": "The appointment should be visible only to me. Record that preference.", "issue": null}
+{"id": "3f99379a4442e7b2", "query": "Could you save Bg-979/z in the transit log in uppercase, keeping the punctuation?", "issue": null}
+{"id": "8d1d205b2e799617", "query": "The ticket identifier is Xn-529/B. Record it exactly in the tickets log.", "issue": null}
+{"id": "1fde2a46a6cd9534", "query": "Record 342 metres in the tickets log as centimetres.", "issue": null}
+{"id": "76c5655a6806619d", "query": "Record ordinary turnaround for transit; that's the timing I need.", "issue": null}
+{"id": "490fef0b52eca26a", "query": "Set the warehouse preference to most expensive first in the log.", "issue": null}
+{"id": "3ea5a13be44a30b0", "query": "Cleo is the recipient and Jules is the sender. Record only the sender's name in the library log.", "issue": null}
+{"id": "107739cb1c0b507e", "query": "Could you record just the invoice fee? It's 10% of 329; don't include the base amount.", "issue": null}
+{"id": "350ae81d60c3942a", "query": "Log 394 metres in the calendar log as centimetres.", "issue": null}
+{"id": "c9c6f6d8c8febd67", "query": "Could you record the total inventory count across shifts of 366, 47, and 5?", "issue": null}
+{"id": "ccbf04e97d4e32d3", "query": "The catalog counts for the 3 shifts were 178, 66, and 8. Can you log the total?", "issue": null}
+{"id": "c4b05aaeb6736f93", "query": "Record November 18, 2028 in the catalog log, using YYYYMMDD.", "issue": null}
+{"id": "145d2712d7527208", "query": "Log 253 metres in the shipping log as centimetres.", "issue": null}
+{"id": "d922c87ba14a3c07", "query": "There are 7 transit lots with 12 units each. Record the total units.", "issue": null}
+{"id": "c746452bbee3a117", "query": "Record the rental visibility as available to anyone.", "issue": null}
+{"id": "451a206c6291c68d", "query": "Log the total transit count for 3 shifts: 238, 59, and 4.", "issue": null}
+{"id": "ea7a84c6c1ae9f8f", "query": "Appointment log: disable notifications.", "issue": null}
+{"id": "c0870b5befc6165b", "query": "Record the weather preference as oldest first.", "issue": null}
+{"id": "91cb43d2b566ebae", "query": "Could you set the inventory order to least expensive first in the log?", "issue": null}
+{"id": "16edb62e4b4d31ef", "query": "Record the weather rate of 54% as a decimal fraction.", "issue": null}
+{"id": "87caf43174db9bce", "query": "For the rental log, record only the recipient's name: Finn is the recipient and Leo is the sender.", "issue": null}
+{"id": "fc273d6c5295338a", "query": "Record the appointment rate as a decimal fraction; the rate is 48%.", "issue": null}
+{"id": "cbc8de213f5e5b16", "query": "Could you log the campaign identifier Bq-308/z exactly as written?", "issue": null}
+{"id": "913001007877d572", "query": "Record the total shipping units: there are 8 lots of 33 units each.", "issue": null}
+{"id": "0e3ac67d066cac6b", "query": "Shipping log: this needs prompt attention.", "issue": null}
+{"id": "f2e80dad4d14e907", "query": "Sam sent it to Finn. Can you put only the sender's name in the campaign log?", "issue": null}
+{"id": "4e9d5e1bf2607650", "query": "Calendar log: enter the original count of 166; 32 belongs to a separate record.", "issue": null}

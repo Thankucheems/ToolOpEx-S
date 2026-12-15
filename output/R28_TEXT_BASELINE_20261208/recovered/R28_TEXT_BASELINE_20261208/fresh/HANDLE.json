@@ -1,0 +1,30 @@
+{
+  "name": "fresh",
+  "pid": 2899525,
+  "start_ticks": "250804043",
+  "uid": 1007,
+  "gpu_index": "1",
+  "gpu_uuid": "GPU_c17092ac6f",
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "-m",
+    "opex.text_baseline",
+    "--model",
+    "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+    "--checkpoint",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+    "--kind",
+    "fresh",
+    "--data",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/fresh_demand_v1_b3549f4bad3b/DEV_FRESH.jsonl",
+    "--replay-file",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R27_FRESH_DEMAND_20261208/pair_semantic_20261208/PREDICTIONS.jsonl",
+    "--replay-format",
+    "target",
+    "--replay-mode",
+    "shared",
+    "--out",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R28_TEXT_BASELINE_20261208/fresh"
+  ],
+  "run_id": "R28_TEXT_BASELINE_20261208"
+}

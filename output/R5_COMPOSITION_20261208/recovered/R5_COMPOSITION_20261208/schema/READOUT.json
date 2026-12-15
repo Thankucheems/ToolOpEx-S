@@ -1,0 +1,30 @@
+{
+  "counts": {
+    "planned": {
+      "n": 144,
+      "valid": 140,
+      "raw_typed_exact": 92,
+      "raw_semantic": 92,
+      "correct_fields": 228,
+      "fields": 288
+    },
+    "shared": {
+      "n": 144,
+      "valid": 118,
+      "raw_typed_exact": 77,
+      "raw_semantic": 77,
+      "correct_fields": 189,
+      "fields": 288
+    },
+    "no_prefix": {
+      "n": 144,
+      "valid": 108,
+      "raw_typed_exact": 83,
+      "raw_semantic": 83,
+      "correct_fields": 189,
+      "fields": 288
+    }
+  },
+  "seconds": 318.6796412486583,
+  "peak_reserved_gib": 6.33203125
+}

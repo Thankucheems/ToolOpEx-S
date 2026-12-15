@@ -1,0 +1,11 @@
+{
+  "query_ids": [
+    "apigen:2286",
+    "apigen:26725",
+    "apigen:8545",
+    "apigen:17999"
+  ],
+  "data_sha256": "4cfba35206875a1bb9b5896c9d4d0b755d3b3b1050d4edac9f3da26ff8a097d0",
+  "selection": "round-robin action / sha256(query_id)",
+  "purpose": "coverage diagnostic, not natural-distribution estimate"
+}

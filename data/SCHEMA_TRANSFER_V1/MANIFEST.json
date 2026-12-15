@@ -1,0 +1,22 @@
+{
+  "version": "schema_transfer_v1",
+  "n": 84,
+  "n_families": 13,
+  "n_input_groups": 24,
+  "operations": {
+    "copy_number": 16,
+    "add": 16,
+    "subtract": 16,
+    "date_iso": 16,
+    "lowercase": 16,
+    "percent": 4
+  },
+  "sha256": {
+    "DEV_SCHEMA_TRANSFER.jsonl": "5b6be301b46a2e5aa019e896c1c5d343ca62817e28472c6809fcb9f707f36598"
+  },
+  "selected_schemas_sha256": "c65dcc1c8df841de3716c7b7357e52135def22af6509b8b36338742024b23b4f",
+  "source_dev_sha256": "4cfba35206875a1bb9b5896c9d4d0b755d3b3b1050d4edac9f3da26ff8a097d0",
+  "validation": "Independent arithmetic/date/case checks; no operand/date/word overlap with controlled TRAIN/CALIB/DEV; excludes all old native panel families",
+  "scope": "Synthetic explicit requests on real schema metadata; target-only conditional generation, not natural full-call/API success",
+  "dependencies": "Four numeric schemas share four input tuples across copy/add/subtract; date/text each four schemas share four inputs; percent one family only"
+}

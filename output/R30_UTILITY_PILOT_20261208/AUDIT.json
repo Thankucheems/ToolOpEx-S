@@ -1,0 +1,1495 @@
+{
+  "pilot": true,
+  "arms": {
+    "shared": {
+      "loaded": {
+        "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+        "experts_sha256": "3f841e9c32e96800b5d785d73743719728d55412114b81840f915db6c2405257",
+        "seed": 20261208,
+        "mode": "shared",
+        "manifest_sha256": "6ab93238a8088c38ebdb52a415d112d33e1952266a8bfa25fd88701b13838224",
+        "data_sha256": {
+          "TRAIN": "86f5be78360e511ca8e71904a96b0d1584f6c0c92cf524a6e5e996260b09b33d",
+          "CALIB": "07ac8d3d30658fd024aee1dde92f0443a993dfe5ea75535feaa0cef307b89bf9"
+        },
+        "device": "1",
+        "trainable_parameters": 0,
+        "pilot": true,
+        "counts": {
+          "TRAIN": 17,
+          "CALIB": 17
+        },
+        "max_tokens": 128,
+        "stop_token_id": 128009
+      },
+      "readout": {
+        "counts": {
+          "TRAIN": {
+            "n": 17,
+            "correct": 15,
+            "caps": 0,
+            "input_tokens": 2784,
+            "output_tokens": 210
+          },
+          "TRAIN/copy_number": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/add": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/subtract": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/percent": {
+            "n": 1,
+            "correct": false
+          },
+          "TRAIN/date_iso": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/lowercase": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/text": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/api_numeric": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_add": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_copy_number": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_subtract": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_percent": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_copy_decimal": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_lowercase": {
+            "n": 1,
+            "correct": false
+          },
+          "TRAIN/schema_copy_text": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_date_iso": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_copy_date": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB": {
+            "n": 17,
+            "correct": 16,
+            "caps": 0,
+            "input_tokens": 3245,
+            "output_tokens": 206
+          },
+          "CALIB/copy_number": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/add": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/subtract": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/percent": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/date_iso": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/lowercase": {
+            "n": 1,
+            "correct": false
+          },
+          "CALIB/text": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/api_numeric": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_add": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_copy_number": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_subtract": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_percent": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_copy_decimal": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_lowercase": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_copy_text": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_date_iso": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_copy_date": {
+            "n": 1,
+            "correct": true
+          }
+        },
+        "seconds": 35.7647372726351,
+        "peak_reserved_gib": 6.328125,
+        "predictions_sha256": "64ffb9ed5681134558e1eedc5fbdeb4dad7b2c69f0359036b45b6f2aad3773cf"
+      }
+    },
+    "semantic_20261208": {
+      "loaded": {
+        "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+        "experts_sha256": "3f841e9c32e96800b5d785d73743719728d55412114b81840f915db6c2405257",
+        "seed": 20261208,
+        "mode": "adapted",
+        "manifest_sha256": "6ab93238a8088c38ebdb52a415d112d33e1952266a8bfa25fd88701b13838224",
+        "data_sha256": {
+          "TRAIN": "86f5be78360e511ca8e71904a96b0d1584f6c0c92cf524a6e5e996260b09b33d",
+          "CALIB": "07ac8d3d30658fd024aee1dde92f0443a993dfe5ea75535feaa0cef307b89bf9"
+        },
+        "device": "0",
+        "trainable_parameters": 0,
+        "pilot": true,
+        "counts": {
+          "TRAIN": 17,
+          "CALIB": 17
+        },
+        "max_tokens": 128,
+        "stop_token_id": 128009
+      },
+      "readout": {
+        "counts": {
+          "TRAIN": {
+            "n": 17,
+            "correct": 15,
+            "caps": 0,
+            "input_tokens": 2784,
+            "output_tokens": 210
+          },
+          "TRAIN/copy_number": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/add": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/subtract": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/percent": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/date_iso": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/lowercase": {
+            "n": 1,
+            "correct": false
+          },
+          "TRAIN/text": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/api_numeric": {
+            "n": 1,
+            "correct": false
+          },
+          "TRAIN/schema_add": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_copy_number": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_subtract": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_percent": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_copy_decimal": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_lowercase": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_copy_text": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_date_iso": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_copy_date": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB": {
+            "n": 17,
+            "correct": 17,
+            "caps": 0,
+            "input_tokens": 3245,
+            "output_tokens": 205
+          },
+          "CALIB/copy_number": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/add": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/subtract": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/percent": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/date_iso": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/lowercase": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/text": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/api_numeric": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_add": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_copy_number": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_subtract": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_percent": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_copy_decimal": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_lowercase": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_copy_text": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_date_iso": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_copy_date": {
+            "n": 1,
+            "correct": true
+          }
+        },
+        "seconds": 35.604414307978004,
+        "peak_reserved_gib": 6.326171875,
+        "predictions_sha256": "96e47bf4e325024e0d87772e920de5a7d52f37cc5624a9cb9dfb87ad405df826"
+      }
+    },
+    "semantic_20261209": {
+      "loaded": {
+        "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+        "experts_sha256": "a05ae6597ab19b594b7bba77d49705b0e075bd83bf6cec50e0eff0fed312cfed",
+        "seed": 20261209,
+        "mode": "adapted",
+        "manifest_sha256": "6ab93238a8088c38ebdb52a415d112d33e1952266a8bfa25fd88701b13838224",
+        "data_sha256": {
+          "TRAIN": "86f5be78360e511ca8e71904a96b0d1584f6c0c92cf524a6e5e996260b09b33d",
+          "CALIB": "07ac8d3d30658fd024aee1dde92f0443a993dfe5ea75535feaa0cef307b89bf9"
+        },
+        "device": "1",
+        "trainable_parameters": 0,
+        "pilot": true,
+        "counts": {
+          "TRAIN": 17,
+          "CALIB": 17
+        },
+        "max_tokens": 128,
+        "stop_token_id": 128009
+      },
+      "readout": {
+        "counts": {
+          "TRAIN": {
+            "n": 17,
+            "correct": 16,
+            "caps": 0,
+            "input_tokens": 2784,
+            "output_tokens": 210
+          },
+          "TRAIN/copy_number": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/add": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/subtract": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/percent": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/date_iso": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/lowercase": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/text": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/api_numeric": {
+            "n": 1,
+            "correct": false
+          },
+          "TRAIN/schema_add": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_copy_number": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_subtract": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_percent": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_copy_decimal": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_lowercase": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_copy_text": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_date_iso": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_copy_date": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB": {
+            "n": 17,
+            "correct": 17,
+            "caps": 0,
+            "input_tokens": 3245,
+            "output_tokens": 206
+          },
+          "CALIB/copy_number": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/add": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/subtract": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/percent": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/date_iso": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/lowercase": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/text": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/api_numeric": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_add": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_copy_number": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_subtract": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_percent": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_copy_decimal": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_lowercase": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_copy_text": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_date_iso": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_copy_date": {
+            "n": 1,
+            "correct": true
+          }
+        },
+        "seconds": 20.584633185062557,
+        "peak_reserved_gib": 6.328125,
+        "predictions_sha256": "734adeecc4a57cf3e951af71197e9af35120b57b2b1c9de6faec08263baf5ad5"
+      }
+    },
+    "semantic_20261210": {
+      "loaded": {
+        "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+        "experts_sha256": "b29d6429751bee8f9f71d74a6e03f8fe97bf8cef7b1c57c96ce4ee98dc116b7b",
+        "seed": 20261210,
+        "mode": "adapted",
+        "manifest_sha256": "6ab93238a8088c38ebdb52a415d112d33e1952266a8bfa25fd88701b13838224",
+        "data_sha256": {
+          "TRAIN": "86f5be78360e511ca8e71904a96b0d1584f6c0c92cf524a6e5e996260b09b33d",
+          "CALIB": "07ac8d3d30658fd024aee1dde92f0443a993dfe5ea75535feaa0cef307b89bf9"
+        },
+        "device": "0",
+        "trainable_parameters": 0,
+        "pilot": true,
+        "counts": {
+          "TRAIN": 17,
+          "CALIB": 17
+        },
+        "max_tokens": 128,
+        "stop_token_id": 128009
+      },
+      "readout": {
+        "counts": {
+          "TRAIN": {
+            "n": 17,
+            "correct": 16,
+            "caps": 0,
+            "input_tokens": 2784,
+            "output_tokens": 209
+          },
+          "TRAIN/copy_number": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/add": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/subtract": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/percent": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/date_iso": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/lowercase": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/text": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/api_numeric": {
+            "n": 1,
+            "correct": false
+          },
+          "TRAIN/schema_add": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_copy_number": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_subtract": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_percent": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_copy_decimal": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_lowercase": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_copy_text": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_date_iso": {
+            "n": 1,
+            "correct": true
+          },
+          "TRAIN/schema_copy_date": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB": {
+            "n": 17,
+            "correct": 16,
+            "caps": 0,
+            "input_tokens": 3245,
+            "output_tokens": 206
+          },
+          "CALIB/copy_number": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/add": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/subtract": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/percent": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/date_iso": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/lowercase": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/text": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/api_numeric": {
+            "n": 1,
+            "correct": false
+          },
+          "CALIB/schema_add": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_copy_number": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_subtract": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_percent": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_copy_decimal": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_lowercase": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_copy_text": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_date_iso": {
+            "n": 1,
+            "correct": true
+          },
+          "CALIB/schema_copy_date": {
+            "n": 1,
+            "correct": true
+          }
+        },
+        "seconds": 20.610618464183062,
+        "peak_reserved_gib": 6.326171875,
+        "predictions_sha256": "919cb4eda2f02dc0a281b3c94b190f3548ec20c2cdd551762425b1bb6f9ab47f"
+      }
+    }
+  },
+  "utility_counts": {
+    "semantic_20261208": {
+      "TRAIN": {
+        "n": 17,
+        "shared_correct": 15,
+        "adapted_correct": 15,
+        "oracle_correct": 17,
+        "both_correct": 13,
+        "fix": 2,
+        "harm": 2
+      },
+      "TRAIN/copy_number": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/add": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/subtract": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/percent": {
+        "n": 1,
+        "shared_correct": false,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "fix": 1
+      },
+      "TRAIN/date_iso": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/lowercase": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": false,
+        "oracle_correct": true,
+        "harm": 1
+      },
+      "TRAIN/text": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/api_numeric": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": false,
+        "oracle_correct": true,
+        "harm": 1
+      },
+      "TRAIN/schema_add": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_copy_number": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_subtract": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_percent": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_copy_decimal": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_lowercase": {
+        "n": 1,
+        "shared_correct": false,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "fix": 1
+      },
+      "TRAIN/schema_copy_text": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_date_iso": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_copy_date": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB": {
+        "n": 17,
+        "shared_correct": 16,
+        "adapted_correct": 17,
+        "oracle_correct": 17,
+        "both_correct": 16,
+        "fix": 1
+      },
+      "CALIB/copy_number": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/add": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/subtract": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/percent": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/date_iso": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/lowercase": {
+        "n": 1,
+        "shared_correct": false,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "fix": 1
+      },
+      "CALIB/text": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/api_numeric": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_add": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_copy_number": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_subtract": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_percent": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_copy_decimal": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_lowercase": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_copy_text": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_date_iso": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_copy_date": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      }
+    },
+    "semantic_20261209": {
+      "TRAIN": {
+        "n": 17,
+        "shared_correct": 15,
+        "adapted_correct": 16,
+        "oracle_correct": 17,
+        "both_correct": 14,
+        "fix": 2,
+        "harm": 1
+      },
+      "TRAIN/copy_number": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/add": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/subtract": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/percent": {
+        "n": 1,
+        "shared_correct": false,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "fix": 1
+      },
+      "TRAIN/date_iso": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/lowercase": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/text": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/api_numeric": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": false,
+        "oracle_correct": true,
+        "harm": 1
+      },
+      "TRAIN/schema_add": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_copy_number": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_subtract": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_percent": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_copy_decimal": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_lowercase": {
+        "n": 1,
+        "shared_correct": false,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "fix": 1
+      },
+      "TRAIN/schema_copy_text": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_date_iso": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_copy_date": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB": {
+        "n": 17,
+        "shared_correct": 16,
+        "adapted_correct": 17,
+        "oracle_correct": 17,
+        "both_correct": 16,
+        "fix": 1
+      },
+      "CALIB/copy_number": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/add": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/subtract": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/percent": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/date_iso": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/lowercase": {
+        "n": 1,
+        "shared_correct": false,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "fix": 1
+      },
+      "CALIB/text": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/api_numeric": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_add": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_copy_number": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_subtract": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_percent": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_copy_decimal": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_lowercase": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_copy_text": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_date_iso": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_copy_date": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      }
+    },
+    "semantic_20261210": {
+      "TRAIN": {
+        "n": 17,
+        "shared_correct": 15,
+        "adapted_correct": 16,
+        "oracle_correct": 17,
+        "both_correct": 14,
+        "fix": 2,
+        "harm": 1
+      },
+      "TRAIN/copy_number": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/add": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/subtract": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/percent": {
+        "n": 1,
+        "shared_correct": false,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "fix": 1
+      },
+      "TRAIN/date_iso": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/lowercase": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/text": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/api_numeric": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": false,
+        "oracle_correct": true,
+        "harm": 1
+      },
+      "TRAIN/schema_add": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_copy_number": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_subtract": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_percent": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_copy_decimal": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_lowercase": {
+        "n": 1,
+        "shared_correct": false,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "fix": 1
+      },
+      "TRAIN/schema_copy_text": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_date_iso": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "TRAIN/schema_copy_date": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB": {
+        "n": 17,
+        "shared_correct": 16,
+        "adapted_correct": 16,
+        "oracle_correct": 17,
+        "both_correct": 15,
+        "fix": 1,
+        "harm": 1
+      },
+      "CALIB/copy_number": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/add": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/subtract": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/percent": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/date_iso": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/lowercase": {
+        "n": 1,
+        "shared_correct": false,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "fix": 1
+      },
+      "CALIB/text": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/api_numeric": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": false,
+        "oracle_correct": true,
+        "harm": 1
+      },
+      "CALIB/schema_add": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_copy_number": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_subtract": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_percent": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_copy_decimal": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_lowercase": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_copy_text": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_date_iso": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      },
+      "CALIB/schema_copy_date": {
+        "n": 1,
+        "shared_correct": true,
+        "adapted_correct": true,
+        "oracle_correct": true,
+        "both_correct": 1
+      }
+    }
+  }
+}

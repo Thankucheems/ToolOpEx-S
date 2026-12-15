@@ -1,0 +1,9 @@
+# R14：局部常量接口中的预测路线与类型规则
+
+结果前设计。R12的语义常量target成绩仍使用Oracle组别。冻结R11已选语义常量和R7两路由头，在composition/binding两个面板比较Oracle、bag、contextual、type_rule四条路线；仅保留当前目标字段前缀，严格逐字段组装，不训练、不按本轮结果选权重。
+
+加入type_rule是必要的简化对照：当前受控语料中算术/复制输出为number，日期/小写为string。直接按schema的number→算术bank1、string→格式bank2，不读请求也不使用复制bank0，可测试现有效用是否仅需类型条件。若接近Oracle，就不能把它包装为复杂操作意图路由已成功；规则只在这个已知两类型语料定义，不泛化宣称支持任意schema。
+
+bag/contextual表示重新从原schema/request/目标字段提取，未加入局部输出指令；与R7/R9相同预测逐字段核验。Oracle逐字段输出必须与R12的semantic target逐字重放。若某预测路线当前字段bank等于Oracle，该字段输出必须一致，即使另一字段bank不同；这直接验证目标前缀接口的局部残差隔离。
+
+仍记录分类准确率/三类macro-F1和实际JSON正确率，分别与Oracle及R12训练后共享target配对。类型规则无额外3B特征前向，bag与contextual的提取成本单列；每题仍有两次值生成。两个面板均为开发诊断，重复组件/操作数，不是独立确认。

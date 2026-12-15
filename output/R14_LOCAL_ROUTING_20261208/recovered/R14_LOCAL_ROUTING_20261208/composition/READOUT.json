@@ -1,0 +1,157 @@
+{
+  "counts": {
+    "oracle": {
+      "n": 144,
+      "correct": 117,
+      "valid": 135,
+      "field_correct": 258,
+      "field_structural": 279,
+      "output_tokens": 4101,
+      "input_tokens": 46314,
+      "generation_caps": 0
+    },
+    "bag": {
+      "n": 144,
+      "correct": 118,
+      "valid": 138,
+      "field_correct": 260,
+      "field_structural": 282,
+      "output_tokens": 4086,
+      "input_tokens": 46314,
+      "generation_caps": 0
+    },
+    "contextual": {
+      "n": 144,
+      "correct": 108,
+      "valid": 138,
+      "field_correct": 250,
+      "field_structural": 282,
+      "output_tokens": 4060,
+      "input_tokens": 46314,
+      "generation_caps": 0
+    },
+    "type_rule": {
+      "n": 144,
+      "correct": 118,
+      "valid": 138,
+      "field_correct": 260,
+      "field_structural": 282,
+      "output_tokens": 4086,
+      "input_tokens": 46314,
+      "generation_caps": 0
+    }
+  },
+  "oracle_field_text_replays": 288,
+  "classification": {
+    "oracle": {
+      "n": 288,
+      "correct": 288,
+      "macro_f1": 1.0,
+      "confusion": [
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          0,
+          144,
+          0
+        ],
+        [
+          0,
+          0,
+          96
+        ]
+      ],
+      "per_class_f1": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "bag": {
+      "n": 288,
+      "correct": 246,
+      "macro_f1": 0.6983164983164983,
+      "confusion": [
+        [
+          6,
+          42,
+          0
+        ],
+        [
+          0,
+          144,
+          0
+        ],
+        [
+          0,
+          0,
+          96
+        ]
+      ],
+      "per_class_f1": [
+        0.2222222222222222,
+        0.8727272727272727,
+        1.0
+      ]
+    },
+    "contextual": {
+      "n": 288,
+      "correct": 244,
+      "macro_f1": 0.7963404652102278,
+      "confusion": [
+        [
+          26,
+          20,
+          2
+        ],
+        [
+          0,
+          144,
+          0
+        ],
+        [
+          8,
+          14,
+          74
+        ]
+      ],
+      "per_class_f1": [
+        0.6341463414634146,
+        0.8944099378881988,
+        0.8604651162790697
+      ]
+    },
+    "type_rule": {
+      "n": 288,
+      "correct": 240,
+      "macro_f1": 0.6190476190476191,
+      "confusion": [
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          144,
+          0
+        ],
+        [
+          0,
+          0,
+          96
+        ]
+      ],
+      "per_class_f1": [
+        0.0,
+        0.8571428571428571,
+        1.0
+      ]
+    }
+  },
+  "seconds": 408.17247082013637,
+  "peak_reserved_gib": 6.31640625
+}

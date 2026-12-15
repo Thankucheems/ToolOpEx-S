@@ -1,0 +1,49 @@
+{
+  "gpus": [
+    1,
+    3
+  ],
+  "jobs": [
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "E",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/training_d5cb509ae946dd03",
+        "--manifest",
+        "1686ac05638b41fb550747df857e3496df88d521cc6cb353261affc9a5f8e34e",
+        "--cap",
+        "17408",
+        "--width",
+        "1"
+      ],
+      "gpu": 1,
+      "module": "opex_v2.batch_check",
+      "name": "E"
+    },
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B0",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/training_d5cb509ae946dd03",
+        "--manifest",
+        "1686ac05638b41fb550747df857e3496df88d521cc6cb353261affc9a5f8e34e",
+        "--cap",
+        "17408",
+        "--width",
+        "1"
+      ],
+      "gpu": 3,
+      "module": "opex_v2.batch_check",
+      "name": "B0"
+    }
+  ],
+  "minimum_free_mib": 20480,
+  "purpose": "P7 batch_check checks using TRAIN only. No candidate selection.",
+  "run_id": "V2_P7_BATCH_01"
+}

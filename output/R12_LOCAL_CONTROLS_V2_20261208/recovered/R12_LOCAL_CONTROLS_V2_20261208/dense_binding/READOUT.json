@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "other_experts_off": {
+      "n": 144,
+      "correct": 113,
+      "valid": 131,
+      "field_correct": 257,
+      "field_structural": 275,
+      "output_tokens": 2678,
+      "input_tokens": 32876
+    }
+  },
+  "seconds": 78.75632661022246,
+  "peak_reserved_gib": 6.326171875
+}

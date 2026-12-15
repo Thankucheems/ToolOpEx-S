@@ -1,0 +1,51 @@
+{
+  "counts": {
+    "all_planned": {
+      "n": 144,
+      "correct": 94,
+      "valid": 127,
+      "field_correct": 238,
+      "field_structural": 271,
+      "output_tokens": 2691,
+      "input_tokens": 32876
+    },
+    "target_planned": {
+      "n": 144,
+      "correct": 111,
+      "valid": 126,
+      "field_correct": 255,
+      "field_structural": 270,
+      "output_tokens": 2702,
+      "input_tokens": 32588
+    },
+    "all_shared": {
+      "n": 144,
+      "correct": 78,
+      "valid": 124,
+      "field_correct": 222,
+      "field_structural": 268,
+      "output_tokens": 2714,
+      "input_tokens": 32876
+    },
+    "target_shared": {
+      "n": 144,
+      "correct": 67,
+      "valid": 107,
+      "field_correct": 211,
+      "field_structural": 251,
+      "output_tokens": 2747,
+      "input_tokens": 32588
+    },
+    "no_prefix": {
+      "n": 144,
+      "correct": 68,
+      "valid": 108,
+      "field_correct": 212,
+      "field_structural": 252,
+      "output_tokens": 2744,
+      "input_tokens": 32300
+    }
+  },
+  "seconds": 398.009996494744,
+  "peak_reserved_gib": 6.326171875
+}

@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "target_planned": {
+      "n": 144,
+      "correct": 133,
+      "valid": 144,
+      "field_correct": 277,
+      "field_structural": 288,
+      "output_tokens": 4080,
+      "input_tokens": 46314
+    }
+  },
+  "seconds": 103.18968876637518,
+  "peak_reserved_gib": 6.31640625
+}

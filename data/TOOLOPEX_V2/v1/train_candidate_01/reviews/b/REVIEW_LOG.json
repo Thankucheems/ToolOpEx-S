@@ -1,0 +1,921 @@
+{
+  "reviewer": "b",
+  "source": "blind/b/batch*.jsonl",
+  "batch_count": 117,
+  "row_count": 5361,
+  "unique_ids": 5361,
+  "leaf_count": 7041,
+  "sample_rule": "First max(5, ceil(batch size / 10)) rows in each file, in source order.",
+  "sample_count": 588,
+  "sample_ids": {
+    "batch001.jsonl": [
+      "91b42cf37e907e457e411e1f",
+      "9c64cb417c9f3d4573e8cab7",
+      "f882780396bef96e8b6b8bba",
+      "8b4008ee985602cec2e2850b",
+      "cc784eb83c2a40f3e0e9b000"
+    ],
+    "batch004.jsonl": [
+      "2173bdf56be0d7056481945e",
+      "f341e804df28b7f41245112b",
+      "758f83e591edb48c6bcfea9c",
+      "4de7a8336fb28cd2e042b377",
+      "322f6b2ac4505cac4fc050d4"
+    ],
+    "batch007.jsonl": [
+      "c2faa219aec2ea9457a8132b",
+      "5c90af4d3525968e2939eb59",
+      "1edf4c99c5ea9969541b62fa",
+      "24fcc04a3c65d1ea51923563",
+      "b917902d9fc5476dd6a71b3f"
+    ],
+    "batch010.jsonl": [
+      "3646d0f3a287b62bcba4a585",
+      "706e01d2316b5d8fe7717dd4",
+      "a9cf6de89cf4f2152392d9e6",
+      "f479a67175b8680d8327b7d4",
+      "f157a522036a607e1d9dc086"
+    ],
+    "batch013.jsonl": [
+      "8c67c5fd343b4d4710be9d0b",
+      "c7a5f12c61e2836a1bc960bd",
+      "335c4c49ad75144e3e49233f",
+      "3e2d5cecbdbd83c03d118044",
+      "c0158c90cd83c26fd828c1ed"
+    ],
+    "batch016.jsonl": [
+      "d5373b7dababac879a7c7a57",
+      "73d6935f7d7ab58b1f50da33",
+      "88edabdd9820e378c455d690",
+      "cadc1893f662c6347cc5e1ee",
+      "1ba1481924d3baed92807b64"
+    ],
+    "batch019.jsonl": [
+      "1636f28028e2c39515956ecf",
+      "00c770836d06b619929d84e7",
+      "11723a322bb38a319b0389d1",
+      "3c1ed338c627f7797f9e8a5a",
+      "703e3f0a6b3bdbbf6c6dbabf",
+      "4e0a293f2ea3dfbab298b42c"
+    ],
+    "batch022.jsonl": [
+      "3ab921d4d7905458ed407705",
+      "75cc42f7e8d5aa70e4c71b31",
+      "c0aa848d3e28cc483091c7d7",
+      "f2cdf77240df55a7b4b2b2a7",
+      "7b9d975f30770f71d2b8de96"
+    ],
+    "batch025.jsonl": [
+      "d968c717585ed2aef979d1a3",
+      "35aac4bd1d57795bf3d3903c",
+      "413e3c662f8b00656979740e",
+      "5d73901b041886bd5219317d",
+      "02c54bfe1d9de0f9478a4ac8"
+    ],
+    "batch028.jsonl": [
+      "2bbf50d0655e1298765b13f1",
+      "20da3404bae5bcf793503b89",
+      "431e9a356f1b8bacf2694121",
+      "bc01e4d12ec3e88badc310e5",
+      "43c5796282fbf873588726c5"
+    ],
+    "batch031.jsonl": [
+      "a495bbb78e917df1e1db8846",
+      "ac1ab0ab5f11c2eebdb6250a",
+      "9bcb8912fb08f3e935da2215",
+      "1989c58eb116a902a2eb0d80",
+      "4062c6b34c4af81b5c0d5302"
+    ],
+    "batch034.jsonl": [
+      "736c221320b18e20a323bd45",
+      "b49a9977e9dfdd5f59e1a7b3",
+      "d9b82a3aeb64049b60cca067",
+      "9198094c876f3b03a50ae35b",
+      "3f81243c5a15916f9ccd6f63"
+    ],
+    "batch037.jsonl": [
+      "e62856177565808676c518fd",
+      "5ef150cb4b4332a05672b6ca",
+      "8ba406b3cc3073dc7ba31949",
+      "1d62f03579d143ce23ec1f8c",
+      "ad1bd67e2736de89a7aa5391"
+    ],
+    "batch040.jsonl": [
+      "f9ffe4296189b40fa50e3ba8",
+      "ce47ac112fd443892c70332c",
+      "5a7f0817b1ae644c992cd8f9",
+      "9789eb03bb8a9c33d4411b9b",
+      "37ae25852080e5878e816e6c"
+    ],
+    "batch043.jsonl": [
+      "9c4ae8cc0a368f3c66345abf",
+      "86170951dd289d894da1fad1",
+      "b6017639a62b625a4b793221",
+      "e032cad1ba3e47eb45fa4446",
+      "8186fb29b42894fb905d5fdc"
+    ],
+    "batch046.jsonl": [
+      "1243704a1f661acf077151ab",
+      "7fb7f4438cdcf01da90a6087",
+      "3eabf179048166e62454bb23",
+      "d6766dfc6fdeb5f0e5e41277",
+      "56fd45d8f9a511f69f99391d"
+    ],
+    "batch049.jsonl": [
+      "57d68fe4329488ee0e496bac",
+      "bb1257836be1de581f46180c",
+      "18073a2ed6de08637bd1e398",
+      "54c2d080843a2adf26facce0",
+      "e9bcb574c8891638c026b0c9"
+    ],
+    "batch052.jsonl": [
+      "ff4c8a0f58ad9d44a5df65f6",
+      "ebe42f530f9a44ef274e86df",
+      "91f28dcbcab262dd9b7e72bb",
+      "f5cf7ba1ad9e64764096cceb",
+      "f4a1865c2a7937c37ea801b2"
+    ],
+    "batch055.jsonl": [
+      "583de3c76a47dab8c5164df0",
+      "911567e1cacc41a3246d1939",
+      "98975d480c223bb5b30de3ff",
+      "1293645d86292a4007c649cb",
+      "a084076d2d803362e77737c0"
+    ],
+    "batch058.jsonl": [
+      "523079e25aaa13da72b61349",
+      "623c6b0343859e03a3fad4f2",
+      "4a1981828f59893aab2849c4",
+      "dfe120c111540b89e88a7921",
+      "892ab6045cf36a0afc3bcd49"
+    ],
+    "batch061.jsonl": [
+      "f24e17fd9082226493d55610",
+      "86da5ae18ded83b720511d46",
+      "6e5eece52129a135eb88577e",
+      "32548c28c9c9094410ecdaf0",
+      "cc1e7e4af151ce5e8a6b8d02"
+    ],
+    "batch064.jsonl": [
+      "2b9aed6bc54fc63f73fc9c21",
+      "ae2409f8ed9c88df6fa81069",
+      "7b732040e88549340bdba62a",
+      "756404895ff7f306b395e5b8",
+      "54fd9db1efb65488d40fff2f"
+    ],
+    "batch067.jsonl": [
+      "d18fb8f4a35148c8bf8d6c54",
+      "51f033aac7339a1da20732c2",
+      "fc0adc8653b0aed92aaab4f0",
+      "32cc99d00f6a185047d28fac",
+      "f7d93b617b9da30c9b42845f"
+    ],
+    "batch070.jsonl": [
+      "88c7aca704d440176a430909",
+      "5a7e760eeea31aad5fa03584",
+      "63bd8e8b3021e4b9937148d9",
+      "29a3ef95bf3c0a7ce9a0554e",
+      "faa5b6ce5c9ca26a5ffdc39c"
+    ],
+    "batch073.jsonl": [
+      "e28e777d2fcfdfb81ba73d09",
+      "fb7acac72eb0fa06447cddd2",
+      "c4a0e395273db59c11583532",
+      "508d4527eb717851874a98c0",
+      "10b9ef9134d9e669622f0855"
+    ],
+    "batch076.jsonl": [
+      "80e15e3d8d6c88f922b49b6e",
+      "13a2795e6a4f312ec12f867f",
+      "ebbf6b05bbe1a69e7c929793",
+      "ce4c8be4c26f39f028f263fc",
+      "e3b34fa1dda6467f3b7334cd"
+    ],
+    "batch079.jsonl": [
+      "8945472aeaa6222467da3c40",
+      "38552684200840235c256665",
+      "8dc55cd16551a87eaeeafd6c",
+      "1b2cc4eadad50b774f176111",
+      "33c4d4d9122b4428f5d4b2a6"
+    ],
+    "batch082.jsonl": [
+      "a2c09bca24b2d794819bfbf5",
+      "89eeecf71a674741234bcf13",
+      "0a036d3645874dfde06596f2",
+      "ade55a07b5c6999fd850f274",
+      "945bbf76a69b5727d31d95bb"
+    ],
+    "batch085.jsonl": [
+      "1965b9387a2b3129c81c1137",
+      "d392a9f2a0da6413987ccbf7",
+      "fd0fdad7ac42dfa975a83954",
+      "b60901147d8d88fb43650dba",
+      "aaa142e0c4387c821e19fe21"
+    ],
+    "batch088.jsonl": [
+      "03ea2a8dbd66c20714bee332",
+      "cddacc8c064f89c896b8015d",
+      "88d09b980fe5416ef16ce319",
+      "c305cc360c3eee59c722aa57",
+      "519986ab1a17e8607a4450c5"
+    ],
+    "batch091.jsonl": [
+      "e04bafb6902ec68abfc6ba2e",
+      "2cd99025d14ca2a9619a383c",
+      "b6dc4f2c656f46e5801437d0",
+      "b7eb74dd5f734414bcd14a26",
+      "70446caaa0501710dcc18b6a"
+    ],
+    "batch094.jsonl": [
+      "33bfba59fc9ad8a8146b23a9",
+      "58c2f82953b83e640e965429",
+      "113663fdb57bcf7719c2a6fa",
+      "bc460d31eb8ee72b4599d6f2",
+      "87e914dcc641c5f883746b9e"
+    ],
+    "batch097.jsonl": [
+      "91ac1b7b9d3536d1e6e141b2",
+      "bbe0bd10de5ad87c41047bf7",
+      "dcbaf98dce0c2cc3efb964cc",
+      "bfcda258e419ee0295db8987",
+      "bcb9045aeb74e90e1dca3bfc"
+    ],
+    "batch100.jsonl": [
+      "59c3b6d79f0f496f0ccc3208",
+      "83099f297034cded876aa48d",
+      "d1c6235ae8923150b53b44e3",
+      "7b9a16c474048646adeb72b6",
+      "3febd168dff0151186ca25e9"
+    ],
+    "batch103.jsonl": [
+      "ccb399d5bd50e972035e6a57",
+      "aeca922e6b18b99ec99646c5",
+      "6bc272a500911b3672363d39",
+      "c8c244d5c0fa0e11b862bc84",
+      "d76694eb8d923e641e5d95ec"
+    ],
+    "batch106.jsonl": [
+      "50dacf1c79593cf3902d1de3",
+      "ec906290cbe95fcbe95ea644",
+      "cc7deb13262753c66a8f77ff",
+      "928de04759e5993727e0eef0",
+      "945359d859a6ec2ece29345b"
+    ],
+    "batch109.jsonl": [
+      "b35af94cc7f882f36173bde7",
+      "fc4a8a0193fcd18ed695a83e",
+      "09008422ffd73ba5060d04b7",
+      "b40bbd4a03306645b7b20618",
+      "0d0f747d610109ffdbe631ae"
+    ],
+    "batch112.jsonl": [
+      "3dad9092ba74582f81446bfc",
+      "401d5d977be3b7d8e8d84d51",
+      "a2a1e5c5744633338d024a0c",
+      "9f1df47a36ec087f41790f6f",
+      "ebe3703234a27bd8bc2b5dc0"
+    ],
+    "batch115.jsonl": [
+      "b90587c8841c3e7efd878e93",
+      "5c27f3ba4e703532b41ed8f5",
+      "943b2bbd51e51515066aa2c7",
+      "36116ce2b91de187efa6fa31",
+      "dc23c37f7f287a71a3130743"
+    ],
+    "batch118.jsonl": [
+      "032552d0046e8ab5e2ed2b41",
+      "2452ba58e2edce84d1919c53",
+      "e9b6d91bbfaa7ca8a427c7f0",
+      "ccc05eb6b5fd8a456d088759",
+      "0a41a4ffa09eb05cbb6bd605"
+    ],
+    "batch121.jsonl": [
+      "9fdb2234944ae15d5359479f",
+      "3bb28755d97c6e08ed3cb2a5",
+      "0ed954d68a3388c89a5f6c84",
+      "56c7d27e40782e8e687bb4b6",
+      "8bba1649dced25b1111f409f"
+    ],
+    "batch124.jsonl": [
+      "185d2128643d0652b118e97b",
+      "b3fefe36a496043622c83a7a",
+      "2b307f0e14bfdf43e8d742b6",
+      "4df7f4119dd718a2cc2fb432",
+      "6807fd4d4a809ca9b15d5122"
+    ],
+    "batch127.jsonl": [
+      "bce1e8641e87e69b33cce919",
+      "d4a7aac9f9a221f819157a89",
+      "18ef8b3827b670970ab3bf20",
+      "4d61c4775b03ce187c148ded",
+      "19df7f80abd15128ef116274"
+    ],
+    "batch130.jsonl": [
+      "8b9500da2585985c41426fe1",
+      "13cccc974279ad2636d54247",
+      "1dd984add20769e0a1d8cb7a",
+      "5b55ace7e06de6748ed01cd7",
+      "7f02088134b3b2f74457229e"
+    ],
+    "batch133.jsonl": [
+      "35beffee7deb304f002377d5",
+      "132cb9e6b24d631305b5a8b4",
+      "467439ad4047ff98243a6274",
+      "31e3799b3e09a1c255bd7965",
+      "e2d8e4815fef19030106f401"
+    ],
+    "batch136.jsonl": [
+      "dc47a693c76e8721dab094f0",
+      "6a7ea76ee97f4461bb5b5a40",
+      "0309629d8c0058dc91e7f248",
+      "10940c523a1fbf59d4c67ec8",
+      "abac57de66caf6adee3d99b2"
+    ],
+    "batch139.jsonl": [
+      "6946b86340168afe823d4cf2",
+      "1aceab8034bc14fc40e1662d",
+      "4703ef9e8a3921a11a1f92dd",
+      "519efb090790909cbc1b3ecb",
+      "4f9d581ee74cc87e734fb9f3"
+    ],
+    "batch142.jsonl": [
+      "5451fdbdad51db1fae117757",
+      "570b43a5033d3af01f88016a",
+      "d09b4d42887287a20ea9c40f",
+      "1af30811db4b264325343516",
+      "e7a8858a73d1a1dcaa7bf08d"
+    ],
+    "batch145.jsonl": [
+      "1a787f504075d9687bab60ce",
+      "089eab95ab214a00a7d9836e",
+      "3c747779f57ea0b9197bd87d",
+      "83ae50cc44ccb1b3202d2ec1",
+      "c728c90648c371f22b8c2064"
+    ],
+    "batch148.jsonl": [
+      "cc45d7ed84e47483b9d415e3",
+      "eef3ea80f83184ef3a382725",
+      "d1d0845c7aee081791c039e8",
+      "f898a744366724c93085ecff",
+      "d888409671bbcdde44d0360f"
+    ],
+    "batch151.jsonl": [
+      "dbe60ad72768aa6f8f8219da",
+      "344b6bf3af52a4ce88767ac8",
+      "152838ac2b143933a974a18e",
+      "22bdb9024ddd33cc5c951962",
+      "3fcf00ac701328ad8182116d"
+    ],
+    "batch154.jsonl": [
+      "44e1eed172761ef34dbea837",
+      "f506eb77730c23f43be0b5ea",
+      "6b2c1a5e4f3358779bdab58f",
+      "ba01a46c522c5e511d35f82c",
+      "d392d8de78106c2522f01141"
+    ],
+    "batch157.jsonl": [
+      "312fd6bd6363bc54d11fbcbd",
+      "4d84a46f78e43a5a5c49c726",
+      "39a4cfa9edce0366c59e9380",
+      "0120cf8af94b2a9c393ceabd",
+      "b6f5b3bb3541d8c529132b94"
+    ],
+    "batch160.jsonl": [
+      "fd265ed371772498c845ef71",
+      "ef485c08c9561be7a68513b8",
+      "5a397174d810f67ff9a8bf28",
+      "e85e456588893b634c11598b",
+      "a1b2a9f3be9db6cd36d754e6"
+    ],
+    "batch163.jsonl": [
+      "fb9af5eaf7fbf2c6a888e67d",
+      "785e1932332a4b3fdd50d560",
+      "9dfb782e43416de995419d1a",
+      "19a0abac12a7c3d86d39273a",
+      "0224959e0132b29d4a32b03e"
+    ],
+    "batch166.jsonl": [
+      "416c2e67242a7d6340aaf640",
+      "397394e09b2b17b6caac8ae8",
+      "6f3d83d6dda7736143705fe3",
+      "c943e712ffea8fda143a3e13",
+      "5b7e3a67b1e32b86e014f147"
+    ],
+    "batch169.jsonl": [
+      "372b773697fec960a40d7528",
+      "5199c8cac339ede86f5fc00f",
+      "725b3c7e2a060c0a49ad447c",
+      "682846711749822338d1f0fa",
+      "d0a08fc20a29f6f3b18a9907"
+    ],
+    "batch172.jsonl": [
+      "62f2d7c984b2050d29bef7ee",
+      "881b30596818726661e4b8d5",
+      "8b839215e3f1b6de5d3c515e",
+      "76309231f045b3cf568ec4b2",
+      "e87591c3c6c43589e3b81d46"
+    ],
+    "batch175.jsonl": [
+      "a7d64d7c3bfff18bb3794ace",
+      "44c028f68fef22d04853c4b6",
+      "12c0e6702728ef6b5d98e926",
+      "55f9f082ef6116ab82678ce5",
+      "a567c9cd4fb971c32a8424fd"
+    ],
+    "batch178.jsonl": [
+      "a957ead629ecd62908293843",
+      "ff83246bea6ca38fcbe44441",
+      "3f65d8195cecedb4379ad444",
+      "f2372e639762c4998fbd2b89",
+      "0865f0308c23b5f3b915b9ed"
+    ],
+    "batch181.jsonl": [
+      "75df1ebd0c15ceebda44995d",
+      "3bc873fe37b479035753d97f",
+      "3581e95f34b9cf0f55897334",
+      "2fdc2216f123a63224d494c9",
+      "822453bb0719192c11ec392c"
+    ],
+    "batch184.jsonl": [
+      "597f2374d4c64fef648df62e",
+      "292dee79644555ec7e01f901",
+      "95c44c89923c3c855150039b",
+      "38bec54a1ddd7cc0204e8656",
+      "d5d156d9e6494901cddc3ce0"
+    ],
+    "batch187.jsonl": [
+      "68a7e9db2dd470dc464aa7bb",
+      "8a855d4d408800f0477c2042",
+      "85844e0deebb3b4a22882e9d",
+      "870078dbb7a96e7859bd8052",
+      "d1433bae6dac58e5ec9977c6"
+    ],
+    "batch190.jsonl": [
+      "514d719402740b28fa746b4a",
+      "10415466bff552184aae4432",
+      "d8d8485740e255c45134e97e",
+      "02559b69cef85133cc864406",
+      "59a9ae13d25da090b89171a9"
+    ],
+    "batch193.jsonl": [
+      "ecbbedad2c4f55e99254659c",
+      "e1cab94354df5a9daeabe539",
+      "689c58fe8984de4ce25a2b54",
+      "898a681421725e61b83dacf0",
+      "dcd43975fff4dd6cb67f577a"
+    ],
+    "batch196.jsonl": [
+      "20150082d649c1e3f6776b5a",
+      "a9c02418deea71694fd17a51",
+      "803f44d3962bfcc795f551e4",
+      "452ffd29448b6e0fe61d124f",
+      "bc208fdec7b2b9ab25155efb"
+    ],
+    "batch199.jsonl": [
+      "898ba5f7918015a121a6e6b1",
+      "a635a9ddb3d4ee2782ef0cd4",
+      "e441beaa9273830baf9d1ec5",
+      "a1353ad5ae67b757c5bd6c9b",
+      "bc9382aeac2eaec9abd0143f"
+    ],
+    "batch202.jsonl": [
+      "73f35bb62aedef430d07539a",
+      "fc50008ba0bfdd18fbe8fd73",
+      "60b1f1c394a23671272e863b",
+      "4a2932f78420e8bb256e9131",
+      "bd75b72b92bd23521f2d422a"
+    ],
+    "batch205.jsonl": [
+      "e950d478f55d2cf079df237c",
+      "9c1e840730112c6bde22d302",
+      "5e7595c1f36aef1a6562b657",
+      "f2cff4741be9e0065630f0fe",
+      "29cb12663cc9003ed3988449"
+    ],
+    "batch208.jsonl": [
+      "a6e04b45788f448e30ddb392",
+      "e737996d515ba1ac1c7862a8",
+      "0d48f0e23b83e724d9c18c8e",
+      "c94f02c563e53072c27943c9",
+      "be84cd76ef5483dde2110349",
+      "97c570d1575a8e9c9d0a10fd"
+    ],
+    "batch211.jsonl": [
+      "c7ebb4b146fb655a865339a7",
+      "41e2382850f1580a26a22151",
+      "3a28dcd2cfc01c75d0b822e1",
+      "9d159863caa7cd07768325fb",
+      "648c6a2afb59fd4ef2d7e250"
+    ],
+    "batch214.jsonl": [
+      "6f6124b892e6b2a0ef5b29b0",
+      "0dfd4ec5bb9303a261755043",
+      "32eebb3a3e5bc2dd86370d7a",
+      "9478f9a89d24e54e8c3ae50c",
+      "75255f24ca9cd0dbd38bdfe2"
+    ],
+    "batch217.jsonl": [
+      "116cfc4ebfb62ef158d5361c",
+      "91abd82f9304ac31a9f641fb",
+      "26e42a31d264f3c6dad47e77",
+      "cc0306aee4e9a7f0cc479dd6",
+      "01df1ca971708e52894d0b0f"
+    ],
+    "batch220.jsonl": [
+      "a0ae885379889ae858ad74a2",
+      "84b8da644067ee3b980f7109",
+      "5e98eaea28614c6fe94684f7",
+      "12b9a039ae7140b75af04772",
+      "759435aee7d61fbd95650ae3"
+    ],
+    "batch223.jsonl": [
+      "5016a1f36241590ab7bcd2c4",
+      "a6cae7f07b4d86ac9cada25b",
+      "ef1560e9af3c2cf1f021c136",
+      "05437e5ebffdca60c36b322c",
+      "4c09074e34e6ea409470f839"
+    ],
+    "batch226.jsonl": [
+      "703b33159b240793c4d02540",
+      "6f373261e0c52a9de6a9bc71",
+      "3096c3ea6d58bd29737dd83b",
+      "6af6a4778db6ae984bdd4e8e",
+      "bc0f9d817c71d6ec2c0b69ea"
+    ],
+    "batch229.jsonl": [
+      "e8ce1e5cb11e3aeebad91a60",
+      "66751d64c258c02b4ce69564",
+      "afab3c4a7946c9e6c71791c1",
+      "824ada4622cc4344346c00da",
+      "d4d7334068e77f1c285a7469"
+    ],
+    "batch232.jsonl": [
+      "18ce5b79fd744164fa20ab6a",
+      "0412a30989adabf443b30054",
+      "a60617a80090acf0bb27fdaa",
+      "5f05162f2f64a55c5c156f7c",
+      "30ed4c9586c90ebe9ae94d5a"
+    ],
+    "batch235.jsonl": [
+      "b9f3f889dce40dcbb14fd452",
+      "70ea2ecaf4360e7f4100c279",
+      "c14bf27c4b1dae67cae0b10e",
+      "453dedf2da82406f98812432",
+      "8ce12e102289b25d0d75b52d"
+    ],
+    "batch238.jsonl": [
+      "46e51d8b9f15df0fd29f0e56",
+      "f3832632fe80de337e7b198b",
+      "49baff536457e07f827b1e90",
+      "31fed12c80b0df8a6a6ace49",
+      "1cd6703e864de59b66bd8aca"
+    ],
+    "batch241.jsonl": [
+      "6802790170a42ff065ca86fc",
+      "ddbec887b9628b20101e9680",
+      "e6b25a87113273720ba49a9e",
+      "6fe0f9c1aebc12e782a3c176",
+      "4386747cd187954a7f247402"
+    ],
+    "batch244.jsonl": [
+      "a2c979274223e625bec55d14",
+      "8472313e4acb8a1c5330395b",
+      "46d7d1c30c4bd785cf4b2329",
+      "238e7dfe1df06f885fbe822e",
+      "cca021a45ecd842facf0a5e6"
+    ],
+    "batch247.jsonl": [
+      "a659c351970ee51d54de6ea9",
+      "7bd8d7d881aaa1cf6fc022e2",
+      "9a25787045128ef7405478da",
+      "c9b37eb1bb5d84348d56b1e8",
+      "f19bc5ad1237d424694f4a40"
+    ],
+    "batch250.jsonl": [
+      "27b6333e2e238315c7ef3b8b",
+      "b10745157b9b4e3cd13a5a9a",
+      "2f350d54c48cf804161deab5",
+      "10ca6207c5fd6f7cfa7c145c",
+      "3754c8a9a71c70b2e4fe7e2a"
+    ],
+    "batch253.jsonl": [
+      "57277dfda12f646de51e677e",
+      "46318ae2cce82b0a960961ac",
+      "bcd772b8ff850635546af8d2",
+      "1c15699c118dc114d5209d76",
+      "d6cc3ffdb6f299970b3a3c71"
+    ],
+    "batch256.jsonl": [
+      "ff698b73b51b7fde6b9e1dfd",
+      "842324f7eb6472ec18ae3b29",
+      "d1df045e1e4ef85d14823d95",
+      "a61293c84995cdd21d09bbfe",
+      "1a0c8f64e7ade7ee81c8d1c0"
+    ],
+    "batch259.jsonl": [
+      "74d1395b2743ca67a662b809",
+      "d796eb5082f6138aa899d8f3",
+      "8b4c6db9918314259242a24b",
+      "8ab9a1e8dbfd7e9a2d7b8c5b",
+      "db6528051988b71a09768dc9"
+    ],
+    "batch262.jsonl": [
+      "bff3cf5e6abdad1df80030b1",
+      "054e05f0db797fdef1700cc7",
+      "ce3b5c0596136f2556784721",
+      "a294719ad612cd779a5e818a",
+      "9e6b2a80388a7de42638eb4f"
+    ],
+    "batch265.jsonl": [
+      "19556f76fc3bc8f406973730",
+      "f5f82ee14a3b56ec5542189a",
+      "813b4c77d3d248a14c572611",
+      "fa4859cdf9a0ba22a9fb6906",
+      "b4179e1fba9539848682abbb"
+    ],
+    "batch268.jsonl": [
+      "fbed76ee2b69c9f4442213f6",
+      "c67825f3c3383f9817135737",
+      "1097b472d009541e479d5f5a",
+      "630ab5403f406ebf97cddff1",
+      "f1fdc5ee22fb4d560853ec95"
+    ],
+    "batch271.jsonl": [
+      "b497a15725ed62293cfa0e88",
+      "04c4792ae8b630d4bf3cd512",
+      "a8e6e2d13a7be532a757c30d",
+      "52724bdb994dd22906d6c292",
+      "6dab30f05a7bbe58a78e8ade"
+    ],
+    "batch274.jsonl": [
+      "75c394ea3f76a3d26745869d",
+      "4658caa2084b3dc447a2c2e4",
+      "883fa8b4b4b9c32aca96084f",
+      "e2386a9df0838700bb513e04",
+      "3f0221b279ea46e7e8ba3a43"
+    ],
+    "batch277.jsonl": [
+      "44598c5259b705793b93b31a",
+      "68270a7a2ec7f24a09345291",
+      "1357ae686cf469dbb9dafc34",
+      "ba226c5672857a9c24e3aa2c",
+      "6941606fad3ec2b08f02f281"
+    ],
+    "batch280.jsonl": [
+      "f5b7cd09371b2a72151d18a9",
+      "410d6069b2ea21e424ecd920",
+      "513297bdcd539b3a8a103a36",
+      "8c58a75664851f5ac563a609",
+      "d2bb036c6b7ae8abcad0fc9d"
+    ],
+    "batch283.jsonl": [
+      "723f70681a8102a6b104d692",
+      "b144d618c0983548c6187192",
+      "e3bddef013270a79764594ae",
+      "ad1dc5efd3bc3a3bf8adb813",
+      "a653e6f215e3f96f9f4d6275",
+      "b76bdf109045c60bfea6a3cb"
+    ],
+    "batch286.jsonl": [
+      "8e8d600d81f497bb41fb4412",
+      "f31e10310e98ea502593d93d",
+      "612f5fee397d8e4fa29c26aa",
+      "ae6cf0f89b0683d753675f5d",
+      "05002df9647daf41356f3e49"
+    ],
+    "batch289.jsonl": [
+      "798eab35f657a82196c2fd4c",
+      "43f0deefb73da33a716929cb",
+      "38cde1812cd1540376a845b0",
+      "19f1ff1ddce46c0fbb5157dc",
+      "3e2b93f59a882849f2fa2aa0"
+    ],
+    "batch292.jsonl": [
+      "beb0ba7de327f79c92244b54",
+      "f20a7ddd0b8d8e2b2380c69d",
+      "3567cb8aa9e7ae309eb4fbf3",
+      "62b89bf0ab0c6bac5ba8877e",
+      "bfc8d117de7a8eac6ba7ee70"
+    ],
+    "batch295.jsonl": [
+      "2fe8b510583c0492b1b7c083",
+      "57068c569579df1363ed4e52",
+      "e544f1618720834f6c148065",
+      "06b283620fae2f94ff686a06",
+      "a1c5502e31142d3d8aea193e"
+    ],
+    "batch298.jsonl": [
+      "4bc2e64bf199f0f194d28c37",
+      "cb31fde4e05469260af4d121",
+      "693eba83a4a188206f214001",
+      "2c19434724e5598922478c4d",
+      "875f0c4860ad1d07745ae2b3"
+    ],
+    "batch301.jsonl": [
+      "65eb8e5f1a6343a089325b85",
+      "71c855f7f92095443592cd69",
+      "f3207a29e41e8346236bc6bc",
+      "1832396d6fb8c3fb5a619187",
+      "92e693193f1b0eabda18b31f"
+    ],
+    "batch304.jsonl": [
+      "0363ecc48c5d3361472e64a4",
+      "d6e6b1329647b61ca058e1de",
+      "d6e0235be783e9ac83651750",
+      "8ca8a2bdd7e33868bc4ec12d",
+      "0869919ff90cd8c0e761bc5e"
+    ],
+    "batch307.jsonl": [
+      "13c7c72196fd23accf38f143",
+      "d1e0a3414838502b50f3eea1",
+      "614d08b318d4ed828097d1ea",
+      "1a819b76095320bf4568a407",
+      "044f23fe82b6997dfbbc4d02"
+    ],
+    "batch310.jsonl": [
+      "4c12830eaa2abbd3859713c7",
+      "15a99bd5184d8c610e08822e",
+      "18a7615464fb74aa905ee5d0",
+      "13c5d683b440ebf5c420ce86",
+      "36fb67a63d0bee0bfe893580"
+    ],
+    "batch313.jsonl": [
+      "4af6b454fba73666fcb8aff2",
+      "d7ea13fe4cc307d4bb4532c4",
+      "66a0acf8879c00b8675f51c2",
+      "41c610a144d8208a42622c55",
+      "93b177c01b6290c84ebf5091"
+    ],
+    "batch316.jsonl": [
+      "647af5bee585ca12c2dcee7f",
+      "49d34ce13ea408b8fae3a051",
+      "99a99b1518e9a43ef4e29c96",
+      "4a54353a747e3e20a625a26d",
+      "aa7d3c40cfbdf83fca553b96"
+    ],
+    "batch319.jsonl": [
+      "b1e56eca97b9786bbc4d5839",
+      "6693468961626d92844b4dc5",
+      "117e5dfe588ced768db62247",
+      "6998a33d02b86770728bf963",
+      "9a7ed3951af7cad7eef736c6"
+    ],
+    "batch322.jsonl": [
+      "ccb4ac1bd5e4786d48342ea4",
+      "40c9bf341d3085b9e81dc0bf",
+      "26c6034bc7fcb8c3883351ce",
+      "6c84897605ec5465c1560040",
+      "402b18b2da4f24044a1230c8"
+    ],
+    "batch325.jsonl": [
+      "8d3aa801dd94fd0f8cfea4d1",
+      "06cc0ca79e62ec1818183f1c",
+      "edbecf6cb0716c016cb54d2a",
+      "fa3f3dcc4b84ff7dc9952641",
+      "b0d54716d891e4c58bbbebbd"
+    ],
+    "batch328.jsonl": [
+      "0c919d27426da877963a428f",
+      "fc10734fe8b56540bd8c01ac",
+      "8e91e4d32f9836974f2fd506",
+      "7b1191bdf77e3d019f757cbc",
+      "e7b23c971a2ea55dd34f8516"
+    ],
+    "batch331.jsonl": [
+      "20cea0841aebadd894e0f79a",
+      "ccca904da157fd93a1ae9f00",
+      "1a1779424acce80645af1f13",
+      "bb888d0aea91afc1e63d9dc8",
+      "1e72a177140b68639f9c3a4c"
+    ],
+    "batch334.jsonl": [
+      "3b234ba911ebf820e9f2bc86",
+      "cdc517ea41d3d5222029a202",
+      "e2465e2e42ad2b2f41fd1cdf",
+      "6ad6bdab2ddd7852076d08d5",
+      "bea04e4525d2e13b2e67a434"
+    ],
+    "batch337.jsonl": [
+      "f0d6f60ee3cc0015531da90a",
+      "13629f59a3b44221a56768c2",
+      "e0a955a1c3ecd36845097f17",
+      "82dd2326609f8440b021adfe",
+      "03009ac41278ab0e91049831"
+    ],
+    "batch340.jsonl": [
+      "a7b0bbf8ed77306d2bf218fe",
+      "acfb4de7a44b0eea9c05f5cb",
+      "1d8765a3e73c2ed14882f4fb",
+      "f2c29224874ccca854ddf1ec",
+      "3a4eb2cff097cb5b26c5393d"
+    ],
+    "batch343.jsonl": [
+      "974190cf1e92e1f11e80545f",
+      "39e694d302e56723dca9d767",
+      "4886b0aeb08c462213aae0d7",
+      "1b43ad8c9647c1ae8f5644d1",
+      "040b6d7b7ac9772a149b15da"
+    ],
+    "batch346.jsonl": [
+      "bbf7e1ae688150e7036a969a",
+      "0e65809954e69e992f84acf3",
+      "60df9daab286f85852403a2e",
+      "42d2838f56ea37ac9a905775",
+      "bb7a5ce75d0b7777233d19d5"
+    ],
+    "batch349.jsonl": [
+      "57dc20aaccf0de05a5425658",
+      "838da50e0ec98bffd4d9e7fb",
+      "122e367a5a0fb752da7ee467",
+      "e4889eb0846705138f6d5efa",
+      "f8667ed5dac4e8c3f4c126c9"
+    ]
+  },
+  "normalized_constructions": 292,
+  "constructions_in_sample": 234,
+  "supplemental_construction_examples": [
+    "ca3f82c9404bc0ec631a48da",
+    "1dc364622f3968d71b895412",
+    "16cdbd744d7e39f845eae2d2",
+    "52d9b3318be794a4bb4064b1",
+    "6b35b60a212bf7ef56d251bb",
+    "cdd5b4d2352bbe730d4fba98",
+    "8e08c9da8b5c3375d67ee60b",
+    "9ab8a44fb2f890c00405f0dd",
+    "77b801f4ee7bcb54f2ff4c5d",
+    "4a38a436fc277781f045fd8d",
+    "80c6b9c563a937b7ecbeec9f",
+    "50536c474db80a8f39989739",
+    "d32b74a9ceefa2333f1b624b",
+    "da1bb354abc9803c5e480a5d",
+    "037bb2d6e26b6c5232a2485e",
+    "755000b99beff17a46875e8d",
+    "033e357433e70e78feabf0ff",
+    "d320565f08c0ef764f3aae9c",
+    "61eb27e94f7f8ab01a5e96c0",
+    "d0228b2ffaf081b7bfd87f21",
+    "ed612b9377f3ccd2eb3b1775",
+    "65b14c0640a559461e1650aa",
+    "cf2b04350c8274034ebad9f7",
+    "6aefd7faa51f2fe2172725e7",
+    "d87af41b65cc7e587a967c5e",
+    "43fe2021daddfc5b4c07052e",
+    "54fb6207b8855d8edd136c64",
+    "d9b1fe572f8ade07b7342a55",
+    "d0682187f0eb33d45b80b10c",
+    "e4f755d54699c01e36f6472a",
+    "f1a59874966e7c2a87db2313",
+    "eba0b91abb3a8b5d18d42fcc",
+    "7c728d0f30633b26a36400c8",
+    "c27ce2b43549703d53e6af73",
+    "b94afc6c4c4c0c1cf919d591",
+    "4289830abc1ea0944065869c",
+    "1928ba34c2230dd1a3f7d924",
+    "d64156ad3d08483b19f555f6",
+    "2fd3ab103f8d910b68435e00",
+    "d47ac410292d7c710c0e4dc7",
+    "ca8a9173d58af317adf3259c",
+    "a7d1b895af31bbe919c55caa",
+    "3e43fdca723eb6725d8d07d2",
+    "f2c9bd75176dc94fe35b1ceb",
+    "d092a280320ac520ff61e62f",
+    "1a7873644cd9591a17867128",
+    "c7634d5c01a6ad4e32105d21",
+    "8f47e5327f685c9d2f2b3789",
+    "1336c41ef1897a659e90a6f6",
+    "f454ba602d025ac62461bb83",
+    "101f14e3ed36f78e35b8adcc",
+    "6bb5d8b5df921088d6867a5c",
+    "58d7bf512f79c7b66e10a656",
+    "30cff9a3371e296b1fcf6808",
+    "ccef523291afe82f6f066542",
+    "2e822b1e9e9410f257025577",
+    "70814fa029dd3694747e03ce",
+    "3084f5c6d8f6c0b93b9cac56"
+  ],
+  "flagged_ids": [
+    "1aa0dd2ad5db41923c847e40",
+    "38e0cc25190759e841935b87",
+    "647af5bee585ca12c2dcee7f"
+  ],
+  "methods": [
+    "Examined visible tool definitions. Used parameter descriptions, types and enums to resolve aliases. The tool updates requested values only and has no documented calculation feature.",
+    "Read the required batch samples as compact English requests in original order, retaining quoted text, numerical inputs, constraints and relevant roles. Replaced schema aliases and omitted routine context and courtesy phrases. In this display only, a generic noun may also be shown as a field abbreviation.",
+    "Inspected distinct normalized sentence forms and instruction groupings. Read source examples for remaining normalized instruction forms outside the batch samples. Supplemental IDs identify these examples in normalized order.",
+    "Solved each request by parsing quoted strings and grouping sentences with the directions they support. Used source spelling, role binding, explicit units, requested formatting and scope. Identifiers and frequencies were not used to infer answers.",
+    "Checked every result against its schema, verified leaf coverage and verbatim evidence in the request, and rechecked operations with additional source-based tests. Confirmed UTF-8 round trip, file coverage, unique IDs and within-file order. Array evidence uses zero-based bracket indices."
+  ],
+  "limitations": [
+    "Repeated instructions were solved programmatically. Context review covered the listed samples and representative constructions, not a separate manual rereading of every row. The verification logic shares some parsing assumptions with the solver.",
+    "Where the targeted proper name starts with a lowercase letter without an explicit capitalization instruction, the supplied spelling is preserved and flagged for review."
+  ],
+  "display_aliases": {
+    "Text": "T",
+    "Calendar": "D",
+    "Numeric": "N",
+    "Whether": "B",
+    "Requested": "S",
+    "Reference": "F",
+    "Individual": "U"
+  }
+}

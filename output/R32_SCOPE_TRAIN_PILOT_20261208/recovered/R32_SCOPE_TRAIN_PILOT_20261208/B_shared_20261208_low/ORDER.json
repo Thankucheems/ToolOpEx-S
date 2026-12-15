@@ -1,0 +1,46 @@
+{
+  "indices": [
+    [
+      1952,
+      2488,
+      2234,
+      2630,
+      1149,
+      745,
+      1453,
+      1125
+    ],
+    [
+      1447,
+      374,
+      2639,
+      792,
+      1718,
+      1051,
+      824,
+      49
+    ]
+  ],
+  "query_ids": [
+    [
+      "controlled_v1_TRAIN_18_04_copy_number_text",
+      "controlled_v1_TRAIN_24_06_percent__scope_B_repeat",
+      "controlled_v1_TRAIN_42_01_copy_number_text",
+      "controlled_v1_TRAIN_17_02_date_iso__scope_B_repeat",
+      "controlled_v1_TRAIN_31_10_lowercase",
+      "controlled_v1_TRAIN_20_06_add",
+      "controlled_v1_TRAIN_40_03_add",
+      "controlled_v1_TRAIN_30_11_add"
+    ],
+    [
+      "controlled_v1_TRAIN_40_01_percent",
+      "controlled_v1_TRAIN_10_03_subtract",
+      "controlled_v1_TRAIN_10_08_subtract__scope_B_repeat",
+      "controlled_v1_TRAIN_22_00_copy_number",
+      "controlled_v1_TRAIN_47_07_date_iso",
+      "controlled_v1_TRAIN_28_10_percent",
+      "controlled_v1_TRAIN_22_08_copy_number",
+      "controlled_v1_TRAIN_01_00_lowercase"
+    ]
+  ]
+}

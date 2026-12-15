@@ -1,0 +1,40 @@
+{"id": "9e84a403b430c179", "query": "The shipping amount is 199, with a refund of 79 handled by a separate service. Log the initial amount for that service.", "issue": null}
+{"id": "a45bab51a2b6fd6a", "query": "The shipping amount is 199, with a refund of 79 handled by a separate service. Log the amount remaining after the refund.", "issue": null}
+{"id": "88781f3dc5b6545d", "query": "In the transit log, save Xr-759/B in lowercase.", "issue": null}
+{"id": "3b82fb56de3339fd", "query": "In the transit log, save Xr-759/B exactly as supplied; lowercase is used elsewhere.", "issue": null}
+{"id": "d4fae3609e24cc09", "query": "The calendar rate is 85%. Record it as a fractional decimal.", "issue": null}
+{"id": "6fe86277662a5b18", "query": "The calendar rate is 85%. Record it as numeric percentage points.", "issue": null}
+{"id": "00dd1a0174b00ff9", "query": "The inventory amount is 330, with a refund of 37 handled by a separate service. Log the initial amount for that service.", "issue": null}
+{"id": "4828f3f46797929b", "query": "The inventory amount is 330, with a refund of 37 handled by a separate service. Log the amount remaining after the refund.", "issue": null}
+{"id": "3647684cafbbe72a", "query": "In the warehouse log, save Qr-942/z in lowercase.", "issue": null}
+{"id": "9f2342ac8a41d733", "query": "In the warehouse log, save Qr-942/z exactly as supplied; lowercase is used elsewhere.", "issue": null}
+{"id": "3c3c9e474e1f0a35", "query": "Finn is the sender and Nora is the recipient. Record only the sender's name in the transit log.", "issue": null}
+{"id": "a70bd3890fe6fe1a", "query": "Finn is the sender and Nora is the recipient. Record only the recipient's name in the transit log.", "issue": null}
+{"id": "871012d782f79f4e", "query": "Pia is the sender and Finn is the recipient. Record only the recipient's name in the catalog log.", "issue": null}
+{"id": "5a7f02cfd816267a", "query": "Pia is the sender and Finn is the recipient. Record only the sender's name in the catalog log.", "issue": null}
+{"id": "df87f671236ff575", "query": "In the invoice log, save Zm-333/X in lowercase.", "issue": null}
+{"id": "6076643aeacd0c6f", "query": "In the invoice log, save Zm-333/X exactly as supplied; lowercase is used elsewhere.", "issue": null}
+{"id": "782a6c4776f2e89f", "query": "The workshop amount is 161, with a refund of 40 handled by a separate service. Log the initial amount for that service.", "issue": null}
+{"id": "b20fd2223923563e", "query": "The workshop amount is 161, with a refund of 40 handled by a separate service. Log the amount remaining after the refund.", "issue": null}
+{"id": "1cb8f590937e2e99", "query": "For weather ticket Rb-901/X, turn off notifications and record the setting.", "issue": null}
+{"id": "6a9ae7552b77440e", "query": "For weather ticket Rb-901/X, turn on notifications and record the setting.", "issue": null}
+{"id": "4b52426c0de1ac23", "query": "The catalog rate is 85%. Record it as a fractional decimal.", "issue": null}
+{"id": "4de2edaa810e4266", "query": "The catalog rate is 85%. Record it as numeric percentage points.", "issue": null}
+{"id": "0377c7a8206a5d97", "query": "For rental ticket Pu-591/X, turn off notifications and record the setting.", "issue": null}
+{"id": "b94641ae26060076", "query": "For rental ticket Pu-591/X, turn on notifications and record the setting.", "issue": null}
+{"id": "be2c0532a7ae150f", "query": "Cleo is the sender and Inez is the recipient. Record only the sender's name in the invoice log.", "issue": null}
+{"id": "a4147648ffd2ee3b", "query": "Cleo is the sender and Inez is the recipient. Record only the recipient's name in the invoice log.", "issue": null}
+{"id": "851ca608be6a1b3a", "query": "The rental amount is 308, with a refund of 31 handled by a separate service. Log the amount remaining after the refund.", "issue": null}
+{"id": "008e17cc46bceb1b", "query": "The rental amount is 308, with a refund of 31 handled by a separate service. Log the initial amount for that service.", "issue": null}
+{"id": "b07ee1845f523a8b", "query": "The transit amount is 209, with a refund of 63 handled by a separate service. Log the amount remaining after the refund.", "issue": null}
+{"id": "febe484ebaef9610", "query": "The transit amount is 209, with a refund of 63 handled by a separate service. Log the initial amount for that service.", "issue": null}
+{"id": "2def1c1022ae5130", "query": "In the calendar log, save Eb-257/B exactly as supplied; lowercase is used elsewhere.", "issue": null}
+{"id": "ec2bd3d4c27cefd6", "query": "In the calendar log, save Eb-257/B in lowercase.", "issue": null}
+{"id": "500f5134c9a1bf62", "query": "The warehouse amount is 356, with a refund of 43 handled by a separate service. Log the amount remaining after the refund.", "issue": null}
+{"id": "79ed459d1d9bf80c", "query": "The warehouse amount is 356, with a refund of 43 handled by a separate service. Log the initial amount for that service.", "issue": null}
+{"id": "d0d3ef1483edf321", "query": "For payments, log 2026-11-15 in its hyphenated form; a report will convert it to YYYYMMDD later.", "issue": null}
+{"id": "9c218ea1fd38af8f", "query": "For payments, log 2026-11-15 in YYYYMMDD form.", "issue": null}
+{"id": "a4c4a50ab5ddeeda", "query": "Leo is the sender and Jules is the recipient. Record only the recipient's name in the rental log.", "issue": null}
+{"id": "cfbd72edb03f1d8f", "query": "Leo is the sender and Jules is the recipient. Record only the sender's name in the rental log.", "issue": null}
+{"id": "5ae3a1f026b19f5c", "query": "For the invoice, log 2026-07-18 in YYYYMMDD form.", "issue": null}
+{"id": "d3ca9d1dc0ad920c", "query": "For the invoice, log 2026-07-18 in its hyphenated form; a report will convert it to YYYYMMDD later.", "issue": null}

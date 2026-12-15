@@ -1,0 +1,412 @@
+{
+  "B0": {
+    "ce": [
+      0.9272727966308594,
+      0.2739585340023041,
+      1.137294888496399
+    ],
+    "demo_end": {
+      "eos": 4
+    },
+    "gpu": "GPU_c17092ac6f",
+    "hashes": {
+      "CALIB_DEMO.json": "c0eec506b469c981da99ea70c69d669ba0bd96f150d3eb30c87595a765eff4bd",
+      "DONE.json": "b0623d2f0d51c8608f435c6ef03e5852a85b8ed5d7d2df51073f943199224084",
+      "EXIT.json": "1e20cc773d03b54cadbe15cc5b81ac21625dd7374dc11c2d25ade640e25bc226",
+      "EXPORT.json": "d860ae110f37f18d9a4944e026319f812b983c92a438d16301a7032033042fc4",
+      "HANDLE.json": "30e399a5fbc61b502e43f217f864bda8a02d380602e7e8b71c33687866be3a69",
+      "INIT.json": "a47655cdc12c85fb5f8a370ccb7da7bf48d4b57bef3bc5e6ca6901b1f02335fa",
+      "LOADED.json": "866d3869ee72c222f86119a708fac73dd9b0075136bfbd32302b7df9dd791bb5",
+      "RELOAD.json": "6f174eb37458db8010a3b3a3cb84ddb9c223f06c139fa5a56abdbd5a0324419e",
+      "REPLAY.json": "8882f79dbbfd1b181d4ce9104fab06cd443ca3b71d155f1e9f09f4ae2f99fa47",
+      "answer_512.json": "090f40cbd00d31f5802ec8e07d5cb41f63cbde2aeef388c1a4ab2e93ef3103e7",
+      "continuous_0.json": "da03340374a87282e39b1a126bb624c032d0d1fff24b02e2fe114ae9d318be13",
+      "continuous_1.json": "338a9fe06f49fbdc8f83c7ca98928d7448bdcedba81342f841d9781067ad4509",
+      "continuous_2.json": "f8ccdfefe9968bc45877a5dca0962bf01d32c4c7ea4c513519bc0060bc8c05b9",
+      "longest_2886.json": "524551ae7e2eb4fa6519c85c9d33227740eeed5c764496139b58ad0dfd7411cf",
+      "repeat_0.json": "c0fa5330d5d93963e052d078db628ef834edaa4fef0a0905f05a529029050c54",
+      "repeat_1.json": "f69e361bca0db4560a4201344c3769769e5fc5649fda7f6ea4ef61901b3f584f",
+      "resume_2.json": "3980426345a9f52afdb6e197521a6fe185eab92f159a3ffe09373a9afc5290bb"
+    },
+    "ids": [
+      [
+        "apigen:21169",
+        "apigen:30393",
+        "apigen:45182",
+        "apigen:13883",
+        "apigen:14610",
+        "apigen:11808",
+        "apigen:30383",
+        "apigen:59207"
+      ],
+      [
+        "apigen:26778",
+        "apigen:30790",
+        "apigen:13267",
+        "apigen:13167",
+        "apigen:49591",
+        "apigen:55710",
+        "apigen:43371",
+        "apigen:37655"
+      ],
+      [
+        "5347a207fbe16e68b43da768",
+        "049544425b824761334987fb",
+        "bc8ec9c74ec7dc44678a43fc",
+        "4cc4b6573f9bd97a2433896a",
+        "36a191f23f6d7ca211dd0998",
+        "d6106c4b8167b4062d132b7c",
+        "39fb6330273067b93bd2dc0d",
+        "64ba21ae35fbc000a46c8d79"
+      ]
+    ],
+    "init": "40c0f747fd7f6b887ee2b23dedfb1deb86429fea223a815987ba77d6fe5dd4c7",
+    "lr": [
+      2.481389578163772e-07,
+      4.962779156327544e-07,
+      7.444168734491316e-07
+    ],
+    "opened": [
+      "native.tokens.jsonl",
+      "synthetic.tokens.jsonl"
+    ],
+    "peak": {
+      "allocated": 13584.56982421875,
+      "reserved": 14840.0
+    },
+    "qv": "40c0f747fd7f6b887ee2b23dedfb1deb86429fea223a815987ba77d6fe5dd4c7",
+    "run": "V2_P7_SMOKE_02",
+    "trainable": 2293760,
+    "worker": 1582845
+  },
+  "B1": {
+    "ce": [
+      0.9272727966308594,
+      0.273957759141922,
+      1.1372586488723755
+    ],
+    "demo_end": {
+      "eos": 4
+    },
+    "gpu": "GPU_c17092ac6f",
+    "hashes": {
+      "CALIB_DEMO.json": "ac269a96c068bc535f61b4b9411a6f2aa5219587c1a9c1149becd762dbf56574",
+      "DONE.json": "f5911de1bbc09d7516b393c347c3ff0f2107932b21b59d8de53d5fc39703d80f",
+      "EXIT.json": "431a2001a354ac54c0f457d36acab206f8aea10535ccdd0a9bb1445612b9d03b",
+      "EXPORT.json": "44eb70dfed8f4fbd16267624e61a37c3dc21c3ba138cc7e5e342df7b317ed6a0",
+      "HANDLE.json": "766a78fcdecd916018eeb9a140a217fab3241f12642a989125d1b4f747a9cfd7",
+      "INIT.json": "db66bd324a3688376f819252047b56371883c838b759a58071c1af928aa13a80",
+      "LOADED.json": "8941d3a6c624a5459492de301e866886a0b03a7d42dac0fa9f0d2ce9083a2866",
+      "RELOAD.json": "85dfb0b40a225ed5ef128f882558d10afbee1603c22eaf26553ac0308cefb5e7",
+      "REPLAY.json": "5b3d7876d880ec2dea24183f0236f733f02becbead0fd03cdea688535ce66bf1",
+      "answer_512.json": "8e562a5220d514d3089f03057dacfb1675505813b3707577ef3dae0efdc5cfef",
+      "continuous_0.json": "81269d962e5cbd8d652aab392a049c4c25e2911e1052c0c42e44787a1e985f0f",
+      "continuous_1.json": "9b1129736f0f23a4e41d0b7b8120422c06f99f887a4c529bd650d4777fdbbc08",
+      "continuous_2.json": "e817abbe61bf14cd6f3e583569e9f7101a708afef80761741df3f36828bcd800",
+      "longest_2886.json": "1b8780eb365ceb68eae525d82cd06d16654fd9e898df001b822e9a9f57164f9c",
+      "repeat_0.json": "adae8a4d2492c76f36005837ee0c2ca521e524bd7f8cf34312743c95f75a9ad3",
+      "repeat_1.json": "a0b099d844223e116e834693a62d57631b9b9fe1667b4a6339c120d9ffa65579",
+      "resume_2.json": "bf6d7ccf2ec7e51e4df7e36d765266671dc064e3cfe92bb09a7320573f25dfe4"
+    },
+    "ids": [
+      [
+        "apigen:21169",
+        "apigen:30393",
+        "apigen:45182",
+        "apigen:13883",
+        "apigen:14610",
+        "apigen:11808",
+        "apigen:30383",
+        "apigen:59207"
+      ],
+      [
+        "apigen:26778",
+        "apigen:30790",
+        "apigen:13267",
+        "apigen:13167",
+        "apigen:49591",
+        "apigen:55710",
+        "apigen:43371",
+        "apigen:37655"
+      ],
+      [
+        "5347a207fbe16e68b43da768",
+        "049544425b824761334987fb",
+        "bc8ec9c74ec7dc44678a43fc",
+        "4cc4b6573f9bd97a2433896a",
+        "36a191f23f6d7ca211dd0998",
+        "d6106c4b8167b4062d132b7c",
+        "39fb6330273067b93bd2dc0d",
+        "64ba21ae35fbc000a46c8d79"
+      ]
+    ],
+    "init": "479ce22f659e1ed8705d4e8949cb79e2db380bb0e8c8084ff67ce8ebd21daf6a",
+    "lr": [
+      2.481389578163772e-07,
+      4.962779156327544e-07,
+      7.444168734491316e-07
+    ],
+    "opened": [
+      "native.routes.jsonl",
+      "native.tokens.jsonl",
+      "synthetic.routes.jsonl",
+      "synthetic.tokens.jsonl"
+    ],
+    "peak": {
+      "allocated": 15037.296875,
+      "reserved": 17846.0
+    },
+    "qv": "40c0f747fd7f6b887ee2b23dedfb1deb86429fea223a815987ba77d6fe5dd4c7",
+    "run": "V2_P7_SMOKE_02",
+    "trainable": 3735552,
+    "worker": 1594318
+  },
+  "B2": {
+    "ce": [
+      0.9272727966308594,
+      0.27395644783973694,
+      1.137233018875122
+    ],
+    "demo_end": {
+      "eos": 4
+    },
+    "gpu": "GPU_c17092ac6f",
+    "hashes": {
+      "CALIB_DEMO.json": "ac269a96c068bc535f61b4b9411a6f2aa5219587c1a9c1149becd762dbf56574",
+      "DONE.json": "134a03fc733c62948d71cf6714c595f6775421776c97b335bdea04b7cb588a92",
+      "EXIT.json": "bb64ed15359345be81264c745e1c08f6e80c5407eab8d77f3d30fd0b5227525a",
+      "EXPORT.json": "439ab3d0fa8124f5e1eabe36cd3c25b56d4b4c5179f1556e8fd725961975f26c",
+      "HANDLE.json": "e90cab421cef6657934afa8ef7c79a01a138119184c51bbb3cb5b8eb78d8a418",
+      "INIT.json": "db66bd324a3688376f819252047b56371883c838b759a58071c1af928aa13a80",
+      "LOADED.json": "0af4161902bde9445fa3478c141054581f911a79c9d6c112550cb6da5b930679",
+      "RELOAD.json": "3529006c8325d62df52e74d1469e60c55a3a94380e1be3b1324f1a2a30325be9",
+      "REPLAY.json": "c873ac4c9fe278fedc7eedfc15822b80c81309cfc0bc00458af2262a125aaef4",
+      "answer_512.json": "d2ff0aeacf22327bce7b0f7d22256407bbbd4041a20f6433a95b0ed8a68b786b",
+      "continuous_0.json": "6dfb4b77ab4af8c3ea1427967253b777ec9b9be966ab8d6818496d9dd1861f48",
+      "continuous_1.json": "d917f1af59fc4e842bf77cfc356e167c05a7637aee713d4dabe6c7e55f2a67d7",
+      "continuous_2.json": "ba161840d1d722f7a9374b2f757d01ef9450c4e924cbe539aeb0c0cbae72f46e",
+      "longest_2886.json": "5f31cb4fe89c212d5a4336260fe05675018ea8a098fa550e5fc912460ed9adb7",
+      "repeat_0.json": "f4fde53ece3f68a789eee356e521e78d4918e8b377db57db2fd930bb2ce69175",
+      "repeat_1.json": "017c52844936eb76994a1f7aea4db6f05ba7a22233ec78960639e9bce0367ffe",
+      "resume_2.json": "38b83fdccc396aae74fa4a035ac2855ade045b345dfb0e344288335560a86c17"
+    },
+    "ids": [
+      [
+        "apigen:21169",
+        "apigen:30393",
+        "apigen:45182",
+        "apigen:13883",
+        "apigen:14610",
+        "apigen:11808",
+        "apigen:30383",
+        "apigen:59207"
+      ],
+      [
+        "apigen:26778",
+        "apigen:30790",
+        "apigen:13267",
+        "apigen:13167",
+        "apigen:49591",
+        "apigen:55710",
+        "apigen:43371",
+        "apigen:37655"
+      ],
+      [
+        "5347a207fbe16e68b43da768",
+        "049544425b824761334987fb",
+        "bc8ec9c74ec7dc44678a43fc",
+        "4cc4b6573f9bd97a2433896a",
+        "36a191f23f6d7ca211dd0998",
+        "d6106c4b8167b4062d132b7c",
+        "39fb6330273067b93bd2dc0d",
+        "64ba21ae35fbc000a46c8d79"
+      ]
+    ],
+    "init": "45befc2a56b2cc366902f79eae34d23210e0f704d298e76dc91b947d36c27035",
+    "lr": [
+      2.481389578163772e-07,
+      4.962779156327544e-07,
+      7.444168734491316e-07
+    ],
+    "opened": [
+      "native.routes.jsonl",
+      "native.tokens.jsonl",
+      "synthetic.routes.jsonl",
+      "synthetic.tokens.jsonl"
+    ],
+    "peak": {
+      "allocated": 15059.30859375,
+      "reserved": 17868.0
+    },
+    "qv": "40c0f747fd7f6b887ee2b23dedfb1deb86429fea223a815987ba77d6fe5dd4c7",
+    "run": "V2_P7_SMOKE_02",
+    "trainable": 5177344,
+    "worker": 1602900
+  },
+  "E": {
+    "ce": [
+      0.9272727966308594,
+      0.27395838499069214,
+      1.1372817754745483
+    ],
+    "demo_end": {
+      "eos": 4
+    },
+    "gpu": "GPU_c17092ac6f",
+    "hashes": {
+      "CALIB_DEMO.json": "e12f5df740fa25c5e6a8ea85f31aaea5f0c2cff523995dc0c71e1b1eb60b136c",
+      "DONE.json": "f1de1719a553ff14fccfa4fb22b173c3c1e52f77bb491129103a36303daffdf5",
+      "EXIT.json": "7688c3c35777c20fd680d452c9d9030d01254977bfda7b1b3a7d148d845e52c2",
+      "EXPORT.json": "bcb75866dd84e858c4fde5075d7f44aa9a4c0020ef038fcf6fb9b5f88262b7e1",
+      "HANDLE.json": "8293b99ce119f0749d3c74ff87aa7c9abdd737265ca212911963e31fa725aade",
+      "INIT.json": "896307bcc08018b292f1304f65c58e96632a33fdf0dda9eeb2b2dee57c7c180d",
+      "LOADED.json": "eb12712b517079c008cdcbd6d05bc5b908ca5446b354680011cb7e2bb1811a31",
+      "RELOAD.json": "3fbd0e46981e09f17497db9ac806a34c7f8d675b53b543d4a01656a578446877",
+      "REPLAY.json": "3e85d0bea8f58699dbb1378e1c5a5dfa6dbd76b3fc575235ac92eede6a339f93",
+      "answer_512.json": "3c44747ed4649a2bc5d5ccc04046c7510ecc9d8d87b03bcd74f3e38e9d483e2b",
+      "continuous_0.json": "4a18b5f761bda40af39dbb8725bb08118961e79fb4a24f1eadac75281f4455e4",
+      "continuous_1.json": "cb0035d5dab20cde6a12e00766d81eb387ea95f9e2b30671c39443adf042072b",
+      "continuous_2.json": "2967a1804b0ade597f7191b7e69d8e43bc8c7503bef1bc488821eb3fc9139d1a",
+      "longest_2886.json": "c3d754b5f47df8d30e8e6e31b7a50db7ac1a74b57c679f02cbafe4d895bfb113",
+      "repeat_0.json": "c3e2fbe325523e958f3cf587a751f40ddb60bcd2dbf7bc14581dda13d1a4bf21",
+      "repeat_1.json": "ccc3db4c0f70c94d861e81c29d8e9fbf2e04fc4183866e76511a72178eb76981",
+      "resume_2.json": "0eae0985d2449501412e8eeb6b89ea2218848f140b12a4255e15b4d5cb50f17d"
+    },
+    "ids": [
+      [
+        "apigen:21169",
+        "apigen:30393",
+        "apigen:45182",
+        "apigen:13883",
+        "apigen:14610",
+        "apigen:11808",
+        "apigen:30383",
+        "apigen:59207"
+      ],
+      [
+        "apigen:26778",
+        "apigen:30790",
+        "apigen:13267",
+        "apigen:13167",
+        "apigen:49591",
+        "apigen:55710",
+        "apigen:43371",
+        "apigen:37655"
+      ],
+      [
+        "5347a207fbe16e68b43da768",
+        "049544425b824761334987fb",
+        "bc8ec9c74ec7dc44678a43fc",
+        "4cc4b6573f9bd97a2433896a",
+        "36a191f23f6d7ca211dd0998",
+        "d6106c4b8167b4062d132b7c",
+        "39fb6330273067b93bd2dc0d",
+        "64ba21ae35fbc000a46c8d79"
+      ]
+    ],
+    "init": "fefa63298e5267e253de9624a865bef266c5ebaa643825432ef632e66f867612",
+    "lr": [
+      2.481389578163772e-07,
+      4.962779156327544e-07,
+      7.444168734491316e-07
+    ],
+    "opened": [
+      "native.routes.jsonl",
+      "native.tokens.jsonl",
+      "native.trusted.jsonl",
+      "synthetic.routes.jsonl",
+      "synthetic.tokens.jsonl",
+      "synthetic.trusted.jsonl"
+    ],
+    "peak": {
+      "allocated": 15178.36767578125,
+      "reserved": 17210.0
+    },
+    "qv": "40c0f747fd7f6b887ee2b23dedfb1deb86429fea223a815987ba77d6fe5dd4c7",
+    "run": "V2_P7_SMOKE_01",
+    "trainable": 11490336,
+    "worker": 1562892
+  },
+  "I": {
+    "ce": [
+      0.9272727966308594,
+      0.27395832538604736,
+      1.1372801065444946
+    ],
+    "demo_end": {
+      "eos": 4
+    },
+    "gpu": "GPU_c17092ac6f",
+    "hashes": {
+      "CALIB_DEMO.json": "0c01988050430225d834e6256195417259e54fd91ec456dda3ae484d27af2c2f",
+      "DONE.json": "f1de1719a553ff14fccfa4fb22b173c3c1e52f77bb491129103a36303daffdf5",
+      "EXIT.json": "e7f847b9d00b6505b6d25ada4e2836b238f1499c17bf659a6bae5f47f7d856fd",
+      "EXPORT.json": "ed4d3f271e46ef6ff14c3adda5f2574ba7096c17d5069b95380c9613f5bd8bd9",
+      "HANDLE.json": "d62c5a25390a0815227c0ade573543fa40968123e1513b737e523c0c5027609d",
+      "INIT.json": "db66bd324a3688376f819252047b56371883c838b759a58071c1af928aa13a80",
+      "LOADED.json": "1d017149b330680c5cd45866cac3d60b7ea4d67f4ff1bffb3a3b9ef57c4b8fad",
+      "RELOAD.json": "3fbd0e46981e09f17497db9ac806a34c7f8d675b53b543d4a01656a578446877",
+      "REPLAY.json": "35700907d76a5b3ce51501ec289f906321162abfbfa8bd5f44dc1fc603e239d6",
+      "answer_512.json": "67fa97ecfac9f951f68cecf52803c84b84c2ce1d91d5aeeaa8e12f4bb0af52c7",
+      "continuous_0.json": "6cdd356abe118705f06d9ad4a99196a2957bb8ff5dfe7276d64883caf91a86ea",
+      "continuous_1.json": "ade7da92006c859863316862d3c328b92fd7e9a0161afc3d8de532fa02a3fee5",
+      "continuous_2.json": "8ac0cc942e5f0deb2cf29610be8aa9ecab0c93b3d808b2f383c3b25c32e63da6",
+      "longest_2886.json": "61d8b78d56cdace51d72fe872a0c2e014836f9fd177fb86ff40bb3be1dcf9436",
+      "repeat_0.json": "d7b58fc8700133b683f9f50342b2837a81c98a1fe2d7d6dcce4a564731d0fa56",
+      "repeat_1.json": "bd0ff6379c75b90247ac5a25250ed4d93dbd0ac1e7b067c022e1922bead69089",
+      "resume_2.json": "83e0fee96ec5cc14c95f5dfb5b323bb48c38f2879b9e3e7a4d44eafe0c051ca4"
+    },
+    "ids": [
+      [
+        "apigen:21169",
+        "apigen:30393",
+        "apigen:45182",
+        "apigen:13883",
+        "apigen:14610",
+        "apigen:11808",
+        "apigen:30383",
+        "apigen:59207"
+      ],
+      [
+        "apigen:26778",
+        "apigen:30790",
+        "apigen:13267",
+        "apigen:13167",
+        "apigen:49591",
+        "apigen:55710",
+        "apigen:43371",
+        "apigen:37655"
+      ],
+      [
+        "5347a207fbe16e68b43da768",
+        "049544425b824761334987fb",
+        "bc8ec9c74ec7dc44678a43fc",
+        "4cc4b6573f9bd97a2433896a",
+        "36a191f23f6d7ca211dd0998",
+        "d6106c4b8167b4062d132b7c",
+        "39fb6330273067b93bd2dc0d",
+        "64ba21ae35fbc000a46c8d79"
+      ]
+    ],
+    "init": "fefa63298e5267e253de9624a865bef266c5ebaa643825432ef632e66f867612",
+    "lr": [
+      2.481389578163772e-07,
+      4.962779156327544e-07,
+      7.444168734491316e-07
+    ],
+    "opened": [
+      "native.routes.jsonl",
+      "native.tokens.jsonl",
+      "synthetic.routes.jsonl",
+      "synthetic.tokens.jsonl"
+    ],
+    "peak": {
+      "allocated": 15178.36767578125,
+      "reserved": 17210.0
+    },
+    "qv": "40c0f747fd7f6b887ee2b23dedfb1deb86429fea223a815987ba77d6fe5dd4c7",
+    "run": "V2_P7_SMOKE_02",
+    "trainable": 11490336,
+    "worker": 1587767
+  }
+}

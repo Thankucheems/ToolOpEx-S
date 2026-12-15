@@ -1,0 +1,72 @@
+{
+  "gpus": [
+    1
+  ],
+  "jobs": [
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B0",
+        "--backend-controls"
+      ],
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "name": "B0"
+    },
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "I",
+        "--backend-controls"
+      ],
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "name": "I"
+    },
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "E",
+        "--backend-controls"
+      ],
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "name": "E"
+    },
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B1",
+        "--backend-controls"
+      ],
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "name": "B1"
+    },
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B2",
+        "--backend-controls"
+      ],
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "name": "B2"
+    }
+  ],
+  "minimum_free_mib": 16384,
+  "numerical_amendment": "Before any benchmark: disable BF16 reduced precision reductions and TF32 from initialization for all arms. Same 3% RMS bound. Previous BF16 peak 7334 MiB; no FP32 full-model pass here. B0 reload sequentially.",
+  "previous": "V2_P1_INTERFACE_02",
+  "purpose": "Fixed-weights backend causal diagnostic. Check same two updates as INTERFACE_02. Compare math SDPA, tiled singleton projection and their combination. Prefer math-only if max RMS 3 percent, same greedy and Top2 sets. Record and investigate all changes including order.",
+  "run_id": "V2_P1_BACKEND_01"
+}

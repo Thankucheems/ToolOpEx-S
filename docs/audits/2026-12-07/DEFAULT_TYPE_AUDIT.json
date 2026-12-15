@@ -1,0 +1,83 @@
+{
+  "scope": "DEV schema-field occurrences, not deduplicated API definitions",
+  "counts": {
+    "defaults": 7700,
+    "declared_type_default_conflicts": 1661,
+    "empty_string_sentinel": 369
+  },
+  "examples": [
+    {
+      "query_id": "apigen:10006",
+      "field": "series_id",
+      "type": "int",
+      "default": "606"
+    },
+    {
+      "query_id": "apigen:10008",
+      "field": "limit",
+      "type": "int",
+      "default": "50"
+    },
+    {
+      "query_id": "apigen:10008",
+      "field": "offset",
+      "type": "int",
+      "default": "0"
+    },
+    {
+      "query_id": "apigen:10008",
+      "field": "price_max",
+      "type": "int",
+      "default": "250000"
+    },
+    {
+      "query_id": "apigen:1006",
+      "field": "annual_home_insurance",
+      "type": "int, optional",
+      "default": ""
+    },
+    {
+      "query_id": "apigen:1006",
+      "field": "downpayment",
+      "type": "int, optional",
+      "default": ""
+    },
+    {
+      "query_id": "apigen:1006",
+      "field": "duration_years",
+      "type": "int, optional",
+      "default": ""
+    },
+    {
+      "query_id": "apigen:1006",
+      "field": "home_value",
+      "type": "int, optional",
+      "default": ""
+    },
+    {
+      "query_id": "apigen:1006",
+      "field": "interest_rate",
+      "type": "int",
+      "default": "3.5"
+    },
+    {
+      "query_id": "apigen:1006",
+      "field": "loan_amount",
+      "type": "int, optional",
+      "default": "200000"
+    },
+    {
+      "query_id": "apigen:1006",
+      "field": "monthly_hoa",
+      "type": "int, optional",
+      "default": ""
+    },
+    {
+      "query_id": "apigen:1013",
+      "field": "is_id",
+      "type": "int",
+      "default": "1"
+    }
+  ],
+  "interpretation": "Default equivalence needs a versioned policy; data type conflicts are not automatically model errors"
+}

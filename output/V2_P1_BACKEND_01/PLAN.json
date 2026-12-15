@@ -1,0 +1,88 @@
+{
+  "gpus": [
+    1
+  ],
+  "jobs": [
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B0",
+        "--backend-controls"
+      ],
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "name": "B0"
+    },
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "I",
+        "--backend-controls"
+      ],
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "name": "I"
+    },
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "E",
+        "--backend-controls"
+      ],
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "name": "E"
+    },
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B1",
+        "--backend-controls"
+      ],
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "name": "B1"
+    },
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B2",
+        "--backend-controls"
+      ],
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "name": "B2"
+    }
+  ],
+  "minimum_free_mib": 16384,
+  "numerical_amendment": "Before any benchmark: disable BF16 reduced precision reductions and TF32 from initialization for all arms. Same 3% RMS bound. Previous BF16 peak 7334 MiB; no FP32 full-model pass here. B0 reload sequentially.",
+  "previous": "V2_P1_INTERFACE_02",
+  "purpose": "Fixed-weights backend causal diagnostic. Check same two updates as INTERFACE_02. Compare math SDPA, tiled singleton projection and their combination. Prefer math-only if max RMS 3 percent, same greedy and Top2 sets. Record and investigate all changes including order.",
+  "root": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207",
+  "run_id": "V2_P1_BACKEND_01",
+  "source_sha256": {
+    "controller/events.py": "047c35cc77c4863a422782da06137c1219876ba05c20f3fa2098b6d07786a7c7",
+    "controller/io_utils.py": "41e6b9232ca351089449316efbdd54a32240d9a0adbdfff77b49a89f31dab4a0",
+    "controller/supervisor.py": "bc5387befaaa8887fc6c2d7071b1542e9d63ba7fb35377b3c87a434baafb9188",
+    "opex_v2/__init__.py": "6c198e2dafec32e0bd772cee0975c2741775f9f3670fde4730114e4be428d5b9",
+    "opex_v2/baseline.py": "0cb4b6aeb59ca1f83d1823d45979c1bd15857b149803c2c69fc785eae4856606",
+    "opex_v2/encoding.py": "81b310e145a13c623e0927a805ec2315151c31f35edf9d7e4a8130ea99f6c2ba",
+    "opex_v2/generate.py": "b612688c36fbb895cbdb9f7877448148712ba168e31498048872a91d63a8d667",
+    "opex_v2/io.py": "ed5d1d98b06e1248163893a787fd746695d4ff9d8898150479e827114abdd21c",
+    "opex_v2/parity_controls.py": "3f6a009c15a967cfd0f9aee42e7d4e8e8ca299560555136de63a3be6edf06ed3",
+    "opex_v2/prefix.py": "f4fb66242196f261f5f6bae16f6d4695ed6423e2142a1eaea9176d24ec2d8066",
+    "opex_v2/probe.py": "b817daecdff10437293a46cba700f7b6de965af2bc79149db7771f65282a7834",
+    "opex_v2/routing.py": "e5bf849801d3dbb73ea7cfeb3dc60227ae506191e9c3cd9192755450fddddf80",
+    "opex_v2/schema.py": "2e71563eedc1fa71a7417fd8ecb7d8365a6714ffe150adc86ac85b469df93153"
+  }
+}

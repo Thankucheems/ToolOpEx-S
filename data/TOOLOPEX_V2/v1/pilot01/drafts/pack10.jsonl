@@ -1,0 +1,40 @@
+{"id": "62afb6fdccf799b4", "query": "For shipping, subtract the 14 credit from 307 and record the amount due to 2 decimal places.", "issue": null}
+{"id": "2a8a567858904b53", "query": "Record the library amount due after a 75 credit against 175, using 2 decimal places.", "issue": null}
+{"id": "283205b61feadb2f", "query": "Invoice Jx-316/a starts at 281 with a 56 credit. Record the exact reference and remaining balance, and send a notice.", "issue": null}
+{"id": "9c54bdd9472d3c31", "query": "The workshop has 3 units priced at 309 each, plus a fee of 54 per unit. Log the total due to 2 decimal places.", "issue": null}
+{"id": "c5fbf16c59eb6b71", "query": "Please log these contacts records in order: Be-276/z starts at 239 with an 87 credit; Xm-171/z starts at 333 with an 83 credit. Keep each reference exactly and record its remaining amount.", "issue": null}
+{"id": "f727d37394215ad5", "query": "For the invoice, 7 units cost 262 each, with a 72 fee per unit. Record the total due to 2 decimal places.", "issue": null}
+{"id": "578db14b85008211", "query": "The rental records are Jz-652/z, initially 261 with a 79 credit, and Dc-326/B, initially 131 with a 56 credit. Log them in that order with their exact references and remaining amounts.", "issue": null}
+{"id": "a70a31041eaecff1", "query": "Log the weather total for 7 units at 124 each plus a 64 fee per unit, to 2 decimal places.", "issue": null}
+{"id": "ac851f205d479085", "query": "Workshop reference Vz-772/X has an initial balance of 284 and a 43 credit. Record the exact reference and the balance after credit.", "issue": null}
+{"id": "5794110696858439", "query": "Could you record campaign reference Fr-607/z and its balance after a 79 credit against 179? Don't send a notice.", "issue": null}
+{"id": "076ab4d5d9092587", "query": "Campaign reference Gg-401/X starts at 228 with a 14 credit. Please log the reference exactly and the remaining balance.", "issue": null}
+{"id": "bc696f84661b9cee", "query": "Campaign log: reference Mx-147/B, initial balance 343, credit 57, effective December 10, 2026. Record the exact reference, balance after credit and date as YYYYMMDD; do not send a notice.", "issue": null}
+{"id": "45dd77fc947fe494", "query": "For contacts, there are 2 units at 133 each and a 13 fee per unit. Log the total due to 2 decimal places.", "issue": null}
+{"id": "52f1c6e297ed69b1", "query": "Record appointment reference Ka-184/z exactly, the balance after a 42 credit on 238, and the effective date August 27, 2026 as YYYYMMDD. Send a notice.", "issue": null}
+{"id": "685e1add506a18a8", "query": "Log the total due for payments to 2 decimal places: 5 units at 396 each, plus a 73 fee per unit.", "issue": null}
+{"id": "538e8007d332370c", "query": "Could you record the payments amount due after applying a 14 credit to 266, with 2 decimal places?", "issue": null}
+{"id": "0211f2b08b8bc17a", "query": "In the campaign log, record the amount due after a 71 credit against 113, to 2 decimal places.", "issue": null}
+{"id": "08b990351199a602", "query": "The appointment amount is 303 with a 58 credit. Can you log the amount due to 2 decimal places?", "issue": null}
+{"id": "3c628160f03f875b", "query": "Bruno is the sender and Maya is the recipient. Log only the sender's name in all capitals in the library record.", "issue": null}
+{"id": "244c05e9ac9f1c58", "query": "Weather records: Rv-799/a starts at 365 with a 25 credit; Yd-224/a starts at 126 with a 19 credit. Log both in that order, with exact references and their remaining amounts.", "issue": null}
+{"id": "354ba800a27fcc5d", "query": "Record catalog reference Yr-239/a exactly and its balance after a 26 credit on 275; send a notice.", "issue": null}
+{"id": "9d1ab01c98733771", "query": "Log the invoice amount due after applying an 88 credit to 116, to 2 decimal places.", "issue": null}
+{"id": "92338c9c1277172e", "query": "Record calendar reference Ha-783/X exactly and the balance after applying a 29 credit to 118.", "issue": null}
+{"id": "1907210da4be09d6", "query": "Log weather reference Yu-856/X exactly and the balance after a 53 credit against 300.", "issue": null}
+{"id": "cdb981b7bab14b67", "query": "Could you log the warehouse total due to 2 decimal places for 7 units at 111 each, plus a 24 fee per unit?", "issue": null}
+{"id": "23682ecb085970ac", "query": "Tickets: Maya is the sender and Leo is the recipient. Record only the recipient's name in all capitals.", "issue": null}
+{"id": "5a5765493c66b10c", "query": "For contacts, could you log the amount due after a 66 credit on 332, to 2 decimal places?", "issue": null}
+{"id": "5ccee07f0dcd1883", "query": "Rental log: record Ud-499/z exactly and the balance after a 66 credit on 278. Do not send a notice.", "issue": null}
+{"id": "0f540343f9374dd9", "query": "Nora is the recipient and Sam is the sender. Record only the sender's name in all capitals in the rental log.", "issue": null}
+{"id": "7b48886df382c4d0", "query": "For transit reference Gx-593/B, the starting balance is 281 and the credit is 61. Can you log the exact reference and remaining balance?", "issue": null}
+{"id": "e801969796e81dec", "query": "Log the tickets total due to 2 decimal places for 9 units at 390 each, plus a fee of 75 per unit.", "issue": null}
+{"id": "a84fc8743a7ce75d", "query": "Invoice Kj-745/z: record the reference exactly and the balance after a 27 credit on 316.", "issue": null}
+{"id": "6eede35f3d1e9114", "query": "Noor is the recipient and Finn is the sender. Could you log only the sender's name in all capitals for contacts?", "issue": null}
+{"id": "82b2f5cf5662ff1c", "query": "Weather reference Kx-502/a starts at 183 with a 32 credit. Record the exact reference and remaining balance, and don't send a notice.", "issue": null}
+{"id": "b94fefb23c7d1478", "query": "Can you log the calendar total to 2 decimal places? There are 2 units at 304 each and a 76 fee per unit.", "issue": null}
+{"id": "1dc754fc0b8b1304", "query": "The library has 8 units at 177 each, plus a fee of 52 per unit. Could you record the total due to 2 decimal places?", "issue": null}
+{"id": "19a7c11759addbb3", "query": "Record contacts reference Fc-980/X exactly and the balance after an 80 credit on 160. Send a notice.", "issue": null}
+{"id": "9df001e28ca19688", "query": "The library amount starts at 185 and has a 47 credit. Record the amount due to 2 decimal places.", "issue": null}
+{"id": "42452ab5b40d71c2", "query": "Workshop log: record Qc-419/B exactly and the remaining balance after a 54 credit on 214.", "issue": null}
+{"id": "cade1649e126f251", "query": "Could you log the rental amount due after a 37 credit against 217, to 2 decimal places?", "issue": null}

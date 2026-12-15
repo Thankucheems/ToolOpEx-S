@@ -1,0 +1,10 @@
+{
+  "version": "controlled_composition_v1",
+  "n": 144,
+  "ordered_operation_pairs": 36,
+  "source_sha256": "ace8cbbb9344d221d624a6e064f8937bde555c37186b556f11a561f51a7e5218",
+  "sha256": {
+    "DEV_COMPOSITION.jsonl": "ee262c3ca1b903304a800b7a8c052c82ff8182929a78ca84a01709cfcf7df001"
+  },
+  "scope": "exploratory DEV components; untrained cross-field composition, not sequential same-field computation"
+}

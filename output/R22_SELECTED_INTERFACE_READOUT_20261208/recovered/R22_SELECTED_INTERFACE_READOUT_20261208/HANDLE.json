@@ -1,0 +1,10 @@
+{
+  "run_id": "R22_SELECTED_INTERFACE_READOUT_20261208",
+  "pid": 2837059,
+  "start_ticks": "250245724",
+  "uid": 1007,
+  "gpus": [
+    "1",
+    "0"
+  ]
+}

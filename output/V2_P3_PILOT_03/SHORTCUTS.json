@@ -1,0 +1,359 @@
+{
+  "atomic.group": {
+    "counts": {
+      "E1": 40,
+      "E2": 40,
+      "E3": 40,
+      "E4": 40
+    },
+    "metrics": {
+      "batch": {
+        "accuracy": 0.24375,
+        "group_all": 39,
+        "n_groups": 160
+      },
+      "full": {
+        "accuracy": 0.40625,
+        "group_all": 65,
+        "n_groups": 160
+      },
+      "majority": {
+        "accuracy": 0.1875,
+        "group_all": 30,
+        "n_groups": 160
+      },
+      "names": {
+        "accuracy": 0.0,
+        "group_all": 0,
+        "n_groups": 160
+      },
+      "paths": {
+        "accuracy": 0.7625,
+        "group_all": 122,
+        "n_groups": 160
+      },
+      "query": {
+        "accuracy": 0.84375,
+        "group_all": 135,
+        "n_groups": 160
+      },
+      "schema": {
+        "accuracy": 0.1,
+        "group_all": 16,
+        "n_groups": 160
+      },
+      "surface": {
+        "accuracy": 0.51875,
+        "group_all": 83,
+        "n_groups": 160
+      },
+      "tool": {
+        "accuracy": 0.0,
+        "group_all": 0,
+        "n_groups": 160
+      },
+      "writer": {
+        "accuracy": 0.16875,
+        "group_all": 27,
+        "n_groups": 160
+      }
+    }
+  },
+  "atomic.template": {
+    "counts": {
+      "E1": 40,
+      "E2": 40,
+      "E3": 40,
+      "E4": 40
+    },
+    "metrics": {
+      "batch": {
+        "accuracy": 0.1875,
+        "group_all": 22,
+        "n_groups": 127
+      },
+      "full": {
+        "accuracy": 0.3625,
+        "group_all": 44,
+        "n_groups": 127
+      },
+      "majority": {
+        "accuracy": 0.175,
+        "group_all": 25,
+        "n_groups": 127
+      },
+      "names": {
+        "accuracy": 0.0125,
+        "group_all": 0,
+        "n_groups": 127
+      },
+      "paths": {
+        "accuracy": 0.7625,
+        "group_all": 92,
+        "n_groups": 127
+      },
+      "query": {
+        "accuracy": 0.85625,
+        "group_all": 105,
+        "n_groups": 127
+      },
+      "schema": {
+        "accuracy": 0.09375,
+        "group_all": 12,
+        "n_groups": 127
+      },
+      "surface": {
+        "accuracy": 0.5,
+        "group_all": 56,
+        "n_groups": 127
+      },
+      "tool": {
+        "accuracy": 0.0125,
+        "group_all": 1,
+        "n_groups": 127
+      },
+      "writer": {
+        "accuracy": 0.1875,
+        "group_all": 25,
+        "n_groups": 127
+      }
+    }
+  },
+  "atomic.tool": {
+    "counts": {
+      "E1": 40,
+      "E2": 40,
+      "E3": 40,
+      "E4": 40
+    },
+    "metrics": {
+      "batch": {
+        "accuracy": 0.275,
+        "group_all": 0,
+        "n_groups": 32
+      },
+      "full": {
+        "accuracy": 0.8,
+        "group_all": 11,
+        "n_groups": 32
+      },
+      "majority": {
+        "accuracy": 0.25,
+        "group_all": 0,
+        "n_groups": 32
+      },
+      "names": {
+        "accuracy": 0.25,
+        "group_all": 0,
+        "n_groups": 32
+      },
+      "paths": {
+        "accuracy": 0.79375,
+        "group_all": 9,
+        "n_groups": 32
+      },
+      "query": {
+        "accuracy": 0.8625,
+        "group_all": 14,
+        "n_groups": 32
+      },
+      "schema": {
+        "accuracy": 0.25,
+        "group_all": 0,
+        "n_groups": 32
+      },
+      "surface": {
+        "accuracy": 0.50625,
+        "group_all": 0,
+        "n_groups": 32
+      },
+      "tool": {
+        "accuracy": 0.25,
+        "group_all": 0,
+        "n_groups": 32
+      },
+      "writer": {
+        "accuracy": 0.24375,
+        "group_all": 0,
+        "n_groups": 32
+      }
+    }
+  },
+  "different_label_pairs.group": {
+    "counts": {
+      "E1": 38,
+      "E3": 12,
+      "E4": 26
+    },
+    "metrics": {
+      "batch": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 38
+      },
+      "full": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 38
+      },
+      "majority": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 38
+      },
+      "names": {
+        "accuracy": 0.4868421052631579,
+        "group_all": 0,
+        "n_groups": 38
+      },
+      "paths": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 38
+      },
+      "query": {
+        "accuracy": 0.8026315789473685,
+        "group_all": 23,
+        "n_groups": 38
+      },
+      "schema": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 38
+      },
+      "surface": {
+        "accuracy": 0.5263157894736842,
+        "group_all": 3,
+        "n_groups": 38
+      },
+      "tool": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 38
+      },
+      "writer": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 38
+      }
+    }
+  },
+  "different_label_pairs.template": {
+    "counts": {
+      "E1": 38,
+      "E3": 12,
+      "E4": 26
+    },
+    "metrics": {
+      "batch": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 24
+      },
+      "full": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 24
+      },
+      "majority": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 24
+      },
+      "names": {
+        "accuracy": 0.4868421052631579,
+        "group_all": 0,
+        "n_groups": 24
+      },
+      "paths": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 24
+      },
+      "query": {
+        "accuracy": 0.75,
+        "group_all": 12,
+        "n_groups": 24
+      },
+      "schema": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 24
+      },
+      "surface": {
+        "accuracy": 0.5131578947368421,
+        "group_all": 2,
+        "n_groups": 24
+      },
+      "tool": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 24
+      },
+      "writer": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 24
+      }
+    }
+  },
+  "different_label_pairs.tool": {
+    "counts": {
+      "E1": 38,
+      "E3": 12,
+      "E4": 26
+    },
+    "metrics": {
+      "batch": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 32
+      },
+      "full": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 32
+      },
+      "majority": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 32
+      },
+      "names": {
+        "accuracy": 0.4868421052631579,
+        "group_all": 0,
+        "n_groups": 32
+      },
+      "paths": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 32
+      },
+      "query": {
+        "accuracy": 0.868421052631579,
+        "group_all": 24,
+        "n_groups": 32
+      },
+      "schema": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 32
+      },
+      "surface": {
+        "accuracy": 0.5,
+        "group_all": 2,
+        "n_groups": 32
+      },
+      "tool": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 32
+      },
+      "writer": {
+        "accuracy": 0.5,
+        "group_all": 0,
+        "n_groups": 32
+      }
+    }
+  }
+}

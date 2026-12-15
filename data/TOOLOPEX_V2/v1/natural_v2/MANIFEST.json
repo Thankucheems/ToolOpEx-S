@@ -1,0 +1,42 @@
+{
+  "files": {
+    "CALIB/examples": "39dd71ed76ed992fee91d127650a8c777de27cdefa4b471290f9dc829fb1bf1d",
+    "CALIB/lineage": "2e7570b695b8585ce31ec33ea897967c3273f0aa965ff143d4b0a51e6b1e3d73",
+    "TRAIN/examples": "c8dc00131d12dadc4a40235adc268d43ceca3624d0817a467e7bfbd7036e31f3",
+    "TRAIN/lineage": "f147156cfaa410725d567ba549e453f6ef1f036ed530a349343eaf93f80d892a",
+    "TRAIN/operations": "9e1881ac39101611ccfde680da8e8cc8b985ce450f4db8b5b80c9546a295f12f"
+  },
+  "inputs": {
+    "data/TOOLOPEX_V2/v1/natural/MANIFEST.json": "16cb68164c336a7d292a76a28614fa7949ba9e8a14618d6fffd43cd2f7514172",
+    "data/TOOLOPEX_V2/v1/natural_v2/GROUPS.json": "2f28180ab495334d06a72d78992775e66b389f9d01edd70032e04e5822ae03e4",
+    "data/TOOLOPEX_V2/v1/natural_v2/exclusions.jsonl": "93c31c29dae3dae1fe55b60a8d53074e6fc703aa14944fb73577407fb5cda646",
+    "output/V2_P6_PANELS_01/NATIVE_BFCL_OVERLAP.json": "b43fce83ce8ca01966d303e3345dd30886a14b9c7df964ea335d02e95547b701",
+    "tools/opex_v2/decontaminate.py": "a00a3ecfca6e942e12fe621ba4343ab45ee5b028a7a3b94352afc6a130801564"
+  },
+  "summary": {
+    "CALIB": {
+      "dropped_groups": 1,
+      "families": 93,
+      "groups": 86,
+      "raw": 964,
+      "retained": 942
+    },
+    "TRAIN": {
+      "dropped_groups": 12,
+      "families": 2005,
+      "groups": 1971,
+      "raw": 16995,
+      "retained": 16225,
+      "trust": {
+        "A": 14068,
+        "B": 18522,
+        "C": 11137,
+        "E1": 13331,
+        "E2": 166,
+        "E3+E4": 3,
+        "E4": 568,
+        "rows_active": 9422
+      }
+    }
+  }
+}

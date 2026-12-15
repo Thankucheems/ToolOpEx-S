@@ -1,0 +1,92 @@
+{
+  "counts": {
+    "oracle": {
+      "n": 144,
+      "correct": 91,
+      "valid": 102,
+      "correct_fields": 193
+    },
+    "bag": {
+      "n": 144,
+      "correct": 93,
+      "valid": 126,
+      "correct_fields": 219
+    },
+    "contextual": {
+      "n": 144,
+      "correct": 95,
+      "valid": 113,
+      "correct_fields": 208
+    },
+    "shared": {
+      "n": 144,
+      "correct": 57,
+      "valid": 99,
+      "correct_fields": 156
+    },
+    "no_prefix": {
+      "n": 144,
+      "correct": 44,
+      "valid": 86,
+      "correct_fields": 130
+    }
+  },
+  "classification": {
+    "bag": {
+      "n": 288,
+      "correct": 144,
+      "macro_f1": 0.3274274028629857,
+      "confusion": [
+        [
+          53,
+          91,
+          0
+        ],
+        [
+          53,
+          91,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "per_class_f1": [
+        0.424,
+        0.558282208588957,
+        0.0
+      ]
+    },
+    "contextual": {
+      "n": 288,
+      "correct": 215,
+      "macro_f1": 0.4860830165990251,
+      "confusion": [
+        [
+          71,
+          73,
+          0
+        ],
+        [
+          0,
+          144,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "per_class_f1": [
+        0.6604651162790698,
+        0.7977839335180056,
+        0.0
+      ]
+    }
+  },
+  "seconds": 366.0358109376393,
+  "peak_reserved_gib": 6.322265625
+}

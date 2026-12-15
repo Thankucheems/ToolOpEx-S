@@ -1,0 +1,50 @@
+{
+  "root": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207",
+  "run_id": "R4_INPUT_MATCHED_20261208",
+  "gpus": [
+    "1",
+    "0"
+  ],
+  "minimum_free_mib": 16000,
+  "jobs": [
+    {
+      "name": "schema",
+      "gpu": "1",
+      "module": "opex.train_controlled",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/controlled_ops_v1_0ff9a2a112d2",
+        "--input",
+        "schema",
+        "--eval-limit",
+        "144"
+      ]
+    },
+    {
+      "name": "evidence",
+      "gpu": "0",
+      "module": "opex.train_controlled",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/controlled_ops_v1_0ff9a2a112d2",
+        "--input",
+        "evidence",
+        "--eval-limit",
+        "144"
+      ]
+    }
+  ],
+  "purpose": "oracle single-field value training; expert input schema vs evidence only",
+  "dataset_manifest_sha256": "0ff9a2a112d2b913dfec59350a56f534d43c9b0de35e14c8eac68ac70f28ab73",
+  "source_checkpoint": "S20270211_shared FINAL",
+  "selection": "fixed final step; CALIB descriptive; no threshold on effect",
+  "control": "same frozen LoRA+shared composer; experts reset zero; pure LM; RMS-normalized expert inputs"
+}

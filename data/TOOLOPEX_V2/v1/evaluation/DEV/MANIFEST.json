@@ -1,0 +1,13 @@
+{
+  "files": {
+    "examples": "173498e9a285e17e8c0f115763ff86f325544c9266bdf4c7826e40adc024a3d3",
+    "labels": "4062126936ac6d881c00ca6a234eac2c190327bf6f56978518c64b936eaa191e",
+    "lineage": "4abd60bb3ce23b81b45457f369ba9e2fdd6d255109728472925db073621e07b3"
+  },
+  "partition": "DEV",
+  "plan": "87904e69ae31e3aeb06ad2594f898612a2ba508bc234f4ba36e35d01952112aa",
+  "program": "ba3264404623402c730bb0e70bb966e078a00c4e5f5b2b9517fd613b8ad8979b",
+  "review": "a357846faf611d2513d902bb7a6f4ffcd651e08865f0a66fa81ed93d11cb2765",
+  "rows": 3800,
+  "sealed_until_freeze": false
+}

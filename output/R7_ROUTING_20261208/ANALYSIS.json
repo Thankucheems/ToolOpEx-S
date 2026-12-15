@@ -1,0 +1,533 @@
+{
+  "datasets": {
+    "DEV": {
+      "oracle": {
+        "counts": {
+          "n": 144,
+          "correct": 138,
+          "valid": 144,
+          "correct_fields": 138,
+          "route_fields_correct": 144,
+          "route_fields_n": 144,
+          "route_all_correct": 144
+        },
+        "cases": {
+          "fixes": [],
+          "harms": [],
+          "routing_errors": [],
+          "wrong_route_still_correct": []
+        }
+      },
+      "bag": {
+        "counts": {
+          "n": 144,
+          "correct": 138,
+          "valid": 144,
+          "correct_fields": 138,
+          "route_fields_correct": 144,
+          "route_fields_n": 144,
+          "route_all_correct": 144
+        },
+        "cases": {
+          "fixes": [],
+          "harms": [],
+          "routing_errors": [],
+          "wrong_route_still_correct": []
+        }
+      },
+      "contextual": {
+        "counts": {
+          "n": 144,
+          "correct": 138,
+          "valid": 144,
+          "correct_fields": 138,
+          "route_fields_correct": 144,
+          "route_fields_n": 144,
+          "route_all_correct": 144
+        },
+        "cases": {
+          "fixes": [],
+          "harms": [],
+          "routing_errors": [],
+          "wrong_route_still_correct": []
+        }
+      }
+    },
+    "COMPOSITION": {
+      "oracle": {
+        "counts": {
+          "n": 144,
+          "correct": 107,
+          "valid": 138,
+          "correct_fields": 243,
+          "route_fields_correct": 288,
+          "route_fields_n": 288,
+          "route_all_correct": 144
+        },
+        "cases": {
+          "fixes": [],
+          "harms": [],
+          "routing_errors": [],
+          "wrong_route_still_correct": []
+        }
+      },
+      "bag": {
+        "counts": {
+          "n": 144,
+          "correct": 105,
+          "valid": 143,
+          "correct_fields": 245,
+          "route_fields_correct": 246,
+          "route_fields_n": 288,
+          "route_all_correct": 102
+        },
+        "cases": {
+          "fixes": [
+            "composition_v1_lowercase_copy_number_1",
+            "composition_v1_subtract_copy_number_3"
+          ],
+          "harms": [
+            "composition_v1_copy_number_lowercase_2",
+            "composition_v1_copy_number_subtract_3",
+            "composition_v1_lowercase_copy_number_3",
+            "composition_v1_percent_copy_number_2"
+          ],
+          "routing_errors": [
+            "composition_v1_add_copy_number_0",
+            "composition_v1_add_copy_number_1",
+            "composition_v1_add_copy_number_2",
+            "composition_v1_add_copy_number_3",
+            "composition_v1_copy_number_add_0",
+            "composition_v1_copy_number_add_1",
+            "composition_v1_copy_number_add_2",
+            "composition_v1_copy_number_add_3",
+            "composition_v1_copy_number_copy_number_0",
+            "composition_v1_copy_number_copy_number_2",
+            "composition_v1_copy_number_copy_number_3",
+            "composition_v1_copy_number_date_iso_0",
+            "composition_v1_copy_number_date_iso_1",
+            "composition_v1_copy_number_date_iso_2",
+            "composition_v1_copy_number_date_iso_3",
+            "composition_v1_copy_number_lowercase_0",
+            "composition_v1_copy_number_lowercase_2",
+            "composition_v1_copy_number_lowercase_3",
+            "composition_v1_copy_number_percent_0",
+            "composition_v1_copy_number_percent_1",
+            "composition_v1_copy_number_percent_2",
+            "composition_v1_copy_number_percent_3",
+            "composition_v1_copy_number_subtract_0",
+            "composition_v1_copy_number_subtract_1",
+            "composition_v1_copy_number_subtract_2",
+            "composition_v1_copy_number_subtract_3",
+            "composition_v1_date_iso_copy_number_0",
+            "composition_v1_date_iso_copy_number_1",
+            "composition_v1_date_iso_copy_number_2",
+            "composition_v1_date_iso_copy_number_3",
+            "composition_v1_lowercase_copy_number_0",
+            "composition_v1_lowercase_copy_number_1",
+            "composition_v1_lowercase_copy_number_2",
+            "composition_v1_lowercase_copy_number_3",
+            "composition_v1_percent_copy_number_0",
+            "composition_v1_percent_copy_number_1",
+            "composition_v1_percent_copy_number_2",
+            "composition_v1_percent_copy_number_3",
+            "composition_v1_subtract_copy_number_0",
+            "composition_v1_subtract_copy_number_1",
+            "composition_v1_subtract_copy_number_2",
+            "composition_v1_subtract_copy_number_3"
+          ],
+          "wrong_route_still_correct": [
+            "composition_v1_add_copy_number_0",
+            "composition_v1_add_copy_number_1",
+            "composition_v1_add_copy_number_3",
+            "composition_v1_copy_number_add_0",
+            "composition_v1_copy_number_add_1",
+            "composition_v1_copy_number_add_3",
+            "composition_v1_copy_number_copy_number_0",
+            "composition_v1_copy_number_copy_number_2",
+            "composition_v1_copy_number_copy_number_3",
+            "composition_v1_copy_number_date_iso_0",
+            "composition_v1_copy_number_date_iso_1",
+            "composition_v1_copy_number_date_iso_2",
+            "composition_v1_copy_number_date_iso_3",
+            "composition_v1_copy_number_lowercase_0",
+            "composition_v1_copy_number_lowercase_3",
+            "composition_v1_copy_number_percent_0",
+            "composition_v1_copy_number_percent_1",
+            "composition_v1_copy_number_percent_3",
+            "composition_v1_copy_number_subtract_2",
+            "composition_v1_date_iso_copy_number_0",
+            "composition_v1_date_iso_copy_number_1",
+            "composition_v1_date_iso_copy_number_2",
+            "composition_v1_date_iso_copy_number_3",
+            "composition_v1_lowercase_copy_number_0",
+            "composition_v1_lowercase_copy_number_1",
+            "composition_v1_lowercase_copy_number_2",
+            "composition_v1_percent_copy_number_0",
+            "composition_v1_percent_copy_number_1",
+            "composition_v1_percent_copy_number_3",
+            "composition_v1_subtract_copy_number_0",
+            "composition_v1_subtract_copy_number_3"
+          ]
+        }
+      },
+      "contextual": {
+        "counts": {
+          "n": 144,
+          "correct": 96,
+          "valid": 143,
+          "correct_fields": 233,
+          "route_fields_correct": 244,
+          "route_fields_n": 288,
+          "route_all_correct": 100
+        },
+        "cases": {
+          "fixes": [
+            "composition_v1_subtract_copy_number_3"
+          ],
+          "harms": [
+            "composition_v1_add_lowercase_0",
+            "composition_v1_copy_number_subtract_3",
+            "composition_v1_lowercase_add_0",
+            "composition_v1_lowercase_add_2",
+            "composition_v1_lowercase_copy_number_3",
+            "composition_v1_lowercase_lowercase_2",
+            "composition_v1_lowercase_percent_0",
+            "composition_v1_lowercase_percent_2",
+            "composition_v1_lowercase_subtract_0",
+            "composition_v1_lowercase_subtract_1",
+            "composition_v1_percent_copy_number_2",
+            "composition_v1_percent_lowercase_0"
+          ],
+          "routing_errors": [
+            "composition_v1_add_copy_number_0",
+            "composition_v1_add_copy_number_1",
+            "composition_v1_add_copy_number_2",
+            "composition_v1_add_copy_number_3",
+            "composition_v1_add_date_iso_0",
+            "composition_v1_add_date_iso_2",
+            "composition_v1_add_lowercase_0",
+            "composition_v1_add_lowercase_2",
+            "composition_v1_copy_number_add_0",
+            "composition_v1_copy_number_add_2",
+            "composition_v1_copy_number_lowercase_1",
+            "composition_v1_copy_number_lowercase_3",
+            "composition_v1_copy_number_percent_0",
+            "composition_v1_copy_number_percent_2",
+            "composition_v1_copy_number_subtract_0",
+            "composition_v1_copy_number_subtract_1",
+            "composition_v1_copy_number_subtract_2",
+            "composition_v1_copy_number_subtract_3",
+            "composition_v1_date_iso_copy_number_3",
+            "composition_v1_date_iso_date_iso_2",
+            "composition_v1_lowercase_add_0",
+            "composition_v1_lowercase_add_1",
+            "composition_v1_lowercase_add_2",
+            "composition_v1_lowercase_copy_number_3",
+            "composition_v1_lowercase_lowercase_0",
+            "composition_v1_lowercase_lowercase_1",
+            "composition_v1_lowercase_lowercase_2",
+            "composition_v1_lowercase_percent_0",
+            "composition_v1_lowercase_percent_2",
+            "composition_v1_lowercase_subtract_0",
+            "composition_v1_lowercase_subtract_1",
+            "composition_v1_lowercase_subtract_2",
+            "composition_v1_percent_copy_number_0",
+            "composition_v1_percent_copy_number_2",
+            "composition_v1_percent_lowercase_0",
+            "composition_v1_subtract_copy_number_0",
+            "composition_v1_subtract_copy_number_1",
+            "composition_v1_subtract_copy_number_2",
+            "composition_v1_subtract_copy_number_3",
+            "composition_v1_subtract_date_iso_0",
+            "composition_v1_subtract_date_iso_2",
+            "composition_v1_subtract_date_iso_3",
+            "composition_v1_subtract_lowercase_0",
+            "composition_v1_subtract_lowercase_2"
+          ],
+          "wrong_route_still_correct": [
+            "composition_v1_add_copy_number_0",
+            "composition_v1_add_copy_number_1",
+            "composition_v1_add_copy_number_3",
+            "composition_v1_add_date_iso_0",
+            "composition_v1_add_date_iso_2",
+            "composition_v1_copy_number_add_0",
+            "composition_v1_copy_number_lowercase_3",
+            "composition_v1_copy_number_percent_0",
+            "composition_v1_copy_number_subtract_2",
+            "composition_v1_date_iso_copy_number_3",
+            "composition_v1_date_iso_date_iso_2",
+            "composition_v1_lowercase_lowercase_0",
+            "composition_v1_percent_copy_number_0",
+            "composition_v1_subtract_copy_number_0",
+            "composition_v1_subtract_copy_number_3",
+            "composition_v1_subtract_date_iso_0",
+            "composition_v1_subtract_date_iso_2",
+            "composition_v1_subtract_date_iso_3"
+          ]
+        }
+      }
+    }
+  },
+  "classifiers": {
+    "bag": {
+      "selected_epoch": 4,
+      "scores": {
+        "TRAIN": {
+          "n": 1728,
+          "correct": 1728,
+          "macro_f1": 1.0,
+          "confusion": [
+            [
+              288,
+              0,
+              0
+            ],
+            [
+              0,
+              864,
+              0
+            ],
+            [
+              0,
+              0,
+              576
+            ]
+          ],
+          "per_class_f1": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "CALIB": {
+          "n": 144,
+          "correct": 144,
+          "macro_f1": 1.0,
+          "confusion": [
+            [
+              24,
+              0,
+              0
+            ],
+            [
+              0,
+              72,
+              0
+            ],
+            [
+              0,
+              0,
+              48
+            ]
+          ],
+          "per_class_f1": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "DEV": {
+          "n": 144,
+          "correct": 144,
+          "macro_f1": 1.0,
+          "confusion": [
+            [
+              24,
+              0,
+              0
+            ],
+            [
+              0,
+              72,
+              0
+            ],
+            [
+              0,
+              0,
+              48
+            ]
+          ],
+          "per_class_f1": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "COMPOSITION": {
+          "n": 288,
+          "correct": 246,
+          "macro_f1": 0.6983164983164983,
+          "confusion": [
+            [
+              6,
+              42,
+              0
+            ],
+            [
+              0,
+              144,
+              0
+            ],
+            [
+              0,
+              0,
+              96
+            ]
+          ],
+          "per_class_f1": [
+            0.2222222222222222,
+            0.8727272727272727,
+            1.0
+          ]
+        }
+      },
+      "parameters": 9219,
+      "selection": "CALIB correct, earliest tie"
+    },
+    "contextual": {
+      "selected_epoch": 1,
+      "scores": {
+        "TRAIN": {
+          "n": 1728,
+          "correct": 1728,
+          "macro_f1": 1.0,
+          "confusion": [
+            [
+              288,
+              0,
+              0
+            ],
+            [
+              0,
+              864,
+              0
+            ],
+            [
+              0,
+              0,
+              576
+            ]
+          ],
+          "per_class_f1": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "CALIB": {
+          "n": 144,
+          "correct": 144,
+          "macro_f1": 1.0,
+          "confusion": [
+            [
+              24,
+              0,
+              0
+            ],
+            [
+              0,
+              72,
+              0
+            ],
+            [
+              0,
+              0,
+              48
+            ]
+          ],
+          "per_class_f1": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "DEV": {
+          "n": 144,
+          "correct": 144,
+          "macro_f1": 1.0,
+          "confusion": [
+            [
+              24,
+              0,
+              0
+            ],
+            [
+              0,
+              72,
+              0
+            ],
+            [
+              0,
+              0,
+              48
+            ]
+          ],
+          "per_class_f1": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "COMPOSITION": {
+          "n": 288,
+          "correct": 244,
+          "macro_f1": 0.7963404652102278,
+          "confusion": [
+            [
+              26,
+              20,
+              2
+            ],
+            [
+              0,
+              144,
+              0
+            ],
+            [
+              8,
+              14,
+              74
+            ]
+          ],
+          "per_class_f1": [
+            0.6341463414634146,
+            0.8944099378881988,
+            0.8604651162790697
+          ]
+        }
+      },
+      "parameters": 9219,
+      "selection": "CALIB correct, earliest tie"
+    }
+  },
+  "feature_cost": {
+    "seconds": 74.96262827888131,
+    "sha256": "ea2e0de1974bc62e4169104c037d9b3b516c0906e3a1af10c5c85e563073dc90",
+    "counts": {
+      "TRAIN": 1728,
+      "CALIB": 144,
+      "DEV": 144,
+      "COMPOSITION": 288
+    },
+    "timing_by_split": {
+      "TRAIN": {
+        "bag": 3.1943688448518515,
+        "contextual": 51.87107382249087
+      },
+      "CALIB": {
+        "bag": 0.20361728873103857,
+        "contextual": 4.133819984272122
+      },
+      "DEV": {
+        "bag": 0.20194106549024582,
+        "contextual": 4.113312916830182
+      },
+      "COMPOSITION": {
+        "bag": 0.24456269945949316,
+        "contextual": 8.965045298449695
+      }
+    },
+    "input_contract": "schema/request/target field only; operation labels stored separately as targets"
+  }
+}

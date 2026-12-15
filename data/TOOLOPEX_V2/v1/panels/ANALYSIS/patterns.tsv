@@ -1,0 +1,50 @@
+amount	I have an original charge of {x} and a partial refund of {y}. Please put the amount [[after|before]] the refund in the numeric entry.
+amount	For the numeric entry, could you use the charge [[after|before]] the partial refund? The original charge was {x} and the refund was {y}.
+letter	The reference is "{tag}" and it can be converted to {casing}. I'd like the [[converted|verbatim]] form saved as the reference.
+letter	Could you save the [[converted|verbatim]] form of "{tag}" as the reference? There's a {casing} conversion available for it.
+day	I've got the date "{when}" and need the [[converted|original]] text in the date field, with {fmt} as the target notation.
+day	Please put the [[converted|original]] text in the date field. The date is "{when}" and the target notation is {fmt}.
+percent	The rate is {pct}%. Could you put it in the numeric entry [[as a fraction of one|as a number of points out of 100]]?
+percent	Please enter the rate of {pct}% in the numeric entry [[as a fraction of one|as a number of points out of 100]].
+notify	For this {job}, please explicitly switch email notification to the contact [[on|off]].
+notify	Could you set email notification to the contact for the {job} to [[on|off]]?
+role	The {left} is {a} and the {right} is {b}. Please use the exact name of the [[{left}|{right}]] as the contact.
+role	Could you set the contact to the exact name of the [[{left}|{right}]]? The {left} is {a} and the {right} is {b}.
+direction	The first measurement is {x} and the second is {y}. Please enter the signed change as [[second minus first|first minus second]] in the numeric entry.
+direction	Could you put the signed change [[second minus first|first minus second]] in the numeric entry? I measured {x} first and {y} second.
+swap	The {left} is {a} and the {right} is {b}. Please put the [[{left} name in the contact and the {right} name in the caption|{right} name in the contact and the {left} name in the caption]].
+swap	I've got {a} as the {left} and {b} as the {right}. Set the [[{left} name as contact and the {right} name as caption|{right} name as contact and the {left} name as caption]].
+omit	Please copy "{tag}" as the reference. I suggest {a} as the contact, so [[enter that contact name|leave the existing contact unchanged]].
+omit	For the reference, copy "{tag}". My suggested contact is {a}, and I'd like you to [[enter that contact name|leave the existing contact unchanged]].
+exact	Please save "{tag}" verbatim as the reference. "{old}" is the obsolete identifier.
+exact	The current reference is "{tag}" and "{old}" is obsolete. Could you copy the current one exactly into the reference?
+raw	Please put the requested count of {x} in the numeric entry. The count of {y} belongs to another job.
+raw	I've got {y} for another job and {x} for this one. Could you enter this job's count in the numeric entry?
+verbatim	Could you put the complete caption "{text}" in the printed caption exactly as written?
+verbatim	Please preserve every part of "{text}" when you set the printed caption.
+owner	For the {job}, please restrict read access to the owner alone.
+owner	Could you set read access for this {job} so only the owner can read it?
+staff	Please make read access for the {job} available to staff only.
+staff	For this {job}, could you restrict reading to staff only?
+public	Could you let anyone read the {job} by setting its read access to everyone?
+public	Please set read access on this {job} so everyone can read it.
+total	I've got two independent charges of {x} and {y}. Please put their total in the numeric entry.
+total	Could you enter the total of the two separate charges, {x} and {y}, in the numeric entry?
+product	Please put the total cost for {y} units at {x} each in the numeric entry.
+product	I need {y} units at {x} per unit. Could you enter their total cost in the numeric entry?
+length	The {measure} is {x} cm long. Please put its length in meters in the numeric entry.
+length	Could you enter the length of the {measure} in meters in the numeric entry? It's {x} cm long.
+floor	The fee is {x} and the minimum charge is {y}. Please put the final charge, whichever is larger, in the numeric entry.
+floor	Could you enter the final charge in the numeric entry? The fee is {x}, subject to a minimum of {y}, so use the larger amount.
+join	Please make the reference from "{tag}" followed by "{old}", with exactly one "{sep}" between them and no spaces.
+join	For the reference, could you join "{tag}" to "{old}" in that order using exactly one "{sep}" and no spaces?
+fixed	Please show the fee of {x} in the printed caption as a bare number with exactly two decimal places.
+fixed	Could you set the printed caption to the fee {x}, using only the number with exactly two places after the decimal point?
+detail	Please set two itemized charges in this order: "{tag}" with the combined fees {x} and {y}, then "{old}" with its unchanged cost of {z}.
+detail	I've got fees {x} and {y} for line "{tag}" and an unchanged cost of {z} for line "{old}". Could you update the itemized charges with the combined cost on the first line and the unchanged cost on the second?
+contactcase	The {left} is {a} and the {right} is {b}. Please set the contact to the {left}'s full name in {casing}.
+contactcase	Could you use the full name of the {left} as the contact in {casing}? The {left} is {a} and the {right} is {b}.
+price	Please put the total of charges {x} and {y} in the printed caption as a bare number with exactly two decimal places.
+price	I've got charges of {x} and {y}. Could you show their total in the printed caption as a bare number with exactly two places after the decimal point?
+split	The fee is {x}, split equally among {z} people, and there's an extra charge of {y}. Please show one person's bill in the printed caption with the extra [[added once before division|added to each share after division]], as a bare number with exactly two decimal places.
+split	Could you put one person's bill in the printed caption as a bare number with exactly two decimal places? Split the {x} fee equally among {z} people, with the extra charge of {y} [[added once before division|added to each share after division]].

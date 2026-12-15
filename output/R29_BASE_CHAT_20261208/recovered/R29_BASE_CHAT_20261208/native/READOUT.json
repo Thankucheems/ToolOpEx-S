@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "predicted/bare_raw": {
+      "n": 64,
+      "correct": 0,
+      "extraction_correct": 41,
+      "valid": 0,
+      "caps": 41,
+      "input_tokens": 22533
+    },
+    "predicted/bare_chat": {
+      "n": 64,
+      "correct": 25,
+      "extraction_correct": 42,
+      "valid": 33,
+      "caps": 0,
+      "input_tokens": 26978
+    },
+    "predicted/lora_chat": {
+      "n": 64,
+      "correct": 51,
+      "extraction_correct": 51,
+      "valid": 64,
+      "caps": 0,
+      "input_tokens": 26978
+    },
+    "oracle/bare_raw": {
+      "n": 64,
+      "correct": 0,
+      "extraction_correct": 44,
+      "valid": 0,
+      "caps": 40,
+      "input_tokens": 23531
+    },
+    "oracle/bare_chat": {
+      "n": 64,
+      "correct": 27,
+      "extraction_correct": 45,
+      "valid": 32,
+      "caps": 0,
+      "input_tokens": 28151
+    },
+    "oracle/lora_chat": {
+      "n": 64,
+      "correct": 55,
+      "extraction_correct": 55,
+      "valid": 64,
+      "caps": 0,
+      "input_tokens": 28151
+    }
+  },
+  "seconds": 1288.6518269111402,
+  "peak_reserved_gib": 6.5078125
+}

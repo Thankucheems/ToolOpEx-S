@@ -1,0 +1,73 @@
+{
+  "run_id": "R2_PANEL32_20261207",
+  "pid": 1059918,
+  "start_ticks": "246959734",
+  "uid": 1007,
+  "exit_code": 0,
+  "error": null,
+  "jobs": [
+    {
+      "name": "S20270211_shared",
+      "pid": 1059934,
+      "start_ticks": "246959741",
+      "uid": 1007,
+      "gpu_index": "1",
+      "gpu_uuid": "GPU_c17092ac6f",
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-m",
+        "opex.diagnose",
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/CYCLE3_DATA_V1/DEV.jsonl",
+        "--arm",
+        "shared",
+        "--limit",
+        "32",
+        "--grad-items",
+        "2",
+        "--modes",
+        "A,shared_fields,soft,predicted,gold_legacy,gold_router,infer,inclusion,transform,gold_quarter,zero,masked",
+        "--out",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R2_PANEL32_20261207/S20270211_shared"
+      ],
+      "run_id": "R2_PANEL32_20261207",
+      "exit_code": 0
+    },
+    {
+      "name": "S20270211_experts",
+      "pid": 1059935,
+      "start_ticks": "246959742",
+      "uid": 1007,
+      "gpu_index": "0",
+      "gpu_uuid": "GPU_94aca70534",
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-m",
+        "opex.diagnose",
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_experts/checkpoint_final.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/CYCLE3_DATA_V1/DEV.jsonl",
+        "--arm",
+        "experts",
+        "--limit",
+        "32",
+        "--grad-items",
+        "2",
+        "--modes",
+        "A,shared_fields,soft,predicted,gold_legacy,gold_router,infer,inclusion,transform,gold_quarter,zero,masked",
+        "--out",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R2_PANEL32_20261207/S20270211_experts"
+      ],
+      "run_id": "R2_PANEL32_20261207",
+      "exit_code": 0
+    }
+  ],
+  "finished_at": 1796659091.6095254
+}

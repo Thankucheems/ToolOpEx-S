@@ -1,0 +1,9 @@
+{
+  "run_id": "R25_DEMAND_ROUTER_20261208",
+  "pid": 2848858,
+  "start_ticks": "250594614",
+  "uid": 1007,
+  "gpus": [
+    "1"
+  ]
+}

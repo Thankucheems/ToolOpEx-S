@@ -1,0 +1,33 @@
+{
+  "name": "S20270225_shared",
+  "pid": 1064628,
+  "start_ticks": "247029307",
+  "uid": 1007,
+  "gpu_index": "1",
+  "gpu_uuid": "GPU_c17092ac6f",
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "-m",
+    "opex.diagnose",
+    "--model",
+    "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+    "--checkpoint",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270225_shared/checkpoint_final.pt",
+    "--data",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/CYCLE3_DATA_V1/DEV.jsonl",
+    "--arm",
+    "shared",
+    "--limit",
+    "64",
+    "--grad-items",
+    "1",
+    "--field-items",
+    "16",
+    "--modes",
+    "A,shared_fields,soft,predicted,gold_legacy,infer,inclusion,transform",
+    "--out",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R2_PANEL64_FOURSEED_20261207/S20270225_shared"
+  ],
+  "run_id": "R2_PANEL64_FOURSEED_20261207",
+  "exit_code": 0
+}

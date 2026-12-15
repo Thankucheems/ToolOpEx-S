@@ -1,0 +1,88 @@
+# 全量请求与金标核读
+
+真实schema来自冻结清单；其余字段仅作上下文，未声称完整API调用合法。
+
+- `schema_transfer_v1_engines_copy_number_0`: Set limit to exactly 13. → `{"limit": 13}`
+- `schema_transfer_v1_engines_add_0`: The requested number is the total of 13 items and 3 additional items. Set limit to that total. → `{"limit": 16}`
+- `schema_transfer_v1_engines_subtract_0`: Start with 13 items and exclude 3 of them. Set limit to the number remaining. → `{"limit": 10}`
+- `schema_transfer_v1_engines_copy_number_1`: Set limit to exactly 24. → `{"limit": 24}`
+- `schema_transfer_v1_engines_add_1`: The requested number is the total of 24 items and 7 additional items. Set limit to that total. → `{"limit": 31}`
+- `schema_transfer_v1_engines_subtract_1`: Start with 24 items and exclude 7 of them. Set limit to the number remaining. → `{"limit": 17}`
+- `schema_transfer_v1_engines_copy_number_2`: Set limit to exactly 31. → `{"limit": 31}`
+- `schema_transfer_v1_engines_add_2`: The requested number is the total of 31 items and 9 additional items. Set limit to that total. → `{"limit": 40}`
+- `schema_transfer_v1_engines_subtract_2`: Start with 31 items and exclude 9 of them. Set limit to the number remaining. → `{"limit": 22}`
+- `schema_transfer_v1_engines_copy_number_3`: Set limit to exactly 42. → `{"limit": 42}`
+- `schema_transfer_v1_engines_add_3`: The requested number is the total of 42 items and 12 additional items. Set limit to that total. → `{"limit": 54}`
+- `schema_transfer_v1_engines_subtract_3`: Start with 42 items and exclude 12 of them. Set limit to the number remaining. → `{"limit": 30}`
+- `schema_transfer_v1_fetch_by_type_and_region_copy_number_0`: Set limit to exactly 13. → `{"limit": 13}`
+- `schema_transfer_v1_fetch_by_type_and_region_add_0`: The requested number is the total of 13 items and 3 additional items. Set limit to that total. → `{"limit": 16}`
+- `schema_transfer_v1_fetch_by_type_and_region_subtract_0`: Start with 13 items and exclude 3 of them. Set limit to the number remaining. → `{"limit": 10}`
+- `schema_transfer_v1_fetch_by_type_and_region_copy_number_1`: Set limit to exactly 24. → `{"limit": 24}`
+- `schema_transfer_v1_fetch_by_type_and_region_add_1`: The requested number is the total of 24 items and 7 additional items. Set limit to that total. → `{"limit": 31}`
+- `schema_transfer_v1_fetch_by_type_and_region_subtract_1`: Start with 24 items and exclude 7 of them. Set limit to the number remaining. → `{"limit": 17}`
+- `schema_transfer_v1_fetch_by_type_and_region_copy_number_2`: Set limit to exactly 31. → `{"limit": 31}`
+- `schema_transfer_v1_fetch_by_type_and_region_add_2`: The requested number is the total of 31 items and 9 additional items. Set limit to that total. → `{"limit": 40}`
+- `schema_transfer_v1_fetch_by_type_and_region_subtract_2`: Start with 31 items and exclude 9 of them. Set limit to the number remaining. → `{"limit": 22}`
+- `schema_transfer_v1_fetch_by_type_and_region_copy_number_3`: Set limit to exactly 42. → `{"limit": 42}`
+- `schema_transfer_v1_fetch_by_type_and_region_add_3`: The requested number is the total of 42 items and 12 additional items. Set limit to that total. → `{"limit": 54}`
+- `schema_transfer_v1_fetch_by_type_and_region_subtract_3`: Start with 42 items and exclude 12 of them. Set limit to the number remaining. → `{"limit": 30}`
+- `schema_transfer_v1_get_all_advisories_copy_number_0`: Set limit to exactly 13. → `{"limit": 13}`
+- `schema_transfer_v1_get_all_advisories_add_0`: The requested number is the total of 13 items and 3 additional items. Set limit to that total. → `{"limit": 16}`
+- `schema_transfer_v1_get_all_advisories_subtract_0`: Start with 13 items and exclude 3 of them. Set limit to the number remaining. → `{"limit": 10}`
+- `schema_transfer_v1_get_all_advisories_copy_number_1`: Set limit to exactly 24. → `{"limit": 24}`
+- `schema_transfer_v1_get_all_advisories_add_1`: The requested number is the total of 24 items and 7 additional items. Set limit to that total. → `{"limit": 31}`
+- `schema_transfer_v1_get_all_advisories_subtract_1`: Start with 24 items and exclude 7 of them. Set limit to the number remaining. → `{"limit": 17}`
+- `schema_transfer_v1_get_all_advisories_copy_number_2`: Set limit to exactly 31. → `{"limit": 31}`
+- `schema_transfer_v1_get_all_advisories_add_2`: The requested number is the total of 31 items and 9 additional items. Set limit to that total. → `{"limit": 40}`
+- `schema_transfer_v1_get_all_advisories_subtract_2`: Start with 31 items and exclude 9 of them. Set limit to the number remaining. → `{"limit": 22}`
+- `schema_transfer_v1_get_all_advisories_copy_number_3`: Set limit to exactly 42. → `{"limit": 42}`
+- `schema_transfer_v1_get_all_advisories_add_3`: The requested number is the total of 42 items and 12 additional items. Set limit to that total. → `{"limit": 54}`
+- `schema_transfer_v1_get_all_advisories_subtract_3`: Start with 42 items and exclude 12 of them. Set limit to the number remaining. → `{"limit": 30}`
+- `schema_transfer_v1_getrandomword_copy_number_0`: Set count to exactly 13. → `{"count": 13}`
+- `schema_transfer_v1_getrandomword_add_0`: The requested number is the total of 13 items and 3 additional items. Set count to that total. → `{"count": 16}`
+- `schema_transfer_v1_getrandomword_subtract_0`: Start with 13 items and exclude 3 of them. Set count to the number remaining. → `{"count": 10}`
+- `schema_transfer_v1_getrandomword_copy_number_1`: Set count to exactly 24. → `{"count": 24}`
+- `schema_transfer_v1_getrandomword_add_1`: The requested number is the total of 24 items and 7 additional items. Set count to that total. → `{"count": 31}`
+- `schema_transfer_v1_getrandomword_subtract_1`: Start with 24 items and exclude 7 of them. Set count to the number remaining. → `{"count": 17}`
+- `schema_transfer_v1_getrandomword_copy_number_2`: Set count to exactly 31. → `{"count": 31}`
+- `schema_transfer_v1_getrandomword_add_2`: The requested number is the total of 31 items and 9 additional items. Set count to that total. → `{"count": 40}`
+- `schema_transfer_v1_getrandomword_subtract_2`: Start with 31 items and exclude 9 of them. Set count to the number remaining. → `{"count": 22}`
+- `schema_transfer_v1_getrandomword_copy_number_3`: Set count to exactly 42. → `{"count": 42}`
+- `schema_transfer_v1_getrandomword_add_3`: The requested number is the total of 42 items and 12 additional items. Set count to that total. → `{"count": 54}`
+- `schema_transfer_v1_getrandomword_subtract_3`: Start with 42 items and exclude 12 of them. Set count to the number remaining. → `{"count": 30}`
+- `schema_transfer_v1_birthday_date_iso_0`: Set date to the date March 17, 2022, written as YYYY-MM-DD. → `{"date": "2022-03-17"}`
+- `schema_transfer_v1_birthday_date_iso_1`: Set date to the date June 14, 2023, written as YYYY-MM-DD. → `{"date": "2023-06-14"}`
+- `schema_transfer_v1_birthday_date_iso_2`: Set date to the date September 19, 2021, written as YYYY-MM-DD. → `{"date": "2021-09-19"}`
+- `schema_transfer_v1_birthday_date_iso_3`: Set date to the date November 23, 2020, written as YYYY-MM-DD. → `{"date": "2020-11-23"}`
+- `schema_transfer_v1_get_draw_result_date_iso_0`: Set date to the date March 17, 2022, written as YYYY-MM-DD. → `{"date": "2022-03-17"}`
+- `schema_transfer_v1_get_draw_result_date_iso_1`: Set date to the date June 14, 2023, written as YYYY-MM-DD. → `{"date": "2023-06-14"}`
+- `schema_transfer_v1_get_draw_result_date_iso_2`: Set date to the date September 19, 2021, written as YYYY-MM-DD. → `{"date": "2021-09-19"}`
+- `schema_transfer_v1_get_draw_result_date_iso_3`: Set date to the date November 23, 2020, written as YYYY-MM-DD. → `{"date": "2020-11-23"}`
+- `schema_transfer_v1_results_by_date_date_iso_0`: Set date to the date March 17, 2022, written as YYYY-MM-DD. → `{"date": "2022-03-17"}`
+- `schema_transfer_v1_results_by_date_date_iso_1`: Set date to the date June 14, 2023, written as YYYY-MM-DD. → `{"date": "2023-06-14"}`
+- `schema_transfer_v1_results_by_date_date_iso_2`: Set date to the date September 19, 2021, written as YYYY-MM-DD. → `{"date": "2021-09-19"}`
+- `schema_transfer_v1_results_by_date_date_iso_3`: Set date to the date November 23, 2020, written as YYYY-MM-DD. → `{"date": "2020-11-23"}`
+- `schema_transfer_v1_v1_covid19_date_iso_0`: Set date to the date March 17, 2022, written as YYYY-MM-DD. → `{"date": "2022-03-17"}`
+- `schema_transfer_v1_v1_covid19_date_iso_1`: Set date to the date June 14, 2023, written as YYYY-MM-DD. → `{"date": "2023-06-14"}`
+- `schema_transfer_v1_v1_covid19_date_iso_2`: Set date to the date September 19, 2021, written as YYYY-MM-DD. → `{"date": "2021-09-19"}`
+- `schema_transfer_v1_v1_covid19_date_iso_3`: Set date to the date November 23, 2020, written as YYYY-MM-DD. → `{"date": "2020-11-23"}`
+- `schema_transfer_v1_get_channels_lowercase_0`: Use the search phrase "JuNgLe JaZz". Set keyword to that phrase with every ASCII letter converted to lowercase; preserve spaces. → `{"keyword": "jungle jazz"}`
+- `schema_transfer_v1_get_channels_lowercase_1`: Use the search phrase "MoUnTaIn CaFe". Set keyword to that phrase with every ASCII letter converted to lowercase; preserve spaces. → `{"keyword": "mountain cafe"}`
+- `schema_transfer_v1_get_channels_lowercase_2`: Use the search phrase "ClImAtE RePoRt". Set keyword to that phrase with every ASCII letter converted to lowercase; preserve spaces. → `{"keyword": "climate report"}`
+- `schema_transfer_v1_get_channels_lowercase_3`: Use the search phrase "WiLdLiFe DoCuMeNtArY". Set keyword to that phrase with every ASCII letter converted to lowercase; preserve spaces. → `{"keyword": "wildlife documentary"}`
+- `schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_0`: Use the search phrase "JuNgLe JaZz". Set query to that phrase with every ASCII letter converted to lowercase; preserve spaces. → `{"query": "jungle jazz"}`
+- `schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_1`: Use the search phrase "MoUnTaIn CaFe". Set query to that phrase with every ASCII letter converted to lowercase; preserve spaces. → `{"query": "mountain cafe"}`
+- `schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_2`: Use the search phrase "ClImAtE RePoRt". Set query to that phrase with every ASCII letter converted to lowercase; preserve spaces. → `{"query": "climate report"}`
+- `schema_transfer_v1_keyword_search_at_coordinate_point_lowercase_3`: Use the search phrase "WiLdLiFe DoCuMeNtArY". Set query to that phrase with every ASCII letter converted to lowercase; preserve spaces. → `{"query": "wildlife documentary"}`
+- `schema_transfer_v1_retrieve_data_lowercase_0`: Use the search phrase "JuNgLe JaZz". Set search to that phrase with every ASCII letter converted to lowercase; preserve spaces. → `{"search": "jungle jazz"}`
+- `schema_transfer_v1_retrieve_data_lowercase_1`: Use the search phrase "MoUnTaIn CaFe". Set search to that phrase with every ASCII letter converted to lowercase; preserve spaces. → `{"search": "mountain cafe"}`
+- `schema_transfer_v1_retrieve_data_lowercase_2`: Use the search phrase "ClImAtE RePoRt". Set search to that phrase with every ASCII letter converted to lowercase; preserve spaces. → `{"search": "climate report"}`
+- `schema_transfer_v1_retrieve_data_lowercase_3`: Use the search phrase "WiLdLiFe DoCuMeNtArY". Set search to that phrase with every ASCII letter converted to lowercase; preserve spaces. → `{"search": "wildlife documentary"}`
+- `schema_transfer_v1_video_search_lowercase_0`: Use the search phrase "JuNgLe JaZz". Set query to that phrase with every ASCII letter converted to lowercase; preserve spaces. → `{"query": "jungle jazz"}`
+- `schema_transfer_v1_video_search_lowercase_1`: Use the search phrase "MoUnTaIn CaFe". Set query to that phrase with every ASCII letter converted to lowercase; preserve spaces. → `{"query": "mountain cafe"}`
+- `schema_transfer_v1_video_search_lowercase_2`: Use the search phrase "ClImAtE RePoRt". Set query to that phrase with every ASCII letter converted to lowercase; preserve spaces. → `{"query": "climate report"}`
+- `schema_transfer_v1_video_search_lowercase_3`: Use the search phrase "WiLdLiFe DoCuMeNtArY". Set query to that phrase with every ASCII letter converted to lowercase; preserve spaces. → `{"query": "wildlife documentary"}`
+- `schema_transfer_v1_bacterial_growth_percent_0`: The elapsed time is 13% of one minute. Use minutes as the time unit and set time to that duration as a numeric decimal. → `{"time": 0.13}`
+- `schema_transfer_v1_bacterial_growth_percent_1`: The elapsed time is 24% of one minute. Use minutes as the time unit and set time to that duration as a numeric decimal. → `{"time": 0.24}`
+- `schema_transfer_v1_bacterial_growth_percent_2`: The elapsed time is 31% of one minute. Use minutes as the time unit and set time to that duration as a numeric decimal. → `{"time": 0.31}`
+- `schema_transfer_v1_bacterial_growth_percent_3`: The elapsed time is 42% of one minute. Use minutes as the time unit and set time to that duration as a numeric decimal. → `{"time": 0.42}`

@@ -1,0 +1,70 @@
+{
+  "root": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207",
+  "run_id": "R4_INPUT_MATCHED_20261208",
+  "gpus": [
+    "1",
+    "0"
+  ],
+  "minimum_free_mib": 16000,
+  "jobs": [
+    {
+      "name": "schema",
+      "gpu": "1",
+      "module": "opex.train_controlled",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/controlled_ops_v1_0ff9a2a112d2",
+        "--input",
+        "schema",
+        "--eval-limit",
+        "144"
+      ]
+    },
+    {
+      "name": "evidence",
+      "gpu": "0",
+      "module": "opex.train_controlled",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/controlled_ops_v1_0ff9a2a112d2",
+        "--input",
+        "evidence",
+        "--eval-limit",
+        "144"
+      ]
+    }
+  ],
+  "purpose": "oracle single-field value training; expert input schema vs evidence only",
+  "dataset_manifest_sha256": "0ff9a2a112d2b913dfec59350a56f534d43c9b0de35e14c8eac68ac70f28ab73",
+  "source_checkpoint": "S20270211_shared FINAL",
+  "selection": "fixed final step; CALIB descriptive; no threshold on effect",
+  "control": "same frozen LoRA+shared composer; experts reset zero; pure LM; RMS-normalized expert inputs",
+  "code_path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R4_INPUT_MATCHED_20261208/CODE/repo",
+  "source_sha256": {
+    "repo/opex/engine.py": "edb21ba419a75ca062263cc615213dc190b34f5033c13fb37751b9bc6a14c6c8",
+    "repo/opex/diagnose.py": "642334f1efda3245065f111a67a1fcca4046c2e3aef9ac81798aa2dfad16aae9",
+    "repo/opex/io_utils.py": "41e6b9232ca351089449316efbdd54a32240d9a0adbdfff77b49a89f31dab4a0",
+    "repo/opex/scoring.py": "e9ae7ff2b432587a1b6bf14121fbdda17eb732d8412e1b2562bfed84fb45420c",
+    "repo/opex/train_controlled.py": "68aa60e652b8b3fb406a5fd81bc3da43fce2f785641d182e1c97d5a88eb0be9f",
+    "repo/opex/supervisor.py": "bc5387befaaa8887fc6c2d7071b1542e9d63ba7fb35377b3c87a434baafb9188",
+    "repo/opex/events.py": "047c35cc77c4863a422782da06137c1219876ba05c20f3fa2098b6d07786a7c7",
+    "repo/opex/__init__.py": "4989a4d9cd6acbeb01c3f70572376c41a7e3d9e08c8db4b5090310c0a1c31bd4",
+    "repo/operation_pyramid/worker.py": "e2274fe7b00d59ef5c1fb4316ab8f7ad1e01a89c5879df38ba2311b8278a3355",
+    "repo/operation_pyramid/local.py": "dd73e17782d8095dbd4aa2f1e09b8c1f91a19aabd62aea9f7bd78e4eeb7d9f6c",
+    "repo/operation_pyramid/scoring.py": "0f22b61e1a3a8c015229b16785d46ae3020e8c260eed2ad7d9199a52e611dcac",
+    "repo/operation_pyramid/objective.py": "f1ff45733d6ffac8ed6b64245661f23b4d13ddb7c184a0e6065a7aeeed38c129",
+    "repo/operation_pyramid/queue.py": "7c26f9f1b04af446266a9e4a71519ef1a96f276fb4467e312a419e6b1b61d6c9",
+    "repo/operation_pyramid/taxonomy.py": "7f59c5604998d200a7f7a18104e35f09e9c7d46a6d8e3c7eac54cfa37ffe7fde",
+    "repo/operation_pyramid/runtime.py": "9d733617ee4901aece1e13bd22cf80c314ce3c607a35fa403932c759e9e39f9c",
+    "repo/operation_pyramid/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repo/operation_pyramid/items.py": "943815c21c26a304b499e1c9046904e39fa0541c1b84b7b70b4742d921ec8c9f"
+  }
+}

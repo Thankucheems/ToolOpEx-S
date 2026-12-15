@@ -1,0 +1,24 @@
+{
+  "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+  "data_sha256": "c2fa79de440d773cc7afb6e9083058e7c5dcf4046f02769da89d095b8d2a61eb",
+  "gain": 2465.921735127767,
+  "query_ids": [
+    "controlled_v1_TRAIN_11_09_date_iso__scope_A_repeat",
+    "controlled_v1_TRAIN_24_07_percent__scope_A_repeat",
+    "controlled_v1_TRAIN_07_02_date_iso__scope_A_repeat",
+    "controlled_v1_TRAIN_35_09_date_iso__scope_A_repeat",
+    "controlled_v1_TRAIN_31_10_lowercase",
+    "controlled_v1_TRAIN_20_06_add",
+    "controlled_v1_TRAIN_40_03_add",
+    "controlled_v1_TRAIN_30_11_add"
+  ],
+  "device": "0",
+  "attn_implementation": "sdpa",
+  "attention_dropout": 0.0,
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "flash_enabled": true,
+  "mem_efficient_enabled": true,
+  "math_enabled": true,
+  "deterministic_algorithms": true
+}

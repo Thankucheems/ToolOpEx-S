@@ -1,0 +1,13 @@
+{
+  "files": {
+    "examples": "84dc7b27ac96fa9abba0f4d69ab8f6de0bc87e9490d3de86ae9168d750397528",
+    "labels": "8efc32a2f5c95c7439f7a6d3ee0ee3d3091f5ddeb78cfec9009bc7da99c1e1d0",
+    "lineage": "709e2a22e3b9784376198aef4534b554c98f6d86756bbfb5d2ffba56ed43741e"
+  },
+  "partition": "CALIB",
+  "plan": "87904e69ae31e3aeb06ad2594f898612a2ba508bc234f4ba36e35d01952112aa",
+  "program": "ba3264404623402c730bb0e70bb966e078a00c4e5f5b2b9517fd613b8ad8979b",
+  "review": "69f89e5dd4982309e2effd2e3bd658b5d3108bfaba1a6a7329aeaed328eaec0c",
+  "rows": 760,
+  "sealed_until_freeze": false
+}

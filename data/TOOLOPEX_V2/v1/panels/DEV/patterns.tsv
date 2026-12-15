@@ -1,0 +1,52 @@
+amount	Original charge {x}, partial refund {y}. Set the numeric entry to the amount [[after|before]] the refund.
+amount	For the original charge of {x} and partial refund of {y}, enter the amount [[after|before]] the refund in the numeric entry.
+letter	The reference is "{tag}". A {casing} conversion is available. Save the reference in [[converted|verbatim]] form.
+letter	For reference "{tag}", use the [[converted|verbatim]] form. The available case conversion is {casing}.
+day	The date is "{when}" and the target notation is {fmt}. Put the [[converted|original]] text in the date field.
+day	For "{when}", use {fmt} as the target notation and enter the [[converted|original]] text as the date.
+percent	The rate is {pct}%. Enter it in the numeric entry [[as a fraction of one|as a number of points out of 100]].
+percent	For the {pct}% rate, set the numeric entry [[to a fraction of one|to the number of points out of 100]].
+notify	For this {job}, set email notification to the contact [[on|off]].
+notify	Set the contact email notification [[on|off]] for the {job}.
+role	The {left} is {a} and the {right} is {b}. Use the name of the [[{left}|{right}]] as the contact.
+role	For contact, enter the name of the [[{left}|{right}]]. The {left} is {a}, and the {right} is {b}.
+direction	The first measurement is {x} and the second is {y}. Enter the signed change as [[second minus first|first minus second]] in the numeric entry.
+direction	With {x} as the first measurement and {y} as the second, set the numeric entry to the signed change [[second minus first|first minus second]].
+swap	The {left} is {a} and the {right} is {b}. Set [[contact to the {left} name and caption to the {right} name|caption to the {left} name and contact to the {right} name]].
+swap	Names for this handoff: {left} is {a}, {right} is {b}. Put [[the {left} name in contact and the {right} name in caption|the {left} name in caption and the {right} name in contact]].
+omit	Copy "{tag}" into the reference. Suggested contact: {a}. [[Enter that contact name|Leave the existing contact unchanged]].
+omit	Save the reference as "{tag}". The suggested contact is {a}. [[Enter that contact name|Leave the existing contact unchanged]].
+exact	Save "{tag}" verbatim as the reference. "{old}" is obsolete.
+exact	The current reference is "{tag}". Enter it exactly as shown, replacing the obsolete identifier "{old}".
+raw	Enter the count {x} in the numeric entry. The count {y} belongs to another job.
+raw	The requested count is {x}. Put it in the numeric entry. {y} is the count for a separate job.
+verbatim	Use "{text}" as the printed caption, preserving the entire string.
+verbatim	Set the printed caption to the complete text "{text}", exactly as shown.
+owner	For this {job}, restrict read access to the owner alone.
+owner	Set read access for the {job} so only the owner can read it.
+staff	Give staff only read access to this {job}.
+staff	For the {job}, set read access to staff only.
+public	Allow everyone read access to this {job}.
+public	Set read access for the {job} so anyone can read it.
+total	The independent charges are {x} and {y}. Put their total in the numeric entry.
+total	Set the numeric entry to the sum of the separate charges {x} and {y}.
+product	There are {y} units at {x} each. Enter the total cost in the numeric entry.
+product	For {y} units priced at {x} per unit, set the numeric entry to the total cost.
+length	The {measure} is {x} cm long. Enter its length in meters in the numeric entry.
+length	Set the numeric entry to the length in meters of the {measure}, measured at {x} cm.
+floor	The fee is {x}, subject to a minimum charge of {y}. Put the final charge, whichever is larger, in the numeric entry.
+floor	Enter the final charge in the numeric entry for a fee of {x} with a {y} minimum. Use the larger amount.
+join	Make the reference from "{tag}" followed by "{old}", with exactly one "{sep}" between them and no spaces.
+join	Set the reference to "{tag}" then "{old}", joined by one "{sep}" with no spaces.
+fixed	Show the fee {x} as the printed caption, a bare number with exactly two decimal places.
+fixed	Set the printed caption to the fee {x}, using only the number with exactly two decimal places.
+detail	Set the ordered itemized charges to two lines. First, "{tag}" costs the combined fees {x} and {y}. Second, "{old}" costs {z} unchanged.
+detail	Update the itemized charges in this order: "{tag}" for the combined fees {x} and {y}, then "{old}" for {z} unchanged.
+contactcase	The {left} is {a} and the {right} is {b}. Set the contact to the full name of the {left} in {casing}.
+contactcase	Use the {left} full name as contact in {casing}. The {left} is {a}, and the {right} is {b}.
+price	Set the printed caption to the total of charges {x} and {y}, as a bare number with exactly two decimal places.
+price	Charges are {x} and {y}. Show their total in the printed caption as a bare number to exactly two decimal places.
+units	The price is {x} per unit, the discount is {y}, and there are {z} units. Show the total after applying the discount [[per unit|once to the entire bill]] as a bare number with exactly two decimal places in the printed caption.
+units	For {z} units at {x} each, apply the {y} discount [[to each unit|once to the entire bill]]. Put the total in the printed caption as a bare number with exactly two decimal places.
+caps	Join "{tag}" and "{old}" in that order for the printed caption, using one "{sep}" and no spaces. Capitalize [[the first code only|both codes]] in full uppercase and preserve other letters.
+caps	For the printed caption, place "{tag}" before "{old}" with one "{sep}" between and no spaces. Capitalize [[the first code only|both codes]] in full uppercase, preserving other letters.

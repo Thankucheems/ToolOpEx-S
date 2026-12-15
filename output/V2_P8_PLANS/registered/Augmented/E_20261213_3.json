@@ -1,0 +1,100 @@
+{
+  "actual_lr": "273a56667791d24c6fb97fe1fe59e92aa440d52d7692032e919ce72ffbd63cc0",
+  "arm": "E",
+  "calib": {
+    "counts": {
+      "Atomic": {
+        "correct": 148,
+        "n": 160
+      },
+      "Binding": {
+        "correct": 49,
+        "n": 80
+      },
+      "Composition": {
+        "correct": 29,
+        "n": 120
+      },
+      "Counterfactual": {
+        "correct": 122,
+        "n": 160
+      },
+      "Identity": {
+        "correct": 155,
+        "n": 160
+      },
+      "Mixed": {
+        "correct": 18,
+        "n": 80
+      },
+      "Native": {
+        "correct": 819,
+        "n": 942
+      }
+    },
+    "exact": "674621/904320",
+    "score": 0.7459980980184006
+  },
+  "ce": [
+    0.6714229555428028,
+    0.025826163889887538
+  ],
+  "chain": [
+    {
+      "end": 809,
+      "run": "V2_P8_AUG_001",
+      "start": 0
+    },
+    {
+      "end": 8058,
+      "run": "V2_P8_AUG_002",
+      "start": 800
+    }
+  ],
+  "final": "8ac7baee9eb84152e52d80e1d0c81cdecef21974696110a30601ec1654ff08af",
+  "identical_replay": [
+    801,
+    802,
+    803,
+    804,
+    805,
+    806,
+    807,
+    808,
+    809
+  ],
+  "init": "fefa63298e5267e253de9624a865bef266c5ebaa643825432ef632e66f867612",
+  "last_seconds": 20581.305899823084,
+  "lr": 3e-05,
+  "parameters": {
+    "A": 2097152,
+    "B": 786432,
+    "qv": 2293760,
+    "router": 6312992
+  },
+  "peak": {
+    "allocated": 17893.47216796875,
+    "reserved": 23504.0
+  },
+  "qv": "40c0f747fd7f6b887ee2b23dedfb1deb86429fea223a815987ba77d6fe5dd4c7",
+  "receipt": {
+    "native": "5e538abcf5ea6c7606997d710889062ee87ba29d22ec95d9ff0a4d0c7f0f2fc3",
+    "synthetic": "c1dec755e535f9bbe2ab93d89bedf50624d6b4e8e553de3ff728f0011d3bb455"
+  },
+  "recipe": "Augmented",
+  "registration": "a74ff6047166de859b42d365c8ea50f351a9e7b15d8712b3d0845d0d1c1cd0d9",
+  "seed": 20261213,
+  "totals": {
+    "answer_tokens": 1009976,
+    "padded_tokens": 25214052,
+    "prompt_tokens": 23525918,
+    "seconds": 23622.294545284938
+  },
+  "updates": 8058,
+  "weights": {
+    "adapter/README.md": "761b637773c4dbf37c20857935f0b16da9f20b2c5f796c81880ca4f96445929d",
+    "adapter/adapter_config.json": "86fa560de2c2763819d9ffcb545baad37a530f03f5859ac016e99eb42df4a93d",
+    "adapter/adapter_model.safetensors": "63819349fafec1ea23c243d7b9da9b3286963ab4c140a6533fd063dcecf06f28",
+    "extra.pt": "a29d253578cf2452463d6f9c75950ead6b58dbe7180639f31c7ef50dcc754463"
+  }
+}

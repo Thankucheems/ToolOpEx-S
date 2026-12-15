@@ -1,0 +1,31 @@
+{
+  "files": {
+    "private\\pack01.jsonl": "0c8e30b1dad75f1afc559209093bf29c51deb993a6a307cf792ff882065af493",
+    "private\\pack02.jsonl": "82df63cca85744d77376551a3f0526d0bc58084ec785c2f01aa8d26e8f499749",
+    "private\\pack03.jsonl": "f8730f43b4a0e9665812c7073a6d3112f56ed0927805d64d5e2e497b53d3405d",
+    "private\\pack04.jsonl": "e4223c0d8ea3a651e85d88e478e5308a1e46479885f7f2f7e8b2d7e377285d24",
+    "private\\pack05.jsonl": "f76f78bc2a5282cd95e68d2d7b330ac539499c7a9f8633a54e1d9868679cedcf",
+    "private\\pack06.jsonl": "b42b9be8c85ba32f78785eec762f82dce4b8e794e688b3aaa76bae4b21e1d299",
+    "private\\pack07.jsonl": "775984ad3678e6e6eaaed246b4acf8db1fb85506c5f0e9ad0a2e06551fdafa05",
+    "private\\pack08.jsonl": "dfdc919a9ab9ce67edb31900f67e05cab8344303b2f729df9c29ee474727265b",
+    "private\\pack09.jsonl": "ce646aa8b3b35c57b66115c8c6912ba4e84223fa7196f7cda04abc224f343bda",
+    "private\\pack10.jsonl": "a945bd251881176f317f9c3632f9f44f99d9f42358fce974efc2464c35b6c1e9",
+    "writing\\pack01.jsonl": "2c34037aca41e34bda42f376f3701a493d498d3321248b0720566c8b752a9cd0",
+    "writing\\pack02.jsonl": "ac40955fdbfdf7744ca6fd905b94a4a0b47b7347cfc9a05a8973710aec785069",
+    "writing\\pack03.jsonl": "d6ae3398fbdc98b77c4034ad8cc5cafc0ee3c20128333c34703e1f0edd44c0ae",
+    "writing\\pack04.jsonl": "874580a17c34920f7d5580b2601a03c46cf1cc7599c3fa7ea70139065aef0ba2",
+    "writing\\pack05.jsonl": "69674c8a1e90f73fb2b75c2701055c2bd0872a7b74c0a4d3e5d98786fc2531bb",
+    "writing\\pack06.jsonl": "a56822ba5cd63576673b9b50f5270bb06c8bddb29e7f03895c7c963d623e78a3",
+    "writing\\pack07.jsonl": "efe0946f185a3990766f435ca7e5c3af6776b4c99ef62f15da64daf98645a9b5",
+    "writing\\pack08.jsonl": "25997309717181b7d81a360975b34274bda1c4082e29aa30e4f59682e804014a",
+    "writing\\pack09.jsonl": "da854c8f855da52dd3489d18e4e7828d2e0eea9a5d6a7ea5375556f169ff0c1c",
+    "writing\\pack10.jsonl": "eb49ec12eb98927c0e16a0ddfd393cc8f1211c70b684045ce88830296e2844c4"
+  },
+  "groups": 340,
+  "rows": {
+    "D2": 160,
+    "D3_pairs": 120,
+    "D4": 120
+  },
+  "seed": 20261213
+}

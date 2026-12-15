@@ -1,0 +1,27 @@
+7	At a rate of {pct}%, the numeric entry should represent the rate [[as a fraction of one|as a number of points out of 100]].
+8	There is a rate of {pct}% on this order. For the numeric entry, represent it [[as a fraction of one|as a number of points out of 100]].
+9	For the contact on the {job}, I would like email notification switched [[on|off]].
+10	Regarding this {job}, set the contact’s email notification to [[on|off]].
+11	For our {left}, the name is {a}. for our {right}, it is {b}. The contact should be the [[{left}|{right}]]’s exact name.
+13	Using {x} as the first measurement and {y} as the second, enter the signed change [[second minus first|first minus second]] in the numeric entry.
+14	In the numeric entry, record the signed change [[second minus first|first minus second]], based on a first measurement of {x} and a second measurement of {y}.
+17	The reference should be "{tag}" exactly. Although I suggested {a} as contact, please [[enter that contact name|leave the existing contact unchanged]].
+18	I suggest {a} for the contact. Please [[enter that contact name|leave the existing contact unchanged]] and copy "{tag}" as the reference.
+19	The identifier "{old}" is no longer current. Save "{tag}" as the reference exactly as written.
+21	For this order the requested count is {x}. {y} refers to a different job. Set the numeric entry to this order’s count.
+25	For the {job}, restrict who can read it to the owner alone.
+33	At {x} each, the {y} units have a total cost that should go in the numeric entry.
+34	The order is for {y} units, each costing {x}. Enter their total cost as the numeric entry.
+35	In the numeric entry, record the length in meters of the {measure}, which measures {x} cm.
+36	Our {measure} measures {x} cm. I need its length expressed in meters in the numeric entry.
+37	A minimum charge of {y} applies to the {x} fee. Enter the larger amount as the final charge in the numeric entry.
+39	For the reference, take "{tag}" first and "{old}" second. Join them with one "{sep}" and no spaces.
+41	The printed caption should contain the fee of {x} as a bare number formatted to exactly two decimal places.
+43	The first itemized charge should be "{tag}" at the sum of {x} and {y}. The second should be "{old}" at {z} unchanged.
+45	Please make the contact the {casing} full name of our {left}. The {left} is {a}, and the {right} is {b}.
+46	For our order, {b} is the {right}, while {a} is the {left}. Set the contact to the {left}’s full name using {casing}.
+47	The printed caption needs a bare number with exactly two decimal places representing the combined charges of {x} and {y}.
+5	The date is "{when}" and it can be converted to {fmt}. Please put the [[converted|original]] text in the date field.
+6	Could you enter the [[converted|original]] text for "{when}" in the date field? Conversion to {fmt} is available.
+51	The intended audience is {intent}, and the supplied alternative access code is "{word}". For the printed caption, use [[the read access code generated for that intent|the supplied alternative access code]] followed by a slash and "{tag}", with no spaces.
+52	The access intent is {intent}, and "{word}" is the supplied alternative code. Make the printed caption [[the read access code generated for that intent|the supplied alternative access code]] followed by a slash and "{tag}", without spaces.

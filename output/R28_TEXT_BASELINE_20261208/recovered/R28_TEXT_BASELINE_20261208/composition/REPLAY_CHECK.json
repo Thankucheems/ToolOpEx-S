@@ -1,0 +1,42 @@
+[
+  {
+    "query_id": "composition_v1_add_add_0",
+    "field": "result_a76b69cf",
+    "exact_text": true
+  },
+  {
+    "query_id": "composition_v1_add_add_0",
+    "field": "result_8d53a4bc",
+    "exact_text": true
+  },
+  {
+    "query_id": "composition_v1_add_add_1",
+    "field": "result_8d53a4bc",
+    "exact_text": true
+  },
+  {
+    "query_id": "composition_v1_add_add_1",
+    "field": "result_4f2fa835",
+    "exact_text": true
+  },
+  {
+    "query_id": "composition_v1_add_add_2",
+    "field": "result_4f2fa835",
+    "exact_text": true
+  },
+  {
+    "query_id": "composition_v1_add_add_2",
+    "field": "result_a99789f4",
+    "exact_text": true
+  },
+  {
+    "query_id": "composition_v1_add_add_3",
+    "field": "result_a99789f4",
+    "exact_text": true
+  },
+  {
+    "query_id": "composition_v1_add_add_3",
+    "field": "result_a76b69cf",
+    "exact_text": true
+  }
+]

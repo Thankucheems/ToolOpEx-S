@@ -1,0 +1,23 @@
+{
+  "checkpoint": {
+    "contract": "4ce318162ec1c871e920a25502483609e6a2f0b3fe8773df6db6a165ed95969d",
+    "log_bytes": 4643034,
+    "log_sha": "0fd5b809e7d260183e302f4fb759cbe6553ca63d089be9ff8f9ecf5da646b9f3",
+    "sha256": "190747fc8502cb408b634da646d9a8f8c376fb70f8b71c5bb4e43dd733abf817",
+    "slot": "slot_0.pt",
+    "step": 8058
+  },
+  "final": "a8140e40e90f995026b02296fc46483f37c76beca146b371b8d8e4a4d5df41da",
+  "peak": {
+    "allocated": 17902.36279296875,
+    "reserved": 23496.0
+  },
+  "seconds": 33395.68644295912,
+  "step": 8058,
+  "weights": {
+    "adapter/README.md": "761b637773c4dbf37c20857935f0b16da9f20b2c5f796c81880ca4f96445929d",
+    "adapter/adapter_config.json": "86fa560de2c2763819d9ffcb545baad37a530f03f5859ac016e99eb42df4a93d",
+    "adapter/adapter_model.safetensors": "f12e066cf9ce7f19911539b7c002a06dd63f896de52c86e0c8055cea77f8886d",
+    "extra.pt": "5d328909759a5e0709c91086cac483a94fda1098b79288072715a87c81925c99"
+  }
+}

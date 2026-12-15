@@ -1,0 +1,775 @@
+{
+  "bfcl": {
+    "natural/CALIB": {
+      "counts": {},
+      "ids": []
+    },
+    "natural/TRAIN": {
+      "counts": {
+        "request": 2
+      },
+      "ids": [
+        {
+          "id": "simple_python_9",
+          "match": [
+            "request"
+          ]
+        },
+        {
+          "id": "simple_python_310",
+          "match": [
+            "request"
+          ]
+        }
+      ]
+    },
+    "synthetic/TRAIN": {
+      "counts": {},
+      "ids": []
+    }
+  },
+  "native_dev": {
+    "natural/CALIB": {
+      "counts": {
+        "request": 1
+      },
+      "ids": [
+        {
+          "id": "apigen:55208",
+          "match": [
+            "request"
+          ]
+        }
+      ]
+    },
+    "natural/TRAIN": {
+      "counts": {
+        "anonymous": 44,
+        "params": 87,
+        "request": 5
+      },
+      "ids": [
+        {
+          "id": "apigen:10006",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:10048",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:10356",
+          "match": [
+            "anonymous",
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:10369",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:10538",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:10918",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:1202",
+          "match": [
+            "anonymous",
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:12668",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:1273",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:12949",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:13205",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:13395",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:13727",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:13948",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:14446",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:14627",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:15763",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:15817",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:15948",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:1616",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:16395",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:17126",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:17427",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:19305",
+          "match": [
+            "request"
+          ]
+        },
+        {
+          "id": "apigen:19800",
+          "match": [
+            "anonymous",
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:20105",
+          "match": [
+            "anonymous",
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:20750",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:21151",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:21805",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:22757",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:24648",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:24865",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:25160",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:25585",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:25725",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:25938",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:269",
+          "match": [
+            "anonymous",
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:27367",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:27763",
+          "match": [
+            "anonymous",
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:28258",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:28885",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:29777",
+          "match": [
+            "anonymous",
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:30186",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:31286",
+          "match": [
+            "anonymous",
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:32851",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:32995",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:33390",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:33437",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:33803",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:33852",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:34393",
+          "match": [
+            "request"
+          ]
+        },
+        {
+          "id": "apigen:34407",
+          "match": [
+            "anonymous",
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:3454",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:34813",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:3510",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:35152",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:35237",
+          "match": [
+            "request"
+          ]
+        },
+        {
+          "id": "apigen:36094",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:3650",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:3669",
+          "match": [
+            "anonymous",
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:36770",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:39722",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:3995",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:40705",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:40921",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:41137",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:41657",
+          "match": [
+            "anonymous",
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:42192",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:42517",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:42944",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:43095",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:43152",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:43806",
+          "match": [
+            "anonymous",
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:43929",
+          "match": [
+            "anonymous",
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:43947",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:44098",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:44983",
+          "match": [
+            "request"
+          ]
+        },
+        {
+          "id": "apigen:45504",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:45651",
+          "match": [
+            "anonymous",
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:45672",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:46173",
+          "match": [
+            "anonymous",
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:46249",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:47432",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:47445",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:47634",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:48824",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:50181",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:50832",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:51025",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:51362",
+          "match": [
+            "anonymous",
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:5145",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:51673",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:5218",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:52427",
+          "match": [
+            "request"
+          ]
+        },
+        {
+          "id": "apigen:52683",
+          "match": [
+            "anonymous",
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:52688",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:53874",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:53932",
+          "match": [
+            "anonymous"
+          ]
+        },
+        {
+          "id": "apigen:54335",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:55122",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:55714",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:57319",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:57619",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:58611",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:58974",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:59421",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:59578",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:59601",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:5962",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:6141",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:6228",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:6772",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:8301",
+          "match": [
+            "anonymous",
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:8449",
+          "match": [
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:9477",
+          "match": [
+            "anonymous",
+            "params"
+          ]
+        },
+        {
+          "id": "apigen:9818",
+          "match": [
+            "anonymous",
+            "params"
+          ]
+        }
+      ]
+    },
+    "synthetic/TRAIN": {
+      "counts": {},
+      "ids": []
+    }
+  }
+}

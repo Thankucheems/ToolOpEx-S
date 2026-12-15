@@ -1,0 +1,11 @@
+{
+  "examples": "22d0c830ed57f5162ee53f5e7e49e1001d069cf760402ed525f006cfb61c35bf",
+  "issues": {
+    "schema_conflict": 60,
+    "warnings": 1272
+  },
+  "max_answer": 169,
+  "max_prompt": 884,
+  "rows": 4140,
+  "source": "4cfba35206875a1bb9b5896c9d4d0b755d3b3b1050d4edac9f3da26ff8a097d0"
+}

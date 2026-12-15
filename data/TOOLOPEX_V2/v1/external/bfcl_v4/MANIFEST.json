@@ -1,0 +1,47 @@
+{
+  "categories": {
+    "live_simple": {
+      "counts": {
+        "array_enum_description_only": 1,
+        "excluded": 11,
+        "included": 247,
+        "original": 258,
+        "with_warnings": 44
+      },
+      "max_prompt": 815,
+      "warnings": {
+        "invalid default": 83,
+        "unknown type": 2
+      }
+    },
+    "simple_python": {
+      "counts": {
+        "included": 400,
+        "original": 400,
+        "request_overlap": 2,
+        "with_warnings": 10
+      },
+      "max_prompt": 388,
+      "warnings": {
+        "invalid default": 5,
+        "unknown type": 3,
+        "unsupported keyword": 4
+      }
+    }
+  },
+  "checker_tests": 6,
+  "excluded": "c126420a29894014155044db09ff3c6d542de176dac24e60470b80ad541b99e4",
+  "files": {
+    "bfcl_eval/data/BFCL_v4_live_simple.json": "1af2ac87dca47556db7b7e37e51e28b459a38b594e3c7b3c792b4903598ca0c4",
+    "bfcl_eval/data/BFCL_v4_simple_python.json": "82dd63ba502eb2520c6b5d1d9a5c4b590e03ff261565175561f6228a367d1991",
+    "bfcl_eval/data/possible_answer/BFCL_v4_live_simple.json": "fec9cfa9744a936f9126981e85a2023da1e63e273eafebc81923a1162fad70ce",
+    "bfcl_eval/data/possible_answer/BFCL_v4_simple_python.json": "90cd5bc653690ee8e459b5b3f3fc9458606f7f3fcbf795bb51b7dc581f8c86dc",
+    "bfcl_eval/eval_checker/ast_eval/ast_checker.py": "2aae7a68461a8f76c0be3894c8901b66b56967a1989d3ab066051e3fb97f1538"
+  },
+  "inputs": "060c18343ae04d3f9634213541e444d3366f9fa8f802b711a2d3acd3f0032616",
+  "script": "7b775c08a9447631c824ce5931890727087e253764484329ed705c25b9d2c5e5",
+  "source": "https://pypi.org/project/bfcl-eval/2026.3.23/",
+  "task": "one supplied Python function. Generate arguments only. Original name reattached once. Official AST checker on complete objects. Capped or invalid output is wrong. No leaderboard claim.",
+  "version": "2026.3.23",
+  "wheel": "3bb6dfa5f0c68ad403c9ec50b00db2bb3b4cc9b38ab1ff33f48fe30d853d3a0a"
+}

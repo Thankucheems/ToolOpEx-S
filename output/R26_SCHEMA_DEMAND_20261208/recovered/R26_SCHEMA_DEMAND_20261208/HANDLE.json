@@ -1,0 +1,9 @@
+{
+  "run_id": "R26_SCHEMA_DEMAND_20261208",
+  "pid": 2851777,
+  "start_ticks": "250654282",
+  "uid": 1007,
+  "gpus": [
+    "1"
+  ]
+}

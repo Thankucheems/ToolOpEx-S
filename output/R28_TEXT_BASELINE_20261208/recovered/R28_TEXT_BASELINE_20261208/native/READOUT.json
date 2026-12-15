@@ -1,0 +1,70 @@
+{
+  "counts": {
+    "predicted/generic_shared": {
+      "n": 64,
+      "correct": 47,
+      "valid": 64,
+      "caps": 0,
+      "input_tokens": 32185,
+      "output_tokens": 1309
+    },
+    "predicted/generic_none": {
+      "n": 64,
+      "correct": 47,
+      "valid": 64,
+      "caps": 0,
+      "input_tokens": 32058,
+      "output_tokens": 1309
+    },
+    "predicted/typed_shared": {
+      "n": 64,
+      "correct": 40,
+      "valid": 64,
+      "caps": 0,
+      "input_tokens": 30740,
+      "output_tokens": 1273
+    },
+    "predicted/typed_none": {
+      "n": 64,
+      "correct": 42,
+      "valid": 64,
+      "caps": 0,
+      "input_tokens": 30613,
+      "output_tokens": 1295
+    },
+    "oracle/generic_shared": {
+      "n": 64,
+      "correct": 51,
+      "valid": 64,
+      "caps": 0,
+      "input_tokens": 33563,
+      "output_tokens": 1346
+    },
+    "oracle/generic_none": {
+      "n": 64,
+      "correct": 51,
+      "valid": 64,
+      "caps": 0,
+      "input_tokens": 33431,
+      "output_tokens": 1346
+    },
+    "oracle/typed_shared": {
+      "n": 64,
+      "correct": 42,
+      "valid": 63,
+      "caps": 0,
+      "input_tokens": 32086,
+      "output_tokens": 1318
+    },
+    "oracle/typed_none": {
+      "n": 64,
+      "correct": 44,
+      "valid": 63,
+      "caps": 0,
+      "input_tokens": 31954,
+      "output_tokens": 1342
+    }
+  },
+  "seconds": 144.63518492365256,
+  "peak_reserved_gib": 6.47265625
+}

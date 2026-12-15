@@ -1,0 +1,985 @@
+{
+  "input": "blind/a/batch*.jsonl",
+  "batches": 117,
+  "requests": 5347,
+  "leaves": 7046,
+  "sample_rule": "First max(5, ceil(0.1 * row count)) per file, in source order.",
+  "sample_ids": {
+    "batch000.jsonl": [
+      "fef2e494430bc373334281cd",
+      "b4a31f5a929431a5e5248733",
+      "89eb71d9dfc358f526bc6cfc",
+      "5f93787f5bd8750833f428ec",
+      "80e632b695c136b1ae45ec95"
+    ],
+    "batch003.jsonl": [
+      "d51211d6491da4b8fb57c347",
+      "179e13ae40187d1d7a84df0b",
+      "d69cf16c1897909190c864a6",
+      "c6e898c0a69410ffee70c68e",
+      "425103748425da3b338314e8",
+      "6449bdcc39b048205f748589"
+    ],
+    "batch006.jsonl": [
+      "9d97b18f6c7dcd973ee11856",
+      "9ef9e01c89d4b82d381240f0",
+      "f6e9972553c2cb4a6e8dc925",
+      "52fdc3946c83131be845d8eb",
+      "a170663fb427dca37bc9fa54"
+    ],
+    "batch009.jsonl": [
+      "5e77060d728ae2f8de95df76",
+      "58d8342d7462af8ace64b7e6",
+      "b2ae0eea4efe44b5e03437b8",
+      "92c4cb10727dc69e93cf8fcc",
+      "f1878f04d4e7fe14664baac8"
+    ],
+    "batch012.jsonl": [
+      "d178bdc903a82599590b66c8",
+      "609a1ddf0a906f885a5d3b7c",
+      "0c8aff1d521c9679c26bdbed",
+      "735b188e067bb932ca406c2b",
+      "2c036b46268d9a1a1644f4fc"
+    ],
+    "batch015.jsonl": [
+      "4d73a62313ec7919eaeac7ce",
+      "68602d49856cdd71a36505b6",
+      "ce9b6efde53964fe7e00696c",
+      "858f031bb671e880f393742b",
+      "31d9e358dd7514d14d0d7f8a"
+    ],
+    "batch018.jsonl": [
+      "c68d8ca85274f03c953166c7",
+      "90142c1384c6c775319bf959",
+      "2670ca536e177c6e4d11e83d",
+      "58f5ef2b8860bd59b90e5b9b",
+      "9307b25410e0037a4f9a91ae"
+    ],
+    "batch021.jsonl": [
+      "6f1800fd807097f655f2f23c",
+      "ed8da1d4aec4e2a3b791b6d6",
+      "cdd4ec3bba783a0831da8b12",
+      "5244127e192cee0eea950eec",
+      "5dcabf73cb18e59cf0d8c9ab"
+    ],
+    "batch024.jsonl": [
+      "88d9bc3428577209f112b2f3",
+      "04f29d294012612f5aa767dc",
+      "440ae8b8ff5fb6402fbae37d",
+      "f369df372f0feb6cc42bacd0",
+      "424a4fb7b6404acc3e8462cf"
+    ],
+    "batch027.jsonl": [
+      "d9b30b90e5b584ac72a59750",
+      "e65dde95a64dc41bb1903f59",
+      "2dac05aafa35907c3daf7607",
+      "72a045ac46c63e3e072ab90e",
+      "8d3849e78f29ffab55d1001c"
+    ],
+    "batch030.jsonl": [
+      "b4daa10e0dc2de77be64fd71",
+      "d69a7199062618a6c27ae41c",
+      "7917ef610abd59cda8907cae",
+      "0f090ee8860d351d88dfabe9",
+      "ea2b95f3a89d28fd306624eb"
+    ],
+    "batch033.jsonl": [
+      "b7d88d17f62f409d4b62fd69",
+      "e2a760703cf99ee9175414c1",
+      "c0b05b92cc1b66d3a734632f",
+      "e8994ca3f57969eb437865c5",
+      "4516d03af67c0fc6390010bf"
+    ],
+    "batch036.jsonl": [
+      "870f5f56633c93856be00afd",
+      "8c179fff1a3e4c02487c9959",
+      "a63c5b7ff412adacb11dfeb9",
+      "c6bc19615d2f12c68ac28cd1",
+      "4296fafd6ecc0be9edadc30e"
+    ],
+    "batch039.jsonl": [
+      "6443837b11b790fa1313fa6e",
+      "432907bd37b2887ecdd398af",
+      "4f7b788cee2ea4e19536a492",
+      "3b59860cf4b13562d32d00dd",
+      "4fdb838e719b1701d7cfb98c"
+    ],
+    "batch042.jsonl": [
+      "7369a013902461cf918f5d45",
+      "a8fe26781f62a6a62143e839",
+      "56676ebd473e7aa50c293c6d",
+      "29c6bbbbf8cf19d6340a664e",
+      "8b4c4897932d75225287e5d7"
+    ],
+    "batch045.jsonl": [
+      "dcd9157b94e5467d6dbf33a1",
+      "d30f1ad1036973e7ee75f79c",
+      "3656a25a6494fcdfd08fe212",
+      "8c6f8453e10dd58b9793c29f",
+      "15c13d080a0f94d81fa5ab1b"
+    ],
+    "batch048.jsonl": [
+      "489288d410939855cc06a624",
+      "097334c320677bbe065d69fd",
+      "44104df1241ccedca3283ccf",
+      "ddfb65c9f216e03d73f8be97",
+      "6abbae363d856940806d002a"
+    ],
+    "batch051.jsonl": [
+      "9ca8cb9eea24054a48e5d681",
+      "521b03dcc47e1e701cfed610",
+      "8b3349397f78599bb8d6ec29",
+      "237e5dae57eb22d0d5352baf",
+      "65e8662f423a6bd9547e5f49"
+    ],
+    "batch054.jsonl": [
+      "84cfcaf8c9bf69e5546c72c9",
+      "39a49a79d8ed94997e2455b0",
+      "bb75610d87c7502eb58264a4",
+      "7acbe5d078c81e7cd54f42b8",
+      "e23d344941a9c4840b8f50dd"
+    ],
+    "batch057.jsonl": [
+      "9dc57cfb420862691d371b4b",
+      "d5a14b722f1cbe897a5bf372",
+      "b995231236f9595a0f0fd175",
+      "e59d6d658dc25cfea5bd77d7",
+      "813ae626c5bcb15b83d9aede"
+    ],
+    "batch060.jsonl": [
+      "651c194f7bab21aca3ecfaa7",
+      "cb5bd24d4f2861726ec892bb",
+      "0c6c86983bfd58e9b3dad70d",
+      "29b0fea4b28b73dd04e9a544",
+      "ff9507bb744fe8e9a362ce41"
+    ],
+    "batch063.jsonl": [
+      "4ca34a34b5c6b81a0c855710",
+      "97e13b00fb5abd6cb8403b45",
+      "7f99511fcb418c21b23d95d0",
+      "25cefe0643f9a4f4b36be508",
+      "5886d123307db4abc431b14a"
+    ],
+    "batch066.jsonl": [
+      "7f9a72019f21af533bfc6492",
+      "cc06ef62b9a39a7e086e6a21",
+      "44c2abaa40b500e2c5d1a667",
+      "53f557bd461c9201835e50f3",
+      "57923df4569d32b6376e7bec"
+    ],
+    "batch069.jsonl": [
+      "52e30d7c8992961f0f3acf7a",
+      "c9561b6cb59c8158330d941c",
+      "e4cd30963f8982c070c6976a",
+      "8a39f228b034f6bbba8daf5f",
+      "a92bde68127089e8870de2d0"
+    ],
+    "batch072.jsonl": [
+      "ed94650601ffc0209bdc4cca",
+      "a2d49f6af52c76d2ea1975b0",
+      "84524d60a789a3f04e789d0a",
+      "cef53f0ab5b6e542ea27d77f",
+      "06cb9cd001dee06a1d6634b7"
+    ],
+    "batch075.jsonl": [
+      "6a621ae410013868f8992063",
+      "ad5371e4abeb0ee63d10913d",
+      "9af27ba648579da3c15d91fd",
+      "69de822c3839c1f493f49f05",
+      "f235ed1a2affc0b591870fb4"
+    ],
+    "batch078.jsonl": [
+      "59c8309908d5a2fc5b18dee2",
+      "9c06a16c58f6493344bf99af",
+      "8b86b3bbe3cd41ae4d4d5b39",
+      "a6b800c9e37baa3e379ff6a9",
+      "8a8a7baa75ff92e30300f257"
+    ],
+    "batch081.jsonl": [
+      "a80e1488ac63a333860f30c6",
+      "2bbb8a76e82b2ccf455db4ed",
+      "8ae59cbc785605653131db21",
+      "101bc68b593364cbbea70831",
+      "e7b211285ac821136b11a076"
+    ],
+    "batch084.jsonl": [
+      "b40d47b4abd168bd471e8c19",
+      "10d8e9f19157af21ca23cdc1",
+      "ee5e32ee5614d6a00affe3cc",
+      "a87f86187296b495daecd794",
+      "139fd46a2367df1b70b5ec24"
+    ],
+    "batch087.jsonl": [
+      "74b8793e86d954e1f7c472e5",
+      "174c71eb55bfbbe463dc27fc",
+      "a747880ee7ddbe6f20353c4d",
+      "79fa3b900ef9cfed3c3a1673",
+      "fdc9b91fe96f927340f4c6f0"
+    ],
+    "batch090.jsonl": [
+      "75b25fd7b15b7812501f48cb",
+      "61d9d6c1f90f2d41b529086b",
+      "a40dd03c0fffc599951b117b",
+      "0bd207de4202e9604faad4d0",
+      "ab726509e3b59d09b660e82d"
+    ],
+    "batch093.jsonl": [
+      "6358fb6c5c4a7f4b5d17a613",
+      "5e40aad9ebbe635d86045e90",
+      "dade5e3182ae95ef476b11da",
+      "31fb3e1e2e0d2399a8ff8a8c",
+      "7c06e450350ed4b0b76a69cd"
+    ],
+    "batch096.jsonl": [
+      "8b17fb4b2174a04f5179f18c",
+      "abbc77d657b79af092068a7d",
+      "c0f24331a694239bd9c99277",
+      "74aa2ecb2875e290689ab7e8",
+      "b4897d07d3f77f78647bbb8a"
+    ],
+    "batch099.jsonl": [
+      "89fa0e38d185c1ce73696229",
+      "96f58597653098f92414e8bb",
+      "7975746a383a804666a00981",
+      "78a30314904e8dcf47e0f6ca",
+      "da171a4fd0de25f8b0ae3fa7"
+    ],
+    "batch102.jsonl": [
+      "cd4c6e1c4a7952e6b1801665",
+      "11e14cb6995a48ff42a83914",
+      "6ab65a9c07a90a216b5969b5",
+      "4cf8f79e664a658c97407cf1",
+      "dcd2f158ed4be4dbd61b84cf"
+    ],
+    "batch105.jsonl": [
+      "83b6d4aeaa8c995c56d22f15",
+      "12dd2dfb4416a040058a76e4",
+      "1b6247560a0bbb4998bc67a3",
+      "6036ebeec256857a4acc75e1",
+      "23de013b1c3f6bb369f3b3a1",
+      "834878ac339ab055edb05875"
+    ],
+    "batch108.jsonl": [
+      "0a910b0887c2b04512966668",
+      "829425c72667108e085470da",
+      "705d49dea58d2128b254d6f8",
+      "2656797a06724235624be92b",
+      "7be8430635125e255c587541"
+    ],
+    "batch111.jsonl": [
+      "93ca401d1b870a0005b4b85e",
+      "ae240e253bb8019c444cc2e5",
+      "56f54a927a228e6edcda0704",
+      "0e5fd4947da48d02e80317ce",
+      "4b820ab26b8866e08ae20dd8"
+    ],
+    "batch114.jsonl": [
+      "1a45c079ef40321bbaed3d2c",
+      "5b156e53a351041dfd36ae24",
+      "b392b055cb5987402d791431",
+      "6868a99d81f1bbff12d78b59",
+      "4211ba4f7529cb260187a70e"
+    ],
+    "batch117.jsonl": [
+      "39fb697bd31e371e05c55f6b",
+      "22a26179554a4538aaa5551a",
+      "e74b758f20d4b2a529078567",
+      "a3eee1cbfa28c7c54cb17bdd",
+      "f72c98955d754ab57c47843c"
+    ],
+    "batch120.jsonl": [
+      "aa24d3d0da32851816b4b35e",
+      "cfdd862f5a877f9fe4c49379",
+      "f2666ea2097819bde6c015d2",
+      "997efc1924befc70005186fb",
+      "9790471fcbd1b9b205b1f970"
+    ],
+    "batch123.jsonl": [
+      "1ded82692141c767192b8648",
+      "5667fb8813b2a387d29ae157",
+      "7a46913a78860f10ade8ca3b",
+      "83d33aec793faa7afef8613d",
+      "4f6dcb35283a21eb8ffa5087"
+    ],
+    "batch126.jsonl": [
+      "a1e7150c408b1a485d829549",
+      "bf7a2e5f791f355bea76e995",
+      "708c2303877cfc18ae31b899",
+      "96f3d44aedf5522b863f9b3e",
+      "490099397c1f2c75e5c9f13a"
+    ],
+    "batch129.jsonl": [
+      "e3eea3fc7ad4e70a8ace333d",
+      "60cc3355a33c508fd32be429",
+      "6a82629e1780315c8a2450d0",
+      "4d7fde534de71728e685f59d",
+      "1fdbb4c4818dd2cc8b3e3fda"
+    ],
+    "batch132.jsonl": [
+      "5ba270ac6f8180153a13fd6d",
+      "d9f6445fc01e69c4d7bc1633",
+      "aebb026059da09b0a0c120fb",
+      "5c32c3cdec225145c18c4789",
+      "aa477099a0482ae193066f5b"
+    ],
+    "batch135.jsonl": [
+      "626b5b7f6262435d0bbbadff",
+      "2237d2ae25bac537950d0891",
+      "e89bb84aa18b01d684c4b5ac",
+      "120d5f3631e3a39e5c343c34",
+      "96cf5722fad88c97f79119eb"
+    ],
+    "batch138.jsonl": [
+      "e22934a31025dc59009f120a",
+      "1ec0660a255ea753c7da045c",
+      "c884a419e5c9d8de75a0cd9a",
+      "d89cab5217693728cbc104da",
+      "4daaf2ed9b70702075d3f6ff"
+    ],
+    "batch141.jsonl": [
+      "7f464fb78b86cd696c507989",
+      "825df240ee51ae11c41c4596",
+      "48f8fffc658602aa59571d6d",
+      "03537789f332bf68a9a83325",
+      "687df19b0c12a7dcf742900d"
+    ],
+    "batch144.jsonl": [
+      "1497cdb17cc85e5bdb871fc3",
+      "32e417d05cffdabfc494f1c7",
+      "9d32b3a3184789601f9d9f77",
+      "b3efe9ff6088ec930e32007f",
+      "4cb5cde6b54a3d6a7c93cdd3"
+    ],
+    "batch147.jsonl": [
+      "b22e4c424320ad70fc9eda45",
+      "6c5ae7d6b12ca36d69a1723b",
+      "16f85b35e75ed8faf149151f",
+      "743bf5930a9b5fd1aec1cd95",
+      "fc112f0f1144bff56373ffa6"
+    ],
+    "batch150.jsonl": [
+      "54fb6e33623222403a0e0cdc",
+      "c5303e28033611c6b7eb62bf",
+      "188e60a4f12c9ae63254d07a",
+      "540966aa412f7f555ff6f441",
+      "32eb95ad27b3784619db9d55"
+    ],
+    "batch153.jsonl": [
+      "52eb016e9cdea2ddc3c40e89",
+      "b43e11eecd84fdbcd1b99097",
+      "fbc40428bfa7739a1fdea482",
+      "d42db6c4a04664f77cc80542",
+      "e03e87c57f893be9a1b691a1"
+    ],
+    "batch156.jsonl": [
+      "0ff2aeafa29b90928e097da0",
+      "d6b9e143dd785f96fd411982",
+      "93b6d45e5cf470d83779bc23",
+      "f36a4ac4a13a8aca172bb583",
+      "2b20486984a41608e81f8833"
+    ],
+    "batch159.jsonl": [
+      "9b9c50673f9ce10021da4d73",
+      "bb06cbc5e494957c6604447e",
+      "4037b5de827deff8bf41185d",
+      "532edaab7ed2a97192217136",
+      "1d9174278e2d7132f0a37103"
+    ],
+    "batch162.jsonl": [
+      "22b03b2b34cea7585e24c7c0",
+      "0334ea4a24ebcb33522382cb",
+      "4f4df36df5ac997ec17c6ecb",
+      "359db74c3fb8471a67a00477",
+      "7e71c438c6c3b64df0cb7239"
+    ],
+    "batch165.jsonl": [
+      "c9560f846d73ffc17fa737eb",
+      "e244fd801ae39d0919529df7",
+      "a9c99e22cd5ad63631e5fc90",
+      "3d5e1918376937213724c232",
+      "537dfd6af303e09fd4ab88c7"
+    ],
+    "batch168.jsonl": [
+      "378767c7dbbd22ed775efea9",
+      "c2057624f0e206a0f99be7f4",
+      "527776772ad93f3ea01bd0f0",
+      "fb73276f1352581ed35f39f0",
+      "8bc23b2a9f2ec52b0623f086"
+    ],
+    "batch171.jsonl": [
+      "90ebbb4d37a54203b8eb248d",
+      "1ee2fb3ee8bf546c15255208",
+      "069dc4e082c8e861be78184d",
+      "69e62283004bbda01e85d988",
+      "fd72fe7b7a018c1e983ae02f"
+    ],
+    "batch174.jsonl": [
+      "f7695431fd99541ef986d428",
+      "180bc2870417ee57dec76e75",
+      "41b5f63be74c2c13a53709ee",
+      "25b6f5aabeca50370e419460",
+      "e47af804413439304e230bf1"
+    ],
+    "batch177.jsonl": [
+      "43455a7206a11210f38f4e8d",
+      "d6f6109051b2b1ea5339bb01",
+      "9f7df0ffe045c6845b242c4a",
+      "6143839c79e07bc0176fed00",
+      "ab8cb8c467ae8fbd41cb732a"
+    ],
+    "batch180.jsonl": [
+      "1a2e366eaa7a1f90ee293112",
+      "19d735a95a71ba55941b8ada",
+      "c081d57ae09c92a249effc8e",
+      "35147f668b9e47c76e5b99f7",
+      "4a2b76c028431e84087024c6"
+    ],
+    "batch183.jsonl": [
+      "20b241aaa5ca70282fe02689",
+      "b367899e1fedaddd500a8237",
+      "59b8cd7a30a756652bb70ce6",
+      "e00c26bbbaca692c6c08464a",
+      "9d0a58ae15cc22aa74df6e92"
+    ],
+    "batch186.jsonl": [
+      "5488f7b12216eea0c9a4daca",
+      "05525edf2d56c24683413e4f",
+      "a7393f08671ff08ba81da77c",
+      "45879d1854029b65d11b03a7",
+      "a22b018aa254444161d89bb1"
+    ],
+    "batch189.jsonl": [
+      "7074324f27c4cae9ce0614dc",
+      "c49d5b1dc935a7003c2c9448",
+      "1b38fa312a354b0370f47bf4",
+      "8bedcc0c8ae2ba5a5fca7a89",
+      "dea45ae268f4dcc4da54a95c"
+    ],
+    "batch192.jsonl": [
+      "8412e116edd4f6f11018cf16",
+      "41b0ff953be3bc0bd3efd426",
+      "3f620654ab6e231d952a3395",
+      "4ca20b5c8961e95882c15b51",
+      "afb61b1353d24944c22532e9"
+    ],
+    "batch195.jsonl": [
+      "9d6ebd62f04a6add754e7013",
+      "9b9fec93b3b5fb7081384e2a",
+      "ec4f0483654fb9faec081dc4",
+      "bce893c2ffcea0b99a791b01",
+      "f9a52cecfe802c4fdc11f974"
+    ],
+    "batch198.jsonl": [
+      "96cb823c6d484fd10a1d6c8f",
+      "a309305a7e8b2cdcd0905687",
+      "99cd7b0509cc226de5b5c962",
+      "e38e89faea667dd90f8d4337",
+      "a30bf4127c426b4cda99815b"
+    ],
+    "batch201.jsonl": [
+      "c0668d96f8562693f72edfc8",
+      "fe85c65e4e1554873580410e",
+      "e01dbfb36301d2c739da3233",
+      "4fd22e431f75ccd023f95ad4",
+      "d6d2d7e8898b7f238048ffec"
+    ],
+    "batch204.jsonl": [
+      "b9b9a13c850c8fc6f2be42cf",
+      "c0edc2caabf6d04956b423d3",
+      "0667915b492043522d055565",
+      "c9f99c9e24daeef3fd5e0398",
+      "f09ba02a094e3050b3318856"
+    ],
+    "batch207.jsonl": [
+      "bd73579caaa5cff9cc7a79aa",
+      "4732d064a4eb978dda814f13",
+      "97b04f53761c876da8e792a2",
+      "3195e0f40a41e5122fa7dc1f",
+      "9c6105d9ec66c33173c6f6db"
+    ],
+    "batch210.jsonl": [
+      "1a25841417e1ec40f4ac59ac",
+      "c220efc9dd652289da56cf5b",
+      "b48996ebd1647f2ebe1b79e4",
+      "ef3b3f2bf21a21e6e0322717",
+      "47011551b7fef108b414b876"
+    ],
+    "batch213.jsonl": [
+      "93462cf6dc93a643be12aa0c",
+      "8432763e73237682f7fee3bb",
+      "2bf93739ecb67ef71fe39ebd",
+      "0f19e0ae6ccf8633bcd437d0",
+      "955cab57890bb6c2dd35fb23"
+    ],
+    "batch216.jsonl": [
+      "3c1c300f1444bf520a492c78",
+      "557e275ca2b440d160bed15c",
+      "3d2c7666567e3a02bbbb6275",
+      "b8964ff0d3dd73cec5c33b40",
+      "88c82440ea5761f65a841fc4"
+    ],
+    "batch219.jsonl": [
+      "0ddac8cc81a5fb2e05801f2e",
+      "8c8d7e943e7b0127db6460a9",
+      "8ccd23f0b5a7bc32c5a1d8a5",
+      "2e3caf1581a6b15aef5d79fe",
+      "524e2fca87391f509c792e92"
+    ],
+    "batch222.jsonl": [
+      "99fdf0487e0e5f6125c899cc",
+      "1cc3b4f0b4a6c1c340546b62",
+      "0f3e6f61bac8a772a3c05a72",
+      "60d9af615f32b05d8df495c7",
+      "63b5e193dc9931b65ea370bf"
+    ],
+    "batch225.jsonl": [
+      "053d6c044b60e297ac1db1f1",
+      "ea1df51f62e0164106564bcd",
+      "e3ed13f8b0143bb465607c98",
+      "52f3378a645ec9b7bd96f7ca",
+      "40766ee99e21dc0a2b00d7ea"
+    ],
+    "batch228.jsonl": [
+      "810506a7350a0b53faab8b6b",
+      "e97ab22c2fabc9d0f7334992",
+      "a8b4cf457ec2eda74da4713e",
+      "8bba8fd7cce436cfb1968064",
+      "4aa257665bf13df023dcf323"
+    ],
+    "batch231.jsonl": [
+      "b042b3d22b5820066655d17c",
+      "133ae64bd00e690274e9c300",
+      "0efc5d337c882a268e22d369",
+      "d4f12fc41ecd6e6ba5350b03",
+      "40a01b848ac4b327591ffb02"
+    ],
+    "batch234.jsonl": [
+      "82c8f2bd73bf8c700b32c525",
+      "1d171a6ab736887ebeb186cf",
+      "639e68453fc499070e02f164",
+      "91861a279b1ecff6f24ef447",
+      "3e37cf2909b4a5f85fdd2c4a"
+    ],
+    "batch237.jsonl": [
+      "0ea4d12533ed09df6b5598af",
+      "f8ad57491c88d7fbba6ebd0c",
+      "5e5d713ff99ecd443faaafa4",
+      "f4f6125195e8b9240941f3c8",
+      "5fc7add4cc96b1d217f36634"
+    ],
+    "batch240.jsonl": [
+      "48c220fe7a393c98233aac51",
+      "df6feb8c8dab7babd967184c",
+      "86a34dca7d94f4e7f6b8ab63",
+      "69830e6527b58b4132efac09",
+      "d36d951ec35feee2865c9610"
+    ],
+    "batch243.jsonl": [
+      "663c6e5b7ac958d2478832c4",
+      "35049781679ba7764c7d3a25",
+      "bd7f9b30ad56275d2a844dd9",
+      "73282b904c24977e24d31118",
+      "271de19bfaeef7dc1430d328"
+    ],
+    "batch246.jsonl": [
+      "1af94e19006806064aa41c94",
+      "2b12c80f1aec5a00263c41f3",
+      "991e188781a9e55bf35c0769",
+      "cd642db43d7d7826a72d7939",
+      "2f63374af31e65edbd1fd966"
+    ],
+    "batch249.jsonl": [
+      "133aaa860a04cca159f5e5d7",
+      "8e6162c84b05ba4d7579a5cf",
+      "84df4b14dc398c28463135ab",
+      "3f888e70779b294cb50d732f",
+      "9c773ba297d4e80b2dd6b856"
+    ],
+    "batch252.jsonl": [
+      "2d6b25d2ca2221d7c7ddf74a",
+      "6e98ac32cf1e99522349a0c9",
+      "a3963e6481e14ae4a12b3286",
+      "92a7d98c320565a0fdeeb47a",
+      "a12a628b69d47990fac7aa8a"
+    ],
+    "batch255.jsonl": [
+      "1b6349843e64a5219f74816f",
+      "104616fc6e386d69f9e18386",
+      "d65b06001667e78ca0052075",
+      "1ec0db172c2bd3fda4b6173d",
+      "b066627725eb2d3365c76f57"
+    ],
+    "batch258.jsonl": [
+      "419b8ddb55173255619fd7f2",
+      "6ebcf6a8897bf1f99ebcccd9",
+      "f435c62fbf36d3c744dd1a5b",
+      "93abd65f8b13774b783b378c",
+      "22c9c5d7f70a6797dcca70eb"
+    ],
+    "batch261.jsonl": [
+      "f2a02a18a1980cb4b333e8e8",
+      "fa86cf3ba5df7d7b537c6e07",
+      "2f28d855e8951410cbbdf524",
+      "545f9376a1f7a6908246effe",
+      "c1d411059e39895286f8ecdf"
+    ],
+    "batch264.jsonl": [
+      "eec3baa67a5db45ff3b6e562",
+      "846a486c412e41a50ee8e2a7",
+      "6a9fb6479030b32a8887bdcd",
+      "b25a7faf71a46f6ac55f5083",
+      "4d8289e7d41c163094a57cf9"
+    ],
+    "batch267.jsonl": [
+      "90e30e225c4b25fbea029852",
+      "8e5fd208cd02df5059589cfc",
+      "6cfdbabad826f26cc49b85bf",
+      "65d5d6c722fcd2521dd77684",
+      "85ed3d1c48c76cca3f332d77"
+    ],
+    "batch270.jsonl": [
+      "49761c0cfe2b712b4f8b4dc6",
+      "669e381ca648017ddf7987a6",
+      "a83a455b7b7f7182732fb93a",
+      "2a9356772ff073a3178c4079",
+      "139b1b5156f14ef81c57948c"
+    ],
+    "batch273.jsonl": [
+      "e57148b632e3d91379a4282a",
+      "4951a09d607f5cf605e5c0a8",
+      "504046e23e554491a8dfb972",
+      "0b8ad0eedf49ba8da643d5be",
+      "51744edbaa2f0a21eaeff77a"
+    ],
+    "batch276.jsonl": [
+      "f77021fc82f1f20b9e416af2",
+      "05f316e9b8995b922e64cbec",
+      "9084abb317bbce30cbe0005e",
+      "119c22b34ef83a78cebff82d",
+      "eb0bc2662ba8c06985279dfa"
+    ],
+    "batch279.jsonl": [
+      "582018bf6fa40f17dc86e51b",
+      "494d26bc0caa6884b3675eab",
+      "7ad2513d235aaba2df3c2e30",
+      "8074f3f38e42d1e2a794d086",
+      "ce19d2d54b69741f21fb1c5d"
+    ],
+    "batch282.jsonl": [
+      "9f2d5f6b8253bcb1621c28b1",
+      "8b7c1964a0c85c8c52505f20",
+      "7ab8339bf29c9a0c4104edc5",
+      "b8458c6ef7f23ac8ebe88d32",
+      "1b7268f9c39aab0468b2e225"
+    ],
+    "batch285.jsonl": [
+      "317137e9236a080e3bbfce47",
+      "659cc50e8b06c10b137abcc6",
+      "d1673bb1c9df78bcee8847de",
+      "a486345a3c697c4de65e2074",
+      "dd39d3da10b46ec9560f5476"
+    ],
+    "batch288.jsonl": [
+      "dc793b76eb881d3feaa43d5c",
+      "d55cced0ce671610473bfe51",
+      "1f983b481cc107bdd3b499a5",
+      "6c28b00cee97b76319f5e656",
+      "098cb35cd7b642a1dd202d15"
+    ],
+    "batch291.jsonl": [
+      "f0d4e2693dc4f136809b464e",
+      "e02c4ea50929c2a0e7037e86",
+      "8573d01f11d44a1dac518805",
+      "726c918a9f2ac7b718cda4e0",
+      "ea81f6d4918e884bac54ecd9"
+    ],
+    "batch294.jsonl": [
+      "dbc515b474edfc135feeb64d",
+      "da8d609a8ac4e5054e73a2bf",
+      "c9eb8187bfde3cc6573f33e2",
+      "5b1e059d3a59ce30f11c79a5",
+      "1e45e977b5f58e533c5b718d"
+    ],
+    "batch297.jsonl": [
+      "8fb02de1a80946479093fe52",
+      "48dc829ae36ec11cde9267be",
+      "312d9823a87653319eb36c54",
+      "2a8c4559cf3d9b2daeb7b477",
+      "21458c2f5454109ccbac98ce"
+    ],
+    "batch300.jsonl": [
+      "6e2e788733233f82d3975689",
+      "f12d9d3a0401d8febdfc0415",
+      "1e723c530953fe5c4b8482bf",
+      "04cd2c4a39396f8ed0dbda85",
+      "b6cdc7739fd95818e992c78c"
+    ],
+    "batch303.jsonl": [
+      "ef18cfe532ca44c5870636bb",
+      "f666f21f8c4b320d257c2b24",
+      "47f446042a26a5b101fedf87",
+      "7b2c44802d0f41bf579ffca5",
+      "f4df7abd14ce3210f63ad932"
+    ],
+    "batch306.jsonl": [
+      "ddde184e5f40f52bc778cf2a",
+      "044ebc6555ee9cbdf7ca97c7",
+      "057506e5a499ccaa42c3d4ab",
+      "d8de190e0752c32e491f8ab7",
+      "d8e8ba4bc24cee3acafb7cf1"
+    ],
+    "batch309.jsonl": [
+      "bb74295a115dd35abf29d76c",
+      "6803408d2839c5bdcafc25e0",
+      "41d107da17fb4fc11504c98e",
+      "0e663508e60720cc7b0ced73",
+      "e1e3619ce7fc9dba66054f3b"
+    ],
+    "batch312.jsonl": [
+      "899f63d80e1d9e6ea6970dab",
+      "9848797147a2fad6e3179f48",
+      "83beeb36e13fb693384bc4f1",
+      "560e33e9d90fe08c6a457897",
+      "353075fc0eaa7561f462274e",
+      "42987e8cbe1475c8b911121a"
+    ],
+    "batch315.jsonl": [
+      "eebb88a60948e33a6b9fd9d0",
+      "a218b256f2c599402ccd4c7d",
+      "e390f94d3f8f7f3595918143",
+      "5da21c294642235a22e1b1d4",
+      "8995b4d6195007a4daaa6c5e"
+    ],
+    "batch318.jsonl": [
+      "46c9e9987b53bd3fb33a18c1",
+      "b25c86afec8e4445cb2b5da6",
+      "fe38f8eed5c4f9f162261c94",
+      "0628fbe6aac3397fe6ff4b6e",
+      "e8975e08bc685f69a7fec74e"
+    ],
+    "batch321.jsonl": [
+      "2439d608163037e6fbe387a9",
+      "eae46a3c53e2659f2ca5ae69",
+      "6cebf7b4c4b8182f4f6292e8",
+      "dea32dc43bc8a5e874bb8004",
+      "9554a8015f3be97c2c8cf163"
+    ],
+    "batch324.jsonl": [
+      "b5ed1f6d09cbf310bc5464d7",
+      "f32068fdca8ab2adafa8297e",
+      "754622e460cf0717c0ce6103",
+      "5f1b3b22593cc1e759278ad0",
+      "76cc8616b357f91388beb192"
+    ],
+    "batch327.jsonl": [
+      "5093ad7083f68f970051bc7e",
+      "9b905e0001f0122c6bbc6c1a",
+      "c988c2add54e11056f73dee3",
+      "b1f032473b228a8f8f45ad58",
+      "e0ae61c67e58c4f5b194aa0e"
+    ],
+    "batch330.jsonl": [
+      "adeedd571824138ba2a04356",
+      "8ef22d4023d608f0b821a64a",
+      "f33581c235c345d9b8f8f69a",
+      "89f7509615a7a3f5b0920bd3",
+      "518c14790d18efc462cc9451"
+    ],
+    "batch333.jsonl": [
+      "9b6336ed68024cbaf69d2f75",
+      "de9869d18baf55a4727dd9c6",
+      "e22dbc281de5e0d4d9431c85",
+      "b93a327eea6b835c79a99f0c",
+      "c66ad40baff5852d6a5a4110"
+    ],
+    "batch336.jsonl": [
+      "5c790e5b1e1649a1b50b3c2c",
+      "4142255fb1717952fdf18988",
+      "6ffca5525cdd96e2c2abd212",
+      "9d23fda8000475e44b2cf096",
+      "ae954897486d957915e6681f"
+    ],
+    "batch339.jsonl": [
+      "6f1b9559a98053e5d5484dd1",
+      "2b81389311697de87cda86f2",
+      "8ca1e7fb3a583257b1ad286e",
+      "9cd8fb3fd42ef2ec89708122",
+      "3818fd7e4699393e9d393cbc",
+      "01486ea1a2531c66551a00eb"
+    ],
+    "batch342.jsonl": [
+      "31e5a592258c793767de947a",
+      "b07a0314ca606651e2fb0ff2",
+      "aabb8cf07241e9a1059cde15",
+      "24a3f96b39be59d808d079c8",
+      "8d8c77689ddcdda101651e15"
+    ],
+    "batch345.jsonl": [
+      "cdff3bb17c0b6b48df2e9dd2",
+      "bb337ca39d03a638eddfde57",
+      "2513608d488d29dfbc5708f6",
+      "eb8e74298ab2aa3d66f82dcd",
+      "f5c18c12c3f57fa31a69ad75"
+    ],
+    "batch348.jsonl": [
+      "174aafc0f01eda306a81fd21",
+      "41b7039803d87fab1ff769c4",
+      "c5b2541d5125551bc33f40ad",
+      "9ddcb1b065f0d4a496e89697",
+      "9d7e43ae1a4b554cdb527b64"
+    ]
+  },
+  "sample_count": 589,
+  "construction_count": 385,
+  "additional_construction_examples": {
+    "set V to the final charge for this J: use the calculated fee N unless the minimum billable fee N is higher.": "8892a462462b743ae5e01dbd",
+    "on this bill, the W owes N and the W owes N. take N off the W's bill and enter their remaining balance in T with two digits after the decimal point and no currency symbol.": "a77087d9e550cf3f29a5ff1e",
+    "set P so it is handled in the next normal cycle.": "24958f14341dccbb06858851",
+    "set P for attention right away.": "4d4a016cfc1988a7bb87ef6c",
+    "the D is Q. put it in yyyymmdd format in D.": "fbaf3d36d18d46824b21227d",
+    "enter Q directly in P for this J.": "fbaf3d36d18d46824b21227d",
+    "we need someone on this before anything else. could you adjust P to get it handled immediately?": "51e069d5d84642d6a7dfe275",
+    "source D Q. for D, use dd/mm/yyyy.": "d87d90eafd7900b0034b653d",
+    "the W is X and the W is X. put the full name of the W in uppercase in T.": "28af31e74b6644815d812b94",
+    "the R is Q and the T is Q. put the R in R and set T to this exact T.": "b3008222099923a27d3fd07d",
+    "i have Q here. fill in D using dd/mm/yyyy.": "34253038ab8d58ad221e5a9d",
+    "the parcel length is N cm. please convert it to meters and put the result in V.": "b0bdbaf84cb6a8d503b3f2d2",
+    "the W is X and the W is X. enter the full name of the W in uppercase in T, please.": "d1cc78aee11a61aef0ec4fa8",
+    "enter N A in V. the N A belong to another record.": "fb83b4d4a26e6b9d35a01aaa",
+    "put N cm for the booth width into V as meters.": "dbf6c12c08a7466b2b1a2ee9",
+    "we had N parcels last time. this J has N parcels. would you put the current count in V?": "9df7b190aad59d0fa16a7945",
+    "enter the vehicle length of N cm in meters in V.": "fef162fe59ca27a44738d775",
+    "this can stay on the back burner as long as needed. set P to reflect that, please.": "0fb2effa95708ef5de0fb5ba",
+    "the D is Q. please put it in yyyymmdd format in D for this J.": "424beb501bc8339c1c612ccc",
+    "the T is Q. set T to this exact T.": "c7b68d537510a1d4c9b5c922",
+    "the charges are N and N, less one credit of N. please put the net in T with exactly two decimal places and no currency symbol.": "c202eb03c6dec5cf0d63d4c6",
+    "set P so only staff can see this J.": "bfe6fa50699a7d1b7686dd71",
+    "add charges N and N, subtract the single credit N, and put the net in T with exactly two decimal places and no currency symbol.": "cbdb4c655c84ac06bbf93a60",
+    "for N units at N each, there is also a charge of N for the entire order. write the total cost in T, just the number to two decimal places.": "2f2036ff04b29557e699feee",
+    "fee N. enter only the V to two decimal places in T.": "3dd1ef28aaa180e68a01b4d6",
+    "enter the shelf width of N cm in meters in V.": "31cc50a4af1ea45e68e386f2",
+    "the new charge N is above the previous charge N. please put the absolute increase in V.": "afef3b965eeb1a8dcddd5d0f",
+    "set P to make the record visible only to staff.": "c0925ee78979bfd5cb9e5a43",
+    "format N to exactly two decimal places in T, without a currency symbol.": "4bf26ede4a4a00972f508559",
+    "we had N A last time. this J has N A. would you put the current count in V?": "263575eba1d1e89fd5dd04f7",
+    "write false into B.": "263575eba1d1e89fd5dd04f7",
+    "a fee of N per unit is on top of N for the entire order. enter the full price for N units in T as a plain V with exactly two decimal places.": "0d5443ed132999970c93fafe",
+    "the shipment length is N cm. please convert it to meters and put the result in V.": "e0233fcca6f26e9507745700",
+    "X is our W and X is our W. fill T with the name of our W in uppercase.": "5c4e07e51508643123f72c1b",
+    "another record has N sensors. set this J's V to the actual count of N sensors.": "a54057918140aab890af26fa",
+    "put the literal P code Q in P.": "49d59c22a6cdeb4bc93ab64f",
+    "the equipment width is N cm. convert it to meters and put the result in V.": "4c5cbb45914aea00258a57ce",
+    "minimum payable N. our formula gives N. apply the minimum and enter the V due in V.": "de5f8b58a0fa0790e90306eb",
+    "enter the cable length of N cm in meters in V.": "6911c144ebb079e32d6b13d9",
+    "we need N units. there is a base charge of N per unit plus a fee of N per unit. put the total in T with two digits after the decimal point and no currency symbol.": "37442b411b408f46d86983c8",
+    "the vehicle length is N cm. please convert it to meters and put the result in V.": "ac4eeae408a75629da886b74",
+    "enter N in V for this J: it has N passengers, while N passengers belong to another record.": "ff6540863e2c9cb1d3cb9f69",
+    "make this J visible only to its W using P.": "0dcc03328680fa48f8742178",
+    "convert the vehicle length of N cm to meters and enter it in V.": "7691bd5ca06c1873188a5e4c",
+    "order dates on this J latest first using P.": "753df75559f81f5b59731a85",
+    "use Q for P exactly as supplied.": "580407058fc8ca9239e92c50",
+    "put N cm for the shipment length into V as meters.": "c4ea9b2336e52d070460e6fb",
+    "enter the booth width of N cm in meters in V.": "869c8674a5fda3fd0e2e7da8",
+    "set B to the boolean V false.": "869c8674a5fda3fd0e2e7da8",
+    "enter the equipment width of N cm in meters in V, please.": "4e3f10a6e5f33fef9783abbc",
+    "enter the vehicle length of N cm in meters in V, please.": "9e8e1a570e8d09c19f968ed9",
+    "convert the shipment length of N cm to meters and enter it in V.": "bfb913fc664f169f025ee485",
+    "enter Q directly in P as the P code.": "cf8113ebd3cd33c66b741020",
+    "enter the combined charges N and N less one credit of N in T, using exactly two decimal places and no currency symbol.": "5d8f99b1244d79fb6a75111d",
+    "the cable length is N cm. please convert it to meters and put the result in V.": "5379663ae2e917984659e9a8",
+    "the equipment width is N cm. please convert it to meters and put the result in V.": "11ad0ad147b0a74042ad905c",
+    "put N cm for the aisle width into V as meters.": "54c05fad886be3d7d8123de3",
+    "T on file for review is Q. skip updating T.": "eaf2caf3d0802065d137aeb7",
+    "on this bill, the W owes N and the W owes N. take N off the W's bill and enter their remaining balance in T, just the number to two decimal places.": "44b4876b265342ffda0b25ef",
+    "order displayed charges by lowest price first in P.": "715c9bf70daf95960ef960a2",
+    "before credits, the W owes N and the W owes N. record what the W owes after a credit of N in T as a plain V with exactly two decimal places.": "1460548c80d7344c7ebcab4e",
+    "the parcel length is N cm. convert it to meters and put the result in V.": "daa29b248a4f32b271c10165",
+    "enter N in V for this J: it has N sensors, while N sensors belong to another record.": "b914b8cb483548a4e9047bbc",
+    "another record has N units. set this J's V to the actual count of N units.": "858513b7a520d84d5ef851d8",
+    "set P to reflect that someone must handle this immediately.": "91e5a7e20595d0ae9fc30dc5",
+    "we had N cartons last time. this J has N cartons. would you put the current count in V?": "05d6904fb4841d566c7369b3",
+    "put N cm for the parcel length into V as meters.": "1742cedd8eca7b47102d641e",
+    "we had N rented A last time. this J has N rented A. would you put the current count in V?": "f0adea502165a9c934f2390c",
+    "there is a credit of N to apply once against the two charges of N and N. could you fill T with the V left to pay, just the number with two decimal places?": "5eeace6f177f91aca6c6bd4f",
+    "a fee of N per unit is on top of N per unit. enter the full price for N units in T as a plain V with exactly two decimal places.": "bc5a74f700c6acdae8ecd1f5",
+    "the separate charges are N and N. please put their total in V.": "99fa61c737916253e400a83c",
+    "enter the poster height of N cm in meters in V.": "c5a4bffe6fb7b86939ed788d",
+    "set P because this has no deadline and can wait indefinitely.": "5b0a0832cf82a3d10e160446",
+    "my T reads Q. leave T alone and file Q under R.": "c866ce6925edd3386b24a120",
+    "before credits, the W owes N and the W owes N. record what the W owes after a credit of N in T with two digits after the decimal point and no currency symbol.": "ebf9abe3c0c68a89c2edd620",
+    "enter N in V for the cartons on this J. the N cartons belong to another record.": "3931fd26a903a84c8e0bd053",
+    "enter the aisle width of N cm in meters in V, please.": "bc07658b5065ef8331ef7c14",
+    "the T is Q. for this J, leave T unchanged.": "c42eacbc9a5b9592e25c02e3",
+    "i counted N passengers elsewhere and N on this J. can V show the local count?": "9caa54361a11a5d86ef3284f",
+    "another record has N parts. set this J's V to the actual count of N parts.": "47ee1da5e49a31d7e76c47e5",
+    "enter N in V for this J: it has N rented A, while N rented A belong to another record.": "69f44f07fbcdc04b04311dd3",
+    "put the total charge for N units at N per unit in V.": "f77063f74530b4f094b60588",
+    "i counted N tickets elsewhere and N on this J. can V show the local count?": "ee6cbb24aa217a7575f3a5e8",
+    "enter N in V for the rented A on this J. the N rented A belong to another record.": "33626f25ac616ed81211feac",
+    "put N cm for the room width into V as meters.": "f5a21029553082bd460d4069",
+    "convert the printed slip width of N cm to meters and enter it in V.": "bb70728e5bdd045a55a58c7c",
+    "the rack width is N cm. convert it to meters and put the result in V.": "ba1c4cc9bafa6232f0f7683d",
+    "another record has N billed A. set this J's V to the actual count of N billed A.": "34219b6f29f166858166ebfc",
+    "enter the aisle width of N cm in meters in V.": "5c24c71bb870a2ac49680024",
+    "we need N units. there is a base charge of N per unit plus a fee of N per unit. put the total in T as a plain V with exactly two decimal places.": "bc938ae75646a5f72d2a24ba",
+    "put N cm for the printed slip width into V as meters.": "8df901847c3aa6af8663b5a0",
+    "convert the banner width of N cm to meters and enter it in V.": "7f05b8ce8eee5b237add3bfe",
+    "enter N in V for this J: it has N units, while N units belong to another record.": "6f786475bc3a5ec5945dd678",
+    "put N cm for the vehicle length into V as meters.": "4a4289427297ba1cb8f02fce",
+    "we had N patients last time. this J has N patients. would you put the current count in V?": "addf31b6428eaffb8687ad79",
+    "we need N units. there is a base charge of N for the entire order plus a fee of N per unit. put the total in T, just the number to two decimal places.": "4d805fdb7f9aba9de1728390",
+    "enter N cartons in V. the N cartons belong to another record.": "5f175e8eab35862b4b261a3c",
+    "convert the cable length of N cm to meters and enter it in V.": "5003ea3d87f12796e8f4a09e",
+    "another record has N books. set this J's V to the actual count of N books.": "f957f670a07938e0b526e789",
+    "enter the room width of N cm in meters in V, please.": "56de45b0a627cc9c708a86db",
+    "the shipment length is N cm. convert it to meters and put the result in V.": "97a03213c2c4c03d8f2c7633",
+    "enter N in V for this J: it has N cartons, while N cartons belong to another record.": "68380de608f6c48533b7d10f",
+    "for N units at N each, there is also a charge of N per unit. write the total cost in T as a plain V with exactly two decimal places.": "58bf328b27f96b724f44c1d1",
+    "enter the cable length of N cm in meters in V, please.": "4ed8200a88a3567fbc995577",
+    "for N units at N each, there is also a charge of N per unit. write the total cost in T with two digits after the decimal point and no currency symbol.": "fb4718ecd27de7585178e42c",
+    "the poster height is N cm. please convert it to meters and put the result in V.": "0d0c1a3a06b6ede2e4fff926",
+    "the room width is N cm. please convert it to meters and put the result in V.": "17a65b0c52dc877233417b6b",
+    "enter N in V for the parts on this J. the N parts belong to another record.": "75d5d4eb5f9f2848f2939b57",
+    "enter the shelf width of N cm in meters in V, please.": "94914bc10cdd3bec32bd2a52",
+    "i counted N payments elsewhere and N on this J. can V show the local count?": "e431d43b3d3f7bf414838f0c",
+    "we had N parts last time. this J has N parts. would you put the current count in V?": "9a000661437ea36cba087b46",
+    "another record has N rented A. set this J's V to the actual count of N rented A.": "cdf417448883003d9eee4096",
+    "enter N books in V. the N books belong to another record.": "ba7cade5b2aa0520ec8eeef7",
+    "we need N units. there is a base charge of N per unit plus a fee of N per unit. put the total in T, just the number to two decimal places.": "02f5d9ecca0240fb91563ce8",
+    "the printed slip width is N cm. please convert it to meters and put the result in V.": "874ffa816cf48dd40e96c0a4",
+    "convert the room width of N cm to meters and enter it in V.": "ecb4cb6b90a56df005938221",
+    "enter N in V for the A on this J. the N A belong to another record.": "dac7d0f54cbfb6df8c646137",
+    "the poster height is N cm. convert it to meters and put the result in V.": "e5ae1cc71fa69154dd30ea45",
+    "enter N in V for this J: it has N billed A, while N billed A belong to another record.": "34ef1e39f7630181f326eaec",
+    "another record has N A. set this J's V to the actual count of N A.": "d1fe0df720eea713a730355c",
+    "another record has N attendees. set this J's V to the actual count of N attendees.": "e71fa6bb213e8e54370bf87f",
+    "enter the product width of N cm in meters in V, please.": "71f017544eb0e35242eaf115",
+    "we had N billed A last time. this J has N billed A. would you put the current count in V?": "7034b2810fbfcae99ae859c7",
+    "enter the equipment width of N cm in meters in V.": "9590328c6c67d182e294cefb",
+    "enter the parcel length of N cm in meters in V, please.": "d113cf1e747c7ce7cdfeebf5",
+    "the booth width is N cm. please convert it to meters and put the result in V.": "4a93cb1a45ebafc114268388",
+    "enter the parcel length of N cm in meters in V.": "fbd603fd8da860e36ce4e09c",
+    "convert the rack width of N cm to meters and enter it in V.": "fb2860203ab5323329450683",
+    "enter N in V for this J: it has N patients, while N patients belong to another record.": "b640c827b83f2bd481170ee4"
+  },
+  "ambiguity_ids": [
+    "6987c8441cec524f0f25c72a",
+    "8a39f228b034f6bbba8daf5f",
+    "a095c5071c1e9a52c1c59bf8",
+    "4e76904aecc67e80e5cc2bdd",
+    "4b705fb5567b1ec33436c2eb",
+    "e698b469234687b1dfc66578"
+  ],
+  "methods": [
+    "Inspected schema descriptions, field types, aliases, literal enum choices, nested requirements and optional fields. These tools store updates without performing calculations.",
+    "Read the sampled requests in context with the record noun abbreviated and unrelated preambles removed. Retained wording, literal spellings, units, distractors, and field names. Inspected additional clause examples for normalized constructions absent from that sample.",
+    "Derived local rules from visible English clauses and schemas only. Matched roles and verbatim spans, honored omissions, mapped settings and notifications, computed requested numbers, converted dates and formatted text.",
+    "Verified type and enum constraints, nested order and leaf coverage, evidence substrings and identifier coverage. Cross-checked numerical expressions, percentages, formatted totals, dates, notification states, settings and joins. Corrected and retested the order-level fee and discount rules during review.",
+    "Preserved input order and IDs for matching outputs. Validated UTF-8 JSONL serialization in memory and checked byte counts on write."
+  ],
+  "limitations": [
+    "Rule-based review with contextual sample inspection. Requests outside the sample and additional examples were processed programmatically. Repeated phrasings could share a systematic interpretation error.",
+    "When a selected name was lowercase following a contextual prefix and no case transformation was requested, retained the source spelling and flagged possible capitalization ambiguity.",
+    "Dotted paths use zero-based indices. Evidence for a calculated operand pair may include a full instruction so that requested ordering and operations remain explicit."
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "completion": {
+    "error": null,
+    "exit_code": 0,
+    "finished_at": 1797183786.9685495,
+    "jobs": [
+      {
+        "command": [
+          "/opt/anaconda3/bin/python",
+          "-m",
+          "opex_v2.batch_check",
+          "--model",
+          "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+          "--arm",
+          "E",
+          "--data",
+          "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/training_d5cb509ae946dd03",
+          "--manifest",
+          "1686ac05638b41fb550747df857e3496df88d521cc6cb353261affc9a5f8e34e",
+          "--cap",
+          "17408",
+          "--width",
+          "1",
+          "--out",
+          "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P7_BATCH_01/E"
+        ],
+        "exit_code": 0,
+        "gpu_index": "1",
+        "gpu_uuid": "GPU_c17092ac6f",
+        "name": "E",
+        "pid": 1697811,
+        "run_id": "V2_P7_BATCH_01",
+        "start_ticks": "299443519",
+        "uid": 1007
+      },
+      {
+        "command": [
+          "/opt/anaconda3/bin/python",
+          "-m",
+          "opex_v2.batch_check",
+          "--model",
+          "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+          "--arm",
+          "B0",
+          "--data",
+          "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/training_d5cb509ae946dd03",
+          "--manifest",
+          "1686ac05638b41fb550747df857e3496df88d521cc6cb353261affc9a5f8e34e",
+          "--cap",
+          "17408",
+          "--width",
+          "1",
+          "--out",
+          "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P7_BATCH_01/B0"
+        ],
+        "exit_code": 0,
+        "gpu_index": "3",
+        "gpu_uuid": "GPU_8db8b057e3",
+        "name": "B0",
+        "pid": 1697810,
+        "run_id": "V2_P7_BATCH_01",
+        "start_ticks": "299443519",
+        "uid": 1007
+      }
+    ],
+    "pid": 1697794,
+    "run_id": "V2_P7_BATCH_01",
+    "start_ticks": "299443510",
+    "uid": 1007
+  },
+  "event": "completed",
+  "launch": {
+    "gpus": [
+      1,
+      3
+    ],
+    "pid": 1697794,
+    "run_id": "V2_P7_BATCH_01",
+    "start_ticks": "299443510",
+    "uid": 1007
+  }
+}

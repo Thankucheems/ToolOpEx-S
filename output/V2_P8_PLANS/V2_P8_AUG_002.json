@@ -1,0 +1,137 @@
+{
+  "gpus": [
+    1,
+    0
+  ],
+  "jobs": [
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/training_d5cb509ae946dd03",
+        "--arm",
+        "E",
+        "--seed",
+        "20261213",
+        "--lr",
+        "3e-5",
+        "--cap",
+        "23552",
+        "--recipe",
+        "Augmented",
+        "--registration",
+        "a74ff6047166de859b42d365c8ea50f351a9e7b15d8712b3d0845d0d1c1cd0d9",
+        "--resume",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P8_AUG_001/E_20261213_3/STATE_000800.json",
+        "--resume-sha",
+        "f9ef8a4f4e6934e9843edb1003e7d13ef753388216740a79e589ad187fa7e1b9"
+      ],
+      "gpu": 1,
+      "module": "opex_v2.fit",
+      "name": "E_20261213_3"
+    },
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/training_d5cb509ae946dd03",
+        "--arm",
+        "I",
+        "--seed",
+        "20261213",
+        "--lr",
+        "3e-5",
+        "--cap",
+        "23552",
+        "--recipe",
+        "Augmented",
+        "--registration",
+        "a74ff6047166de859b42d365c8ea50f351a9e7b15d8712b3d0845d0d1c1cd0d9"
+      ],
+      "gpu": 0,
+      "module": "opex_v2.fit",
+      "name": "I_20261213_3"
+    }
+  ],
+  "minimum_free_mib": 26624,
+  "purpose": "Phase 1 original-base training and constrained CALIB only",
+  "registration": {
+    "arms": [
+      "B0",
+      "B1",
+      "B2",
+      "E",
+      "I"
+    ],
+    "calib": {
+      "native": "39dd71ed76ed992fee91d127650a8c777de27cdefa4b471290f9dc829fb1bf1d",
+      "synthetic": "84dc7b27ac96fa9abba0f4d69ab8f6de0bc87e9490d3de86ae9168d750397528"
+    },
+    "calib_seeds": [
+      20261213,
+      20261214,
+      20261215
+    ],
+    "core": {
+      "baseline.py": "0cb4b6aeb59ca1f83d1823d45979c1bd15857b149803c2c69fc785eae4856606",
+      "batch_generate.py": "ccba43e1f66da7acaa17acd9ff0c01266390df3d85a876e459a5705e7b7c0dfc",
+      "encoding.py": "81b310e145a13c623e0927a805ec2315151c31f35edf9d7e4a8130ea99f6c2ba",
+      "generate.py": "b612688c36fbb895cbdb9f7877448148712ba168e31498048872a91d63a8d667",
+      "io.py": "ed5d1d98b06e1248163893a787fd746695d4ff9d8898150479e827114abdd21c",
+      "material.py": "c546631c2bbb737a022c4136122cfe39eadcfb5a29e44ff5356f0ea6423e2c9f",
+      "prefix.py": "dc44358cf30252553e2475d4295a8c068e503174bdd2810ace5ca79ee44236a8",
+      "routing.py": "1bc9297b2adb76d9c6dea7ea371760af1906ea7be4bf4afdc8184c8c4980379c",
+      "schedule.py": "4eee800d0b487aa2f56d3393dbdc1cf711c40888f605a1a83ec626311d24e199",
+      "schema.py": "2e71563eedc1fa71a7417fd8ecb7d8365a6714ffe150adc86ac85b469df93153",
+      "short_run.py": "d3fbbc4a747b978e9f05c103294ed6f49f71a26328f55cc52ce2f08c7903b769",
+      "training.py": "3a3664552d17756db9afc0cccf6a8ea63ad0857837fbf50b56c2e9b0a6ebfb1c"
+    },
+    "evaluation": "greedy structured 512, visible-length batches <=8 and <=4608 prefill tokens unless singleton",
+    "freeze": "e691833d8e8e40066ed5dddf69f16c9f58872e534d92f15d0f08284579075080",
+    "lr": [
+      3e-05,
+      0.0001
+    ],
+    "manifest": "1686ac05638b41fb550747df857e3496df88d521cc6cb353261affc9a5f8e34e",
+    "model_files": {
+      "config.json": "39fb36dc5416f445ebc4e71cb71fbcf6727e80a35836d8ba1a1474c318467b7a",
+      "generation_config.json": "88effbb63300dbbc7390143fbbdd9d9fa50587b37e8bfd16c8c90d4970a74a36",
+      "model-00001-of-00002.safetensors": "13cbd6d16e927a0c5bad54102514e6e18b4a47b3a6eb911e39d678d328d19f55",
+      "model-00002-of-00002.safetensors": "7b770216613ac5c34d7c54bdff1fa616bc4e338a9d0b20af6303e48c295ee23c",
+      "model.safetensors.index.json": "0a57c30afc07c81610ae7fe013bea3b9d50365f9a8145ae98e8714220f3d7c7c",
+      "special_tokens_map.json": "6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec",
+      "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+      "tokenizer_config.json": "9823dcfdc1121869029da45192238e85cf44f0b232a6d9dc20e4fe6f4242a14e"
+    },
+    "packages": {
+      "accelerate": "1.14.0",
+      "huggingface_hub": "1.3.5",
+      "jsonschema": "4.23.0",
+      "numpy": "2.4.6",
+      "peft": "0.7.1",
+      "safetensors": "0.7.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.9.1",
+      "transformers": "5.0.0"
+    },
+    "recipe": "Augmented",
+    "schedule": "epoch 2 only, effective batch 8, shape-only widths 1/2/4/8, partial epoch tail retained",
+    "seeds": [
+      20261213,
+      20261214,
+      20261215,
+      20261216,
+      20261217
+    ],
+    "selection": {
+      "epoch": "final only",
+      "freeze": "no seed selection; freeze all five confirmation seeds at selected LR; independent confirmation and native TEST once after final freeze",
+      "score": "0.5 natural micro + 0.5 synthetic panel macro of primary object accuracy, average paired three seeds per arm per recipe; ties choose lower LR",
+      "shared_lr_sensitivity": "report both candidates for E and I on DEV only"
+    }
+  },
+  "resume": "V2_P8_AUG_001",
+  "run_id": "V2_P8_AUG_002"
+}

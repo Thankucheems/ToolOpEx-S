@@ -1,0 +1,29 @@
+{
+  "name": "B0",
+  "pid": 1582845,
+  "start_ticks": "299292181",
+  "uid": 1007,
+  "gpu_index": "1",
+  "gpu_uuid": "GPU_c17092ac6f",
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "-m",
+    "opex_v2.short_run",
+    "--model",
+    "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+    "--arm",
+    "B0",
+    "--data",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/training_d5cb509ae946dd03",
+    "--manifest",
+    "1686ac05638b41fb550747df857e3496df88d521cc6cb353261affc9a5f8e34e",
+    "--cap",
+    "18432",
+    "--width",
+    "1",
+    "--out",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P7_SMOKE_02/B0"
+  ],
+  "run_id": "V2_P7_SMOKE_02",
+  "exit_code": 0
+}

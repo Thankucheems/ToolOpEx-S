@@ -1,0 +1,35 @@
+{
+  "memory": {
+    "allocated": 12433.54345703125,
+    "reserved": 12478.0
+  },
+  "record": {
+    "adam": "d75cb0b74ccecf162531cdc588c0ae7e7d9782c90afe4c11843a1c9fc3d64519",
+    "answer_tokens": 51,
+    "balance": 0.0,
+    "ce": 0.9272727966308594,
+    "grad": "ee5947d5a2cb414e43ec254bf9256ccea079da410c21cfd59b2304438db35791",
+    "grad_norm": 2.9929559230804443,
+    "ids": [
+      "apigen:21169",
+      "apigen:30393",
+      "apigen:45182",
+      "apigen:13883",
+      "apigen:14610",
+      "apigen:11808",
+      "apigen:30383",
+      "apigen:59207"
+    ],
+    "loss": 0.9272727966308594,
+    "lr": 2.481389578163772e-07,
+    "micro": 1,
+    "op": 0.0,
+    "padded_tokens": 1139,
+    "post": "0b5212c66e2e811b0b4196030583f6dd91d66fda34390d0efdb27d1931242d98",
+    "prompt_tokens": 1096,
+    "rng": "a1a3c09fd522fb8178f5a4f94fb69987c317dbe57a2053cdd3b28867f5a9320f",
+    "step": 1,
+    "topk_by_layer": null
+  },
+  "seconds": 2.550356386695057
+}

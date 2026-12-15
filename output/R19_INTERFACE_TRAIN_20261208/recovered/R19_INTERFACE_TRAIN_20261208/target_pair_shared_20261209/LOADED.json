@@ -1,0 +1,202 @@
+{
+  "input": "evidence",
+  "base_checkpoint": "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+  "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+  "trainable_parameters": 3072,
+  "trainable_names": [
+    "pyramid.experts.0.weight"
+  ],
+  "torch": "2.9.1+cu128",
+  "transformers": "5.0.0",
+  "python": "3.13.9",
+  "cuda": "12.8",
+  "gpu": "1",
+  "dtype": "torch.bfloat16",
+  "manifest": {
+    "version": "controlled_ops_v1",
+    "seed": 20261208,
+    "checks": {
+      "ids": "disjoint",
+      "groups": "disjoint",
+      "families": "disjoint",
+      "requests": "disjoint",
+      "numeric_a": "disjoint",
+      "date": "disjoint",
+      "word": "disjoint"
+    },
+    "counts": {
+      "TRAIN": {
+        "n": 1728,
+        "families": 48,
+        "operations": {
+          "copy_number": 288,
+          "add": 288,
+          "subtract": 288,
+          "percent": 288,
+          "date_iso": 288,
+          "lowercase": 288
+        }
+      },
+      "CALIB": {
+        "n": 144,
+        "families": 8,
+        "operations": {
+          "copy_number": 24,
+          "add": 24,
+          "subtract": 24,
+          "percent": 24,
+          "date_iso": 24,
+          "lowercase": 24
+        }
+      },
+      "DEV": {
+        "n": 144,
+        "families": 8,
+        "operations": {
+          "copy_number": 24,
+          "add": 24,
+          "subtract": 24,
+          "percent": 24,
+          "date_iso": 24,
+          "lowercase": 24
+        }
+      }
+    },
+    "sha256": {
+      "TRAIN.jsonl": "12c7b547a0dadde9fb90153f50f374beb8685108792c8e33e8d2ecc29ae2fbf8",
+      "CALIB.jsonl": "ba964d3e0ed55a7583df0d08da5a5d09db3f2bb0c7000e8d7ed99d6b0f9fa510",
+      "DEV.jsonl": "ace8cbbb9344d221d624a6e064f8937bde555c37186b556f11a561f51a7e5218",
+      "templates_candidate.json": "ea26acf88b403b08d26b32bed3884b4dca6e4be20d1b0829a72d148f0cab2bc7"
+    },
+    "template_review": "48/48 primary-agent semantic review; arithmetic direction, percent division, date and case semantics checked",
+    "limitations": [
+      "single output field",
+      "oracle operation routing",
+      "template-based requests",
+      "lowercase operands are ASCII pseudowords",
+      "DEV is exploratory; no TEST"
+    ]
+  },
+  "paired_manifest": {
+    "version": "controlled_local_train_v1",
+    "source_sha256": {
+      "TRAIN.jsonl": "12c7b547a0dadde9fb90153f50f374beb8685108792c8e33e8d2ecc29ae2fbf8",
+      "CALIB.jsonl": "ba964d3e0ed55a7583df0d08da5a5d09db3f2bb0c7000e8d7ed99d6b0f9fa510"
+    },
+    "sha256": {
+      "TRAIN.jsonl": "31f8adac7b03dd3e9f18de658a794a95e9149b726613ccb10f53956e59683b91",
+      "CALIB.jsonl": "64b78334d25b7625ac5bc461b2f00f005377ad7b723691bf70025c1214125239"
+    },
+    "counts": {
+      "TRAIN": {
+        "units": 1728,
+        "pairs": 864,
+        "operation_pairs": {
+          "subtract/subtract": 34,
+          "date_iso/subtract": 25,
+          "lowercase/percent": 33,
+          "date_iso/copy_number": 28,
+          "copy_number/subtract": 22,
+          "copy_number/date_iso": 28,
+          "copy_number/percent": 15,
+          "add/percent": 28,
+          "lowercase/copy_number": 27,
+          "copy_number/add": 21,
+          "add/lowercase": 27,
+          "add/subtract": 22,
+          "subtract/copy_number": 23,
+          "add/add": 31,
+          "percent/lowercase": 19,
+          "percent/date_iso": 29,
+          "percent/percent": 22,
+          "percent/copy_number": 25,
+          "percent/subtract": 26,
+          "date_iso/lowercase": 24,
+          "subtract/lowercase": 28,
+          "lowercase/subtract": 21,
+          "copy_number/copy_number": 27,
+          "add/copy_number": 22,
+          "lowercase/add": 19,
+          "date_iso/add": 21,
+          "lowercase/date_iso": 21,
+          "subtract/date_iso": 16,
+          "date_iso/percent": 27,
+          "lowercase/lowercase": 23,
+          "add/date_iso": 17,
+          "copy_number/lowercase": 23,
+          "date_iso/date_iso": 26,
+          "subtract/add": 22,
+          "percent/add": 27,
+          "subtract/percent": 15
+        },
+        "target_positions": {
+          "0": 864,
+          "1": 864
+        }
+      },
+      "CALIB": {
+        "units": 144,
+        "pairs": 72,
+        "operation_pairs": {
+          "lowercase/add": 4,
+          "subtract/lowercase": 2,
+          "percent/percent": 2,
+          "add/subtract": 3,
+          "subtract/add": 5,
+          "date_iso/percent": 4,
+          "date_iso/copy_number": 4,
+          "copy_number/date_iso": 3,
+          "copy_number/copy_number": 2,
+          "lowercase/percent": 3,
+          "lowercase/lowercase": 2,
+          "copy_number/percent": 2,
+          "lowercase/copy_number": 3,
+          "date_iso/date_iso": 2,
+          "add/percent": 3,
+          "percent/date_iso": 2,
+          "subtract/date_iso": 5,
+          "percent/lowercase": 3,
+          "subtract/percent": 2,
+          "add/add": 2,
+          "copy_number/subtract": 2,
+          "lowercase/date_iso": 1,
+          "subtract/subtract": 1,
+          "add/copy_number": 3,
+          "subtract/copy_number": 1,
+          "lowercase/subtract": 1,
+          "copy_number/lowercase": 1,
+          "add/lowercase": 2,
+          "date_iso/subtract": 1,
+          "percent/copy_number": 1
+        },
+        "target_positions": {
+          "1": 72,
+          "0": 72
+        }
+      }
+    },
+    "pair_seed": 20261219,
+    "contract": "Only TRAIN/CALIB sources; each target exactly once; original target order and answer preserved; no DEV read"
+  },
+  "args": {
+    "model": "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+    "checkpoint": "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+    "data": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/controlled_ops_v1_0ff9a2a112d2",
+    "out": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R19_INTERFACE_TRAIN_20261208/target_pair_shared_20261209",
+    "input": "evidence",
+    "grouping": "shared",
+    "expert_form": "constant",
+    "composition_data": null,
+    "calib_only": true,
+    "interface": "target_pair",
+    "paired_data": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/local_train_v1_0ce3d5d7d2f2",
+    "verify_interface": false,
+    "seed": 20261209,
+    "epochs": 2,
+    "batch": 8,
+    "lr": 3e-05,
+    "steps": 0,
+    "eval_limit": 144,
+    "log_shared_ce": false
+  }
+}

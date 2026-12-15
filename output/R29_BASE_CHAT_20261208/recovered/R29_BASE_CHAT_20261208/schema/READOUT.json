@@ -1,0 +1,30 @@
+{
+  "counts": {
+    "target/bare_raw": {
+      "n": 84,
+      "correct": 0,
+      "extraction_correct": 73,
+      "valid": 0,
+      "caps": 76,
+      "input_tokens": 17404
+    },
+    "target/bare_chat": {
+      "n": 84,
+      "correct": 31,
+      "extraction_correct": 68,
+      "valid": 42,
+      "caps": 0,
+      "input_tokens": 20344
+    },
+    "target/lora_chat": {
+      "n": 84,
+      "correct": 78,
+      "extraction_correct": 78,
+      "valid": 84,
+      "caps": 0,
+      "input_tokens": 20344
+    }
+  },
+  "seconds": 347.69434871012345,
+  "peak_reserved_gib": 6.546875
+}

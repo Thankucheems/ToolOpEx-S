@@ -1,0 +1,3028 @@
+{
+  "bag_20261208/pair_semantic_20261208/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 111,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 8
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:5481",
+        "field": "passport",
+        "before": "{\"passport\": \"GB\"}",
+        "after": "{\"passport\": \"JP\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:24052",
+        "field": "amount",
+        "before": "{\"amount\": 5000}",
+        "after": "{\"amount\": 5500}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"indonesian economy\"}"
+      },
+      {
+        "query_id": "apigen:8051",
+        "field": "lower",
+        "before": "{\"lower\": 5}",
+        "after": "{\"lower\": 7}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261208/pair_semantic_20261208/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 115,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 9
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      },
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:5481",
+        "field": "passport",
+        "before": "{\"passport\": \"GB\"}",
+        "after": "{\"passport\": \"JP\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:24052",
+        "field": "amount",
+        "before": "{\"amount\": 5000}",
+        "after": "{\"amount\": 5500}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"indonesian economy\"}"
+      },
+      {
+        "query_id": "apigen:8051",
+        "field": "lower",
+        "before": "{\"lower\": 5}",
+        "after": "{\"lower\": 7}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261208/pair_semantic_20261209/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 116,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 3
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"indonesian economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261208/pair_semantic_20261209/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 120,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 4
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      },
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"indonesian economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261208/pair_semantic_20261210/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 114,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 5
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261208/pair_semantic_20261210/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 119,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 5
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261208/pair_shared_20261208/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 113,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 6
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:25538",
+        "field": "distance",
+        "before": "{\"distance\": \"100\"}",
+        "after": "{\"distance\": 100}"
+      },
+      {
+        "query_id": "apigen:5481",
+        "field": "passport",
+        "before": "{\"passport\": \"GB\"}",
+        "after": "{\"passport\": \"JP\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:381",
+        "field": "words",
+        "before": "{\"words\": \"love%20faith%20hope\"}",
+        "after": "{\"words\": \"love,faith,hope\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261208/pair_shared_20261208/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 117,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 7
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      },
+      {
+        "query_id": "apigen:25538",
+        "field": "distance",
+        "before": "{\"distance\": \"100\"}",
+        "after": "{\"distance\": 100}"
+      },
+      {
+        "query_id": "apigen:5481",
+        "field": "passport",
+        "before": "{\"passport\": \"GB\"}",
+        "after": "{\"passport\": \"JP\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:381",
+        "field": "words",
+        "before": "{\"words\": \"love%20faith%20hope\"}",
+        "after": "{\"words\": \"love,faith,hope\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261208/pair_shared_20261209/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 115,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 4
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:25538",
+        "field": "distance",
+        "before": "{\"distance\": \"100\"}",
+        "after": "{\"distance\": 100}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261208/pair_shared_20261209/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 120,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 4
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:25538",
+        "field": "distance",
+        "before": "{\"distance\": \"100\"}",
+        "after": "{\"distance\": 100}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261208/pair_shared_20261210/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 113,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 6
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:25538",
+        "field": "distance",
+        "before": "{\"distance\": \"100\"}",
+        "after": "{\"distance\": 100}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000,2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261208/pair_shared_20261210/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 118,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 6
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:25538",
+        "field": "distance",
+        "before": "{\"distance\": \"100\"}",
+        "after": "{\"distance\": 100}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000,2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261208/pair_type_20261208/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 115,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 4
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:9164",
+        "field": "username",
+        "before": "{\"username\": \"food_lover\"}",
+        "after": "{\"username\": \"@food_lover\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261208/pair_type_20261208/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 119,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 5
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:9164",
+        "field": "username",
+        "before": "{\"username\": \"food_lover\"}",
+        "after": "{\"username\": \"@food_lover\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261208/pair_type_20261209/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 117,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 2
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261208/pair_type_20261209/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 122,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 2
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261208/pair_type_20261210/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 114,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 5
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"indonesian economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261208/pair_type_20261210/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 118,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 6
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      },
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"indonesian economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261209/pair_semantic_20261208/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 111,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 8
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:5481",
+        "field": "passport",
+        "before": "{\"passport\": \"GB\"}",
+        "after": "{\"passport\": \"JP\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:24052",
+        "field": "amount",
+        "before": "{\"amount\": 5000}",
+        "after": "{\"amount\": 5500}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"indonesian economy\"}"
+      },
+      {
+        "query_id": "apigen:8051",
+        "field": "lower",
+        "before": "{\"lower\": 5}",
+        "after": "{\"lower\": 7}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261209/pair_semantic_20261208/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 115,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 9
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      },
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:5481",
+        "field": "passport",
+        "before": "{\"passport\": \"GB\"}",
+        "after": "{\"passport\": \"JP\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:24052",
+        "field": "amount",
+        "before": "{\"amount\": 5000}",
+        "after": "{\"amount\": 5500}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"indonesian economy\"}"
+      },
+      {
+        "query_id": "apigen:8051",
+        "field": "lower",
+        "before": "{\"lower\": 5}",
+        "after": "{\"lower\": 7}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261209/pair_semantic_20261209/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 116,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 3
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"indonesian economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261209/pair_semantic_20261209/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 120,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 4
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      },
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"indonesian economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261209/pair_semantic_20261210/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 114,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 5
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261209/pair_semantic_20261210/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 119,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 5
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261209/pair_shared_20261208/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 113,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 6
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:25538",
+        "field": "distance",
+        "before": "{\"distance\": \"100\"}",
+        "after": "{\"distance\": 100}"
+      },
+      {
+        "query_id": "apigen:5481",
+        "field": "passport",
+        "before": "{\"passport\": \"GB\"}",
+        "after": "{\"passport\": \"JP\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:381",
+        "field": "words",
+        "before": "{\"words\": \"love%20faith%20hope\"}",
+        "after": "{\"words\": \"love,faith,hope\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261209/pair_shared_20261208/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 117,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 7
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      },
+      {
+        "query_id": "apigen:25538",
+        "field": "distance",
+        "before": "{\"distance\": \"100\"}",
+        "after": "{\"distance\": 100}"
+      },
+      {
+        "query_id": "apigen:5481",
+        "field": "passport",
+        "before": "{\"passport\": \"GB\"}",
+        "after": "{\"passport\": \"JP\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:381",
+        "field": "words",
+        "before": "{\"words\": \"love%20faith%20hope\"}",
+        "after": "{\"words\": \"love,faith,hope\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261209/pair_shared_20261209/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 115,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 4
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:25538",
+        "field": "distance",
+        "before": "{\"distance\": \"100\"}",
+        "after": "{\"distance\": 100}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261209/pair_shared_20261209/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 120,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 4
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:25538",
+        "field": "distance",
+        "before": "{\"distance\": \"100\"}",
+        "after": "{\"distance\": 100}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261209/pair_shared_20261210/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 113,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 6
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:25538",
+        "field": "distance",
+        "before": "{\"distance\": \"100\"}",
+        "after": "{\"distance\": 100}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000,2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261209/pair_shared_20261210/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 118,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 6
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:25538",
+        "field": "distance",
+        "before": "{\"distance\": \"100\"}",
+        "after": "{\"distance\": 100}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000,2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261209/pair_type_20261208/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 115,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 4
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:9164",
+        "field": "username",
+        "before": "{\"username\": \"food_lover\"}",
+        "after": "{\"username\": \"@food_lover\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261209/pair_type_20261208/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 119,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 5
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:9164",
+        "field": "username",
+        "before": "{\"username\": \"food_lover\"}",
+        "after": "{\"username\": \"@food_lover\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261209/pair_type_20261209/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 117,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 2
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261209/pair_type_20261209/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 122,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 2
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261209/pair_type_20261210/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 114,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 5
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"indonesian economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261209/pair_type_20261210/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 118,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 6
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      },
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"indonesian economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261210/pair_semantic_20261208/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 111,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 8
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:5481",
+        "field": "passport",
+        "before": "{\"passport\": \"GB\"}",
+        "after": "{\"passport\": \"JP\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:24052",
+        "field": "amount",
+        "before": "{\"amount\": 5000}",
+        "after": "{\"amount\": 5500}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"indonesian economy\"}"
+      },
+      {
+        "query_id": "apigen:8051",
+        "field": "lower",
+        "before": "{\"lower\": 5}",
+        "after": "{\"lower\": 7}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261210/pair_semantic_20261208/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 115,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 9
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      },
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:5481",
+        "field": "passport",
+        "before": "{\"passport\": \"GB\"}",
+        "after": "{\"passport\": \"JP\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:24052",
+        "field": "amount",
+        "before": "{\"amount\": 5000}",
+        "after": "{\"amount\": 5500}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"indonesian economy\"}"
+      },
+      {
+        "query_id": "apigen:8051",
+        "field": "lower",
+        "before": "{\"lower\": 5}",
+        "after": "{\"lower\": 7}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261210/pair_semantic_20261209/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 116,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 3
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"indonesian economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261210/pair_semantic_20261209/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 120,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 4
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      },
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"indonesian economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261210/pair_semantic_20261210/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 114,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 5
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261210/pair_semantic_20261210/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 119,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 5
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261210/pair_shared_20261208/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 113,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 6
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:25538",
+        "field": "distance",
+        "before": "{\"distance\": \"100\"}",
+        "after": "{\"distance\": 100}"
+      },
+      {
+        "query_id": "apigen:5481",
+        "field": "passport",
+        "before": "{\"passport\": \"GB\"}",
+        "after": "{\"passport\": \"JP\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:381",
+        "field": "words",
+        "before": "{\"words\": \"love%20faith%20hope\"}",
+        "after": "{\"words\": \"love,faith,hope\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261210/pair_shared_20261208/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 117,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 7
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      },
+      {
+        "query_id": "apigen:25538",
+        "field": "distance",
+        "before": "{\"distance\": \"100\"}",
+        "after": "{\"distance\": 100}"
+      },
+      {
+        "query_id": "apigen:5481",
+        "field": "passport",
+        "before": "{\"passport\": \"GB\"}",
+        "after": "{\"passport\": \"JP\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:381",
+        "field": "words",
+        "before": "{\"words\": \"love%20faith%20hope\"}",
+        "after": "{\"words\": \"love,faith,hope\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261210/pair_shared_20261209/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 115,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 4
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:25538",
+        "field": "distance",
+        "before": "{\"distance\": \"100\"}",
+        "after": "{\"distance\": 100}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261210/pair_shared_20261209/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 120,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 4
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:25538",
+        "field": "distance",
+        "before": "{\"distance\": \"100\"}",
+        "after": "{\"distance\": 100}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261210/pair_shared_20261210/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 113,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 6
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:25538",
+        "field": "distance",
+        "before": "{\"distance\": \"100\"}",
+        "after": "{\"distance\": 100}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000,2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261210/pair_shared_20261210/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 118,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 6
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:25538",
+        "field": "distance",
+        "before": "{\"distance\": \"100\"}",
+        "after": "{\"distance\": 100}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000,2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261210/pair_type_20261208/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 115,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 4
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:9164",
+        "field": "username",
+        "before": "{\"username\": \"food_lover\"}",
+        "after": "{\"username\": \"@food_lover\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261210/pair_type_20261208/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 119,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 5
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:9164",
+        "field": "username",
+        "before": "{\"username\": \"food_lover\"}",
+        "after": "{\"username\": \"@food_lover\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261210/pair_type_20261209/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 117,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 2
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261210/pair_type_20261209/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 122,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 2
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261210/pair_type_20261210/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 114,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 5
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"indonesian economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "bag_20261210/pair_type_20261210/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 118,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 6
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      },
+      {
+        "query_id": "apigen:26725",
+        "field": "symbol",
+        "before": "{\"symbol\": \"BTC/USD\"}",
+        "after": "{\"symbol\": \"BTC\"}"
+      },
+      {
+        "query_id": "apigen:47557",
+        "field": "price",
+        "before": "{\"price\": \"1000000_2000000\"}",
+        "after": "{\"price\": \"1000000-2000000\"}"
+      },
+      {
+        "query_id": "apigen:15897",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      },
+      {
+        "query_id": "apigen:39141",
+        "field": "command",
+        "before": "{\"command\": \"Indonesian economy\"}",
+        "after": "{\"command\": \"indonesian economy\"}"
+      },
+      {
+        "query_id": "apigen:20337",
+        "field": "domain",
+        "before": "{\"domain\": \"com\"}",
+        "after": "{\"domain\": \"us\"}"
+      }
+    ]
+  },
+  "contextual_20261208/pair_semantic_20261208/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 117,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 2
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "qualities",
+        "before": "{\"qualities\": \"Water Repellent\"}",
+        "after": "{\"qualities\": \"water repellent\"}"
+      },
+      {
+        "query_id": "apigen:24052",
+        "field": "amount",
+        "before": "{\"amount\": 5000}",
+        "after": "{\"amount\": 5500}"
+      }
+    ]
+  },
+  "contextual_20261208/pair_semantic_20261208/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 121,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 3
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      },
+      {
+        "query_id": "apigen:2286",
+        "field": "qualities",
+        "before": "{\"qualities\": \"Water Repellent\"}",
+        "after": "{\"qualities\": \"water repellent\"}"
+      },
+      {
+        "query_id": "apigen:24052",
+        "field": "amount",
+        "before": "{\"amount\": 5000}",
+        "after": "{\"amount\": 5500}"
+      }
+    ]
+  },
+  "contextual_20261208/pair_semantic_20261209/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261208/pair_semantic_20261209/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 123,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 1
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      }
+    ]
+  },
+  "contextual_20261208/pair_semantic_20261210/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261208/pair_semantic_20261210/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 124,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261208/pair_shared_20261208/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261208/pair_shared_20261208/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 123,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 1
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      }
+    ]
+  },
+  "contextual_20261208/pair_shared_20261209/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261208/pair_shared_20261209/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 124,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261208/pair_shared_20261210/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261208/pair_shared_20261210/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 124,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261208/pair_type_20261208/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261208/pair_type_20261208/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 123,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 1
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      }
+    ]
+  },
+  "contextual_20261208/pair_type_20261209/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261208/pair_type_20261209/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 124,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261208/pair_type_20261210/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261208/pair_type_20261210/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 123,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 1
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      }
+    ]
+  },
+  "contextual_20261209/pair_semantic_20261208/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 117,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 2
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "qualities",
+        "before": "{\"qualities\": \"Water Repellent\"}",
+        "after": "{\"qualities\": \"water repellent\"}"
+      },
+      {
+        "query_id": "apigen:24052",
+        "field": "amount",
+        "before": "{\"amount\": 5000}",
+        "after": "{\"amount\": 5500}"
+      }
+    ]
+  },
+  "contextual_20261209/pair_semantic_20261208/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 121,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 3
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      },
+      {
+        "query_id": "apigen:2286",
+        "field": "qualities",
+        "before": "{\"qualities\": \"Water Repellent\"}",
+        "after": "{\"qualities\": \"water repellent\"}"
+      },
+      {
+        "query_id": "apigen:24052",
+        "field": "amount",
+        "before": "{\"amount\": 5000}",
+        "after": "{\"amount\": 5500}"
+      }
+    ]
+  },
+  "contextual_20261209/pair_semantic_20261209/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261209/pair_semantic_20261209/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 123,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 1
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      }
+    ]
+  },
+  "contextual_20261209/pair_semantic_20261210/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261209/pair_semantic_20261210/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 124,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261209/pair_shared_20261208/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261209/pair_shared_20261208/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 123,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 1
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      }
+    ]
+  },
+  "contextual_20261209/pair_shared_20261209/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261209/pair_shared_20261209/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 124,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261209/pair_shared_20261210/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261209/pair_shared_20261210/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 124,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261209/pair_type_20261208/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261209/pair_type_20261208/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 123,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 1
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      }
+    ]
+  },
+  "contextual_20261209/pair_type_20261209/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261209/pair_type_20261209/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 124,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261209/pair_type_20261210/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261209/pair_type_20261210/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 123,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 1
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "currentpage",
+        "before": "{\"currentpage\": 0}",
+        "after": "{\"currentpage\": 1}"
+      }
+    ]
+  },
+  "contextual_20261210/pair_semantic_20261208/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 117,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 2
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "qualities",
+        "before": "{\"qualities\": \"Water Repellent\"}",
+        "after": "{\"qualities\": \"water repellent\"}"
+      },
+      {
+        "query_id": "apigen:24052",
+        "field": "amount",
+        "before": "{\"amount\": 5000}",
+        "after": "{\"amount\": 5500}"
+      }
+    ]
+  },
+  "contextual_20261210/pair_semantic_20261208/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 122,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 2
+    },
+    "fixes": [],
+    "harms": [
+      {
+        "query_id": "apigen:2286",
+        "field": "qualities",
+        "before": "{\"qualities\": \"Water Repellent\"}",
+        "after": "{\"qualities\": \"water repellent\"}"
+      },
+      {
+        "query_id": "apigen:24052",
+        "field": "amount",
+        "before": "{\"amount\": 5000}",
+        "after": "{\"amount\": 5500}"
+      }
+    ]
+  },
+  "contextual_20261210/pair_semantic_20261209/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261210/pair_semantic_20261209/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 124,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261210/pair_semantic_20261210/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261210/pair_semantic_20261210/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 124,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261210/pair_shared_20261208/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261210/pair_shared_20261208/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 124,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261210/pair_shared_20261209/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261210/pair_shared_20261209/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 124,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261210/pair_shared_20261210/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261210/pair_shared_20261210/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 124,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261210/pair_type_20261208/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261210/pair_type_20261208/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 124,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261210/pair_type_20261209/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261210/pair_type_20261209/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 124,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261210/pair_type_20261210/predicted": {
+    "counts": {
+      "n": 124,
+      "correct": 119,
+      "baseline_correct": 119,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  },
+  "contextual_20261210/pair_type_20261210/oracle": {
+    "counts": {
+      "n": 132,
+      "correct": 124,
+      "baseline_correct": 124,
+      "fixes": 0,
+      "harms": 0
+    },
+    "fixes": [],
+    "harms": []
+  }
+}

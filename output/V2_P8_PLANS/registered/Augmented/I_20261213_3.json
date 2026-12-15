@@ -1,0 +1,85 @@
+{
+  "actual_lr": "273a56667791d24c6fb97fe1fe59e92aa440d52d7692032e919ce72ffbd63cc0",
+  "arm": "I",
+  "calib": {
+    "counts": {
+      "Atomic": {
+        "correct": 153,
+        "n": 160
+      },
+      "Binding": {
+        "correct": 48,
+        "n": 80
+      },
+      "Composition": {
+        "correct": 27,
+        "n": 120
+      },
+      "Counterfactual": {
+        "correct": 126,
+        "n": 160
+      },
+      "Identity": {
+        "correct": 154,
+        "n": 160
+      },
+      "Mixed": {
+        "correct": 15,
+        "n": 80
+      },
+      "Native": {
+        "correct": 827,
+        "n": 942
+      }
+    },
+    "exact": "15049/20096",
+    "score": 0.7488554936305732
+  },
+  "ce": [
+    0.6714533523842693,
+    0.024888464385903718
+  ],
+  "chain": [
+    {
+      "end": 8058,
+      "run": "V2_P8_AUG_003",
+      "start": 0
+    }
+  ],
+  "final": "a8140e40e90f995026b02296fc46483f37c76beca146b371b8d8e4a4d5df41da",
+  "identical_replay": [],
+  "init": "fefa63298e5267e253de9624a865bef266c5ebaa643825432ef632e66f867612",
+  "last_seconds": 33982.94383650413,
+  "lr": 3e-05,
+  "parameters": {
+    "A": 2097152,
+    "B": 786432,
+    "qv": 2293760,
+    "router": 6312992
+  },
+  "peak": {
+    "allocated": 17902.36279296875,
+    "reserved": 23496.0
+  },
+  "qv": "40c0f747fd7f6b887ee2b23dedfb1deb86429fea223a815987ba77d6fe5dd4c7",
+  "receipt": {
+    "native": "bd2756da6c15ea5fc1bb6cb7d473ef11c69772d8c2fd30adb2ef5e8155c7be94",
+    "synthetic": "5b0e3bae8cac075968e3ddb6a0f5c8415b3bd0b59dd3f9f092b7f886efa90cbc"
+  },
+  "recipe": "Augmented",
+  "registration": "a74ff6047166de859b42d365c8ea50f351a9e7b15d8712b3d0845d0d1c1cd0d9",
+  "seed": 20261213,
+  "totals": {
+    "answer_tokens": 1009976,
+    "padded_tokens": 25214052,
+    "prompt_tokens": 23525918,
+    "seconds": 33032.56418238208
+  },
+  "updates": 8058,
+  "weights": {
+    "adapter/README.md": "761b637773c4dbf37c20857935f0b16da9f20b2c5f796c81880ca4f96445929d",
+    "adapter/adapter_config.json": "86fa560de2c2763819d9ffcb545baad37a530f03f5859ac016e99eb42df4a93d",
+    "adapter/adapter_model.safetensors": "f12e066cf9ce7f19911539b7c002a06dd63f896de52c86e0c8055cea77f8886d",
+    "extra.pt": "5d328909759a5e0709c91086cac483a94fda1098b79288072715a87c81925c99"
+  }
+}

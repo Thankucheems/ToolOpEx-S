@@ -1,0 +1,82 @@
+{
+  "run_id": "V2_P1_INTERFACE_02",
+  "gpus": [
+    1
+  ],
+  "minimum_free_mib": 16384,
+  "numerical_amendment": "Before any benchmark: disable BF16 reduced precision reductions and TF32 from initialization for all arms. Same 3% RMS bound. Previous BF16 peak 7334 MiB; no FP32 full-model pass here. B0 reload sequentially.",
+  "purpose": "Interface pilot, two fixed-fixture updates per arm; exact initial zero delta. Before full studies require max relative RMS <= 0.03, report all top2 and greedy disagreements, investigate each. No performance selection.",
+  "jobs": [
+    {
+      "name": "B1",
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B1"
+      ]
+    },
+    {
+      "name": "B2",
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B2"
+      ]
+    },
+    {
+      "name": "E",
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "E"
+      ]
+    },
+    {
+      "name": "I",
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "I"
+      ]
+    },
+    {
+      "name": "B0",
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B0"
+      ]
+    }
+  ],
+  "root": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207",
+  "source_sha256": {
+    "opex_v2/__init__.py": "6c198e2dafec32e0bd772cee0975c2741775f9f3670fde4730114e4be428d5b9",
+    "opex_v2/baseline.py": "0cb4b6aeb59ca1f83d1823d45979c1bd15857b149803c2c69fc785eae4856606",
+    "opex_v2/encoding.py": "81b310e145a13c623e0927a805ec2315151c31f35edf9d7e4a8130ea99f6c2ba",
+    "opex_v2/generate.py": "b612688c36fbb895cbdb9f7877448148712ba168e31498048872a91d63a8d667",
+    "opex_v2/io.py": "ed5d1d98b06e1248163893a787fd746695d4ff9d8898150479e827114abdd21c",
+    "opex_v2/prefix.py": "f4fb66242196f261f5f6bae16f6d4695ed6423e2142a1eaea9176d24ec2d8066",
+    "opex_v2/probe.py": "a915aad6c83677d550a4599cd5017b86f1f3fbac55b9074636e82d1e2ac291cb",
+    "opex_v2/routing.py": "e5bf849801d3dbb73ea7cfeb3dc60227ae506191e9c3cd9192755450fddddf80",
+    "opex_v2/schema.py": "2e71563eedc1fa71a7417fd8ecb7d8365a6714ffe150adc86ac85b469df93153",
+    "controller/supervisor.py": "bc5387befaaa8887fc6c2d7071b1542e9d63ba7fb35377b3c87a434baafb9188",
+    "controller/io_utils.py": "41e6b9232ca351089449316efbdd54a32240d9a0adbdfff77b49a89f31dab4a0",
+    "controller/events.py": "047c35cc77c4863a422782da06137c1219876ba05c20f3fa2098b6d07786a7c7"
+  },
+  "code_path": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P1_INTERFACE_02/CODE"
+}

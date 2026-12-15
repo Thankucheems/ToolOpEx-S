@@ -1,0 +1,71 @@
+{
+  "files": {
+    "CALIB/examples": "51dd993d2c887e66463f87894a5c52398ebed2756308999634b53382149771bb",
+    "CALIB/lineage": "57caaa4def2cd30a8cc5c61c2bd2419ad8b8ad1abd6bbd8ef5fc5783fcf53d0f",
+    "TRAIN/examples": "1cae232526c4c1b1e5133f08d9b5bb81ef93d89ce7ff44d7a802017abdcc88c6",
+    "TRAIN/lineage": "ff2ecd5691a02cb4a08e3f14752a191969893a2996571dfe3938d66f4a9cf090",
+    "TRAIN/operations": "4fe5df034e3bf5aa0345380bbd4514e04b6643b9a958ec61c6c60defd528b5aa",
+    "quarantine": "17528e35a67c9683d30e96de1f733528c3575c10cd9786de4029085dcd4b6dc6",
+    "reviews": "a4b548d17a0712f66610aa45a269f13a2d04a60c95eabc9547ac64436b0c2415"
+  },
+  "inputs": {
+    "output/V2_P5_NATURAL_01/BLIND_CHECKS.jsonl": "7243a985979e72c278e65426834980820ba7a52426139d03fe130c9b255530a1",
+    "output/V2_P5_NATURAL_01/BLIND_STATS.json": "083fb5f0aa99718698aa95495b239abcbc799a98354a96bad47e9917d741f632",
+    "output/V2_P5_NATURAL_01/PLAN.json": "77ebbd0f90abcb0e7e0a5b7388051bc79f59f19613a36f390c7b08601fd5e3d7",
+    "output/V2_P5_NATURAL_01/POTENTIAL_CHAINS.jsonl": "fcfba8640fb9aa998cd8ea201d7ca66644df945911514a5681078bc00eb3fc4b",
+    "tools/opex_v2/natural_filter.py": "345f0614bc49cb4ef828ca4963e08a628a9aaddf678f20eaa4238224c7b63ca6",
+    "tools/opex_v2/publish_natural.py": "0d9f82fef2d2327bfb1917d823365e193b006f822ee1baf27fd1bc454f8c1a40"
+  },
+  "summary": {
+    "confidence": {
+      "A": 14601,
+      "B": 19194,
+      "C": 12043,
+      "E1": 13864,
+      "E2": 166,
+      "E3+E4": 3,
+      "E4": 568
+    },
+    "counts": {
+      "calibration": 964,
+      "quarantine": 1326,
+      "train": 16995
+    },
+    "examples_with_no_supervision": 7129,
+    "families": {
+      "CALIB": 95,
+      "TRAIN": 2017
+    },
+    "groups": {
+      "CALIB": 87,
+      "TRAIN": 1983
+    },
+    "holdout_claim": "Controlled synthesis only. D1 may contain equivalent implicit compositions.",
+    "initial_discrepancies": 5,
+    "possible_chains": {
+      "lowercase with separator": 212,
+      "nonliteral comma string": 603,
+      "short codes joined": 15,
+      "uppercase with separator": 147
+    },
+    "retained_reviewed_active": 233,
+    "sampled_active_initial": 241,
+    "secondary_flags": {
+      "arbitrary date": 1,
+      "external URL or domain": 131,
+      "inflation values absent": 6,
+      "missing authentication input": 15,
+      "missing date anchor": 18,
+      "missing previous turn": 3,
+      "name supplied for ID": 9,
+      "opposing sort orders": 1,
+      "ordinal and skipped count conflict": 31,
+      "time unit conflict": 2,
+      "unavailable ID list": 2,
+      "unavailable numeric identifier": 23,
+      "unclear annual coverage": 6,
+      "unexplained inflation extension": 1
+    },
+    "supervised_rows": 9866
+  }
+}

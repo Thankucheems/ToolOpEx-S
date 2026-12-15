@@ -1,0 +1,194 @@
+[
+  {
+    "query_id": "fresh_demand_0_0_positive",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_0_0_negative",
+    "head": "contextual_20261208",
+    "enabled": false,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_0_6_positive",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_0_6_negative",
+    "head": "contextual_20261208",
+    "enabled": false,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_1_0_positive",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_1_0_negative",
+    "head": "contextual_20261208",
+    "enabled": false,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_1_6_positive",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_1_6_negative",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_2_0_positive",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_2_0_negative",
+    "head": "contextual_20261208",
+    "enabled": false,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_2_6_positive",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_2_6_negative",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_3_0_positive",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_3_0_negative",
+    "head": "contextual_20261208",
+    "enabled": false,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_3_6_positive",
+    "head": "contextual_20261208",
+    "enabled": false,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_3_6_negative",
+    "head": "contextual_20261208",
+    "enabled": false,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_4_0_positive",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_4_0_negative",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_4_6_positive",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_4_6_negative",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_5_0_positive",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_5_0_negative",
+    "head": "contextual_20261208",
+    "enabled": false,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_5_6_positive",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_5_6_negative",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_6_0_positive",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_6_0_negative",
+    "head": "contextual_20261208",
+    "enabled": false,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_6_6_positive",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_6_6_negative",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_7_0_positive",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_7_0_negative",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_7_6_positive",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  },
+  {
+    "query_id": "fresh_demand_7_6_negative",
+    "head": "contextual_20261208",
+    "enabled": true,
+    "exact_text_replay": true
+  }
+]

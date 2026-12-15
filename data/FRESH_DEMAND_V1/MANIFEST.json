@@ -1,0 +1,22 @@
+{
+  "version": "fresh_demand_v1",
+  "sha256": {
+    "DEV_FRESH.jsonl": "d90079824cf2406888aca6d4ffa225a76b51ca9493c18910c115c0542f9116ef"
+  },
+  "frozen_candidates_sha256": "16bd924fd5ed58dc1c32b0e594c029c3e817a68a80d19eb2d2f49fafa0d7847c",
+  "selected_schemas_sha256": "7eedefc5334816f5635c7817fe8b60b1745cef418fe61d815510751511cc5761",
+  "n": 192,
+  "pairs": 96,
+  "families": 8,
+  "counts": {
+    "('count', True, False)": 24,
+    "('count', False, False)": 24,
+    "('count', True, True)": 24,
+    "('count', False, True)": 24,
+    "('text', True, False)": 24,
+    "('text', False, False)": 24,
+    "('text', True, True)": 24,
+    "('text', False, True)": 24
+  },
+  "contract": "Frozen models before construction; held-out DEV schema families; synthetic target-only; not TEST; paired dependent samples; no new training or selection"
+}

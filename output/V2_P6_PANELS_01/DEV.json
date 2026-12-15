@@ -1,0 +1,319 @@
+{
+  "affected": {},
+  "by_batch": {
+    "r000.jsonl": {
+      "agree": 50
+    },
+    "r001.jsonl": {
+      "agree": 50
+    },
+    "r002.jsonl": {
+      "agree": 50
+    },
+    "r003.jsonl": {
+      "agree": 50
+    },
+    "r004.jsonl": {
+      "agree": 50
+    },
+    "r005.jsonl": {
+      "agree": 50
+    },
+    "r006.jsonl": {
+      "agree": 50
+    },
+    "r007.jsonl": {
+      "agree": 50
+    },
+    "r008.jsonl": {
+      "agree": 50
+    },
+    "r009.jsonl": {
+      "agree": 50
+    },
+    "r010.jsonl": {
+      "agree": 50
+    },
+    "r011.jsonl": {
+      "agree": 50
+    },
+    "r012.jsonl": {
+      "agree": 50
+    },
+    "r013.jsonl": {
+      "agree": 50
+    },
+    "r014.jsonl": {
+      "agree": 50
+    },
+    "r015.jsonl": {
+      "agree": 50
+    },
+    "r016.jsonl": {
+      "agree": 50
+    },
+    "r017.jsonl": {
+      "agree": 50
+    },
+    "r018.jsonl": {
+      "agree": 50
+    },
+    "r019.jsonl": {
+      "agree": 50
+    },
+    "r020.jsonl": {
+      "agree": 50
+    },
+    "r021.jsonl": {
+      "agree": 50
+    },
+    "r022.jsonl": {
+      "agree": 50
+    },
+    "r023.jsonl": {
+      "agree": 50
+    },
+    "r024.jsonl": {
+      "agree": 50
+    },
+    "r025.jsonl": {
+      "agree": 50
+    },
+    "r026.jsonl": {
+      "agree": 50
+    },
+    "r027.jsonl": {
+      "agree": 50
+    },
+    "r028.jsonl": {
+      "agree": 50
+    },
+    "r029.jsonl": {
+      "agree": 50
+    },
+    "r030.jsonl": {
+      "agree": 50
+    },
+    "r031.jsonl": {
+      "agree": 50
+    },
+    "r032.jsonl": {
+      "agree": 50
+    },
+    "r033.jsonl": {
+      "agree": 50
+    },
+    "r034.jsonl": {
+      "agree": 50
+    },
+    "r035.jsonl": {
+      "agree": 50
+    },
+    "r036.jsonl": {
+      "agree": 50
+    },
+    "r037.jsonl": {
+      "agree": 50
+    },
+    "r038.jsonl": {
+      "agree": 50
+    },
+    "r039.jsonl": {
+      "agree": 50
+    },
+    "r040.jsonl": {
+      "agree": 50
+    },
+    "r041.jsonl": {
+      "agree": 50
+    },
+    "r042.jsonl": {
+      "agree": 50
+    },
+    "r043.jsonl": {
+      "agree": 50
+    },
+    "r044.jsonl": {
+      "agree": 50
+    },
+    "r045.jsonl": {
+      "agree": 50
+    },
+    "r046.jsonl": {
+      "agree": 50
+    },
+    "r047.jsonl": {
+      "agree": 50
+    },
+    "r048.jsonl": {
+      "agree": 50
+    },
+    "r049.jsonl": {
+      "agree": 50
+    },
+    "r050.jsonl": {
+      "agree": 50
+    },
+    "r051.jsonl": {
+      "agree": 50
+    },
+    "r052.jsonl": {
+      "agree": 50
+    },
+    "r053.jsonl": {
+      "agree": 50
+    },
+    "r054.jsonl": {
+      "agree": 50
+    },
+    "r055.jsonl": {
+      "agree": 50
+    },
+    "r056.jsonl": {
+      "agree": 50
+    },
+    "r057.jsonl": {
+      "agree": 50
+    },
+    "r058.jsonl": {
+      "agree": 50
+    },
+    "r059.jsonl": {
+      "agree": 50
+    },
+    "r060.jsonl": {
+      "agree": 50
+    },
+    "r061.jsonl": {
+      "agree": 50
+    },
+    "r062.jsonl": {
+      "agree": 50
+    },
+    "r063.jsonl": {
+      "agree": 50
+    },
+    "r064.jsonl": {
+      "agree": 50
+    },
+    "r065.jsonl": {
+      "agree": 50
+    },
+    "r066.jsonl": {
+      "agree": 50
+    },
+    "r067.jsonl": {
+      "agree": 50
+    },
+    "r068.jsonl": {
+      "agree": 50
+    },
+    "r069.jsonl": {
+      "agree": 50
+    },
+    "r070.jsonl": {
+      "agree": 50
+    },
+    "r071.jsonl": {
+      "agree": 50
+    },
+    "r072.jsonl": {
+      "agree": 50
+    },
+    "r073.jsonl": {
+      "agree": 50
+    },
+    "r074.jsonl": {
+      "agree": 50
+    },
+    "r075.jsonl": {
+      "agree": 50
+    }
+  },
+  "groups_flagged": 0,
+  "partition": "DEV",
+  "reviews": {
+    "REVIEW_LOG.json": "0452223ab20f8239909fb80cd6091c37cba5465dbf39d3c49d1c90caa657def5",
+    "r000.jsonl": "1060c49fc3806043677c84bc48292a37449176d36e6cd67d1ac612495fe830b9",
+    "r001.jsonl": "4f1cdea60ff28acf1fab7e2b0ff90c1ef3b937d3a6f4bbb139849f47039e147b",
+    "r002.jsonl": "4099b33a81ccedb85bd8d8c9a6e21ed0f3c4c584084f2059888b0eb81221fce9",
+    "r003.jsonl": "a3fccbb798ff6fa90d8ffe19da30d2a87d4a6ed31a4fca6a12f4682726fb7cce",
+    "r004.jsonl": "96d955d8972e58b18775c6d8cdb609d5b36a7b44232530cda5d1b52e0e8eb39a",
+    "r005.jsonl": "69005e6e8688a7d13c3aa8743cbbafba6bbb42f051f625d0a42fc1a4c161f7fe",
+    "r006.jsonl": "35c1fa2c1a309bfe7cca26bc6697db3b90685c0004219f675be38625e674389f",
+    "r007.jsonl": "38f5b167359e2c86c532f4b70dbeec57df93630ec95079b65878ae763ae2b961",
+    "r008.jsonl": "3a0df5c2f50642d68b7fa705c83ff8dc25bdb2d54146d934a3e2ea5be6568fe3",
+    "r009.jsonl": "d49fd1d382399665c814560eb5afff966861ed96eaa996e9e801b9695afb2696",
+    "r010.jsonl": "9be976c92b2dcdb36f11f5d90517b1a5c168c7242c6de4bc1cd37e4b9d2d3612",
+    "r011.jsonl": "73ef6a7081f8758ee424cbda57f10b03cced5c637d951df623ada60c8093c3a3",
+    "r012.jsonl": "676fef06e08bd2f00a41cf7970c5ba896fdf05e39498e3a629de4dca982d590a",
+    "r013.jsonl": "f3c932720d29890a1a6093ce18c7baf147d1d3ff6bca6c1cd2cdc7b8abd84444",
+    "r014.jsonl": "9c050fb767ee827f4f3b759446daa4abd62b105466934232aa8116e16230de5b",
+    "r015.jsonl": "80bdd7e1c41e547461ceb5f982183f098d7eddbd79cd4f37fa1e60747b16ec94",
+    "r016.jsonl": "cc5fa7b2492a5270508d739e42551995a51434d4e7e3a3b7c686f1244b6e5130",
+    "r017.jsonl": "ef05dbb194cfa9eec21fa9d5680f2c6da3b2082538c51fb80b6ca71bd67016c8",
+    "r018.jsonl": "dda7530c6eb57aa19a0d38ef9875081d27d597089656af02b7f7dd8a78896459",
+    "r019.jsonl": "616b43a78f562b2d72c47fef0d828140b19ebb3efb5754950454e2f228ed561f",
+    "r020.jsonl": "088625e914b5aaab7c0104fd3666740cbfe85f186b2cd9263b74400ab0239cbd",
+    "r021.jsonl": "a04fac30a0d298e3765bf3ad7057e7ad584cfafca0b3a00de9f1d3cb93c58f70",
+    "r022.jsonl": "06a9ec213bb4a7bdbc767209474c9d2f9e7aaed50b11f6429f55feece7e24352",
+    "r023.jsonl": "7592a24c5dd4d57fbf66210fd9d8d066050f12187117f5e9910c2b766468ff41",
+    "r024.jsonl": "5be00cb3f92092555a92f49ef65b88933b803b5a8a5dbf883412fd88a6ce0acc",
+    "r025.jsonl": "bb5931d284bef7bab366683bd2071c923c8649b280007e0a8d0ecc0f83908324",
+    "r026.jsonl": "d1cb307a9e915351ca33dcd58d6b4ef1b7e4ac973b2434538508408accd6961b",
+    "r027.jsonl": "fac8d391c29ea0c26725b7cc7dc2d93d3601fa962fbc2f77075fc2aeb602390e",
+    "r028.jsonl": "97154351f147c28d35fa94607a63b0d7407dbd9d2c114db6447bb196564d806b",
+    "r029.jsonl": "c853e3f982ec96bf385a5e92ae559395386fe78955be0b6c447e689869e5619f",
+    "r030.jsonl": "3b3f1783e0492f2af2b1858fcbab6f021e40b7a11129d954f1a4f91666b331b8",
+    "r031.jsonl": "f240fc1e4526961c49f249e66a15a8e87e9a0b977e0a009006b44d4504dcc96f",
+    "r032.jsonl": "cb4f62bf89c48aa728cfe7b52c272a53b3930125a3ea959ef7843f32c9e2b8f8",
+    "r033.jsonl": "b62b3912eb8b17abc798c08ee6f1e77112db5aeff0804baceab7448ba7159c33",
+    "r034.jsonl": "9d5ce9155a601ad7e1ccfa1e912d97eedece28403469ccc04ad9d9cd0cb467db",
+    "r035.jsonl": "c8c6b0c82bdf4b4c40657afbfe87b9ccbf64e42bbab07c7c326ea6c0c235e1bc",
+    "r036.jsonl": "2ce18a25583a2cf1328f7cf6076c45375b0f016b50c3f45123a95aa960af9428",
+    "r037.jsonl": "e1c2a62a1f1e4d053f02c62e025172f6d4409e3176e381e8746edcaa16e514ad",
+    "r038.jsonl": "486c5f8cd9076b91663c3622a2ec2704017e7c7b7588e1db21753f04a69988c5",
+    "r039.jsonl": "9c6ccf14a1908801332511d0b7e5e8226758904f0b7bd6417baf891996bf2be1",
+    "r040.jsonl": "b5ea4e781c07f46249f0d260621c5f54d383807bc9a54a3cfbd58a8287282380",
+    "r041.jsonl": "211bd7280f6acf1171e8570594d7ad56fb0bcb0866c65c7e4923b32c77058d8c",
+    "r042.jsonl": "28005cd319300d9cbce89dfc4e63a78ec0c9f33b15e4187200a695afc10097bf",
+    "r043.jsonl": "0a60012e30b88266c85a13a6d8af1de4d0919b729c56f65fdcf562a9d2034af6",
+    "r044.jsonl": "95be553c207de6b7103055844fddd12e0420846ca03b877ac731e8bf6bbd2211",
+    "r045.jsonl": "356571488140ad21ee1d093ac958aced79fd3352eb87a1d80cf4d6c0478aaf17",
+    "r046.jsonl": "ab41720104de11a42ecfed75ac93b2173c4839dba6af14ad6ba806f5017c20d9",
+    "r047.jsonl": "1f12f7f61b3fffff39b6a29fcfdeffaec913760144f1a91703b2d49b85e4d136",
+    "r048.jsonl": "03b88869d04855652107c70e1af2f833403f4e2b3ebf6b2f00efbb4c4a7545d2",
+    "r049.jsonl": "0a76df501cc0408f114748c3feca10168686799d642b7ef7ad0f9a9073b275ed",
+    "r050.jsonl": "ac362366b62b360fdfd00dbde6639ef5151e39b893a39d78e5497177a9fa6805",
+    "r051.jsonl": "eddf1b7e71262271260a3017ce26aa6b34c3fe937220ed7212a6427596cc2568",
+    "r052.jsonl": "325bb6601d37d8ff1dbdbeb27535e69b6a5b8c827bd9764bb9610a46fcdd26dc",
+    "r053.jsonl": "3386603fdde8d6d3f1a53d333b46c3adf650d185b7cb6a2b9921f103016cdff4",
+    "r054.jsonl": "b2523f4e34d54c16ade469dd87b600eb0eb22dfea3e1b74ae5f188addfcd1b2d",
+    "r055.jsonl": "8050a82c5544856ea52fc2adada3a339fe5c26bd2c59fd346c4a700ead35d24d",
+    "r056.jsonl": "48fac8bf8b80ecedea3cb22f5662e40cf925951031a03510d9af9ec745eaac8e",
+    "r057.jsonl": "fddf990837472a932c2daa051a00cc016f2274c25c72655c7feae46e72fc1c63",
+    "r058.jsonl": "055350f5ee4ab11e019cec870a31c6c165e410281331468ae8d2bce136fe1b42",
+    "r059.jsonl": "2d94fdf780edc30273d2a5cace40c24320cbcab46a62989987f8fbc00cb0be38",
+    "r060.jsonl": "e6b53b02fcc7166df0340787fd0f3f1571202f548066fcbca109400c83106363",
+    "r061.jsonl": "1e90d1b662364494ce166329604fad099ea96ef868ee7d3495fc393d6ad294a5",
+    "r062.jsonl": "9bed7a994c8af20b4ce4487b8d4506fce2997c8f8ea4d7c63fb90eb4556e7872",
+    "r063.jsonl": "6b76d0b57c3905a84f0ecab0fb44bbb09ea14f38570032adfa6a0319440b08fe",
+    "r064.jsonl": "0076c246a7fe84a8987e8d437e7b9747cbe6b459428b9704034394f5ac542471",
+    "r065.jsonl": "4f9eb95b2af54f0179d6ef4e95d2414c0792d8ca9d1c6921114c1143f083fa5a",
+    "r066.jsonl": "ceeffff040ba24e9a1ad56d3cef34690a110a154c8aec36daa080d1d31d23736",
+    "r067.jsonl": "66f5d6a594e4d967d93f60a2aacb67595065b4721d5bd2ebbf46c5ad66e3f853",
+    "r068.jsonl": "80bc5c38252eb39babac30006ec5e803e91514ba05103009721d8947861bb1fd",
+    "r069.jsonl": "f8c17247937a5bb85c772f064e51d124b959fcaade91ae7f87705faf3c4aada6",
+    "r070.jsonl": "fcd43b2eb087e8170c42c52e3b51173ed8441edeaa58cad45bbf7b7548d0350e",
+    "r071.jsonl": "a28fb299ae27b9ef3a20424060faf056927c462854840f9e284d8541491eb447",
+    "r072.jsonl": "97902416334ad1be8dfb7f9911d0337ee382a53e25f2233cd4b1689c3bbc577e",
+    "r073.jsonl": "b601c474301496400d9437f4f87cb54034dde5832fd71fdb70715014fe85c904",
+    "r074.jsonl": "93010adfd0eb7339cbb036fdf28c9ec1cdc931239d70b9e09750eac7aa8ed76d",
+    "r075.jsonl": "bb32b60c57d9d54b18f467840cd263a3001ddc4e49c522fb19a1e0b86f1995c4"
+  },
+  "summary": {
+    "agree": 3800,
+    "number_form": 3
+  },
+  "total": 3800
+}

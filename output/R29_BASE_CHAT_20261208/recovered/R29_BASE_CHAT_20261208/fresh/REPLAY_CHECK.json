@@ -1,0 +1,42 @@
+[
+  {
+    "query_id": "fresh_demand_0_0_positive",
+    "field": "limit",
+    "exact_text": true
+  },
+  {
+    "query_id": "fresh_demand_0_0_negative",
+    "field": "limit",
+    "exact_text": true
+  },
+  {
+    "query_id": "fresh_demand_0_1_positive",
+    "field": "limit",
+    "exact_text": true
+  },
+  {
+    "query_id": "fresh_demand_0_1_negative",
+    "field": "limit",
+    "exact_text": true
+  },
+  {
+    "query_id": "fresh_demand_0_2_positive",
+    "field": "limit",
+    "exact_text": true
+  },
+  {
+    "query_id": "fresh_demand_0_2_negative",
+    "field": "limit",
+    "exact_text": true
+  },
+  {
+    "query_id": "fresh_demand_0_3_positive",
+    "field": "limit",
+    "exact_text": true
+  },
+  {
+    "query_id": "fresh_demand_0_3_negative",
+    "field": "limit",
+    "exact_text": true
+  }
+]

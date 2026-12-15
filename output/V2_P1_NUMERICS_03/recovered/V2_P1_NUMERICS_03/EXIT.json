@@ -1,0 +1,33 @@
+{
+  "run_id": "V2_P1_NUMERICS_03",
+  "pid": 960982,
+  "start_ticks": "298637381",
+  "uid": 1007,
+  "exit_code": 0,
+  "error": null,
+  "jobs": [
+    {
+      "name": "B0",
+      "pid": 961053,
+      "start_ticks": "298637408",
+      "uid": 1007,
+      "gpu_index": "2",
+      "gpu_uuid": "GPU_d3f789c0c0",
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-m",
+        "opex_v2.probe",
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B0",
+        "--numerics",
+        "--out",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P1_NUMERICS_03/B0"
+      ],
+      "run_id": "V2_P1_NUMERICS_03",
+      "exit_code": 0
+    }
+  ],
+  "finished_at": 1797175656.6762724
+}

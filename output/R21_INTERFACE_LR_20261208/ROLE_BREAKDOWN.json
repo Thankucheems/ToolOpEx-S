@@ -1,0 +1,236 @@
+{
+  "20261208/semantic": {
+    "copy_number": {
+      "n": 144,
+      "correct": 144,
+      "structural": 144,
+      "caps": 0
+    },
+    "add": {
+      "n": 48,
+      "correct": 48,
+      "structural": 48,
+      "caps": 0
+    },
+    "subtract": {
+      "n": 48,
+      "correct": 48,
+      "structural": 48,
+      "caps": 0
+    },
+    "percent": {
+      "n": 48,
+      "correct": 26,
+      "structural": 45,
+      "caps": 0
+    }
+  },
+  "20261208/semantic_type_route": {
+    "copy_number": {
+      "n": 144,
+      "correct": 144,
+      "structural": 144,
+      "caps": 0
+    },
+    "add": {
+      "n": 48,
+      "correct": 48,
+      "structural": 48,
+      "caps": 0
+    },
+    "subtract": {
+      "n": 48,
+      "correct": 48,
+      "structural": 48,
+      "caps": 0
+    },
+    "percent": {
+      "n": 48,
+      "correct": 26,
+      "structural": 45,
+      "caps": 0
+    }
+  },
+  "20261208/type": {
+    "copy_number": {
+      "n": 144,
+      "correct": 138,
+      "structural": 144,
+      "caps": 0
+    },
+    "add": {
+      "n": 48,
+      "correct": 47,
+      "structural": 47,
+      "caps": 0
+    },
+    "subtract": {
+      "n": 48,
+      "correct": 41,
+      "structural": 45,
+      "caps": 0
+    },
+    "percent": {
+      "n": 48,
+      "correct": 27,
+      "structural": 39,
+      "caps": 0
+    }
+  },
+  "20261209/semantic": {
+    "copy_number": {
+      "n": 144,
+      "correct": 144,
+      "structural": 144,
+      "caps": 0
+    },
+    "add": {
+      "n": 48,
+      "correct": 48,
+      "structural": 48,
+      "caps": 0
+    },
+    "subtract": {
+      "n": 48,
+      "correct": 46,
+      "structural": 48,
+      "caps": 0
+    },
+    "percent": {
+      "n": 48,
+      "correct": 40,
+      "structural": 47,
+      "caps": 0
+    }
+  },
+  "20261209/semantic_type_route": {
+    "copy_number": {
+      "n": 144,
+      "correct": 136,
+      "structural": 144,
+      "caps": 0
+    },
+    "add": {
+      "n": 48,
+      "correct": 48,
+      "structural": 48,
+      "caps": 0
+    },
+    "subtract": {
+      "n": 48,
+      "correct": 46,
+      "structural": 48,
+      "caps": 0
+    },
+    "percent": {
+      "n": 48,
+      "correct": 40,
+      "structural": 47,
+      "caps": 0
+    }
+  },
+  "20261209/type": {
+    "copy_number": {
+      "n": 144,
+      "correct": 144,
+      "structural": 144,
+      "caps": 0
+    },
+    "add": {
+      "n": 48,
+      "correct": 46,
+      "structural": 46,
+      "caps": 0
+    },
+    "subtract": {
+      "n": 48,
+      "correct": 39,
+      "structural": 48,
+      "caps": 0
+    },
+    "percent": {
+      "n": 48,
+      "correct": 27,
+      "structural": 45,
+      "caps": 0
+    }
+  },
+  "20261210/semantic": {
+    "copy_number": {
+      "n": 144,
+      "correct": 144,
+      "structural": 144,
+      "caps": 0
+    },
+    "add": {
+      "n": 48,
+      "correct": 48,
+      "structural": 48,
+      "caps": 0
+    },
+    "subtract": {
+      "n": 48,
+      "correct": 45,
+      "structural": 48,
+      "caps": 0
+    },
+    "percent": {
+      "n": 48,
+      "correct": 35,
+      "structural": 47,
+      "caps": 0
+    }
+  },
+  "20261210/semantic_type_route": {
+    "copy_number": {
+      "n": 144,
+      "correct": 144,
+      "structural": 144,
+      "caps": 0
+    },
+    "add": {
+      "n": 48,
+      "correct": 48,
+      "structural": 48,
+      "caps": 0
+    },
+    "subtract": {
+      "n": 48,
+      "correct": 45,
+      "structural": 48,
+      "caps": 0
+    },
+    "percent": {
+      "n": 48,
+      "correct": 35,
+      "structural": 47,
+      "caps": 0
+    }
+  },
+  "20261210/type": {
+    "copy_number": {
+      "n": 144,
+      "correct": 144,
+      "structural": 144,
+      "caps": 0
+    },
+    "add": {
+      "n": 48,
+      "correct": 48,
+      "structural": 48,
+      "caps": 0
+    },
+    "subtract": {
+      "n": 48,
+      "correct": 42,
+      "structural": 47,
+      "caps": 0
+    },
+    "percent": {
+      "n": 48,
+      "correct": 18,
+      "structural": 19,
+      "caps": 0
+    }
+  }
+}

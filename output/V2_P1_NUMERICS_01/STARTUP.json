@@ -1,0 +1,38 @@
+{
+  "exit": {
+    "error": "RuntimeError('Insufficient free memory: 0, GPU_94aca70534, 4524')",
+    "exit_code": 1,
+    "finished_at": 1797175134.0159113,
+    "jobs": [],
+    "pid": 895999,
+    "run_id": "V2_P1_NUMERICS_01",
+    "start_ticks": "298588380",
+    "uid": 1007
+  },
+  "gpu": "0, GPU_94aca70534, 5800 MiB\n1, GPU_c17092ac6f, 30869 MiB\n2, GPU_d3f789c0c0, 25725 MiB\n3, GPU_8db8b057e3, 23859 MiB\n",
+  "launch": {
+    "gpus": [
+      0
+    ],
+    "pid": 895999,
+    "run_id": "V2_P1_NUMERICS_01",
+    "start_ticks": "298588380",
+    "uid": 1007
+  },
+  "supervisor": {
+    "gpus": [
+      0
+    ],
+    "pid": 895999,
+    "run_id": "V2_P1_NUMERICS_01",
+    "start_ticks": "298588380",
+    "uid": 1007
+  },
+  "workers": {
+    "E": {
+      "exit": null,
+      "handle": null,
+      "loaded": null
+    }
+  }
+}

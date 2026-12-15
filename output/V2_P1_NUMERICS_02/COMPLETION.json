@@ -1,0 +1,45 @@
+{
+  "completion": {
+    "error": "RuntimeError('Insufficient free memory: 1, GPU_c17092ac6f, 21713')",
+    "exit_code": 1,
+    "finished_at": 1797175434.789507,
+    "jobs": [
+      {
+        "command": [
+          "/opt/anaconda3/bin/python",
+          "-m",
+          "opex_v2.probe",
+          "--model",
+          "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+          "--arm",
+          "E",
+          "--numerics",
+          "--out",
+          "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P1_NUMERICS_02/E"
+        ],
+        "exit_code": 0,
+        "gpu_index": "1",
+        "gpu_uuid": "GPU_c17092ac6f",
+        "name": "E",
+        "pid": 919215,
+        "run_id": "V2_P1_NUMERICS_02",
+        "start_ticks": "298611244",
+        "uid": 1007
+      }
+    ],
+    "pid": 919098,
+    "run_id": "V2_P1_NUMERICS_02",
+    "start_ticks": "298611092",
+    "uid": 1007
+  },
+  "event": "completed",
+  "launch": {
+    "gpus": [
+      1
+    ],
+    "pid": 919098,
+    "run_id": "V2_P1_NUMERICS_02",
+    "start_ticks": "298611092",
+    "uid": 1007
+  }
+}

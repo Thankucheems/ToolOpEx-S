@@ -1,0 +1,68 @@
+refund	The fee was {x} and the refund was {y}. Put the [[net after the refund|initial fee before the refund]] in {number}.
+refund	For {record}, a fee of {x} had a refund of {y}. Set {number} to the [[net after the refund|initial fee before the refund]].
+case	The reference is "{tag}". Put the [[{casing} version|original verbatim]] in {code}.
+case	For {record}, use reference "{tag}" and put the [[{casing} version|original verbatim]] in {code}.
+calendar	The date is "{when}". Put it [[in {fmt} format|as originally written]] in {date}.
+calendar	For {record}, enter "{when}" [[in {fmt} format|as originally written]] in {date}.
+rate	The rate is {pct}%. Put it [[as a decimal fraction of one|as the given number without the percent sign]] in {number}.
+rate	For {record}, enter {pct}% [[as a decimal fraction of one|as the given number without the percent sign]] in {number}.
+alert	For reference "{tag}", [[enable|disable]] {notice} for {record}.
+alert	Please [[enable|disable]] the {notice} notification for {record}, reference "{tag}".
+role	The {left} is {a} and the {right} is {b}. Put the [[{left}|{right}]] person's exact name in {text}.
+role	For {record}, {a} is the {left} and {b} is the {right}. Enter the [[{left}|{right}]] person's exact name in {text}.
+omit	Put "{tag}" in {code}. The note is "{note}". Please [[set {text} to this exact note|leave {text} unchanged]].
+omit	For {record}, enter "{tag}" in {code}. Regarding the note "{note}", [[set {text} to this exact note|leave {text} unchanged]].
+literal	Copy "{tag}" into {code} exactly, including case and punctuation.
+literal	For {record}, put "{tag}" verbatim in {code}, preserving case and punctuation.
+quantity	Enter {x} in {number} for the {units} on {record}. The {y} {units} belong to another record.
+quantity	This record has {x} {units}. Another record has {y} {units}. Put {x} in {number}.
+memo	Put the entire note "{note}" in {text} verbatim. The obsolete note was "{old}".
+memo	For {record}, copy "{note}" exactly into {text}. The old note "{old}" is obsolete.
+verbatim	Set {mode} to the literal code "{word}".
+verbatim	For {record}, enter "{word}" directly in {mode} as the literal setting code.
+bit	Set {notice} to {truth}.
+bit	For {record}, enter the boolean {truth} directly in {notice}.
+public	For "{tag}", set {mode} so everyone can see {record}.
+public	Make {record} visible to everyone using {mode}. Reference: "{tag}".
+internal	For "{tag}", set {mode} so only staff can see {record}.
+internal	Make {record} visible to staff only using {mode}. Reference: "{tag}".
+private	For "{tag}", set {mode} so only the owner can see {record}.
+private	Make {record} visible only to its owner using {mode}. Reference: "{tag}".
+cost_asc	For "{tag}", set {mode} to show the cheapest charge first.
+cost_asc	Arrange displayed charges on {record} cheapest first using {mode}. Reference: "{tag}".
+cost_desc	For "{tag}", set {mode} to show the priciest charge first.
+cost_desc	Arrange displayed charges on {record} most expensive first using {mode}. Reference: "{tag}".
+date_asc	For "{tag}", set {mode} to show the earliest date first.
+date_asc	Order dates on {record} earliest first using {mode}. Reference: "{tag}".
+date_desc	For "{tag}", set {mode} to show the latest date first.
+date_desc	Order dates on {record} latest first using {mode}. Reference: "{tag}".
+urgent	For "{tag}", set {mode} because this needs attention right now.
+urgent	This needs to be handled immediately. Set {mode} for {record}, reference "{tag}".
+routine	For "{tag}", set {mode} so this is handled in the next normal cycle.
+routine	Please schedule {record} for the next regular cycle using {mode}. Reference: "{tag}".
+defer	For "{tag}", set {mode} because this has no deadline and can wait indefinitely.
+defer	There is no deadline for {record} and it can wait as long as needed. Set {mode}, reference "{tag}".
+sum	Add the separate charges {x} and {y}, then put the total in {number}.
+sum	For {record}, enter the combined total of charges {x} and {y} in {number}.
+times	The charge is {x} per unit for {y} units. Put the total charge in {number}.
+times	For {record}, calculate {x} per unit across {y} units and enter the total charge in {number}.
+share	Split the total charge of {x} evenly among {y} people and put one person's share in {number}.
+share	For {record}, enter one person's share of {x} divided equally among {y} people in {number}.
+diff	The new charge {x} is above the previous charge {y}. Put the absolute increase in {number}.
+diff	For {record}, subtract the previous charge {y} from the higher new charge {x} and enter the increase in {number}.
+floor	The calculated fee is {x} and the minimum billable fee is {y}. Put the final charge, whichever is higher, in {number}.
+floor	For {record}, enter the greater of the calculated fee {x} and minimum billable fee {y} in {number} as the final charge.
+length	The {measure} is {x} cm. Convert it to meters and put the result in {number}.
+length	For {record}, enter the {measure} of {x} cm in meters in {number}.
+join	Join "{tag}" then "{old}" with the separator "{sep}" and no spaces. Put the result in {code}.
+join	For {record}, put "{tag}" followed by "{old}" in {code}, joined by "{sep}" with no spaces.
+fixed	Put the fee {x} in {text} as a plain number with exactly two decimal places and no currency symbol.
+fixed	For {record}, format {x} as a plain number with two decimal places and no currency symbol, then enter it in {text}.
+totaltext	Add charges {x} and {y}. Put the total in {text} as a plain number with exactly two decimal places and no currency symbol.
+totaltext	For {record}, enter the sum of charges {x} and {y} in {text} with exactly two decimal places and no currency symbol, as a plain number.
+initials	The {left} is named {a} and the {right} is named {b}. Put the {left}'s full name in {casing} in {text}.
+initials	For {record}, {a} is the {left} and {b} is the {right}. Enter the full name of the {left} in {casing} in {text}.
+nettext	Add charges {x} and {y}, subtract the single credit {z}, and put the net in {text} with exactly two decimal places and no currency symbol.
+nettext	For {record}, enter the combined charges {x} and {y} less one credit of {z} in {text}, using exactly two decimal places and no currency symbol.
+lines	In {rows}, enter two charges in order: line "{tag}" gets the sum of fees {x} and {y}, and line "{old}" gets the unchanged fee {z}.
+lines	For {record}, set {rows} to two charges in order. The first line "{tag}" has amount {x} plus {y}. The second line "{old}" has unchanged amount {z}.

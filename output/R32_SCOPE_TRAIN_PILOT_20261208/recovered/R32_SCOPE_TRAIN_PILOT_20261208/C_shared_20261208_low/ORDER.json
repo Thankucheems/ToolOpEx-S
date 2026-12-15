@@ -1,0 +1,46 @@
+{
+  "indices": [
+    [
+      1952,
+      2488,
+      2234,
+      2630,
+      1149,
+      745,
+      1453,
+      1125
+    ],
+    [
+      1447,
+      374,
+      2639,
+      792,
+      1718,
+      1051,
+      824,
+      49
+    ]
+  ],
+  "query_ids": [
+    [
+      "controlled_v1_TRAIN_18_04_copy_number_text",
+      "schema_demand_TRAIN_92048fd8ef7a6ad4_16627e06_add",
+      "controlled_v1_TRAIN_42_01_copy_number_text",
+      "schema_demand_TRAIN_4b179cad2d03ed8f_2109cead_lowercase",
+      "controlled_v1_TRAIN_31_10_lowercase",
+      "controlled_v1_TRAIN_20_06_add",
+      "controlled_v1_TRAIN_40_03_add",
+      "controlled_v1_TRAIN_30_11_add"
+    ],
+    [
+      "controlled_v1_TRAIN_40_01_percent",
+      "controlled_v1_TRAIN_10_03_subtract",
+      "schema_demand_TRAIN_bf5f8e4f2c7bfa43_2109cead_copy_text",
+      "controlled_v1_TRAIN_22_00_copy_number",
+      "controlled_v1_TRAIN_47_07_date_iso",
+      "controlled_v1_TRAIN_28_10_percent",
+      "controlled_v1_TRAIN_22_08_copy_number",
+      "controlled_v1_TRAIN_01_00_lowercase"
+    ]
+  ]
+}

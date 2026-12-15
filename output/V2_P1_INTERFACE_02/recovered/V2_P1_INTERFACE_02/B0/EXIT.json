@@ -1,0 +1,21 @@
+{
+  "name": "B0",
+  "pid": 992936,
+  "start_ticks": "298678465",
+  "uid": 1007,
+  "gpu_index": "1",
+  "gpu_uuid": "GPU_c17092ac6f",
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "-m",
+    "opex_v2.probe",
+    "--model",
+    "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+    "--arm",
+    "B0",
+    "--out",
+    "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P1_INTERFACE_02/B0"
+  ],
+  "run_id": "V2_P1_INTERFACE_02",
+  "exit_code": 0
+}

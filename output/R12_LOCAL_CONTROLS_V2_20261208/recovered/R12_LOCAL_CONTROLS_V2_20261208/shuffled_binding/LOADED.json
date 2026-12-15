@@ -1,0 +1,10 @@
+{
+  "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+  "experts_sha256": "db266f5d859b7dfc4bc58b6328d47a201b590890ab887d04a14ea8c10a006964",
+  "data_sha256": "dfb7f983d2ace6075ddb7bc30a400cb1e87bcd990fb15327f716c8bbf961be50",
+  "device": "0",
+  "trainable_parameters": 0,
+  "grouping": "shuffled",
+  "expert_form": "constant",
+  "field_plan": "All schema fields are explicitly requested by construction; oracle operation classes, no value-based decisions"
+}

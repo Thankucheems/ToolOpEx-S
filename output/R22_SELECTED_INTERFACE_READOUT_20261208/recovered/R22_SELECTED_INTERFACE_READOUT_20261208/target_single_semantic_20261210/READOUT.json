@@ -1,0 +1,48 @@
+{
+  "final": {
+    "planned": {
+      "n": 144,
+      "raw_typed_exact": 133,
+      "raw_semantic": 133,
+      "valid": 143
+    },
+    "planned/copy_number": {
+      "n": 24,
+      "raw_typed_exact": 24,
+      "raw_semantic": 24,
+      "valid": 24
+    },
+    "planned/add": {
+      "n": 24,
+      "raw_typed_exact": 23,
+      "raw_semantic": 23,
+      "valid": 23
+    },
+    "planned/subtract": {
+      "n": 24,
+      "raw_typed_exact": 21,
+      "raw_semantic": 21,
+      "valid": 24
+    },
+    "planned/percent": {
+      "n": 24,
+      "raw_typed_exact": 24,
+      "raw_semantic": 24,
+      "valid": 24
+    },
+    "planned/date_iso": {
+      "n": 24,
+      "raw_typed_exact": 24,
+      "raw_semantic": 24,
+      "valid": 24
+    },
+    "planned/lowercase": {
+      "n": 24,
+      "raw_typed_exact": 17,
+      "raw_semantic": 17,
+      "valid": 24
+    }
+  },
+  "seconds": 386.0130544840358,
+  "peak_reserved_gib": 6.31640625
+}

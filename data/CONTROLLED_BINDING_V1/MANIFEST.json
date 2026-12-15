@@ -1,0 +1,13 @@
+{
+  "version": "controlled_binding_v1",
+  "n": 144,
+  "pairs": 72,
+  "source_groups": 24,
+  "source_sha256": "ace8cbbb9344d221d624a6e064f8937bde555c37186b556f11a561f51a7e5218",
+  "sha256": {
+    "DEV_BINDING.jsonl": "dfb7f983d2ace6075ddb7bc30a400cb1e87bcd990fb15327f716c8bbf961be50"
+  },
+  "purpose": "Swap only field roles for copy versus arithmetic; both fields numeric, same schema and token bag per pair",
+  "token_check": "Whitespace multiset checked locally; actual model tokenizer multiset equality mandatory on server",
+  "limits": "Exploratory DEV operands reused, 72 dependent pairs from 24 groups; novel request templates; no training"
+}

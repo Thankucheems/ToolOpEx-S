@@ -1,0 +1,9 @@
+{
+  "base_sha256": "988f79e09cca9425e663ba686bc028b74fef21df834a84b3abbb1de93dc868ae",
+  "experts_sha256": "73786e93313c61749a43e95f1e41a245c0d0e32cf4deaa9d34ca5b309d0ec5cb",
+  "data_sha256": "4cfba35206875a1bb9b5896c9d4d0b755d3b3b1050d4edac9f3da26ff8a097d0",
+  "reference_sha256": "5ceb035bc0d1005406cdb8db95affd4baa225cff096b6a4614261bf6be38eb69",
+  "device": "1",
+  "trainable_parameters": 0,
+  "kind": "native"
+}

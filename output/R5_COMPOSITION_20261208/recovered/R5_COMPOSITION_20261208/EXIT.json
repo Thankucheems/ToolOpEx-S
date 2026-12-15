@@ -1,0 +1,111 @@
+{
+  "run_id": "R5_COMPOSITION_20261208",
+  "pid": 1139443,
+  "start_ticks": "247351087",
+  "uid": 1007,
+  "exit_code": 0,
+  "error": null,
+  "jobs": [
+    {
+      "name": "evidence",
+      "pid": 1139459,
+      "start_ticks": "247351096",
+      "uid": 1007,
+      "gpu_index": "0",
+      "gpu_uuid": "GPU_94aca70534",
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-m",
+        "opex.eval_composition",
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R4_INPUT_MATCHED_20261208/evidence/checkpoint_432.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/composition_v1_2627d4561f4b/DEV_COMPOSITION.jsonl",
+        "--out",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R5_COMPOSITION_20261208/evidence"
+      ],
+      "run_id": "R5_COMPOSITION_20261208",
+      "exit_code": 0
+    },
+    {
+      "name": "schema",
+      "pid": 1139460,
+      "start_ticks": "247351096",
+      "uid": 1007,
+      "gpu_index": "1",
+      "gpu_uuid": "GPU_c17092ac6f",
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-m",
+        "opex.eval_composition",
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R4_INPUT_MATCHED_20261208/schema/checkpoint_432.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/composition_v1_2627d4561f4b/DEV_COMPOSITION.jsonl",
+        "--out",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R5_COMPOSITION_20261208/schema"
+      ],
+      "run_id": "R5_COMPOSITION_20261208",
+      "exit_code": 0
+    },
+    {
+      "name": "shared",
+      "pid": 1205694,
+      "start_ticks": "247383525",
+      "uid": 1007,
+      "gpu_index": "1",
+      "gpu_uuid": "GPU_c17092ac6f",
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-m",
+        "opex.eval_composition",
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R4_GROUPING_20261208/shared/checkpoint_432.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/composition_v1_2627d4561f4b/DEV_COMPOSITION.jsonl",
+        "--out",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R5_COMPOSITION_20261208/shared"
+      ],
+      "run_id": "R5_COMPOSITION_20261208",
+      "exit_code": 0
+    },
+    {
+      "name": "shuffled",
+      "pid": 1205665,
+      "start_ticks": "247383485",
+      "uid": 1007,
+      "gpu_index": "0",
+      "gpu_uuid": "GPU_94aca70534",
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-m",
+        "opex.eval_composition",
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--checkpoint",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/TokMem_OP8_composable_20261110/runs/OP13_PYRAMID_V1/S20270211_shared/checkpoint_final.pt",
+        "--experts",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R4_GROUPING_20261208/shuffled/checkpoint_432.pt",
+        "--data",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/datasets/composition_v1_2627d4561f4b/DEV_COMPOSITION.jsonl",
+        "--out",
+        "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/R5_COMPOSITION_20261208/shuffled"
+      ],
+      "run_id": "R5_COMPOSITION_20261208",
+      "exit_code": 0
+    }
+  ],
+  "finished_at": 1796663414.2746234
+}

@@ -1,0 +1,26 @@
+{
+  "initial_diff": {
+    "candidates": null,
+    "max_abs": 0.0,
+    "rel_rms": 0.0,
+    "same_argmax": true
+  },
+  "steps": [
+    {
+      "b_norms": [],
+      "balance": 0.0,
+      "ce": 0.5919487476348877,
+      "norm": 4.791520595550537,
+      "op": 0.0,
+      "step": 0
+    },
+    {
+      "b_norms": [],
+      "balance": 0.0,
+      "ce": 0.5460649132728577,
+      "norm": 5.011367321014404,
+      "op": 0.0,
+      "step": 1
+    }
+  ]
+}

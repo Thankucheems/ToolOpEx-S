@@ -1,0 +1,656 @@
+{
+  "False": {
+    "fallback": false,
+    "finish": "eos",
+    "ids": [
+      5018,
+      1889,
+      794,
+      330,
+      32,
+      498,
+      330,
+      4816,
+      794,
+      220,
+      5313,
+      92,
+      128009
+    ],
+    "raw": "{\"code\": \"A\", \"net\": 85}",
+    "score": {
+      "capped": false,
+      "correct": false,
+      "correct_fields": 1,
+      "covered": 2,
+      "extra": [],
+      "gold_fields": 2,
+      "json": true,
+      "missing": [],
+      "schema": true,
+      "strict": false
+    },
+    "trace": [
+      {
+        "field": null,
+        "gates": {},
+        "index": 0,
+        "mode": "value",
+        "path": null,
+        "rank": 1,
+        "raw": 5018,
+        "selected": 5018,
+        "state": 0
+      },
+      {
+        "field": null,
+        "gates": {},
+        "index": 1,
+        "mode": "key",
+        "path": null,
+        "rank": 1,
+        "raw": 1889,
+        "selected": 1889,
+        "state": 0
+      },
+      {
+        "field": null,
+        "gates": {},
+        "index": 2,
+        "mode": "key",
+        "path": null,
+        "rank": 1,
+        "raw": 794,
+        "selected": 794,
+        "state": 0
+      },
+      {
+        "field": "/code",
+        "gates": {
+          "20": [
+            1.0
+          ],
+          "21": [
+            1.0
+          ],
+          "22": [
+            1.0
+          ],
+          "23": [
+            1.0
+          ],
+          "24": [
+            1.0
+          ],
+          "25": [
+            1.0
+          ],
+          "26": [
+            1.0
+          ],
+          "27": [
+            1.0
+          ]
+        },
+        "index": 3,
+        "mode": "value",
+        "path": "/code",
+        "rank": 1,
+        "raw": 330,
+        "selected": 330,
+        "state": 2
+      },
+      {
+        "field": "/code",
+        "gates": {
+          "20": [
+            1.0
+          ],
+          "21": [
+            1.0
+          ],
+          "22": [
+            1.0
+          ],
+          "23": [
+            1.0
+          ],
+          "24": [
+            1.0
+          ],
+          "25": [
+            1.0
+          ],
+          "26": [
+            1.0
+          ],
+          "27": [
+            1.0
+          ]
+        },
+        "index": 4,
+        "mode": "str",
+        "path": "/code",
+        "rank": 1,
+        "raw": 32,
+        "selected": 32,
+        "state": 10
+      },
+      {
+        "field": "/code",
+        "gates": {
+          "20": [
+            1.0
+          ],
+          "21": [
+            1.0
+          ],
+          "22": [
+            1.0
+          ],
+          "23": [
+            1.0
+          ],
+          "24": [
+            1.0
+          ],
+          "25": [
+            1.0
+          ],
+          "26": [
+            1.0
+          ],
+          "27": [
+            1.0
+          ]
+        },
+        "index": 5,
+        "mode": "str",
+        "path": "/code",
+        "rank": 1,
+        "raw": 498,
+        "selected": 498,
+        "state": 10
+      },
+      {
+        "field": null,
+        "gates": {},
+        "index": 6,
+        "mode": "need_key",
+        "path": null,
+        "rank": 1,
+        "raw": 330,
+        "selected": 330,
+        "state": 0
+      },
+      {
+        "field": null,
+        "gates": {},
+        "index": 7,
+        "mode": "key",
+        "path": null,
+        "rank": 1,
+        "raw": 4816,
+        "selected": 4816,
+        "state": 0
+      },
+      {
+        "field": null,
+        "gates": {},
+        "index": 8,
+        "mode": "key",
+        "path": null,
+        "rank": 1,
+        "raw": 794,
+        "selected": 794,
+        "state": 0
+      },
+      {
+        "field": "/net",
+        "gates": {
+          "20": [
+            1.0
+          ],
+          "21": [
+            1.0
+          ],
+          "22": [
+            1.0
+          ],
+          "23": [
+            1.0
+          ],
+          "24": [
+            1.0
+          ],
+          "25": [
+            1.0
+          ],
+          "26": [
+            1.0
+          ],
+          "27": [
+            1.0
+          ]
+        },
+        "index": 9,
+        "mode": "value",
+        "path": "/net",
+        "rank": 1,
+        "raw": 220,
+        "selected": 220,
+        "state": 3
+      },
+      {
+        "field": "/net",
+        "gates": {
+          "20": [
+            1.0
+          ],
+          "21": [
+            1.0
+          ],
+          "22": [
+            1.0
+          ],
+          "23": [
+            1.0
+          ],
+          "24": [
+            1.0
+          ],
+          "25": [
+            1.0
+          ],
+          "26": [
+            1.0
+          ],
+          "27": [
+            1.0
+          ]
+        },
+        "index": 10,
+        "mode": "value",
+        "path": "/net",
+        "rank": 1,
+        "raw": 5313,
+        "selected": 5313,
+        "state": 3
+      },
+      {
+        "field": "/net",
+        "gates": {
+          "20": [
+            1.0
+          ],
+          "21": [
+            1.0
+          ],
+          "22": [
+            1.0
+          ],
+          "23": [
+            1.0
+          ],
+          "24": [
+            1.0
+          ],
+          "25": [
+            1.0
+          ],
+          "26": [
+            1.0
+          ],
+          "27": [
+            1.0
+          ]
+        },
+        "index": 11,
+        "mode": "number",
+        "path": "/net",
+        "rank": 1,
+        "raw": 92,
+        "selected": 92,
+        "state": 11
+      },
+      {
+        "field": null,
+        "gates": {},
+        "index": 12,
+        "mode": "done",
+        "path": null,
+        "rank": 1,
+        "raw": 128009,
+        "selected": 128009,
+        "state": 0
+      }
+    ]
+  },
+  "True": {
+    "fallback": false,
+    "finish": "eos",
+    "ids": [
+      5018,
+      1889,
+      794,
+      330,
+      32,
+      498,
+      330,
+      4816,
+      794,
+      220,
+      5313,
+      92,
+      128009
+    ],
+    "raw": "{\"code\": \"A\", \"net\": 85}",
+    "score": {
+      "capped": false,
+      "correct": false,
+      "correct_fields": 1,
+      "covered": 2,
+      "extra": [],
+      "gold_fields": 2,
+      "json": true,
+      "missing": [],
+      "schema": true,
+      "strict": false
+    },
+    "trace": [
+      {
+        "field": null,
+        "gates": {},
+        "index": 0,
+        "mode": "value",
+        "path": null,
+        "rank": 1,
+        "raw": 5018,
+        "selected": 5018,
+        "state": 0
+      },
+      {
+        "field": null,
+        "gates": {},
+        "index": 1,
+        "mode": "key",
+        "path": null,
+        "rank": 1,
+        "raw": 1889,
+        "selected": 1889,
+        "state": 0
+      },
+      {
+        "field": null,
+        "gates": {},
+        "index": 2,
+        "mode": "key",
+        "path": null,
+        "rank": 1,
+        "raw": 794,
+        "selected": 794,
+        "state": 0
+      },
+      {
+        "field": "/code",
+        "gates": {
+          "20": [
+            1.0
+          ],
+          "21": [
+            1.0
+          ],
+          "22": [
+            1.0
+          ],
+          "23": [
+            1.0
+          ],
+          "24": [
+            1.0
+          ],
+          "25": [
+            1.0
+          ],
+          "26": [
+            1.0
+          ],
+          "27": [
+            1.0
+          ]
+        },
+        "index": 3,
+        "mode": "value",
+        "path": "/code",
+        "rank": 1,
+        "raw": 330,
+        "selected": 330,
+        "state": 2
+      },
+      {
+        "field": "/code",
+        "gates": {
+          "20": [
+            1.0
+          ],
+          "21": [
+            1.0
+          ],
+          "22": [
+            1.0
+          ],
+          "23": [
+            1.0
+          ],
+          "24": [
+            1.0
+          ],
+          "25": [
+            1.0
+          ],
+          "26": [
+            1.0
+          ],
+          "27": [
+            1.0
+          ]
+        },
+        "index": 4,
+        "mode": "str",
+        "path": "/code",
+        "rank": 1,
+        "raw": 32,
+        "selected": 32,
+        "state": 10
+      },
+      {
+        "field": "/code",
+        "gates": {
+          "20": [
+            1.0
+          ],
+          "21": [
+            1.0
+          ],
+          "22": [
+            1.0
+          ],
+          "23": [
+            1.0
+          ],
+          "24": [
+            1.0
+          ],
+          "25": [
+            1.0
+          ],
+          "26": [
+            1.0
+          ],
+          "27": [
+            1.0
+          ]
+        },
+        "index": 5,
+        "mode": "str",
+        "path": "/code",
+        "rank": 1,
+        "raw": 498,
+        "selected": 498,
+        "state": 10
+      },
+      {
+        "field": null,
+        "gates": {},
+        "index": 6,
+        "mode": "need_key",
+        "path": null,
+        "rank": 1,
+        "raw": 330,
+        "selected": 330,
+        "state": 0
+      },
+      {
+        "field": null,
+        "gates": {},
+        "index": 7,
+        "mode": "key",
+        "path": null,
+        "rank": 1,
+        "raw": 4816,
+        "selected": 4816,
+        "state": 0
+      },
+      {
+        "field": null,
+        "gates": {},
+        "index": 8,
+        "mode": "key",
+        "path": null,
+        "rank": 1,
+        "raw": 794,
+        "selected": 794,
+        "state": 0
+      },
+      {
+        "field": "/net",
+        "gates": {
+          "20": [
+            1.0
+          ],
+          "21": [
+            1.0
+          ],
+          "22": [
+            1.0
+          ],
+          "23": [
+            1.0
+          ],
+          "24": [
+            1.0
+          ],
+          "25": [
+            1.0
+          ],
+          "26": [
+            1.0
+          ],
+          "27": [
+            1.0
+          ]
+        },
+        "index": 9,
+        "mode": "value",
+        "path": "/net",
+        "rank": 1,
+        "raw": 220,
+        "selected": 220,
+        "state": 3
+      },
+      {
+        "field": "/net",
+        "gates": {
+          "20": [
+            1.0
+          ],
+          "21": [
+            1.0
+          ],
+          "22": [
+            1.0
+          ],
+          "23": [
+            1.0
+          ],
+          "24": [
+            1.0
+          ],
+          "25": [
+            1.0
+          ],
+          "26": [
+            1.0
+          ],
+          "27": [
+            1.0
+          ]
+        },
+        "index": 10,
+        "mode": "value",
+        "path": "/net",
+        "rank": 1,
+        "raw": 5313,
+        "selected": 5313,
+        "state": 3
+      },
+      {
+        "field": "/net",
+        "gates": {
+          "20": [
+            1.0
+          ],
+          "21": [
+            1.0
+          ],
+          "22": [
+            1.0
+          ],
+          "23": [
+            1.0
+          ],
+          "24": [
+            1.0
+          ],
+          "25": [
+            1.0
+          ],
+          "26": [
+            1.0
+          ],
+          "27": [
+            1.0
+          ]
+        },
+        "index": 11,
+        "mode": "number",
+        "path": "/net",
+        "rank": 1,
+        "raw": 92,
+        "selected": 92,
+        "state": 11
+      },
+      {
+        "field": null,
+        "gates": {},
+        "index": 12,
+        "mode": "done",
+        "path": null,
+        "rank": 1,
+        "raw": 128009,
+        "selected": 128009,
+        "state": 0
+      }
+    ]
+  }
+}

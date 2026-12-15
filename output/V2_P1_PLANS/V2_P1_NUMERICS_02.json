@@ -1,0 +1,35 @@
+{
+  "gpus": [
+    1
+  ],
+  "jobs": [
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "E",
+        "--numerics"
+      ],
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "name": "E"
+    },
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "B0",
+        "--numerics"
+      ],
+      "gpu": 1,
+      "module": "opex_v2.probe",
+      "name": "B0"
+    }
+  ],
+  "minimum_free_mib": 22528,
+  "purpose": "Diagnose 3% RMS breach / top1 flip. Match initial probe updates, change one numerical path at a time after training on fixed weights. Log standard B0, E. Threshold retained, FP32 math reference expected <0.001 and exact top1; no benchmark selection.",
+  "retry_of": "V2_P1_NUMERICS_01",
+  "run_id": "V2_P1_NUMERICS_02"
+}

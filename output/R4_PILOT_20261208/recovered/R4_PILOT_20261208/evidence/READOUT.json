@@ -1,0 +1,313 @@
+{
+  "baseline": {
+    "planned": {
+      "n": 12,
+      "raw_typed_exact": 9,
+      "raw_semantic": 9,
+      "valid": 11
+    },
+    "planned/add": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    },
+    "no_prefix": {
+      "n": 12,
+      "raw_typed_exact": 9,
+      "raw_semantic": 9,
+      "valid": 11
+    },
+    "no_prefix/add": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    },
+    "planned/copy_number": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    },
+    "no_prefix/copy_number": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    },
+    "planned/date_iso": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    },
+    "no_prefix/date_iso": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    },
+    "planned/lowercase": {
+      "n": 2,
+      "raw_typed_exact": 0,
+      "raw_semantic": 0,
+      "valid": 2
+    },
+    "no_prefix/lowercase": {
+      "n": 2,
+      "raw_typed_exact": 0,
+      "raw_semantic": 0,
+      "valid": 2
+    },
+    "planned/percent": {
+      "n": 2,
+      "raw_typed_exact": 1,
+      "raw_semantic": 1,
+      "valid": 1
+    },
+    "no_prefix/percent": {
+      "n": 2,
+      "raw_typed_exact": 1,
+      "raw_semantic": 1,
+      "valid": 1
+    },
+    "planned/subtract": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    },
+    "no_prefix/subtract": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    }
+  },
+  "final": {
+    "planned": {
+      "n": 12,
+      "raw_typed_exact": 5,
+      "raw_semantic": 5,
+      "valid": 10
+    },
+    "planned/add": {
+      "n": 2,
+      "raw_typed_exact": 0,
+      "raw_semantic": 0,
+      "valid": 1
+    },
+    "shared": {
+      "n": 12,
+      "raw_typed_exact": 9,
+      "raw_semantic": 9,
+      "valid": 11
+    },
+    "shared/add": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    },
+    "swapped": {
+      "n": 12,
+      "raw_typed_exact": 6,
+      "raw_semantic": 6,
+      "valid": 10
+    },
+    "swapped/add": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    },
+    "no_prefix": {
+      "n": 12,
+      "raw_typed_exact": 9,
+      "raw_semantic": 9,
+      "valid": 11
+    },
+    "no_prefix/add": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    },
+    "planned/copy_number": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    },
+    "shared/copy_number": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    },
+    "swapped/copy_number": {
+      "n": 2,
+      "raw_typed_exact": 0,
+      "raw_semantic": 0,
+      "valid": 2
+    },
+    "no_prefix/copy_number": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    },
+    "planned/date_iso": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    },
+    "shared/date_iso": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    },
+    "swapped/date_iso": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    },
+    "no_prefix/date_iso": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    },
+    "planned/lowercase": {
+      "n": 2,
+      "raw_typed_exact": 1,
+      "raw_semantic": 1,
+      "valid": 2
+    },
+    "shared/lowercase": {
+      "n": 2,
+      "raw_typed_exact": 0,
+      "raw_semantic": 0,
+      "valid": 2
+    },
+    "swapped/lowercase": {
+      "n": 2,
+      "raw_typed_exact": 0,
+      "raw_semantic": 0,
+      "valid": 2
+    },
+    "no_prefix/lowercase": {
+      "n": 2,
+      "raw_typed_exact": 0,
+      "raw_semantic": 0,
+      "valid": 2
+    },
+    "planned/percent": {
+      "n": 2,
+      "raw_typed_exact": 0,
+      "raw_semantic": 0,
+      "valid": 2
+    },
+    "shared/percent": {
+      "n": 2,
+      "raw_typed_exact": 1,
+      "raw_semantic": 1,
+      "valid": 1
+    },
+    "swapped/percent": {
+      "n": 2,
+      "raw_typed_exact": 0,
+      "raw_semantic": 0,
+      "valid": 0
+    },
+    "no_prefix/percent": {
+      "n": 2,
+      "raw_typed_exact": 1,
+      "raw_semantic": 1,
+      "valid": 1
+    },
+    "planned/subtract": {
+      "n": 2,
+      "raw_typed_exact": 0,
+      "raw_semantic": 0,
+      "valid": 1
+    },
+    "shared/subtract": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    },
+    "swapped/subtract": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    },
+    "no_prefix/subtract": {
+      "n": 2,
+      "raw_typed_exact": 2,
+      "raw_semantic": 2,
+      "valid": 2
+    }
+  },
+  "validation": [
+    {
+      "step": 2,
+      "scores": {
+        "planned": {
+          "n": 12,
+          "raw_typed_exact": 6,
+          "raw_semantic": 6,
+          "valid": 11
+        },
+        "planned/add": {
+          "n": 2,
+          "raw_typed_exact": 1,
+          "raw_semantic": 1,
+          "valid": 2
+        },
+        "planned/copy_number": {
+          "n": 2,
+          "raw_typed_exact": 2,
+          "raw_semantic": 2,
+          "valid": 2
+        },
+        "planned/date_iso": {
+          "n": 2,
+          "raw_typed_exact": 2,
+          "raw_semantic": 2,
+          "valid": 2
+        },
+        "planned/lowercase": {
+          "n": 2,
+          "raw_typed_exact": 0,
+          "raw_semantic": 0,
+          "valid": 2
+        },
+        "planned/percent": {
+          "n": 2,
+          "raw_typed_exact": 0,
+          "raw_semantic": 0,
+          "valid": 1
+        },
+        "planned/subtract": {
+          "n": 2,
+          "raw_typed_exact": 1,
+          "raw_semantic": 1,
+          "valid": 2
+        }
+      }
+    }
+  ],
+  "steps": 2,
+  "checkpoint_sha256": {
+    "checkpoint_2.pt": "3d5e61c0f483b6708d41ed5fc833e03d305fe0e3801f855a686b84c6b746e36b"
+  },
+  "seconds": 36.89391951775178,
+  "peak_reserved_gib": 7.044921875
+}

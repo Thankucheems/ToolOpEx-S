@@ -1,0 +1,37 @@
+{
+  "counts": {
+    "CALIB": {
+      "gold_schema_conflict": 7,
+      "ok": 957,
+      "parser: integer grammar": 4,
+      "parser: literal": 3,
+      "rejected_conflict": 7,
+      "total": 964
+    },
+    "TRAIN": {
+      "gold_schema_conflict": 467,
+      "ok": 17854,
+      "parser: integer grammar": 284,
+      "parser: invalid key or enum": 11,
+      "parser: literal": 172,
+      "rejected_conflict": 467,
+      "total": 18321
+    }
+  },
+  "hashes": {
+    "__init__.py": "6c198e2dafec32e0bd772cee0975c2741775f9f3670fde4730114e4be428d5b9",
+    "encoding.py": "e272873fd021e0e7b9e99792a74de2d80ca627037eab6e70548f5f9d1a545cb8",
+    "io.py": "ed5d1d98b06e1248163893a787fd746695d4ff9d8898150479e827114abdd21c",
+    "prefix.py": "62b049734fdce9a9104e3a7fc60eade8f800f35f54d25c1cb3b0cecd81fb354a",
+    "schema.py": "2e71563eedc1fa71a7417fd8ecb7d8365a6714ffe150adc86ac85b469df93153"
+  },
+  "max_tokens": {
+    "answer": 505,
+    "total": 976
+  },
+  "warnings": {
+    "invalid default": 9072,
+    "unknown type": 160,
+    "untyped elements": 602
+  }
+}

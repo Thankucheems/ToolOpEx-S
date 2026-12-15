@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "A": {
+      "n": 64,
+      "semantic": 56,
+      "valid": 64,
+      "filtered": 57
+    },
+    "shared_fields": {
+      "n": 64,
+      "semantic": 57,
+      "valid": 64,
+      "filtered": 57
+    },
+    "soft": {
+      "n": 64,
+      "semantic": 56,
+      "valid": 64,
+      "filtered": 57
+    },
+    "predicted": {
+      "n": 64,
+      "semantic": 57,
+      "valid": 64,
+      "filtered": 57
+    },
+    "gold_legacy": {
+      "n": 64,
+      "semantic": 57,
+      "valid": 64,
+      "filtered": 57
+    },
+    "infer": {
+      "n": 64,
+      "semantic": 56,
+      "valid": 64,
+      "filtered": 57
+    },
+    "inclusion": {
+      "n": 64,
+      "semantic": 55,
+      "valid": 64,
+      "filtered": 57
+    },
+    "transform": {
+      "n": 64,
+      "semantic": 57,
+      "valid": 64,
+      "filtered": 57
+    }
+  },
+  "seconds": 275.20616751071066,
+  "peak_reserved_gib": 7.978515625
+}

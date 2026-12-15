@@ -1,0 +1,240 @@
+{
+  "final": 0.5374389290809631,
+  "frozen": "ab80a0627db5a64008ba3fad1bcb70c8dc7ee2ab09aa33da93e04a39763822ca",
+  "history": [
+    {
+      "answer_tokens": 51,
+      "balance": 0.0,
+      "ce": 0.9272726774215698,
+      "grad_norm": 2.9929239749908447,
+      "ids": [
+        "apigen:21169",
+        "apigen:30393",
+        "apigen:45182",
+        "apigen:13883",
+        "apigen:14610",
+        "apigen:11808",
+        "apigen:30383",
+        "apigen:59207"
+      ],
+      "loss": 0.9272726774215698,
+      "lr": 0.0001,
+      "op": 0.0,
+      "padded_tokens": 1224,
+      "prompt_tokens": 1096,
+      "step": 1,
+      "topk_by_layer": null
+    },
+    {
+      "answer_tokens": 51,
+      "balance": 0.0,
+      "ce": 0.8443678021430969,
+      "grad_norm": 1.6091915369033813,
+      "ids": [
+        "apigen:21169",
+        "apigen:30393",
+        "apigen:45182",
+        "apigen:13883",
+        "apigen:14610",
+        "apigen:11808",
+        "apigen:30383",
+        "apigen:59207"
+      ],
+      "loss": 0.8443678021430969,
+      "lr": 9.698463103929542e-05,
+      "op": 0.0,
+      "padded_tokens": 1224,
+      "prompt_tokens": 1096,
+      "step": 2,
+      "topk_by_layer": null
+    },
+    {
+      "answer_tokens": 51,
+      "balance": 0.0,
+      "ce": 0.7886099219322205,
+      "grad_norm": 1.6494683027267456,
+      "ids": [
+        "apigen:21169",
+        "apigen:30393",
+        "apigen:45182",
+        "apigen:13883",
+        "apigen:14610",
+        "apigen:11808",
+        "apigen:30383",
+        "apigen:59207"
+      ],
+      "loss": 0.7886099219322205,
+      "lr": 8.83022221559489e-05,
+      "op": 0.0,
+      "padded_tokens": 1224,
+      "prompt_tokens": 1096,
+      "step": 3,
+      "topk_by_layer": null
+    },
+    {
+      "answer_tokens": 51,
+      "balance": 0.0,
+      "ce": 0.7335555553436279,
+      "grad_norm": 1.8159246444702148,
+      "ids": [
+        "apigen:21169",
+        "apigen:30393",
+        "apigen:45182",
+        "apigen:13883",
+        "apigen:14610",
+        "apigen:11808",
+        "apigen:30383",
+        "apigen:59207"
+      ],
+      "loss": 0.7335555553436279,
+      "lr": 7.500000000000001e-05,
+      "op": 0.0,
+      "padded_tokens": 1224,
+      "prompt_tokens": 1096,
+      "step": 4,
+      "topk_by_layer": null
+    },
+    {
+      "answer_tokens": 51,
+      "balance": 0.0,
+      "ce": 0.6770992279052734,
+      "grad_norm": 1.9701192378997803,
+      "ids": [
+        "apigen:21169",
+        "apigen:30393",
+        "apigen:45182",
+        "apigen:13883",
+        "apigen:14610",
+        "apigen:11808",
+        "apigen:30383",
+        "apigen:59207"
+      ],
+      "loss": 0.6770992279052734,
+      "lr": 5.868240888334653e-05,
+      "op": 0.0,
+      "padded_tokens": 1224,
+      "prompt_tokens": 1096,
+      "step": 5,
+      "topk_by_layer": null
+    },
+    {
+      "answer_tokens": 51,
+      "balance": 0.0,
+      "ce": 0.6246818900108337,
+      "grad_norm": 2.1069703102111816,
+      "ids": [
+        "apigen:21169",
+        "apigen:30393",
+        "apigen:45182",
+        "apigen:13883",
+        "apigen:14610",
+        "apigen:11808",
+        "apigen:30383",
+        "apigen:59207"
+      ],
+      "loss": 0.6246818900108337,
+      "lr": 4.131759111665349e-05,
+      "op": 0.0,
+      "padded_tokens": 1224,
+      "prompt_tokens": 1096,
+      "step": 6,
+      "topk_by_layer": null
+    },
+    {
+      "answer_tokens": 51,
+      "balance": 0.0,
+      "ce": 0.5826941728591919,
+      "grad_norm": 2.224925994873047,
+      "ids": [
+        "apigen:21169",
+        "apigen:30393",
+        "apigen:45182",
+        "apigen:13883",
+        "apigen:14610",
+        "apigen:11808",
+        "apigen:30383",
+        "apigen:59207"
+      ],
+      "loss": 0.5826941728591919,
+      "lr": 2.500000000000001e-05,
+      "op": 0.0,
+      "padded_tokens": 1224,
+      "prompt_tokens": 1096,
+      "step": 7,
+      "topk_by_layer": null
+    },
+    {
+      "answer_tokens": 51,
+      "balance": 0.0,
+      "ce": 0.5549023747444153,
+      "grad_norm": 2.312692165374756,
+      "ids": [
+        "apigen:21169",
+        "apigen:30393",
+        "apigen:45182",
+        "apigen:13883",
+        "apigen:14610",
+        "apigen:11808",
+        "apigen:30383",
+        "apigen:59207"
+      ],
+      "loss": 0.5549023747444153,
+      "lr": 1.1697777844051105e-05,
+      "op": 0.0,
+      "padded_tokens": 1224,
+      "prompt_tokens": 1096,
+      "step": 8,
+      "topk_by_layer": null
+    },
+    {
+      "answer_tokens": 51,
+      "balance": 0.0,
+      "ce": 0.5411167740821838,
+      "grad_norm": 2.3604025840759277,
+      "ids": [
+        "apigen:21169",
+        "apigen:30393",
+        "apigen:45182",
+        "apigen:13883",
+        "apigen:14610",
+        "apigen:11808",
+        "apigen:30383",
+        "apigen:59207"
+      ],
+      "loss": 0.5411167740821838,
+      "lr": 3.0153689607045845e-06,
+      "op": 0.0,
+      "padded_tokens": 1224,
+      "prompt_tokens": 1096,
+      "step": 9,
+      "topk_by_layer": null
+    },
+    {
+      "answer_tokens": 51,
+      "balance": 0.0,
+      "ce": 0.5374389290809631,
+      "grad_norm": 2.3738811016082764,
+      "ids": [
+        "apigen:21169",
+        "apigen:30393",
+        "apigen:45182",
+        "apigen:13883",
+        "apigen:14610",
+        "apigen:11808",
+        "apigen:30383",
+        "apigen:59207"
+      ],
+      "loss": 0.5374389290809631,
+      "lr": 0.0,
+      "op": 0.0,
+      "padded_tokens": 1224,
+      "prompt_tokens": 1096,
+      "step": 10,
+      "topk_by_layer": null
+    }
+  ],
+  "peak": {
+    "allocated": 13114.05615234375,
+    "reserved": 13356.0
+  }
+}

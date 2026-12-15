@@ -1,0 +1,70 @@
+{
+  "counts": {
+    "no_prefix": {
+      "n": 64,
+      "raw": 54,
+      "semantic": 54,
+      "p1_semantic": 54,
+      "valid": 64,
+      "correct_fields": 122,
+      "caps": 0
+    },
+    "field_shared": {
+      "n": 64,
+      "raw": 54,
+      "semantic": 55,
+      "p1_semantic": 55,
+      "valid": 64,
+      "correct_fields": 119,
+      "caps": 0
+    },
+    "field_adapted": {
+      "n": 64,
+      "raw": 38,
+      "semantic": 39,
+      "p1_semantic": 39,
+      "valid": 61,
+      "correct_fields": 99,
+      "caps": 3
+    },
+    "global_shared": {
+      "n": 64,
+      "raw": 54,
+      "semantic": 54,
+      "p1_semantic": 54,
+      "valid": 64,
+      "correct_fields": 123,
+      "caps": 0
+    },
+    "global_adapted": {
+      "n": 64,
+      "raw": 47,
+      "semantic": 48,
+      "p1_semantic": 48,
+      "valid": 63,
+      "correct_fields": 113,
+      "caps": 0
+    },
+    "global_constant": {
+      "n": 64,
+      "raw": 48,
+      "semantic": 49,
+      "p1_semantic": 49,
+      "valid": 63,
+      "correct_fields": 114,
+      "caps": 0
+    },
+    "global_zero": {
+      "n": 64,
+      "raw": 48,
+      "semantic": 48,
+      "p1_semantic": 48,
+      "valid": 64,
+      "correct_fields": 118,
+      "caps": 0
+    }
+  },
+  "reference_text_replays": 192,
+  "seconds": 260.5873772217892,
+  "peak_reserved_gib": 6.353515625
+}

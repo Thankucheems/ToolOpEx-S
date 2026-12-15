@@ -1,0 +1,55 @@
+{
+  "gpus": [
+    3
+  ],
+  "jobs": [
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "E",
+        "--qualification",
+        "--fp32"
+      ],
+      "gpu": 3,
+      "module": "opex_v2.probe",
+      "name": "E"
+    },
+    {
+      "args": [
+        "--model",
+        "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+        "--arm",
+        "I",
+        "--qualification",
+        "--fp32"
+      ],
+      "gpu": 3,
+      "module": "opex_v2.probe",
+      "name": "I"
+    }
+  ],
+  "minimum_free_mib": 20992,
+  "numerical_amendment": "FP32 whole body for causal reference. BF16 controls failed on nested. TF32 off. No release on failed parity.",
+  "previous": "V2_P1_QUALIFY_01",
+  "purpose": "FP32 math reference two updates, both fixtures, no singleton tiling. Verify all five, retain original 3% max bound and demand FP32 relative RMS under 0.001 plus no argmax or top2 changes.",
+  "retry_of": "V2_P1_QUALIFY_02",
+  "root": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207",
+  "run_id": "V2_P1_QUALIFY_03",
+  "source_sha256": {
+    "controller/events.py": "047c35cc77c4863a422782da06137c1219876ba05c20f3fa2098b6d07786a7c7",
+    "controller/io_utils.py": "41e6b9232ca351089449316efbdd54a32240d9a0adbdfff77b49a89f31dab4a0",
+    "controller/supervisor.py": "bc5387befaaa8887fc6c2d7071b1542e9d63ba7fb35377b3c87a434baafb9188",
+    "opex_v2/__init__.py": "6c198e2dafec32e0bd772cee0975c2741775f9f3670fde4730114e4be428d5b9",
+    "opex_v2/baseline.py": "0cb4b6aeb59ca1f83d1823d45979c1bd15857b149803c2c69fc785eae4856606",
+    "opex_v2/encoding.py": "81b310e145a13c623e0927a805ec2315151c31f35edf9d7e4a8130ea99f6c2ba",
+    "opex_v2/generate.py": "b612688c36fbb895cbdb9f7877448148712ba168e31498048872a91d63a8d667",
+    "opex_v2/io.py": "ed5d1d98b06e1248163893a787fd746695d4ff9d8898150479e827114abdd21c",
+    "opex_v2/parity_controls.py": "a8ca6307f7c6bc43f3d97e7aac9153b3b9b47a70d1042db1e4d66cffaa4dcbd8",
+    "opex_v2/prefix.py": "dc44358cf30252553e2475d4295a8c068e503174bdd2810ace5ca79ee44236a8",
+    "opex_v2/probe.py": "c9ba06ca810a5865bc1cfbc3d000d00cd0367fe9d31a84ace446a8d9d4d9dbdf",
+    "opex_v2/routing.py": "e5bf849801d3dbb73ea7cfeb3dc60227ae506191e9c3cd9192755450fddddf80",
+    "opex_v2/schema.py": "2e71563eedc1fa71a7417fd8ecb7d8365a6714ffe150adc86ac85b469df93153"
+  }
+}

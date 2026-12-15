@@ -1,0 +1,16 @@
+{
+  "contract": {
+    "manifest": "1686ac05638b41fb550747df857e3496df88d521cc6cb353261affc9a5f8e34e",
+    "opened": {
+      "native.routes.jsonl": "994e27ed97d0af5134a1c6e5d6bbbaaa9f28b58832e406cd8816abbd5c53c697",
+      "native.tokens.jsonl": "0c4423950abc0ba443de25bbd29ce8dcb59a4b654ac79f0f060140887666b466",
+      "synthetic.routes.jsonl": "a91f7a888b1670728065d6d8ce7c9deb56fedc9f4f57a66e41a8f92ecc172a06",
+      "synthetic.tokens.jsonl": "6b3d798cd1289790f3c02985663b7798214eec9969929ee5bb622dc034cae400"
+    },
+    "order": "911c664cbdf7960c7f3c05e2a44a17dc5fb3ee0b8d8a31e7a95100687f6a8de8",
+    "seed": 20261213,
+    "width": 1
+  },
+  "maxdiff": 0.0,
+  "specimen": "apigen:13267"
+}

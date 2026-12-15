@@ -1,0 +1,32 @@
+[
+  {
+    "query_id": "controlled_v1_TRAIN_00_00_copy_number",
+    "target_index": 0,
+    "bank": 0,
+    "gradient_norms": [
+      11.551407814025879,
+      0.0,
+      0.0
+    ],
+    "cached_relative_rms": 0.014320394955575466,
+    "cached_argmax_agreement": 1.0,
+    "prefix_fields": [
+      0
+    ]
+  },
+  {
+    "query_id": "controlled_v1_TRAIN_00_00_add",
+    "target_index": 1,
+    "bank": 1,
+    "gradient_norms": [
+      0.0,
+      334.7880554199219,
+      0.0
+    ],
+    "cached_relative_rms": 0.013255623169243336,
+    "cached_argmax_agreement": 1.0,
+    "prefix_fields": [
+      1
+    ]
+  }
+]

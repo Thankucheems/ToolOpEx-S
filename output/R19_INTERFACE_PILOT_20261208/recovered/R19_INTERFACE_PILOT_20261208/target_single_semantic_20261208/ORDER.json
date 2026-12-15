@@ -1,0 +1,24 @@
+{
+  "query_ids": [
+    [
+      "controlled_v1_TRAIN_25_04_lowercase",
+      "controlled_v1_TRAIN_22_11_percent",
+      "controlled_v1_TRAIN_28_03_percent",
+      "controlled_v1_TRAIN_42_05_percent",
+      "controlled_v1_TRAIN_08_10_subtract",
+      "controlled_v1_TRAIN_02_10_copy_number",
+      "controlled_v1_TRAIN_08_08_add",
+      "controlled_v1_TRAIN_30_05_copy_number"
+    ],
+    [
+      "controlled_v1_TRAIN_16_08_percent",
+      "controlled_v1_TRAIN_11_05_lowercase",
+      "controlled_v1_TRAIN_35_03_lowercase",
+      "controlled_v1_TRAIN_18_00_add",
+      "controlled_v1_TRAIN_00_06_percent",
+      "controlled_v1_TRAIN_43_10_date_iso",
+      "controlled_v1_TRAIN_46_04_copy_number",
+      "controlled_v1_TRAIN_44_05_add"
+    ]
+  ]
+}

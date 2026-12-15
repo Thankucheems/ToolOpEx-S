@@ -1,0 +1,277 @@
+{
+  "all_rows_gold_input_invariant": true,
+  "pilot_checks": [
+    {
+      "split": "TRAIN",
+      "query_id": "controlled_v1_TRAIN_00_00_copy_number",
+      "field": "arg_2051d0c4",
+      "bank": 1,
+      "target_index": 0,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "TRAIN",
+      "query_id": "controlled_v1_TRAIN_00_00_add",
+      "field": "arg_2051d0c4",
+      "bank": 1,
+      "target_index": 1,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "TRAIN",
+      "query_id": "controlled_v1_TRAIN_00_00_subtract",
+      "field": "arg_2051d0c4",
+      "bank": 1,
+      "target_index": 1,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "TRAIN",
+      "query_id": "controlled_v1_TRAIN_00_00_percent",
+      "field": "arg_2051d0c4",
+      "bank": 1,
+      "target_index": 0,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "TRAIN",
+      "query_id": "controlled_v1_TRAIN_01_00_date_iso",
+      "field": "arg_9bcd2772",
+      "bank": 2,
+      "target_index": 1,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "TRAIN",
+      "query_id": "controlled_v1_TRAIN_01_00_lowercase",
+      "field": "arg_9bcd2772",
+      "bank": 2,
+      "target_index": 1,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "TRAIN",
+      "query_id": "controlled_v1_TRAIN_00_00_copy_number_text",
+      "field": "arg_f6947202",
+      "bank": 2,
+      "target_index": 0,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "TRAIN",
+      "query_id": "controlled_v1_TRAIN_00_00_copy_number_api_numeric",
+      "field": "arg_f6947202",
+      "bank": 1,
+      "target_index": 0,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "TRAIN",
+      "query_id": "schema_demand_TRAIN_4b61e01d50aaf627_3def58db_add",
+      "field": "count",
+      "bank": 1,
+      "target_index": 0,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "TRAIN",
+      "query_id": "schema_demand_TRAIN_4b61e01d50aaf627_3def58db_copy_number",
+      "field": "count",
+      "bank": 1,
+      "target_index": 0,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "TRAIN",
+      "query_id": "schema_demand_TRAIN_65c26fcac38c5746_3def58db_subtract",
+      "field": "count",
+      "bank": 1,
+      "target_index": 0,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "TRAIN",
+      "query_id": "schema_demand_TRAIN_5691603fb7ea21cf_27c4dbd0_percent",
+      "field": "rate",
+      "bank": 1,
+      "target_index": 2,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "TRAIN",
+      "query_id": "schema_demand_TRAIN_5691603fb7ea21cf_27c4dbd0_copy_decimal",
+      "field": "rate",
+      "bank": 1,
+      "target_index": 2,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "TRAIN",
+      "query_id": "schema_demand_TRAIN_188c88efd81d76ef_bb549c95_lowercase",
+      "field": "q",
+      "bank": 2,
+      "target_index": 3,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "TRAIN",
+      "query_id": "schema_demand_TRAIN_188c88efd81d76ef_bb549c95_copy_text",
+      "field": "q",
+      "bank": 2,
+      "target_index": 3,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "TRAIN",
+      "query_id": "schema_demand_TRAIN_1378aa530b163ad0_7100dfbb_date_iso",
+      "field": "date_from",
+      "bank": 2,
+      "target_index": 0,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "TRAIN",
+      "query_id": "schema_demand_TRAIN_1378aa530b163ad0_7100dfbb_copy_date",
+      "field": "date_from",
+      "bank": 2,
+      "target_index": 0,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "CALIB",
+      "query_id": "controlled_v1_CALIB_00_00_copy_number",
+      "field": "arg_014c2939",
+      "bank": 1,
+      "target_index": 1,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "CALIB",
+      "query_id": "controlled_v1_CALIB_00_00_add",
+      "field": "arg_014c2939",
+      "bank": 1,
+      "target_index": 1,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "CALIB",
+      "query_id": "controlled_v1_CALIB_00_00_subtract",
+      "field": "arg_014c2939",
+      "bank": 1,
+      "target_index": 1,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "CALIB",
+      "query_id": "controlled_v1_CALIB_00_00_percent",
+      "field": "arg_014c2939",
+      "bank": 1,
+      "target_index": 1,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "CALIB",
+      "query_id": "controlled_v1_CALIB_01_00_date_iso",
+      "field": "arg_3ce813bd",
+      "bank": 2,
+      "target_index": 1,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "CALIB",
+      "query_id": "controlled_v1_CALIB_01_00_lowercase",
+      "field": "arg_3ce813bd",
+      "bank": 2,
+      "target_index": 1,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "CALIB",
+      "query_id": "controlled_v1_CALIB_00_00_copy_number_text",
+      "field": "arg_bd89df2a",
+      "bank": 2,
+      "target_index": 0,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "CALIB",
+      "query_id": "controlled_v1_CALIB_00_00_copy_number_api_numeric",
+      "field": "arg_bd89df2a",
+      "bank": 1,
+      "target_index": 0,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "CALIB",
+      "query_id": "schema_demand_CALIB_d1ac86a414b46a54_54a40711_add",
+      "field": "limit",
+      "bank": 1,
+      "target_index": 1,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "CALIB",
+      "query_id": "schema_demand_CALIB_d1ac86a414b46a54_54a40711_copy_number",
+      "field": "limit",
+      "bank": 1,
+      "target_index": 1,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "CALIB",
+      "query_id": "schema_demand_CALIB_1e9cb289388b8e35_54a40711_subtract",
+      "field": "limit",
+      "bank": 1,
+      "target_index": 1,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "CALIB",
+      "query_id": "schema_demand_CALIB_2839368e83a7cdbe_2b1904f7_percent",
+      "field": "x",
+      "bank": 1,
+      "target_index": 1,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "CALIB",
+      "query_id": "schema_demand_CALIB_2839368e83a7cdbe_2b1904f7_copy_decimal",
+      "field": "x",
+      "bank": 1,
+      "target_index": 1,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "CALIB",
+      "query_id": "schema_demand_CALIB_68f1ff9e684b3708_a906d4f4_lowercase",
+      "field": "search",
+      "bank": 2,
+      "target_index": 5,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "CALIB",
+      "query_id": "schema_demand_CALIB_68f1ff9e684b3708_a906d4f4_copy_text",
+      "field": "search",
+      "bank": 2,
+      "target_index": 5,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "CALIB",
+      "query_id": "schema_demand_CALIB_acae1a7eca031fbf_998e7355_date_iso",
+      "field": "date",
+      "bank": 2,
+      "target_index": 0,
+      "gold_input_invariance": true
+    },
+    {
+      "split": "CALIB",
+      "query_id": "schema_demand_CALIB_acae1a7eca031fbf_998e7355_copy_date",
+      "field": "date",
+      "bank": 2,
+      "target_index": 0,
+      "gold_input_invariance": true
+    }
+  ]
+}

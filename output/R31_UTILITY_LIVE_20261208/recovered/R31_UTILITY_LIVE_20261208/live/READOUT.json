@@ -1,0 +1,17 @@
+{
+  "n": 168,
+  "counts": {
+    "NATIVE": 36,
+    "disabled": 78,
+    "enabled": 90,
+    "SCHEMA": 36,
+    "COMPOSITION": 30,
+    "BINDING": 30,
+    "FRESH": 36
+  },
+  "unique_feature_forwards": 44,
+  "max_utility_error": 5.066394805908203e-07,
+  "all_text_exact": true,
+  "seconds": 227.36052129417658,
+  "peak_reserved_gib": 6.349609375
+}

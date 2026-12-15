@@ -1,0 +1,57 @@
+{
+  "checks": {
+    "TRAIN": {
+      "rows": 2880,
+      "new_pairs": 288,
+      "new_families": [
+        "author",
+        "binance_charts",
+        "circle_area",
+        "compound_interest",
+        "count_bits",
+        "feeds_auto_complete",
+        "feeds_list",
+        "get_1_3_get_info_day",
+        "get_articles",
+        "get_host_list_version_hosts_get",
+        "get_lottery_result_by_date",
+        "get_user_tagged_media_by_user_id",
+        "is_palindrome",
+        "recipes_by_author",
+        "search_image",
+        "search_text",
+        "search_web",
+        "searchfollowers",
+        "state",
+        "stock_get_stock_historical_price_data",
+        "top_news",
+        "tsv2",
+        "ufc_fight_night_pavlovich_vs_blaydes_april_22_2023",
+        "v1_category"
+      ]
+    },
+    "CALIB": {
+      "rows": 288,
+      "new_pairs": 48,
+      "new_families": [
+        "get_coin_exchanges",
+        "get_gas_fee_funding_wallets",
+        "get_random_quotes",
+        "historical_weather",
+        "hotel_reviews",
+        "numerical_derivative",
+        "risk_free_rate",
+        "sticker_search"
+      ]
+    },
+    "DEV": {
+      "rows": 192,
+      "new_pairs": 0,
+      "new_families": []
+    }
+  },
+  "all_pair_answers_checked": true,
+  "same_schema_and_operands": true,
+  "cross_split_groups_disjoint": true,
+  "native_train_dev_family_disjoint": true
+}

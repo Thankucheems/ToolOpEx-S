@@ -1,0 +1,20 @@
+{
+  "archive": "d5cb509ae946dd03d57e27818bdfd5550c8e5e21c8ee31149c3807ac69a4ba7c",
+  "files": {
+    "calib/native.examples.jsonl": "39dd71ed76ed992fee91d127650a8c777de27cdefa4b471290f9dc829fb1bf1d",
+    "calib/native.lineage.jsonl": "2e7570b695b8585ce31ec33ea897967c3273f0aa965ff143d4b0a51e6b1e3d73",
+    "calib/synthetic.examples.jsonl": "84dc7b27ac96fa9abba0f4d69ab8f6de0bc87e9490d3de86ae9168d750397528",
+    "calib/synthetic.lineage.jsonl": "709e2a22e3b9784376198aef4534b554c98f6d86756bbfb5d2ffba56ed43741e",
+    "train/MANIFEST.json": "1686ac05638b41fb550747df857e3496df88d521cc6cb353261affc9a5f8e34e",
+    "train/native.permuted.Augmented.jsonl": "f0c5f67cebe08baf72cce20e152877ec405aa32421d2153f66a16d86ad1639e2",
+    "train/native.permuted.Natural.jsonl": "47f936e20d412d289b1aa8075332baed19576fdcf5e396ba10887c7ee5ae919e",
+    "train/native.routes.jsonl": "994e27ed97d0af5134a1c6e5d6bbbaaa9f28b58832e406cd8816abbd5c53c697",
+    "train/native.tokens.jsonl": "0c4423950abc0ba443de25bbd29ce8dcb59a4b654ac79f0f060140887666b466",
+    "train/native.trusted.jsonl": "011e9b46529f70e35bb2506e8746c9cf34bf5328be37957d080ff23c04ff26df",
+    "train/synthetic.permuted.Augmented.jsonl": "dc884ee6954efc9eddcf270f41948d4963265efb9ef61d2c1cdcb137818cd6c7",
+    "train/synthetic.routes.jsonl": "a91f7a888b1670728065d6d8ce7c9deb56fedc9f4f57a66e41a8f92ecc172a06",
+    "train/synthetic.tokens.jsonl": "6b3d798cd1289790f3c02985663b7798214eec9969929ee5bb622dc034cae400",
+    "train/synthetic.trusted.jsonl": "d799c67fec930369b22ddb0fa8e094ed8eb60e190e746e6eccd9cb9a36156250"
+  },
+  "root": "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/training_d5cb509ae946dd03"
+}

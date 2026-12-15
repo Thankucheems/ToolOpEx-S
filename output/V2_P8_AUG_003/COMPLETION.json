@@ -1,0 +1,90 @@
+{
+  "completion": {
+    "error": null,
+    "exit_code": 1,
+    "finished_at": 1797260073.9031005,
+    "jobs": [
+      {
+        "command": [
+          "/opt/anaconda3/bin/python",
+          "-m",
+          "opex_v2.fit",
+          "--model",
+          "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+          "--data",
+          "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/training_d5cb509ae946dd03",
+          "--arm",
+          "B1",
+          "--seed",
+          "20261213",
+          "--lr",
+          "3e-5",
+          "--cap",
+          "18432",
+          "--recipe",
+          "Augmented",
+          "--registration",
+          "a74ff6047166de859b42d365c8ea50f351a9e7b15d8712b3d0845d0d1c1cd0d9",
+          "--out",
+          "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P8_AUG_003/B1_20261213_3"
+        ],
+        "exit_code": 1,
+        "gpu_index": "2",
+        "gpu_uuid": "GPU_d3f789c0c0",
+        "name": "B1_20261213_3",
+        "pid": 3957818,
+        "run_id": "V2_P8_AUG_003",
+        "start_ticks": "303683223",
+        "uid": 1007
+      },
+      {
+        "command": [
+          "/opt/anaconda3/bin/python",
+          "-m",
+          "opex_v2.fit",
+          "--model",
+          "/user_home/<SERVER_USER>/.cache/modelscope/hub/models/LLM-Research/Llama-3___2-3B-Instruct",
+          "--data",
+          "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/training_d5cb509ae946dd03",
+          "--arm",
+          "I",
+          "--seed",
+          "20261213",
+          "--lr",
+          "3e-5",
+          "--cap",
+          "23552",
+          "--recipe",
+          "Augmented",
+          "--registration",
+          "a74ff6047166de859b42d365c8ea50f351a9e7b15d8712b3d0845d0d1c1cd0d9",
+          "--out",
+          "/user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207/runs/V2_P8_AUG_003/I_20261213_3"
+        ],
+        "exit_code": 0,
+        "gpu_index": "1",
+        "gpu_uuid": "GPU_c17092ac6f",
+        "name": "I_20261213_3",
+        "pid": 3957820,
+        "run_id": "V2_P8_AUG_003",
+        "start_ticks": "303683223",
+        "uid": 1007
+      }
+    ],
+    "pid": 3955377,
+    "run_id": "V2_P8_AUG_003",
+    "start_ticks": "303682875",
+    "uid": 1007
+  },
+  "event": "completed",
+  "launch": {
+    "gpus": [
+      1,
+      2
+    ],
+    "pid": 3955377,
+    "run_id": "V2_P8_AUG_003",
+    "start_ticks": "303682875",
+    "uid": 1007
+  }
+}

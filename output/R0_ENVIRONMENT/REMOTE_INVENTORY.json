@@ -1,0 +1,254 @@
+{
+  "root_exists": true,
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+  "packages": {
+    "torch": "2.9.1",
+    "transformers": "5.0.0",
+    "tokenizers": "0.22.2",
+    "numpy": "2.4.6"
+  },
+  "checkpoints": [
+    {
+      "run": "S20270211_experts",
+      "name": "checkpoint_01219.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270211_experts",
+      "name": "checkpoint_02439.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270211_experts",
+      "name": "checkpoint_03659.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270211_experts",
+      "name": "checkpoint_final.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270211_plain",
+      "name": "checkpoint_01219.pt",
+      "bytes": 255825637
+    },
+    {
+      "run": "S20270211_plain",
+      "name": "checkpoint_02439.pt",
+      "bytes": 255825637
+    },
+    {
+      "run": "S20270211_plain",
+      "name": "checkpoint_03659.pt",
+      "bytes": 255825637
+    },
+    {
+      "run": "S20270211_plain",
+      "name": "checkpoint_final.pt",
+      "bytes": 255825637
+    },
+    {
+      "run": "S20270211_shared",
+      "name": "checkpoint_01219.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270211_shared",
+      "name": "checkpoint_02439.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270211_shared",
+      "name": "checkpoint_03659.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270211_shared",
+      "name": "checkpoint_final.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270225_experts",
+      "name": "checkpoint_01219.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270225_experts",
+      "name": "checkpoint_02439.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270225_experts",
+      "name": "checkpoint_03659.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270225_experts",
+      "name": "checkpoint_final.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270225_plain",
+      "name": "checkpoint_01219.pt",
+      "bytes": 255825637
+    },
+    {
+      "run": "S20270225_plain",
+      "name": "checkpoint_02439.pt",
+      "bytes": 255825637
+    },
+    {
+      "run": "S20270225_plain",
+      "name": "checkpoint_03659.pt",
+      "bytes": 255825637
+    },
+    {
+      "run": "S20270225_plain",
+      "name": "checkpoint_final.pt",
+      "bytes": 255825637
+    },
+    {
+      "run": "S20270225_shared",
+      "name": "checkpoint_01219.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270225_shared",
+      "name": "checkpoint_02439.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270225_shared",
+      "name": "checkpoint_03659.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270225_shared",
+      "name": "checkpoint_final.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270301_experts",
+      "name": "checkpoint_01219.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270301_experts",
+      "name": "checkpoint_02439.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270301_experts",
+      "name": "checkpoint_03659.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270301_experts",
+      "name": "checkpoint_final.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270301_plain",
+      "name": "checkpoint_final.pt",
+      "bytes": 255825637
+    },
+    {
+      "run": "S20270301_shared",
+      "name": "checkpoint_01219.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270301_shared",
+      "name": "checkpoint_02439.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270301_shared",
+      "name": "checkpoint_03659.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270301_shared",
+      "name": "checkpoint_final.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270315_experts",
+      "name": "checkpoint_01219.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270315_experts",
+      "name": "checkpoint_02439.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270315_experts",
+      "name": "checkpoint_03659.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270315_experts",
+      "name": "checkpoint_final.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270315_plain",
+      "name": "checkpoint_final.pt",
+      "bytes": 255825637
+    },
+    {
+      "run": "S20270315_shared",
+      "name": "checkpoint_01219.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270315_shared",
+      "name": "checkpoint_02439.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270315_shared",
+      "name": "checkpoint_03659.pt",
+      "bytes": 825413244
+    },
+    {
+      "run": "S20270315_shared",
+      "name": "checkpoint_final.pt",
+      "bytes": 825413244
+    }
+  ],
+  "sources": {
+    "worker.py": "e2274fe7b00d59ef5c1fb4316ab8f7ad1e01a89c5879df38ba2311b8278a3355",
+    "pve_posthoc.py": "bbecb8ade7b2d3bcac4627797737a6e1cb898335e5ab83cd6708612450948b22",
+    "local.py": "dd73e17782d8095dbd4aa2f1e09b8c1f91a19aabd62aea9f7bd78e4eeb7d9f6c",
+    "scoring.py": "0f22b61e1a3a8c015229b16785d46ae3020e8c260eed2ad7d9199a52e611dcac",
+    "objective.py": "f1ff45733d6ffac8ed6b64245661f23b4d13ddb7c184a0e6065a7aeeed38c129",
+    "queue.py": "7c26f9f1b04af446266a9e4a71519ef1a96f276fb4467e312a419e6b1b61d6c9",
+    "intervene_prefix.py": "873b5eb40aacf5b3617f349802c1ff3c37812c4a1b60fabcfd0a096f49221367",
+    "taxonomy.py": "7f59c5604998d200a7f7a18104e35f09e9c7d46a6d8e3c7eac54cfa37ffe7fde",
+    "runtime.py": "9d733617ee4901aece1e13bd22cf80c314ce3c607a35fa403932c759e9e39f9c",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cross_pve.py": "ead2db34965128207b40fcce13203d88013135b31667a3b28c88b8e5dc566327",
+    "items.py": "943815c21c26a304b499e1c9046904e39fa0541c1b84b7b70b4742d921ec8c9f"
+  },
+  "processes": [
+    {
+      "pid": 1056435,
+      "uid": 1007,
+      "command": "/user_home/<SERVER_USER>/Project/PaperMaker/Tool-Use-Agent-Research/B-Research-ToolCapsule/.venv/bin/python -m toolcapsule.experiment --model /user_home/<SERVER_USER>/.cache/modelscope/hub/models/Qwen/Qwen2___5-0___5B-Instruct --data output/constraint_corpus/v2.0 --task constraint --source-scaling fixed --gamma .01 --seed 42 --microbatch 1 --accumulation 8"
+    },
+    {
+      "pid": 1051108,
+      "uid": 1007,
+      "command": "/user_home/<SERVER_USER>/Project/PaperMaker/Tool-Use-Agent-Research/SchemaDiff/.venv/bin/python /user_home/<SERVER_USER>/Project/PaperMaker/Tool-Use-Agent-Research/SchemaDiff/repo/train_token_slots.py --source /user_home/<SERVER_USER>/Project/PaperMaker/TokMem-main/compositional/xlam-function-calling-60k/xlam_function_calling_60k.json --model /user_home/huyinh"
+    },
+    {
+      "pid": 1053305,
+      "uid": 1007,
+      "command": "/user_home/<SERVER_USER>/Project/PaperMaker/Tool-Use-Agent-Research/B-Research-ToolCapsule/.venv/bin/python -m toolcapsule.experiment --model /user_home/<SERVER_USER>/.cache/modelscope/hub/models/Qwen/Qwen2___5-0___5B-Instruct --data output/constraint_corpus/v2.0 --task constraint --source-scaling fixed --gamma .01 --seed 42 --microbatch 1 --accumulation 8"
+    }
+  ],
+  "new_root_exists": false
+}

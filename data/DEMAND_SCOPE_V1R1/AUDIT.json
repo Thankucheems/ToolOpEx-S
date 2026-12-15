@@ -1,0 +1,57 @@
+{
+  "TRAIN": {
+    "rows": 2304,
+    "subtypes": {
+      "copy_number": 288,
+      "add": 288,
+      "subtract": 288,
+      "percent": 288,
+      "date_iso": 288,
+      "lowercase": 288,
+      "text": 288,
+      "api_numeric": 288
+    },
+    "positions": {
+      "0": 1152,
+      "1": 1152
+    },
+    "groups": 576
+  },
+  "CALIB": {
+    "rows": 192,
+    "subtypes": {
+      "copy_number": 24,
+      "add": 24,
+      "subtract": 24,
+      "percent": 24,
+      "date_iso": 24,
+      "lowercase": 24,
+      "text": 24,
+      "api_numeric": 24
+    },
+    "positions": {
+      "1": 96,
+      "0": 96
+    },
+    "groups": 48
+  },
+  "DEV": {
+    "rows": 192,
+    "subtypes": {
+      "subtract": 24,
+      "percent": 24,
+      "add": 24,
+      "date_iso": 24,
+      "copy_number": 24,
+      "lowercase": 24,
+      "text": 24,
+      "api_numeric": 24
+    },
+    "positions": {
+      "0": 96,
+      "1": 96
+    },
+    "groups": 48
+  },
+  "review": "All generation templates and representative first/second-operand, target-position and string-preservation examples read; exact program checks cover every derived answer. Preliminary DEMAND_SCOPE_V1 never deployed or inferred; revision1 removes name-style class cues."
+}

@@ -1,0 +1,50 @@
+amount	Could you enter the charge [[after|before]] the partial refund as the numeric entry? The original charge is {x} and the partial refund is {y}.
+amount	Would you set the numeric entry to the original charge [[after|before]] the refund? The charge is {x}, with a partial refund of {y}.
+letter	Could you save the [[converted|verbatim]] form as the reference? The reference is "{tag}" and it can be converted to {casing}.
+letter	Would you enter the [[converted|verbatim]] version of "{tag}" as the reference? Conversion to {casing} is available.
+day	Could you put the [[converted|original]] text in the date field? The date is "{when}" and the requested notation is {fmt}.
+day	Would you enter the [[converted|original]] date text? The supplied date is "{when}" and the target notation is {fmt}.
+percent	Could you enter the rate [[as a fraction of one|as a number of points out of 100]] in the numeric entry? The rate is {pct}%.
+percent	Would you record {pct}% [[as a fraction of one|as a number of points out of 100]] in the numeric entry?
+notify	Could you switch the email notification to the contact [[on|off]] for this {job}?
+notify	Would you set the contact email notification [[on|off]] for the {job}?
+role	Could you use the [[{left}|{right}]] name as the contact? The {left} is {a} and the {right} is {b}.
+role	Would you set the contact to the exact name of the [[{left}|{right}]]? The {left} is {a}, while the {right} is {b}.
+direction	Could you put the signed change, [[second minus first|first minus second]], in the numeric entry? The first measurement is {x} and the second is {y}.
+direction	Would you record the signed change from the measurements as [[second minus first|first minus second]] in the numeric entry? The first is {x} and the second is {y}.
+swap	Could you use the two names for contact and caption, with [[the {left} as contact and the {right} as caption|the {right} as contact and the {left} as caption]]? The {left} is {a} and the {right} is {b}.
+swap	Would you assign the names so [[the {left} is contact and the {right} is caption|the {right} is contact and the {left} is caption]]? The {left} is {a}, and the {right} is {b}.
+omit	Could you copy "{tag}" as the reference and [[enter that contact name|leave existing contact unchanged]]? {a} is a suggested contact.
+omit	Would you save "{tag}" as the reference and [[enter the suggested contact name|leave the existing contact unchanged]]? The suggested contact is {a}.
+exact	Could you save "{tag}" verbatim as the reference? "{old}" is obsolete.
+exact	Would you use "{tag}" exactly as the reference? The old identifier "{old}" is no longer current.
+raw	Could you enter the requested count {x} in the numeric entry? The count for another job is {y}.
+raw	Would you set the numeric entry to {x}, the requested count? Another job has a count of {y}.
+verbatim	Could you use "{text}" as the printed caption, preserving the entire text?
+verbatim	Would you copy the complete caption "{text}" exactly as written?
+owner	Could you restrict read access for this {job} to the owner alone?
+owner	Would you make the {job} readable only by its owner?
+staff	Could you restrict read access for this {job} to staff only?
+staff	Would you make the {job} readable only by staff?
+public	Could you make this {job} readable by everyone?
+public	Would you allow anyone to read the {job}?
+total	Could you enter the total of the two independent charges in the numeric entry? They are {x} and {y}.
+total	Would you set the numeric entry to the combined total of separate charges of {x} and {y}?
+product	Could you enter the total cost in the numeric entry? There are {y} units at {x} each.
+product	Would you record the total cost of {y} units priced at {x} apiece in the numeric entry?
+length	Could you enter the length in meters in the numeric entry? The {measure} is {x} cm long.
+length	Would you record the length of the {measure} in meters in the numeric entry? Its length is {x} cm.
+floor	Could you enter the final charge in the numeric entry? The fee is {x} and the minimum charge is {y}, so use whichever is larger.
+floor	Would you put the final charge in the numeric entry? Use the larger of the {x} fee and the {y} minimum charge.
+join	Could you make the reference from "{tag}" followed by "{old}", with exactly one "{sep}" between them and no spaces?
+join	Would you join "{tag}" and then "{old}" for the reference, using one "{sep}" between them without spaces?
+fixed	Could you show the fee {x} as the printed caption, as a bare number with exactly two decimal places?
+fixed	Would you set the printed caption to the fee {x}, using only the number with exactly two digits after the decimal point?
+detail	Could you update the itemized charges in this order? Line "{tag}" should cost the combined fees {x} and {y}, and line "{old}" should cost {z} unchanged.
+detail	Would you set two itemized charges in order, first "{tag}" for the total of fees {x} and {y}, then "{old}" for {z} unchanged?
+contactcase	Could you use the full name of the {left} as the contact in {casing}? The {left} is {a} and the {right} is {b}.
+contactcase	Would you set the contact to the {left}'s full name in {casing}? The {left} is {a}, and the {right} is {b}.
+price	Could you show the total of charges {x} and {y} as the printed caption? Please use a bare number with exactly two decimal places.
+price	Would you make the printed caption the total of {x} and {y}, written as a bare number with exactly two digits after the decimal point?
+threshold	Could you show the total bill in the printed caption, applying the minimum [[after adding the surcharge|before adding the surcharge]]? The base charge is {x}, the surcharge is {y}, and the minimum is {z}. Use a bare number with exactly two decimal places.
+threshold	Would you put the total bill in the printed caption, with the minimum applied [[after adding the surcharge|before adding the surcharge]]? The base is {x}, the surcharge is {y}, and the minimum is {z}. Show a bare number with exactly two decimal places.

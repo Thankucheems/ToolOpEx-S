@@ -1,0 +1,17 @@
+{
+  "calib_peak": {
+    "allocated": 14291.65869140625,
+    "reserved": 19362.0
+  },
+  "reports": {
+    "native": "6234c2c8cde20bed833f5a4e4ffb69ed96008e17155bea379f45f6f25f0a0950",
+    "synthetic": "92145278687d057b0e8ace9549e9c1f3661b44f730123aa662ba3faddacb6175"
+  },
+  "seconds": 20519.47964536585,
+  "trained": "212403ede0caa0684176959d985420666ac8ca6bcb960de05bd0bc88e65d8ced",
+  "weights": {
+    "adapter/README.md": "761b637773c4dbf37c20857935f0b16da9f20b2c5f796c81880ca4f96445929d",
+    "adapter/adapter_config.json": "86fa560de2c2763819d9ffcb545baad37a530f03f5859ac016e99eb42df4a93d",
+    "adapter/adapter_model.safetensors": "064b3fc4c0281d09f21176b8cef65868016b3cb8306ca0668c2f2d0ee8ae22b2"
+  }
+}

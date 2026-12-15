@@ -1,0 +1,8 @@
+{
+  "data_sha256": "5b6be301b46a2e5aa019e896c1c5d343ca62817e28472c6809fcb9f707f36598",
+  "schema_review": 13,
+  "request_review": 84,
+  "checks": "Primary agent read all selected full schemas and all 84 requests/answers; arithmetic direction, date, ASCII case, integer counts and fractional time checked",
+  "exclusions": "Phone/coordinates/ID-like search fields and int-declared fractional financial limits excluded; percent limited to one float family",
+  "boundary": "Target-value synthetic requests only, no full API invocation or external factual answer claims"
+}

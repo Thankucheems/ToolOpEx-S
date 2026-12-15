@@ -1,0 +1,766 @@
+{
+  "calendar": {
+    "checked": 11,
+    "peak": {
+      "allocated": 17826.16748046875,
+      "reserved": 19444.0
+    },
+    "replay": 3
+  },
+  "causal": {
+    "common": 14,
+    "gates_max": 0.0,
+    "logits": {
+      "candidates": null,
+      "max_abs": 0.0,
+      "rel_rms": 0.0,
+      "same_argmax": true
+    },
+    "loss1": [
+      0.7476434111595154,
+      0.6018267273902893,
+      1.1515073776245117,
+      1.3430159091949463
+    ],
+    "loss2": [
+      0.755955696105957,
+      0.6018267273902893,
+      1.1515073776245117,
+      1.4261391162872314
+    ],
+    "route_positions": 9
+  },
+  "caveats": [
+    "Short runs are pipeline checks only. Fixed examples still show lost identifiers and split names.",
+    "SPEED_01 exceeded a 24 GiB cap for a long full batch. Use schedule.width for every arm.",
+    "H preserves label cardinality. Natural singletons change only 1363/14065.",
+    "Cross-platform bitwise equivalence is not asserted."
+  ],
+  "contract": {
+    "amendment_01": "3e51723c9c9344d95a2dc5c823c4a09f16e86b1909035b4d7c778ccb8afa23f2",
+    "amendment_02": "0a09e0780b6c8d6caa87dcde19850d8b02db7a93e5d2c6cbfc408429860afd99",
+    "original_files": 13,
+    "p0": "2f4a88fd50b43a03ca12bb26d229831830e55dfdf7da20a158e9d754f4f39029"
+  },
+  "decode": {
+    "B0": {
+      "end": 0.5374389290809631,
+      "fixed_train_rows": 8,
+      "max_gate": 0.0,
+      "max_rel_rms": 4.475332843867363e-06,
+      "positions": 49,
+      "scalar_replay": true,
+      "start": 0.9272726774215698,
+      "trace": "output/V2_P7_BATCH_01/recovered/V2_P7_BATCH_01/B0"
+    },
+    "E": {
+      "end": 0.5304287672042847,
+      "fixed_train_rows": 8,
+      "max_gate": 2.384185791015625e-07,
+      "max_rel_rms": 5.786802375951083e-06,
+      "positions": 49,
+      "scalar_replay": true,
+      "start": 0.9272726774215698,
+      "trace": "output/V2_P7_BATCH_01/recovered/V2_P7_BATCH_01/E"
+    }
+  },
+  "examples": [
+    {
+      "expected": true,
+      "metrics": {
+        "capped": false,
+        "correct": true,
+        "correct_fields": 2,
+        "covered": 2,
+        "extra": [],
+        "gold_fields": 2,
+        "json": true,
+        "missing": [],
+        "schema": true,
+        "strict": true
+      },
+      "text": "{\"s\":\"x\",\"n\":1}"
+    },
+    {
+      "expected": true,
+      "metrics": {
+        "capped": false,
+        "correct": true,
+        "correct_fields": 2,
+        "covered": 2,
+        "extra": [
+          "present"
+        ],
+        "gold_fields": 2,
+        "json": true,
+        "missing": [],
+        "schema": true,
+        "strict": false
+      },
+      "text": "{\"n\":1.0,\"s\":\"x\",\"present\":false}"
+    },
+    {
+      "expected": false,
+      "metrics": {
+        "capped": false,
+        "correct": false,
+        "correct_fields": 1,
+        "covered": 2,
+        "extra": [],
+        "gold_fields": 2,
+        "json": true,
+        "missing": [],
+        "schema": false,
+        "strict": false
+      },
+      "text": "{\"n\":true,\"s\":\"x\"}"
+    },
+    {
+      "expected": false,
+      "metrics": {
+        "capped": false,
+        "correct": false,
+        "correct_fields": 1,
+        "covered": 2,
+        "extra": [],
+        "gold_fields": 2,
+        "json": true,
+        "missing": [],
+        "schema": false,
+        "strict": false
+      },
+      "text": "{\"n\":\"1\",\"s\":\"x\"}"
+    },
+    {
+      "expected": false,
+      "metrics": {
+        "capped": false,
+        "correct": false,
+        "correct_fields": 0,
+        "covered": 0,
+        "extra": [],
+        "gold_fields": 2,
+        "json": false,
+        "missing": [
+          "n",
+          "s"
+        ],
+        "schema": false,
+        "strict": false
+      },
+      "text": "{\"s\":\"x\",\"n\":1,\"n\":1}"
+    },
+    {
+      "expected": false,
+      "metrics": {
+        "capped": false,
+        "correct": false,
+        "correct_fields": 0,
+        "covered": 0,
+        "extra": [],
+        "gold_fields": 2,
+        "json": false,
+        "missing": [
+          "n",
+          "s"
+        ],
+        "schema": false,
+        "strict": false
+      },
+      "text": "{\"s\":\"x\",\"n\":1} more"
+    },
+    {
+      "expected": false,
+      "metrics": {
+        "capped": false,
+        "correct": false,
+        "correct_fields": 1,
+        "covered": 1,
+        "extra": [],
+        "gold_fields": 2,
+        "json": true,
+        "missing": [
+          "s"
+        ],
+        "schema": false,
+        "strict": false
+      },
+      "text": "{\"n\":1}"
+    },
+    {
+      "expected": false,
+      "metrics": {
+        "capped": true,
+        "correct": false,
+        "correct_fields": 2,
+        "covered": 2,
+        "extra": [],
+        "gold_fields": 2,
+        "json": true,
+        "missing": [],
+        "schema": true,
+        "strict": false
+      },
+      "text": "{\"s\":\"x\",\"n\":1}"
+    },
+    {
+      "expected": false,
+      "metrics": {
+        "capped": false,
+        "correct": false,
+        "correct_fields": 0,
+        "covered": 0,
+        "extra": [],
+        "gold_fields": 2,
+        "json": true,
+        "missing": [
+          "n",
+          "s"
+        ],
+        "schema": false,
+        "strict": false
+      },
+      "text": "{}"
+    },
+    {
+      "expected": false,
+      "metrics": {
+        "capped": false,
+        "correct": false,
+        "correct_fields": 2,
+        "covered": 2,
+        "extra": [
+          "j"
+        ],
+        "gold_fields": 2,
+        "json": true,
+        "missing": [],
+        "schema": false,
+        "strict": false
+      },
+      "text": "{\"n\":1,\"s\":\"x\",\"j\":0}"
+    },
+    {
+      "expected": false,
+      "metrics": {
+        "capped": false,
+        "correct": false,
+        "correct_fields": 0,
+        "covered": 0,
+        "extra": [],
+        "gold_fields": 2,
+        "json": false,
+        "missing": [
+          "n",
+          "s"
+        ],
+        "schema": false,
+        "strict": false
+      },
+      "text": ""
+    }
+  ],
+  "frozen": "08c4c620de65eba41d21816961ca6630871b53e8e56ba22e78911cdaa2a62dd1",
+  "gradients": {
+    "initial": {
+      "answer": {
+        "A": {
+          "n": 8,
+          "norm": 0.0
+        },
+        "B": {
+          "n": 8,
+          "norm": 0.23141276836395264
+        },
+        "qv": {
+          "n": 112,
+          "norm": 4.664548873901367
+        },
+        "router": {
+          "n": 40,
+          "norm": 0.0
+        }
+      },
+      "balance": {
+        "A": {
+          "n": 7,
+          "norm": 0.0
+        },
+        "B": {
+          "n": 7,
+          "norm": 0.0038306177593767643
+        },
+        "qv": {
+          "n": 112,
+          "norm": 0.03214078024029732
+        },
+        "router": {
+          "n": 40,
+          "norm": 0.860390305519104
+        }
+      },
+      "operation": {
+        "A": {
+          "n": 7,
+          "norm": 0.0
+        },
+        "B": {
+          "n": 7,
+          "norm": 0.009625382721424103
+        },
+        "qv": {
+          "n": 112,
+          "norm": 0.07614348083734512
+        },
+        "router": {
+          "n": 40,
+          "norm": 1.7460339069366455
+        }
+      }
+    },
+    "step2": {
+      "answer": {
+        "A": {
+          "n": 8,
+          "norm": 9.553238487569615e-05
+        },
+        "B": {
+          "n": 8,
+          "norm": 0.23142337799072266
+        },
+        "qv": {
+          "n": 112,
+          "norm": 4.665072917938232
+        },
+        "router": {
+          "n": 40,
+          "norm": 3.3454309686931083e-06
+        }
+      },
+      "balance": {
+        "A": {
+          "n": 7,
+          "norm": 6.977381872275146e-07
+        },
+        "B": {
+          "n": 7,
+          "norm": 0.0038308787625283003
+        },
+        "qv": {
+          "n": 112,
+          "norm": 0.032144900411367416
+        },
+        "router": {
+          "n": 40,
+          "norm": 0.8603588342666626
+        }
+      },
+      "operation": {
+        "A": {
+          "n": 7,
+          "norm": 2.809512125168112e-06
+        },
+        "B": {
+          "n": 7,
+          "norm": 0.009625311940908432
+        },
+        "qv": {
+          "n": 112,
+          "norm": 0.07616660743951797
+        },
+        "router": {
+          "n": 40,
+          "norm": 1.7458103895187378
+        }
+      }
+    }
+  },
+  "local": {
+    "artificial": {
+      "edits": {
+        "all_off": {
+          "delta": 0.0,
+          "direct_difference": 0.3375318944454193,
+          "gates": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "logits": {
+            "candidates": [
+              {
+                "ids": [
+                  330,
+                  5324,
+                  16277
+                ],
+                "values": [
+                  23.69029426574707,
+                  17.286609649658203,
+                  15.147000312805176
+                ]
+              },
+              {
+                "ids": [
+                  330,
+                  5324,
+                  16277
+                ],
+                "values": [
+                  23.70677947998047,
+                  17.270282745361328,
+                  15.136300086975098
+                ]
+              }
+            ],
+            "max_abs": 0.06774187088012695,
+            "rel_rms": 0.00869195070117712,
+            "same_argmax": true
+          }
+        },
+        "mask": {
+          "delta": 0.0,
+          "direct_difference": 0.3375318944454193,
+          "gates": [
+            [
+              0.4443485140800476,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "logits": {
+            "candidates": [
+              {
+                "ids": [
+                  330,
+                  5324,
+                  16277
+                ],
+                "values": [
+                  23.69029426574707,
+                  17.286609649658203,
+                  15.147000312805176
+                ]
+              },
+              {
+                "ids": [
+                  330,
+                  5324,
+                  16277
+                ],
+                "values": [
+                  23.70677947998047,
+                  17.270282745361328,
+                  15.136300086975098
+                ]
+              }
+            ],
+            "max_abs": 0.06774187088012695,
+            "rel_rms": 0.00869195070117712,
+            "same_argmax": true
+          }
+        },
+        "renormalized": {
+          "delta": 0.0,
+          "direct_difference": 0.3375318944454193,
+          "gates": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "logits": {
+            "candidates": [
+              {
+                "ids": [
+                  330,
+                  5324,
+                  16277
+                ],
+                "values": [
+                  23.69029426574707,
+                  17.286609649658203,
+                  15.147000312805176
+                ]
+              },
+              {
+                "ids": [
+                  330,
+                  5324,
+                  16277
+                ],
+                "values": [
+                  23.70677947998047,
+                  17.270282745361328,
+                  15.136300086975098
+                ]
+              }
+            ],
+            "max_abs": 0.06774187088012695,
+            "rel_rms": 0.00869195070117712,
+            "same_argmax": true
+          }
+        },
+        "substitute": {
+          "delta": 0.0,
+          "direct_difference": 0.3375318944454193,
+          "gates": [
+            [
+              0.4443485140800476,
+              0.5556514859199524,
+              0.0,
+              0.0
+            ]
+          ],
+          "logits": {
+            "candidates": [
+              {
+                "ids": [
+                  330,
+                  5324,
+                  16277
+                ],
+                "values": [
+                  23.69029426574707,
+                  17.286609649658203,
+                  15.147000312805176
+                ]
+              },
+              {
+                "ids": [
+                  330,
+                  5324,
+                  16277
+                ],
+                "values": [
+                  23.70677947998047,
+                  17.270282745361328,
+                  15.136300086975098
+                ]
+              }
+            ],
+            "max_abs": 0.06774187088012695,
+            "rel_rms": 0.00869195070117712,
+            "same_argmax": true
+          }
+        }
+      },
+      "gates": [
+        [
+          0.4443485140800476,
+          0.5556514859199524,
+          0.0,
+          0.0
+        ]
+      ],
+      "layer": 27,
+      "original_norm": 0.3375318944454193,
+      "outside_nonzero": 0,
+      "replacement": 2,
+      "selected": [
+        1,
+        0
+      ]
+    },
+    "trained": {
+      "edits": {
+        "all_off": {
+          "delta": 0.0,
+          "direct_difference": 4.050592178828083e-05,
+          "gates": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "logits": {
+            "candidates": [
+              {
+                "ids": [
+                  330,
+                  5324,
+                  16277
+                ],
+                "values": [
+                  23.706798553466797,
+                  17.27027130126953,
+                  15.136286735534668
+                ]
+              },
+              {
+                "ids": [
+                  330,
+                  5324,
+                  16277
+                ],
+                "values": [
+                  23.70677947998047,
+                  17.270282745361328,
+                  15.136300086975098
+                ]
+              }
+            ],
+            "max_abs": 6.389617919921875e-05,
+            "rel_rms": 6.31218472335604e-06,
+            "same_argmax": true
+          }
+        },
+        "mask": {
+          "delta": 1.7786996977520175e-05,
+          "direct_difference": 3.07065129163675e-05,
+          "gates": [
+            [
+              0.4443485140800476,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "logits": {
+            "candidates": [
+              {
+                "ids": [
+                  330,
+                  5324,
+                  16277
+                ],
+                "values": [
+                  23.706798553466797,
+                  17.27027130126953,
+                  15.136286735534668
+                ]
+              },
+              {
+                "ids": [
+                  330,
+                  5324,
+                  16277
+                ],
+                "values": [
+                  23.70677947998047,
+                  17.270286560058594,
+                  15.136301040649414
+                ]
+              }
+            ],
+            "max_abs": 5.14984130859375e-05,
+            "rel_rms": 5.7009960983123165e-06,
+            "same_argmax": true
+          }
+        },
+        "renormalized": {
+          "delta": 3.9993898099055514e-05,
+          "direct_difference": 3.100170215475373e-05,
+          "gates": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "logits": {
+            "candidates": [
+              {
+                "ids": [
+                  330,
+                  5324,
+                  16277
+                ],
+                "values": [
+                  23.706798553466797,
+                  17.27027130126953,
+                  15.136286735534668
+                ]
+              },
+              {
+                "ids": [
+                  330,
+                  5324,
+                  16277
+                ],
+                "values": [
+                  23.706783294677734,
+                  17.270280838012695,
+                  15.136301040649414
+                ]
+              }
+            ],
+            "max_abs": 3.528594970703125e-05,
+            "rel_rms": 5.019470336264931e-06,
+            "same_argmax": true
+          }
+        },
+        "substitute": {
+          "delta": 3.076281791436486e-05,
+          "direct_difference": 2.8171640224172734e-05,
+          "gates": [
+            [
+              0.4443485140800476,
+              0.5556514859199524,
+              0.0,
+              0.0
+            ]
+          ],
+          "logits": {
+            "candidates": [
+              {
+                "ids": [
+                  330,
+                  5324,
+                  16277
+                ],
+                "values": [
+                  23.706798553466797,
+                  17.27027130126953,
+                  15.136286735534668
+                ]
+              },
+              {
+                "ids": [
+                  330,
+                  5324,
+                  16277
+                ],
+                "values": [
+                  23.7067813873291,
+                  17.270282745361328,
+                  15.136301040649414
+                ]
+              }
+            ],
+            "max_abs": 4.482269287109375e-05,
+            "rel_rms": 5.719885393773438e-06,
+            "same_argmax": true
+          }
+        }
+      },
+      "gates": [
+        [
+          0.4443485140800476,
+          0.5556514859199524,
+          0.0,
+          0.0
+        ]
+      ],
+      "layer": 27,
+      "original_norm": 4.050592178828083e-05,
+      "outside_nonzero": 0,
+      "replacement": 2,
+      "selected": [
+        1,
+        0
+      ]
+    }
+  },
+  "short": "SHORT_RUNS.json",
+  "tests": "........................................................................ [ 71%]\n.............................                                            [100%]\n101 passed in 10.58s\n"
+}

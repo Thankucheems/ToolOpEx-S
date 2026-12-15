@@ -1,0 +1,1238 @@
+{
+  "models": {
+    "semantic_20261208": {
+      "single": {
+        "n": 144,
+        "correct": 135,
+        "valid": 144
+      },
+      "composition": {
+        "n": 144,
+        "correct": 117,
+        "valid": 135
+      },
+      "type_route_composition": {
+        "n": 144,
+        "correct": 118,
+        "valid": 138
+      },
+      "binding": {
+        "n": 144,
+        "correct": 135,
+        "valid": 144
+      },
+      "type_route_binding": {
+        "n": 144,
+        "correct": 132,
+        "valid": 144
+      }
+    },
+    "shared_20261208": {
+      "single": {
+        "n": 144,
+        "correct": 139,
+        "valid": 144
+      },
+      "composition": {
+        "n": 144,
+        "correct": 112,
+        "valid": 144
+      },
+      "binding": {
+        "n": 144,
+        "correct": 111,
+        "valid": 142
+      }
+    },
+    "type_20261208": {
+      "single": {
+        "n": 144,
+        "correct": 141,
+        "valid": 144
+      },
+      "composition": {
+        "n": 144,
+        "correct": 118,
+        "valid": 142
+      },
+      "binding": {
+        "n": 144,
+        "correct": 106,
+        "valid": 140
+      }
+    },
+    "semantic_20261209": {
+      "single": {
+        "n": 144,
+        "correct": 140,
+        "valid": 144
+      },
+      "composition": {
+        "n": 144,
+        "correct": 114,
+        "valid": 139
+      },
+      "type_route_composition": {
+        "n": 144,
+        "correct": 113,
+        "valid": 141
+      },
+      "binding": {
+        "n": 144,
+        "correct": 100,
+        "valid": 143
+      },
+      "type_route_binding": {
+        "n": 144,
+        "correct": 50,
+        "valid": 142
+      }
+    },
+    "shared_20261209": {
+      "single": {
+        "n": 144,
+        "correct": 137,
+        "valid": 144
+      },
+      "composition": {
+        "n": 144,
+        "correct": 89,
+        "valid": 128
+      },
+      "binding": {
+        "n": 144,
+        "correct": 76,
+        "valid": 137
+      }
+    },
+    "type_20261209": {
+      "single": {
+        "n": 144,
+        "correct": 139,
+        "valid": 144
+      },
+      "composition": {
+        "n": 144,
+        "correct": 114,
+        "valid": 144
+      },
+      "binding": {
+        "n": 144,
+        "correct": 107,
+        "valid": 144
+      }
+    },
+    "semantic_20261210": {
+      "single": {
+        "n": 144,
+        "correct": 136,
+        "valid": 144
+      },
+      "composition": {
+        "n": 144,
+        "correct": 93,
+        "valid": 113
+      },
+      "type_route_composition": {
+        "n": 144,
+        "correct": 86,
+        "valid": 117
+      },
+      "binding": {
+        "n": 144,
+        "correct": 116,
+        "valid": 144
+      },
+      "type_route_binding": {
+        "n": 144,
+        "correct": 99,
+        "valid": 144
+      }
+    },
+    "shared_20261210": {
+      "single": {
+        "n": 144,
+        "correct": 137,
+        "valid": 144
+      },
+      "composition": {
+        "n": 144,
+        "correct": 103,
+        "valid": 140
+      },
+      "binding": {
+        "n": 144,
+        "correct": 84,
+        "valid": 144
+      }
+    },
+    "type_20261210": {
+      "single": {
+        "n": 144,
+        "correct": 133,
+        "valid": 144
+      },
+      "composition": {
+        "n": 144,
+        "correct": 102,
+        "valid": 144
+      },
+      "binding": {
+        "n": 144,
+        "correct": 30,
+        "valid": 119
+      }
+    }
+  },
+  "paired": {
+    "20261208/single/semantic_vs_shared": {
+      "fixes": [
+        "controlled_v1_DEV_05_03_lowercase"
+      ],
+      "harms": [
+        "controlled_v1_DEV_00_05_subtract",
+        "controlled_v1_DEV_03_05_lowercase",
+        "controlled_v1_DEV_04_05_subtract",
+        "controlled_v1_DEV_05_01_lowercase",
+        "controlled_v1_DEV_07_05_lowercase"
+      ]
+    },
+    "20261208/single/type_vs_shared": {
+      "fixes": [
+        "controlled_v1_DEV_00_02_subtract",
+        "controlled_v1_DEV_01_05_lowercase",
+        "controlled_v1_DEV_02_01_subtract",
+        "controlled_v1_DEV_05_03_lowercase"
+      ],
+      "harms": [
+        "controlled_v1_DEV_00_05_subtract",
+        "controlled_v1_DEV_07_01_lowercase"
+      ]
+    },
+    "20261208/single/semantic_vs_type": {
+      "fixes": [
+        "controlled_v1_DEV_07_01_lowercase"
+      ],
+      "harms": [
+        "controlled_v1_DEV_00_02_subtract",
+        "controlled_v1_DEV_01_05_lowercase",
+        "controlled_v1_DEV_02_01_subtract",
+        "controlled_v1_DEV_03_05_lowercase",
+        "controlled_v1_DEV_04_05_subtract",
+        "controlled_v1_DEV_05_01_lowercase",
+        "controlled_v1_DEV_07_05_lowercase"
+      ]
+    },
+    "20261208/composition/semantic_vs_shared": {
+      "fixes": [
+        "composition_v1_copy_number_add_1",
+        "composition_v1_copy_number_subtract_1",
+        "composition_v1_date_iso_subtract_1",
+        "composition_v1_date_iso_subtract_2",
+        "composition_v1_lowercase_lowercase_2",
+        "composition_v1_lowercase_subtract_2",
+        "composition_v1_percent_add_2",
+        "composition_v1_percent_date_iso_3",
+        "composition_v1_percent_subtract_3",
+        "composition_v1_subtract_add_1",
+        "composition_v1_subtract_date_iso_1",
+        "composition_v1_subtract_subtract_1"
+      ],
+      "harms": [
+        "composition_v1_add_date_iso_2",
+        "composition_v1_add_percent_2",
+        "composition_v1_copy_number_add_0",
+        "composition_v1_copy_number_lowercase_3",
+        "composition_v1_copy_number_subtract_2",
+        "composition_v1_percent_subtract_1",
+        "composition_v1_subtract_copy_number_2"
+      ]
+    },
+    "20261208/composition/type_vs_shared": {
+      "fixes": [
+        "composition_v1_add_date_iso_0",
+        "composition_v1_copy_number_add_1",
+        "composition_v1_copy_number_percent_0",
+        "composition_v1_copy_number_subtract_0",
+        "composition_v1_date_iso_subtract_1",
+        "composition_v1_date_iso_subtract_2",
+        "composition_v1_lowercase_lowercase_2",
+        "composition_v1_lowercase_subtract_2",
+        "composition_v1_percent_add_2",
+        "composition_v1_percent_date_iso_3",
+        "composition_v1_percent_lowercase_3",
+        "composition_v1_subtract_copy_number_1",
+        "composition_v1_subtract_date_iso_1",
+        "composition_v1_subtract_subtract_0",
+        "composition_v1_subtract_subtract_1",
+        "composition_v1_subtract_subtract_2"
+      ],
+      "harms": [
+        "composition_v1_add_copy_number_2",
+        "composition_v1_add_percent_3",
+        "composition_v1_copy_number_date_iso_2",
+        "composition_v1_copy_number_subtract_2",
+        "composition_v1_lowercase_lowercase_3",
+        "composition_v1_percent_copy_number_2",
+        "composition_v1_subtract_add_3",
+        "composition_v1_subtract_copy_number_2",
+        "composition_v1_subtract_percent_2",
+        "composition_v1_subtract_percent_3"
+      ]
+    },
+    "20261208/composition/semantic_vs_type": {
+      "fixes": [
+        "composition_v1_add_copy_number_2",
+        "composition_v1_add_percent_3",
+        "composition_v1_copy_number_date_iso_2",
+        "composition_v1_copy_number_subtract_1",
+        "composition_v1_lowercase_lowercase_3",
+        "composition_v1_percent_copy_number_2",
+        "composition_v1_percent_subtract_3",
+        "composition_v1_subtract_add_1",
+        "composition_v1_subtract_add_3",
+        "composition_v1_subtract_percent_2",
+        "composition_v1_subtract_percent_3"
+      ],
+      "harms": [
+        "composition_v1_add_date_iso_0",
+        "composition_v1_add_date_iso_2",
+        "composition_v1_add_percent_2",
+        "composition_v1_copy_number_add_0",
+        "composition_v1_copy_number_lowercase_3",
+        "composition_v1_copy_number_percent_0",
+        "composition_v1_copy_number_subtract_0",
+        "composition_v1_percent_lowercase_3",
+        "composition_v1_percent_subtract_1",
+        "composition_v1_subtract_copy_number_1",
+        "composition_v1_subtract_subtract_0",
+        "composition_v1_subtract_subtract_2"
+      ]
+    },
+    "20261208/composition/semantic_vs_semantic_type_route": {
+      "fixes": [
+        "composition_v1_copy_number_subtract_1",
+        "composition_v1_percent_copy_number_0"
+      ],
+      "harms": [
+        "composition_v1_copy_number_add_0",
+        "composition_v1_copy_number_lowercase_3",
+        "composition_v1_copy_number_percent_0"
+      ]
+    },
+    "20261208/binding/semantic_vs_shared": {
+      "fixes": [
+        "binding_v1_controlled_v1_DEV_00_00_add_1",
+        "binding_v1_controlled_v1_DEV_00_00_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_05_add_1",
+        "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_00_percent_1",
+        "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_03_add_1",
+        "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_03_percent_1",
+        "binding_v1_controlled_v1_DEV_02_04_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_05_add_1",
+        "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_05_percent_0",
+        "binding_v1_controlled_v1_DEV_02_05_percent_1",
+        "binding_v1_controlled_v1_DEV_04_01_percent_0",
+        "binding_v1_controlled_v1_DEV_04_01_percent_1",
+        "binding_v1_controlled_v1_DEV_04_02_add_1",
+        "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_05_add_1",
+        "binding_v1_controlled_v1_DEV_06_00_percent_0",
+        "binding_v1_controlled_v1_DEV_06_04_add_1",
+        "binding_v1_controlled_v1_DEV_06_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_06_05_percent_1"
+      ],
+      "harms": [
+        "binding_v1_controlled_v1_DEV_00_02_percent_1",
+        "binding_v1_controlled_v1_DEV_00_05_percent_0",
+        "binding_v1_controlled_v1_DEV_06_00_percent_1"
+      ]
+    },
+    "20261208/binding/type_vs_shared": {
+      "fixes": [
+        "binding_v1_controlled_v1_DEV_00_00_add_1",
+        "binding_v1_controlled_v1_DEV_00_00_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_05_add_1",
+        "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_03_add_1",
+        "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_04_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_05_add_1",
+        "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_01_percent_0",
+        "binding_v1_controlled_v1_DEV_04_02_add_1",
+        "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_05_add_1",
+        "binding_v1_controlled_v1_DEV_06_04_add_1",
+        "binding_v1_controlled_v1_DEV_06_05_subtract_1"
+      ],
+      "harms": [
+        "binding_v1_controlled_v1_DEV_00_00_percent_0",
+        "binding_v1_controlled_v1_DEV_00_01_percent_0",
+        "binding_v1_controlled_v1_DEV_00_02_percent_0",
+        "binding_v1_controlled_v1_DEV_00_02_percent_1",
+        "binding_v1_controlled_v1_DEV_00_04_percent_0",
+        "binding_v1_controlled_v1_DEV_00_04_percent_1",
+        "binding_v1_controlled_v1_DEV_00_05_percent_0",
+        "binding_v1_controlled_v1_DEV_02_00_percent_0",
+        "binding_v1_controlled_v1_DEV_02_02_percent_1",
+        "binding_v1_controlled_v1_DEV_02_03_percent_0",
+        "binding_v1_controlled_v1_DEV_02_04_percent_0",
+        "binding_v1_controlled_v1_DEV_04_00_percent_0",
+        "binding_v1_controlled_v1_DEV_04_00_percent_1",
+        "binding_v1_controlled_v1_DEV_04_02_percent_1",
+        "binding_v1_controlled_v1_DEV_04_03_percent_0",
+        "binding_v1_controlled_v1_DEV_04_03_percent_1",
+        "binding_v1_controlled_v1_DEV_04_04_percent_0",
+        "binding_v1_controlled_v1_DEV_04_04_percent_1",
+        "binding_v1_controlled_v1_DEV_06_00_percent_1",
+        "binding_v1_controlled_v1_DEV_06_02_percent_0",
+        "binding_v1_controlled_v1_DEV_06_02_percent_1",
+        "binding_v1_controlled_v1_DEV_06_03_percent_0",
+        "binding_v1_controlled_v1_DEV_06_03_percent_1",
+        "binding_v1_controlled_v1_DEV_06_04_subtract_0",
+        "binding_v1_controlled_v1_DEV_06_05_percent_0"
+      ]
+    },
+    "20261208/binding/semantic_vs_type": {
+      "fixes": [
+        "binding_v1_controlled_v1_DEV_00_00_percent_0",
+        "binding_v1_controlled_v1_DEV_00_01_percent_0",
+        "binding_v1_controlled_v1_DEV_00_02_percent_0",
+        "binding_v1_controlled_v1_DEV_00_04_percent_0",
+        "binding_v1_controlled_v1_DEV_00_04_percent_1",
+        "binding_v1_controlled_v1_DEV_02_00_percent_0",
+        "binding_v1_controlled_v1_DEV_02_00_percent_1",
+        "binding_v1_controlled_v1_DEV_02_02_percent_1",
+        "binding_v1_controlled_v1_DEV_02_03_percent_0",
+        "binding_v1_controlled_v1_DEV_02_03_percent_1",
+        "binding_v1_controlled_v1_DEV_02_04_percent_0",
+        "binding_v1_controlled_v1_DEV_02_05_percent_0",
+        "binding_v1_controlled_v1_DEV_02_05_percent_1",
+        "binding_v1_controlled_v1_DEV_04_00_percent_0",
+        "binding_v1_controlled_v1_DEV_04_00_percent_1",
+        "binding_v1_controlled_v1_DEV_04_01_percent_1",
+        "binding_v1_controlled_v1_DEV_04_02_percent_1",
+        "binding_v1_controlled_v1_DEV_04_03_percent_0",
+        "binding_v1_controlled_v1_DEV_04_03_percent_1",
+        "binding_v1_controlled_v1_DEV_04_04_percent_0",
+        "binding_v1_controlled_v1_DEV_04_04_percent_1",
+        "binding_v1_controlled_v1_DEV_06_00_percent_0",
+        "binding_v1_controlled_v1_DEV_06_02_percent_0",
+        "binding_v1_controlled_v1_DEV_06_02_percent_1",
+        "binding_v1_controlled_v1_DEV_06_03_percent_0",
+        "binding_v1_controlled_v1_DEV_06_03_percent_1",
+        "binding_v1_controlled_v1_DEV_06_04_subtract_0",
+        "binding_v1_controlled_v1_DEV_06_05_percent_0",
+        "binding_v1_controlled_v1_DEV_06_05_percent_1"
+      ],
+      "harms": []
+    },
+    "20261208/binding/semantic_vs_semantic_type_route": {
+      "fixes": [
+        "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_05_add_1",
+        "binding_v1_controlled_v1_DEV_04_02_add_1"
+      ],
+      "harms": []
+    },
+    "20261209/single/semantic_vs_shared": {
+      "fixes": [
+        "controlled_v1_DEV_00_05_subtract",
+        "controlled_v1_DEV_02_00_subtract",
+        "controlled_v1_DEV_04_05_subtract",
+        "controlled_v1_DEV_05_03_lowercase",
+        "controlled_v1_DEV_06_04_subtract"
+      ],
+      "harms": [
+        "controlled_v1_DEV_05_01_lowercase",
+        "controlled_v1_DEV_07_01_lowercase"
+      ]
+    },
+    "20261209/single/type_vs_shared": {
+      "fixes": [
+        "controlled_v1_DEV_01_05_lowercase",
+        "controlled_v1_DEV_02_00_subtract",
+        "controlled_v1_DEV_05_03_lowercase",
+        "controlled_v1_DEV_06_04_subtract"
+      ],
+      "harms": [
+        "controlled_v1_DEV_05_01_lowercase",
+        "controlled_v1_DEV_07_01_lowercase"
+      ]
+    },
+    "20261209/single/semantic_vs_type": {
+      "fixes": [
+        "controlled_v1_DEV_00_05_subtract",
+        "controlled_v1_DEV_04_05_subtract"
+      ],
+      "harms": [
+        "controlled_v1_DEV_01_05_lowercase"
+      ]
+    },
+    "20261209/composition/semantic_vs_shared": {
+      "fixes": [
+        "composition_v1_add_add_0",
+        "composition_v1_add_add_2",
+        "composition_v1_add_date_iso_0",
+        "composition_v1_add_date_iso_3",
+        "composition_v1_add_lowercase_0",
+        "composition_v1_add_lowercase_3",
+        "composition_v1_copy_number_add_0",
+        "composition_v1_copy_number_add_1",
+        "composition_v1_copy_number_subtract_1",
+        "composition_v1_date_iso_subtract_2",
+        "composition_v1_lowercase_add_3",
+        "composition_v1_lowercase_lowercase_0",
+        "composition_v1_lowercase_percent_3",
+        "composition_v1_lowercase_subtract_2",
+        "composition_v1_lowercase_subtract_3",
+        "composition_v1_percent_add_2",
+        "composition_v1_percent_copy_number_0",
+        "composition_v1_percent_copy_number_2",
+        "composition_v1_percent_date_iso_3",
+        "composition_v1_percent_lowercase_0",
+        "composition_v1_percent_lowercase_2",
+        "composition_v1_percent_lowercase_3",
+        "composition_v1_percent_subtract_1",
+        "composition_v1_percent_subtract_2",
+        "composition_v1_percent_subtract_3",
+        "composition_v1_subtract_add_1",
+        "composition_v1_subtract_copy_number_3",
+        "composition_v1_subtract_date_iso_1",
+        "composition_v1_subtract_date_iso_3",
+        "composition_v1_subtract_lowercase_0",
+        "composition_v1_subtract_subtract_0",
+        "composition_v1_subtract_subtract_1",
+        "composition_v1_subtract_subtract_3"
+      ],
+      "harms": [
+        "composition_v1_add_add_3",
+        "composition_v1_add_copy_number_2",
+        "composition_v1_date_iso_add_2",
+        "composition_v1_date_iso_percent_2",
+        "composition_v1_lowercase_lowercase_3",
+        "composition_v1_lowercase_percent_2",
+        "composition_v1_subtract_add_3",
+        "composition_v1_subtract_percent_0"
+      ]
+    },
+    "20261209/composition/type_vs_shared": {
+      "fixes": [
+        "composition_v1_add_add_0",
+        "composition_v1_add_add_2",
+        "composition_v1_add_date_iso_0",
+        "composition_v1_add_date_iso_3",
+        "composition_v1_add_lowercase_0",
+        "composition_v1_add_lowercase_3",
+        "composition_v1_copy_number_add_1",
+        "composition_v1_copy_number_add_2",
+        "composition_v1_copy_number_subtract_3",
+        "composition_v1_date_iso_subtract_2",
+        "composition_v1_lowercase_add_3",
+        "composition_v1_lowercase_date_iso_3",
+        "composition_v1_lowercase_lowercase_0",
+        "composition_v1_lowercase_percent_3",
+        "composition_v1_lowercase_subtract_2",
+        "composition_v1_lowercase_subtract_3",
+        "composition_v1_percent_add_2",
+        "composition_v1_percent_copy_number_0",
+        "composition_v1_percent_date_iso_3",
+        "composition_v1_percent_lowercase_0",
+        "composition_v1_percent_lowercase_2",
+        "composition_v1_percent_lowercase_3",
+        "composition_v1_percent_subtract_1",
+        "composition_v1_percent_subtract_2",
+        "composition_v1_subtract_add_1",
+        "composition_v1_subtract_copy_number_3",
+        "composition_v1_subtract_date_iso_1",
+        "composition_v1_subtract_date_iso_3",
+        "composition_v1_subtract_lowercase_0",
+        "composition_v1_subtract_percent_3",
+        "composition_v1_subtract_subtract_3"
+      ],
+      "harms": [
+        "composition_v1_add_copy_number_2",
+        "composition_v1_add_subtract_1",
+        "composition_v1_add_subtract_3",
+        "composition_v1_percent_copy_number_3",
+        "composition_v1_subtract_copy_number_0",
+        "composition_v1_subtract_percent_1"
+      ]
+    },
+    "20261209/composition/semantic_vs_type": {
+      "fixes": [
+        "composition_v1_add_subtract_1",
+        "composition_v1_add_subtract_3",
+        "composition_v1_copy_number_add_0",
+        "composition_v1_copy_number_subtract_1",
+        "composition_v1_percent_copy_number_2",
+        "composition_v1_percent_copy_number_3",
+        "composition_v1_percent_subtract_3",
+        "composition_v1_subtract_copy_number_0",
+        "composition_v1_subtract_percent_1",
+        "composition_v1_subtract_subtract_0",
+        "composition_v1_subtract_subtract_1"
+      ],
+      "harms": [
+        "composition_v1_add_add_3",
+        "composition_v1_copy_number_add_2",
+        "composition_v1_copy_number_subtract_3",
+        "composition_v1_date_iso_add_2",
+        "composition_v1_date_iso_percent_2",
+        "composition_v1_lowercase_date_iso_3",
+        "composition_v1_lowercase_lowercase_3",
+        "composition_v1_lowercase_percent_2",
+        "composition_v1_subtract_add_3",
+        "composition_v1_subtract_percent_0",
+        "composition_v1_subtract_percent_3"
+      ]
+    },
+    "20261209/composition/semantic_vs_semantic_type_route": {
+      "fixes": [
+        "composition_v1_copy_number_subtract_1"
+      ],
+      "harms": []
+    },
+    "20261209/binding/semantic_vs_shared": {
+      "fixes": [
+        "binding_v1_controlled_v1_DEV_00_00_add_0",
+        "binding_v1_controlled_v1_DEV_00_00_add_1",
+        "binding_v1_controlled_v1_DEV_00_00_subtract_0",
+        "binding_v1_controlled_v1_DEV_00_00_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_04_add_1",
+        "binding_v1_controlled_v1_DEV_00_05_add_1",
+        "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_01_add_1",
+        "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_04_add_1",
+        "binding_v1_controlled_v1_DEV_02_04_subtract_0",
+        "binding_v1_controlled_v1_DEV_02_04_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_05_add_1",
+        "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_02_add_1",
+        "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_05_add_1",
+        "binding_v1_controlled_v1_DEV_06_00_add_1",
+        "binding_v1_controlled_v1_DEV_06_01_add_1",
+        "binding_v1_controlled_v1_DEV_06_01_subtract_1",
+        "binding_v1_controlled_v1_DEV_06_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_06_03_add_1",
+        "binding_v1_controlled_v1_DEV_06_04_add_1",
+        "binding_v1_controlled_v1_DEV_06_04_subtract_0",
+        "binding_v1_controlled_v1_DEV_06_04_subtract_1",
+        "binding_v1_controlled_v1_DEV_06_05_subtract_1"
+      ],
+      "harms": [
+        "binding_v1_controlled_v1_DEV_00_00_percent_0",
+        "binding_v1_controlled_v1_DEV_00_01_percent_0",
+        "binding_v1_controlled_v1_DEV_00_03_add_0",
+        "binding_v1_controlled_v1_DEV_02_04_percent_0",
+        "binding_v1_controlled_v1_DEV_04_00_percent_0",
+        "binding_v1_controlled_v1_DEV_04_01_percent_0",
+        "binding_v1_controlled_v1_DEV_04_03_percent_0"
+      ]
+    },
+    "20261209/binding/type_vs_shared": {
+      "fixes": [
+        "binding_v1_controlled_v1_DEV_00_00_add_0",
+        "binding_v1_controlled_v1_DEV_00_00_add_1",
+        "binding_v1_controlled_v1_DEV_00_00_subtract_0",
+        "binding_v1_controlled_v1_DEV_00_00_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_00_percent_1",
+        "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_01_percent_1",
+        "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_02_percent_0",
+        "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_03_percent_1",
+        "binding_v1_controlled_v1_DEV_00_04_add_1",
+        "binding_v1_controlled_v1_DEV_00_04_percent_0",
+        "binding_v1_controlled_v1_DEV_00_04_percent_1",
+        "binding_v1_controlled_v1_DEV_02_00_percent_0",
+        "binding_v1_controlled_v1_DEV_02_00_percent_1",
+        "binding_v1_controlled_v1_DEV_02_01_add_1",
+        "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_03_percent_0",
+        "binding_v1_controlled_v1_DEV_02_04_add_1",
+        "binding_v1_controlled_v1_DEV_02_04_subtract_0",
+        "binding_v1_controlled_v1_DEV_02_04_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_04_percent_1",
+        "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_00_percent_1",
+        "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_02_percent_0",
+        "binding_v1_controlled_v1_DEV_04_02_percent_1",
+        "binding_v1_controlled_v1_DEV_04_03_percent_1",
+        "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_04_percent_0",
+        "binding_v1_controlled_v1_DEV_04_04_percent_1",
+        "binding_v1_controlled_v1_DEV_06_00_add_1",
+        "binding_v1_controlled_v1_DEV_06_00_percent_0",
+        "binding_v1_controlled_v1_DEV_06_00_percent_1",
+        "binding_v1_controlled_v1_DEV_06_01_subtract_1",
+        "binding_v1_controlled_v1_DEV_06_01_percent_0",
+        "binding_v1_controlled_v1_DEV_06_01_percent_1",
+        "binding_v1_controlled_v1_DEV_06_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_06_02_percent_0",
+        "binding_v1_controlled_v1_DEV_06_02_percent_1",
+        "binding_v1_controlled_v1_DEV_06_03_add_1",
+        "binding_v1_controlled_v1_DEV_06_03_percent_0",
+        "binding_v1_controlled_v1_DEV_06_05_subtract_1"
+      ],
+      "harms": [
+        "binding_v1_controlled_v1_DEV_00_03_add_0",
+        "binding_v1_controlled_v1_DEV_00_05_add_0",
+        "binding_v1_controlled_v1_DEV_02_00_add_1",
+        "binding_v1_controlled_v1_DEV_02_02_percent_0",
+        "binding_v1_controlled_v1_DEV_02_02_percent_1",
+        "binding_v1_controlled_v1_DEV_02_03_add_1",
+        "binding_v1_controlled_v1_DEV_02_05_add_0",
+        "binding_v1_controlled_v1_DEV_04_01_percent_0",
+        "binding_v1_controlled_v1_DEV_04_02_add_0",
+        "binding_v1_controlled_v1_DEV_04_04_add_1",
+        "binding_v1_controlled_v1_DEV_04_05_add_0",
+        "binding_v1_controlled_v1_DEV_06_01_add_0",
+        "binding_v1_controlled_v1_DEV_06_04_add_0",
+        "binding_v1_controlled_v1_DEV_06_05_add_1"
+      ]
+    },
+    "20261209/binding/semantic_vs_type": {
+      "fixes": [
+        "binding_v1_controlled_v1_DEV_00_05_add_0",
+        "binding_v1_controlled_v1_DEV_00_05_add_1",
+        "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_00_add_1",
+        "binding_v1_controlled_v1_DEV_02_02_percent_0",
+        "binding_v1_controlled_v1_DEV_02_02_percent_1",
+        "binding_v1_controlled_v1_DEV_02_03_add_1",
+        "binding_v1_controlled_v1_DEV_02_05_add_0",
+        "binding_v1_controlled_v1_DEV_02_05_add_1",
+        "binding_v1_controlled_v1_DEV_04_02_add_0",
+        "binding_v1_controlled_v1_DEV_04_02_add_1",
+        "binding_v1_controlled_v1_DEV_04_04_add_1",
+        "binding_v1_controlled_v1_DEV_04_05_add_0",
+        "binding_v1_controlled_v1_DEV_04_05_add_1",
+        "binding_v1_controlled_v1_DEV_06_01_add_0",
+        "binding_v1_controlled_v1_DEV_06_01_add_1",
+        "binding_v1_controlled_v1_DEV_06_04_add_0",
+        "binding_v1_controlled_v1_DEV_06_04_add_1",
+        "binding_v1_controlled_v1_DEV_06_04_subtract_0",
+        "binding_v1_controlled_v1_DEV_06_04_subtract_1",
+        "binding_v1_controlled_v1_DEV_06_05_add_1"
+      ],
+      "harms": [
+        "binding_v1_controlled_v1_DEV_00_00_percent_0",
+        "binding_v1_controlled_v1_DEV_00_00_percent_1",
+        "binding_v1_controlled_v1_DEV_00_01_percent_0",
+        "binding_v1_controlled_v1_DEV_00_01_percent_1",
+        "binding_v1_controlled_v1_DEV_00_02_percent_0",
+        "binding_v1_controlled_v1_DEV_00_03_percent_1",
+        "binding_v1_controlled_v1_DEV_00_04_percent_0",
+        "binding_v1_controlled_v1_DEV_00_04_percent_1",
+        "binding_v1_controlled_v1_DEV_02_00_percent_0",
+        "binding_v1_controlled_v1_DEV_02_00_percent_1",
+        "binding_v1_controlled_v1_DEV_02_03_percent_0",
+        "binding_v1_controlled_v1_DEV_02_04_percent_0",
+        "binding_v1_controlled_v1_DEV_02_04_percent_1",
+        "binding_v1_controlled_v1_DEV_04_00_percent_0",
+        "binding_v1_controlled_v1_DEV_04_00_percent_1",
+        "binding_v1_controlled_v1_DEV_04_02_percent_0",
+        "binding_v1_controlled_v1_DEV_04_02_percent_1",
+        "binding_v1_controlled_v1_DEV_04_03_percent_0",
+        "binding_v1_controlled_v1_DEV_04_03_percent_1",
+        "binding_v1_controlled_v1_DEV_04_04_percent_0",
+        "binding_v1_controlled_v1_DEV_04_04_percent_1",
+        "binding_v1_controlled_v1_DEV_06_00_percent_0",
+        "binding_v1_controlled_v1_DEV_06_00_percent_1",
+        "binding_v1_controlled_v1_DEV_06_01_percent_0",
+        "binding_v1_controlled_v1_DEV_06_01_percent_1",
+        "binding_v1_controlled_v1_DEV_06_02_percent_0",
+        "binding_v1_controlled_v1_DEV_06_02_percent_1",
+        "binding_v1_controlled_v1_DEV_06_03_percent_0"
+      ]
+    },
+    "20261209/binding/semantic_vs_semantic_type_route": {
+      "fixes": [
+        "binding_v1_controlled_v1_DEV_00_00_add_0",
+        "binding_v1_controlled_v1_DEV_00_00_add_1",
+        "binding_v1_controlled_v1_DEV_00_00_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_01_subtract_0",
+        "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_02_add_1",
+        "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_03_add_1",
+        "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_04_add_0",
+        "binding_v1_controlled_v1_DEV_00_04_add_1",
+        "binding_v1_controlled_v1_DEV_00_05_add_0",
+        "binding_v1_controlled_v1_DEV_00_05_add_1",
+        "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_00_add_1",
+        "binding_v1_controlled_v1_DEV_02_01_subtract_0",
+        "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_02_add_1",
+        "binding_v1_controlled_v1_DEV_02_03_add_1",
+        "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_04_add_1",
+        "binding_v1_controlled_v1_DEV_02_04_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_05_add_0",
+        "binding_v1_controlled_v1_DEV_02_05_add_1",
+        "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_00_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_01_add_1",
+        "binding_v1_controlled_v1_DEV_04_02_add_0",
+        "binding_v1_controlled_v1_DEV_04_02_add_1",
+        "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_03_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_04_add_1",
+        "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_05_add_0",
+        "binding_v1_controlled_v1_DEV_04_05_add_1",
+        "binding_v1_controlled_v1_DEV_04_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_06_00_add_0",
+        "binding_v1_controlled_v1_DEV_06_00_add_1",
+        "binding_v1_controlled_v1_DEV_06_01_add_0",
+        "binding_v1_controlled_v1_DEV_06_01_add_1",
+        "binding_v1_controlled_v1_DEV_06_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_06_03_add_0",
+        "binding_v1_controlled_v1_DEV_06_03_add_1",
+        "binding_v1_controlled_v1_DEV_06_04_add_0",
+        "binding_v1_controlled_v1_DEV_06_04_add_1",
+        "binding_v1_controlled_v1_DEV_06_04_subtract_1",
+        "binding_v1_controlled_v1_DEV_06_05_add_0",
+        "binding_v1_controlled_v1_DEV_06_05_add_1",
+        "binding_v1_controlled_v1_DEV_06_05_subtract_0",
+        "binding_v1_controlled_v1_DEV_06_05_subtract_1"
+      ],
+      "harms": []
+    },
+    "20261210/single/semantic_vs_shared": {
+      "fixes": [
+        "controlled_v1_DEV_06_04_subtract"
+      ],
+      "harms": [
+        "controlled_v1_DEV_00_05_subtract",
+        "controlled_v1_DEV_02_03_subtract"
+      ]
+    },
+    "20261210/single/type_vs_shared": {
+      "fixes": [
+        "controlled_v1_DEV_06_04_subtract"
+      ],
+      "harms": [
+        "controlled_v1_DEV_00_05_subtract",
+        "controlled_v1_DEV_02_01_subtract",
+        "controlled_v1_DEV_05_04_lowercase",
+        "controlled_v1_DEV_06_01_subtract",
+        "controlled_v1_DEV_07_02_lowercase"
+      ]
+    },
+    "20261210/single/semantic_vs_type": {
+      "fixes": [
+        "controlled_v1_DEV_02_01_subtract",
+        "controlled_v1_DEV_05_04_lowercase",
+        "controlled_v1_DEV_06_01_subtract",
+        "controlled_v1_DEV_07_02_lowercase"
+      ],
+      "harms": [
+        "controlled_v1_DEV_02_03_subtract"
+      ]
+    },
+    "20261210/composition/semantic_vs_shared": {
+      "fixes": [
+        "composition_v1_add_date_iso_3",
+        "composition_v1_copy_number_subtract_1",
+        "composition_v1_date_iso_add_0",
+        "composition_v1_percent_add_2",
+        "composition_v1_percent_date_iso_3",
+        "composition_v1_percent_lowercase_0",
+        "composition_v1_percent_subtract_0",
+        "composition_v1_percent_subtract_2",
+        "composition_v1_subtract_copy_number_2",
+        "composition_v1_subtract_date_iso_1",
+        "composition_v1_subtract_lowercase_0",
+        "composition_v1_subtract_percent_2"
+      ],
+      "harms": [
+        "composition_v1_add_add_1",
+        "composition_v1_add_percent_0",
+        "composition_v1_add_percent_1",
+        "composition_v1_add_percent_3",
+        "composition_v1_add_subtract_3",
+        "composition_v1_copy_number_add_0",
+        "composition_v1_copy_number_add_1",
+        "composition_v1_copy_number_lowercase_3",
+        "composition_v1_copy_number_subtract_2",
+        "composition_v1_date_iso_add_3",
+        "composition_v1_date_iso_lowercase_2",
+        "composition_v1_lowercase_add_1",
+        "composition_v1_lowercase_lowercase_3",
+        "composition_v1_lowercase_subtract_1",
+        "composition_v1_percent_add_0",
+        "composition_v1_percent_add_1",
+        "composition_v1_percent_add_3",
+        "composition_v1_percent_percent_1",
+        "composition_v1_percent_subtract_1",
+        "composition_v1_subtract_percent_0",
+        "composition_v1_subtract_percent_3",
+        "composition_v1_subtract_subtract_0"
+      ]
+    },
+    "20261210/composition/type_vs_shared": {
+      "fixes": [
+        "composition_v1_add_date_iso_3",
+        "composition_v1_copy_number_subtract_0",
+        "composition_v1_date_iso_add_0",
+        "composition_v1_date_iso_lowercase_1",
+        "composition_v1_percent_add_2",
+        "composition_v1_percent_date_iso_3",
+        "composition_v1_percent_lowercase_0",
+        "composition_v1_percent_subtract_0",
+        "composition_v1_percent_subtract_2",
+        "composition_v1_subtract_add_3",
+        "composition_v1_subtract_date_iso_1",
+        "composition_v1_subtract_lowercase_0",
+        "composition_v1_subtract_percent_1",
+        "composition_v1_subtract_subtract_1",
+        "composition_v1_subtract_subtract_3"
+      ],
+      "harms": [
+        "composition_v1_add_copy_number_1",
+        "composition_v1_add_lowercase_2",
+        "composition_v1_add_lowercase_3",
+        "composition_v1_copy_number_add_0",
+        "composition_v1_copy_number_lowercase_3",
+        "composition_v1_copy_number_subtract_2",
+        "composition_v1_copy_number_subtract_3",
+        "composition_v1_lowercase_lowercase_3",
+        "composition_v1_lowercase_subtract_2",
+        "composition_v1_percent_copy_number_2",
+        "composition_v1_percent_copy_number_3",
+        "composition_v1_subtract_add_0",
+        "composition_v1_subtract_copy_number_0",
+        "composition_v1_subtract_copy_number_3",
+        "composition_v1_subtract_lowercase_2",
+        "composition_v1_subtract_lowercase_3"
+      ]
+    },
+    "20261210/composition/semantic_vs_type": {
+      "fixes": [
+        "composition_v1_add_copy_number_1",
+        "composition_v1_add_lowercase_2",
+        "composition_v1_add_lowercase_3",
+        "composition_v1_copy_number_subtract_1",
+        "composition_v1_copy_number_subtract_3",
+        "composition_v1_lowercase_subtract_2",
+        "composition_v1_percent_copy_number_2",
+        "composition_v1_percent_copy_number_3",
+        "composition_v1_subtract_add_0",
+        "composition_v1_subtract_copy_number_0",
+        "composition_v1_subtract_copy_number_2",
+        "composition_v1_subtract_copy_number_3",
+        "composition_v1_subtract_lowercase_2",
+        "composition_v1_subtract_lowercase_3",
+        "composition_v1_subtract_percent_2"
+      ],
+      "harms": [
+        "composition_v1_add_add_1",
+        "composition_v1_add_percent_0",
+        "composition_v1_add_percent_1",
+        "composition_v1_add_percent_3",
+        "composition_v1_add_subtract_3",
+        "composition_v1_copy_number_add_1",
+        "composition_v1_copy_number_subtract_0",
+        "composition_v1_date_iso_add_3",
+        "composition_v1_date_iso_lowercase_1",
+        "composition_v1_date_iso_lowercase_2",
+        "composition_v1_lowercase_add_1",
+        "composition_v1_lowercase_subtract_1",
+        "composition_v1_percent_add_0",
+        "composition_v1_percent_add_1",
+        "composition_v1_percent_add_3",
+        "composition_v1_percent_percent_1",
+        "composition_v1_percent_subtract_1",
+        "composition_v1_subtract_add_3",
+        "composition_v1_subtract_percent_0",
+        "composition_v1_subtract_percent_1",
+        "composition_v1_subtract_percent_3",
+        "composition_v1_subtract_subtract_0",
+        "composition_v1_subtract_subtract_1",
+        "composition_v1_subtract_subtract_3"
+      ]
+    },
+    "20261210/composition/semantic_vs_semantic_type_route": {
+      "fixes": [
+        "composition_v1_add_copy_number_2",
+        "composition_v1_add_copy_number_3",
+        "composition_v1_copy_number_date_iso_2",
+        "composition_v1_copy_number_subtract_1",
+        "composition_v1_percent_copy_number_0",
+        "composition_v1_percent_copy_number_2",
+        "composition_v1_percent_copy_number_3",
+        "composition_v1_subtract_copy_number_2"
+      ],
+      "harms": [
+        "composition_v1_copy_number_lowercase_3"
+      ]
+    },
+    "20261210/binding/semantic_vs_shared": {
+      "fixes": [
+        "binding_v1_controlled_v1_DEV_00_00_add_1",
+        "binding_v1_controlled_v1_DEV_00_00_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_01_percent_0",
+        "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_04_add_1",
+        "binding_v1_controlled_v1_DEV_00_04_percent_1",
+        "binding_v1_controlled_v1_DEV_00_05_add_1",
+        "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_00_add_1",
+        "binding_v1_controlled_v1_DEV_02_00_percent_1",
+        "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_04_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_04_percent_0",
+        "binding_v1_controlled_v1_DEV_02_05_add_1",
+        "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_00_percent_1",
+        "binding_v1_controlled_v1_DEV_04_02_add_1",
+        "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_02_percent_0",
+        "binding_v1_controlled_v1_DEV_04_03_percent_1",
+        "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_04_percent_0",
+        "binding_v1_controlled_v1_DEV_04_05_add_1",
+        "binding_v1_controlled_v1_DEV_06_01_add_1",
+        "binding_v1_controlled_v1_DEV_06_01_percent_1",
+        "binding_v1_controlled_v1_DEV_06_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_06_02_percent_0",
+        "binding_v1_controlled_v1_DEV_06_02_percent_1",
+        "binding_v1_controlled_v1_DEV_06_04_add_1",
+        "binding_v1_controlled_v1_DEV_06_04_subtract_1",
+        "binding_v1_controlled_v1_DEV_06_05_subtract_1"
+      ],
+      "harms": [
+        "binding_v1_controlled_v1_DEV_00_00_percent_1",
+        "binding_v1_controlled_v1_DEV_04_01_percent_1"
+      ]
+    },
+    "20261210/binding/type_vs_shared": {
+      "fixes": [
+        "binding_v1_controlled_v1_DEV_02_04_percent_0",
+        "binding_v1_controlled_v1_DEV_04_02_percent_0",
+        "binding_v1_controlled_v1_DEV_04_02_percent_1",
+        "binding_v1_controlled_v1_DEV_06_00_percent_0",
+        "binding_v1_controlled_v1_DEV_06_01_percent_1",
+        "binding_v1_controlled_v1_DEV_06_02_percent_1"
+      ],
+      "harms": [
+        "binding_v1_controlled_v1_DEV_00_00_add_0",
+        "binding_v1_controlled_v1_DEV_00_00_percent_1",
+        "binding_v1_controlled_v1_DEV_00_01_add_0",
+        "binding_v1_controlled_v1_DEV_00_01_add_1",
+        "binding_v1_controlled_v1_DEV_00_01_subtract_0",
+        "binding_v1_controlled_v1_DEV_00_01_percent_1",
+        "binding_v1_controlled_v1_DEV_00_02_subtract_0",
+        "binding_v1_controlled_v1_DEV_00_03_subtract_0",
+        "binding_v1_controlled_v1_DEV_00_03_percent_0",
+        "binding_v1_controlled_v1_DEV_00_03_percent_1",
+        "binding_v1_controlled_v1_DEV_00_04_add_0",
+        "binding_v1_controlled_v1_DEV_00_05_add_0",
+        "binding_v1_controlled_v1_DEV_00_05_subtract_0",
+        "binding_v1_controlled_v1_DEV_02_00_add_0",
+        "binding_v1_controlled_v1_DEV_02_00_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_01_subtract_0",
+        "binding_v1_controlled_v1_DEV_02_01_percent_0",
+        "binding_v1_controlled_v1_DEV_02_01_percent_1",
+        "binding_v1_controlled_v1_DEV_02_02_add_0",
+        "binding_v1_controlled_v1_DEV_02_02_add_1",
+        "binding_v1_controlled_v1_DEV_02_02_percent_0",
+        "binding_v1_controlled_v1_DEV_02_02_percent_1",
+        "binding_v1_controlled_v1_DEV_02_03_add_0",
+        "binding_v1_controlled_v1_DEV_02_03_add_1",
+        "binding_v1_controlled_v1_DEV_02_03_subtract_0",
+        "binding_v1_controlled_v1_DEV_02_04_add_0",
+        "binding_v1_controlled_v1_DEV_02_04_add_1",
+        "binding_v1_controlled_v1_DEV_02_04_subtract_0",
+        "binding_v1_controlled_v1_DEV_02_04_percent_1",
+        "binding_v1_controlled_v1_DEV_02_05_add_0",
+        "binding_v1_controlled_v1_DEV_02_05_subtract_0",
+        "binding_v1_controlled_v1_DEV_04_00_add_0",
+        "binding_v1_controlled_v1_DEV_04_00_add_1",
+        "binding_v1_controlled_v1_DEV_04_00_subtract_0",
+        "binding_v1_controlled_v1_DEV_04_00_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_01_add_0",
+        "binding_v1_controlled_v1_DEV_04_01_add_1",
+        "binding_v1_controlled_v1_DEV_04_01_percent_0",
+        "binding_v1_controlled_v1_DEV_04_01_percent_1",
+        "binding_v1_controlled_v1_DEV_04_02_add_0",
+        "binding_v1_controlled_v1_DEV_04_02_subtract_0",
+        "binding_v1_controlled_v1_DEV_04_03_add_0",
+        "binding_v1_controlled_v1_DEV_04_03_subtract_0",
+        "binding_v1_controlled_v1_DEV_04_03_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_04_add_0",
+        "binding_v1_controlled_v1_DEV_04_04_add_1",
+        "binding_v1_controlled_v1_DEV_04_04_subtract_0",
+        "binding_v1_controlled_v1_DEV_04_05_add_0",
+        "binding_v1_controlled_v1_DEV_04_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_06_00_add_0",
+        "binding_v1_controlled_v1_DEV_06_00_add_1",
+        "binding_v1_controlled_v1_DEV_06_01_add_0",
+        "binding_v1_controlled_v1_DEV_06_01_percent_0",
+        "binding_v1_controlled_v1_DEV_06_02_subtract_0",
+        "binding_v1_controlled_v1_DEV_06_03_add_0",
+        "binding_v1_controlled_v1_DEV_06_03_add_1",
+        "binding_v1_controlled_v1_DEV_06_04_add_0",
+        "binding_v1_controlled_v1_DEV_06_05_add_0",
+        "binding_v1_controlled_v1_DEV_06_05_add_1",
+        "binding_v1_controlled_v1_DEV_06_05_subtract_0"
+      ]
+    },
+    "20261210/binding/semantic_vs_type": {
+      "fixes": [
+        "binding_v1_controlled_v1_DEV_00_00_add_0",
+        "binding_v1_controlled_v1_DEV_00_00_add_1",
+        "binding_v1_controlled_v1_DEV_00_00_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_01_add_0",
+        "binding_v1_controlled_v1_DEV_00_01_add_1",
+        "binding_v1_controlled_v1_DEV_00_01_subtract_0",
+        "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_01_percent_0",
+        "binding_v1_controlled_v1_DEV_00_01_percent_1",
+        "binding_v1_controlled_v1_DEV_00_02_subtract_0",
+        "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_03_subtract_0",
+        "binding_v1_controlled_v1_DEV_00_03_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_03_percent_0",
+        "binding_v1_controlled_v1_DEV_00_03_percent_1",
+        "binding_v1_controlled_v1_DEV_00_04_add_0",
+        "binding_v1_controlled_v1_DEV_00_04_add_1",
+        "binding_v1_controlled_v1_DEV_00_04_percent_1",
+        "binding_v1_controlled_v1_DEV_00_05_add_0",
+        "binding_v1_controlled_v1_DEV_00_05_add_1",
+        "binding_v1_controlled_v1_DEV_00_05_subtract_0",
+        "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_00_add_0",
+        "binding_v1_controlled_v1_DEV_02_00_add_1",
+        "binding_v1_controlled_v1_DEV_02_00_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_00_percent_1",
+        "binding_v1_controlled_v1_DEV_02_01_subtract_0",
+        "binding_v1_controlled_v1_DEV_02_01_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_01_percent_0",
+        "binding_v1_controlled_v1_DEV_02_01_percent_1",
+        "binding_v1_controlled_v1_DEV_02_02_add_0",
+        "binding_v1_controlled_v1_DEV_02_02_add_1",
+        "binding_v1_controlled_v1_DEV_02_02_percent_0",
+        "binding_v1_controlled_v1_DEV_02_02_percent_1",
+        "binding_v1_controlled_v1_DEV_02_03_add_0",
+        "binding_v1_controlled_v1_DEV_02_03_add_1",
+        "binding_v1_controlled_v1_DEV_02_03_subtract_0",
+        "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_04_add_0",
+        "binding_v1_controlled_v1_DEV_02_04_add_1",
+        "binding_v1_controlled_v1_DEV_02_04_subtract_0",
+        "binding_v1_controlled_v1_DEV_02_04_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_04_percent_1",
+        "binding_v1_controlled_v1_DEV_02_05_add_0",
+        "binding_v1_controlled_v1_DEV_02_05_add_1",
+        "binding_v1_controlled_v1_DEV_02_05_subtract_0",
+        "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_00_add_0",
+        "binding_v1_controlled_v1_DEV_04_00_add_1",
+        "binding_v1_controlled_v1_DEV_04_00_subtract_0",
+        "binding_v1_controlled_v1_DEV_04_00_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_00_percent_1",
+        "binding_v1_controlled_v1_DEV_04_01_add_0",
+        "binding_v1_controlled_v1_DEV_04_01_add_1",
+        "binding_v1_controlled_v1_DEV_04_01_percent_0",
+        "binding_v1_controlled_v1_DEV_04_02_add_0",
+        "binding_v1_controlled_v1_DEV_04_02_add_1",
+        "binding_v1_controlled_v1_DEV_04_02_subtract_0",
+        "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_03_add_0",
+        "binding_v1_controlled_v1_DEV_04_03_subtract_0",
+        "binding_v1_controlled_v1_DEV_04_03_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_03_percent_1",
+        "binding_v1_controlled_v1_DEV_04_04_add_0",
+        "binding_v1_controlled_v1_DEV_04_04_add_1",
+        "binding_v1_controlled_v1_DEV_04_04_subtract_0",
+        "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_04_percent_0",
+        "binding_v1_controlled_v1_DEV_04_05_add_0",
+        "binding_v1_controlled_v1_DEV_04_05_add_1",
+        "binding_v1_controlled_v1_DEV_04_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_06_00_add_0",
+        "binding_v1_controlled_v1_DEV_06_00_add_1",
+        "binding_v1_controlled_v1_DEV_06_01_add_0",
+        "binding_v1_controlled_v1_DEV_06_01_add_1",
+        "binding_v1_controlled_v1_DEV_06_01_percent_0",
+        "binding_v1_controlled_v1_DEV_06_02_subtract_0",
+        "binding_v1_controlled_v1_DEV_06_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_06_02_percent_0",
+        "binding_v1_controlled_v1_DEV_06_03_add_0",
+        "binding_v1_controlled_v1_DEV_06_03_add_1",
+        "binding_v1_controlled_v1_DEV_06_04_add_0",
+        "binding_v1_controlled_v1_DEV_06_04_add_1",
+        "binding_v1_controlled_v1_DEV_06_04_subtract_1",
+        "binding_v1_controlled_v1_DEV_06_05_add_0",
+        "binding_v1_controlled_v1_DEV_06_05_add_1",
+        "binding_v1_controlled_v1_DEV_06_05_subtract_0",
+        "binding_v1_controlled_v1_DEV_06_05_subtract_1"
+      ],
+      "harms": [
+        "binding_v1_controlled_v1_DEV_04_02_percent_1",
+        "binding_v1_controlled_v1_DEV_06_00_percent_0"
+      ]
+    },
+    "20261210/binding/semantic_vs_semantic_type_route": {
+      "fixes": [
+        "binding_v1_controlled_v1_DEV_00_01_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_00_05_add_1",
+        "binding_v1_controlled_v1_DEV_00_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_00_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_03_subtract_1",
+        "binding_v1_controlled_v1_DEV_02_05_add_1",
+        "binding_v1_controlled_v1_DEV_02_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_02_add_1",
+        "binding_v1_controlled_v1_DEV_04_02_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_04_subtract_1",
+        "binding_v1_controlled_v1_DEV_04_05_add_1",
+        "binding_v1_controlled_v1_DEV_04_05_subtract_1",
+        "binding_v1_controlled_v1_DEV_06_01_add_1",
+        "binding_v1_controlled_v1_DEV_06_04_add_1",
+        "binding_v1_controlled_v1_DEV_06_05_add_1",
+        "binding_v1_controlled_v1_DEV_06_05_subtract_1"
+      ],
+      "harms": []
+    }
+  },
+  "replays": {
+    "single_frozen": 2592,
+    "single_historical": 288,
+    "local_frozen": 5184,
+    "local_historical": 576,
+    "type_route_historical": 288
+  }
+}

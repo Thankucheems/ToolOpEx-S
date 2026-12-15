@@ -1,0 +1,12 @@
+# ToolOpEx V2 · 当前交接
+
+2026-12-15 按用户要求在 005 完成后暂停，等待审查和手动重启。**无在跑任务，无排队批次，不自动提交。** 优先看[阶段一审查材料](TOOLOPEX_V2_PHASE1_REVIEW_005_ZH.md)、[长期记录](RESEARCH_CONTINUITY_ZH.md)、[阶段一协议](TOOLOPEX_V2_PHASE1_PROTOCOL_ZH.md)和[独立工程](../repo/opex_v2/README.md)。工作根 `D:\Project\PaperMaker\Tool-Use Agent Research\ToolOpEx-Codex`，本地分支 `codex/takeover-20261207`，不推送。旧目标材料及 R32 只读，原生 TEST 封存。
+
+- 合同在 `data/TOOLOPEX_V2/v1/contracts`，原始 13 项与两份修订用 `python tools/opex_v2/verify_contract.py` 校验，原 freeze.py 仅适用于无修订的 P0。AMENDMENT_01.json 记录 P1 的 BF16 → FP32 调整。按 QUALIFY_03 联合验收使用 FP32、关闭 TF32、math SDPA。
+- 工程在 repo、tools、tests 下的 opex_v2。Python 3.11，独立依赖在 `.local/opex_v2/deps`，tokenizer 同目录下，运行 `python -m pytest -q tests/opex_v2`。远端环境、D1 分组见 output/V2_P0_20261213，结构冲突见 V2_P1_REACH_02。
+- P4–P6 本地发布，见 output/V2_P6_PANELS_01/DATA_REVIEW.md。正式数据仅取 data/TOOLOPEX_V2/v1/{synthetic/TRAIN,natural_v2,evaluation,external/bfcl_v4}，勿读旧 natural 选点。AMENDMENT_02.json 排除关联组后 CALIB 942 原生、760 合成，Natural 16,225，Augmented 32,225。确认集与 TEST 封存。101 项本地测试通过。无额外效果门和训练上限。
+- P7 数据已送到远端，位置和哈希见 output/V2_P7_DATA_01/REMOTE_DATA.json。material.py 装载独立 token/route 文件，training.py 有效 batch 8，小显存时两遍前向精确算平衡。short_run.py 在 V2_P7_SMOKE_01(E)、02(B0/I/B1/B2) 已通过，FP32 math、checkpoint、width=1，最高预留 17,868 MiB。均已回收。V2_P7_MECHANISM_01 因果/干预/梯度通过，V2_P7_BATCH_01 批量生成和可学习性通过。V2_P7_SPEED_01 大批次在 24 GiB 上限失败，改为 schedule.py 统一分批，CALENDAR_01 已验收。P7 清单 output/V2_P7_INTERFACE_01/MANIFEST.json 冻结，校验时勿改原文件。
+- P8 进展 001–005 均已回收。005 四项正常退出，见[校准快照](../output/V2_P8_AUG_005/CALIB_SNAPSHOT.json)。Augmented 首轮 9/30 已登记，仅种子 20261213，3e-5 五臂及 1e-4 的 E/I/B1/B2。尚未选 LR。若用户恢复并维持原案，缺 B0-20261213-1e-4 和 20261214、20261215 各十项。尚未提交 006。
+- 工作中断先看 LAUNCH、STARTUP、COMPLETION、RECOVERY，缺失回执先核对身份接回 watch，禁止重复提交。全任务最多两张不同物理卡，优先 0/1，显式绑定、统一锁、预留显存。事件验收 V2_EVENTS_9de072362d 已通过。工具 tools/opex_v2/remote.py 按 submit、verify、watch、recover 执行。仅首次真实启动核验，静默阻塞等退出事件。断连核对 run、PID、start_ticks 和回执，不重交。远端根 /user_home/<SERVER_USER>/Project/PaperMaker/ToolOpEx_Codex_20261207。
+- 正式训练入口 repo/opex_v2/fit.py。工具 python tools/opex_v2/plan_fit.py V2_P8_AUG_NNN B1-20261213-3e-5 B2-20261213-3e-5 --devices 1 2 --cap 23552，卡号按实测填，空闲至少 cap+3072 MiB。计划 output/V2_P8_PLANS。双槽状态先 3 步后每 200 步和各轮末保存，重启用新 ID 指定 --resume 前次run（仅恢复列表第一项）。正式结果需核对每个 worker，逐臂登记，别漏跑或重复。每批用 python tools/opex_v2/register_result.py V2_P8_AUG_NNN 逐臂校验登记，即使同批有失败。见 output/V2_P8_PLANS/registered/Augmented，B1 和 E 的低上限 18/19 GiB 已发生碎片 OOM，优先每卡 --cap 23552，另留 3072 MiB。校准仅看第 2 轮最终结果，942 原生微平均与 6 面板 760 合成宏平均各半。严格按原协议 §7–10 推进，留出 TEST 和 CONFIRM。
+- 仅授权委派语料编写和独立语义复核。里程碑写长期记录，逐题与运行细节留 run。

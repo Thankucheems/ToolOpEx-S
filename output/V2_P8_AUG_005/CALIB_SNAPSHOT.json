@@ -1,0 +1,1255 @@
+{
+  "candidates": {
+    "B0_3": {
+      "actual_lr": "273a56667791d24c6fb97fe1fe59e92aa440d52d7692032e919ce72ffbd63cc0",
+      "calib": {
+        "counts": {
+          "Atomic": {
+            "correct": 152,
+            "n": 160
+          },
+          "Binding": {
+            "correct": 49,
+            "n": 80
+          },
+          "Composition": {
+            "correct": 26,
+            "n": 120
+          },
+          "Counterfactual": {
+            "correct": 123,
+            "n": 160
+          },
+          "Identity": {
+            "correct": 154,
+            "n": 160
+          },
+          "Mixed": {
+            "correct": 19,
+            "n": 80
+          },
+          "Native": {
+            "correct": 812,
+            "n": 942
+          }
+        },
+        "exact": "672203/904320",
+        "score": 0.7433242657466383
+      },
+      "dir": "output/V2_P8_AUG_001/recovered/V2_P8_AUG_001/B0_20261213_3",
+      "initial": "40c0f747fd7f6b887ee2b23dedfb1deb86429fea223a815987ba77d6fe5dd4c7",
+      "order": "911c664cbdf7960c7f3c05e2a44a17dc5fb3ee0b8d8a31e7a95100687f6a8de8",
+      "params": 2293760,
+      "path": "output/V2_P8_PLANS/registered/Augmented/B0_20261213_3.json",
+      "qv": "40c0f747fd7f6b887ee2b23dedfb1deb86429fea223a815987ba77d6fe5dd4c7",
+      "sha256": "23e17a9773188fbbe8c81eaeed5150a9236b44d1ddf0adf2fc82457613a1eaa1",
+      "tokens": {
+        "answer_tokens": 1009976,
+        "padded_tokens": 25214052,
+        "prompt_tokens": 23525918,
+        "seconds": 20129.377532939427
+      },
+      "width": "e3aa9cd23ac58275c8837d1f2ce3b2ec189739f493b18f21ba52d0b37e05443f"
+    },
+    "B1_10": {
+      "actual_lr": "51e8d4a8f3dbde7c5110374ca4827c4877c9d6674e6fb6819a13fec53375d849",
+      "calib": {
+        "counts": {
+          "Atomic": {
+            "correct": 151,
+            "n": 160
+          },
+          "Binding": {
+            "correct": 49,
+            "n": 80
+          },
+          "Composition": {
+            "correct": 27,
+            "n": 120
+          },
+          "Counterfactual": {
+            "correct": 129,
+            "n": 160
+          },
+          "Identity": {
+            "correct": 151,
+            "n": 160
+          },
+          "Mixed": {
+            "correct": 11,
+            "n": 80
+          },
+          "Native": {
+            "correct": 825,
+            "n": 942
+          }
+        },
+        "exact": "224159/301440",
+        "score": 0.7436272558386412
+      },
+      "dir": "output/V2_P8_AUG_005/recovered/V2_P8_AUG_005/B1_20261213_10",
+      "initial": "479ce22f659e1ed8705d4e8949cb79e2db380bb0e8c8084ff67ce8ebd21daf6a",
+      "order": "911c664cbdf7960c7f3c05e2a44a17dc5fb3ee0b8d8a31e7a95100687f6a8de8",
+      "params": 3735552,
+      "path": "output/V2_P8_PLANS/registered/Augmented/B1_20261213_10.json",
+      "qv": "40c0f747fd7f6b887ee2b23dedfb1deb86429fea223a815987ba77d6fe5dd4c7",
+      "sha256": "178158e5411706d680e5beabd8dede9a89fe0bc9bc6665b3769063fb7c0f0581",
+      "tokens": {
+        "answer_tokens": 1009976,
+        "padded_tokens": 25214052,
+        "prompt_tokens": 23525918,
+        "seconds": 22563.37613331247
+      },
+      "width": "e3aa9cd23ac58275c8837d1f2ce3b2ec189739f493b18f21ba52d0b37e05443f"
+    },
+    "B1_3": {
+      "actual_lr": "273a56667791d24c6fb97fe1fe59e92aa440d52d7692032e919ce72ffbd63cc0",
+      "calib": {
+        "counts": {
+          "Atomic": {
+            "correct": 154,
+            "n": 160
+          },
+          "Binding": {
+            "correct": 48,
+            "n": 80
+          },
+          "Composition": {
+            "correct": 29,
+            "n": 120
+          },
+          "Counterfactual": {
+            "correct": 128,
+            "n": 160
+          },
+          "Identity": {
+            "correct": 154,
+            "n": 160
+          },
+          "Mixed": {
+            "correct": 14,
+            "n": 80
+          },
+          "Native": {
+            "correct": 825,
+            "n": 942
+          }
+        },
+        "exact": "169493/226080",
+        "score": 0.74970364472753
+      },
+      "dir": "output/V2_P8_AUG_004/recovered/V2_P8_AUG_004/B1_20261213_3",
+      "initial": "479ce22f659e1ed8705d4e8949cb79e2db380bb0e8c8084ff67ce8ebd21daf6a",
+      "order": "911c664cbdf7960c7f3c05e2a44a17dc5fb3ee0b8d8a31e7a95100687f6a8de8",
+      "params": 3735552,
+      "path": "output/V2_P8_PLANS/registered/Augmented/B1_20261213_3.json",
+      "qv": "40c0f747fd7f6b887ee2b23dedfb1deb86429fea223a815987ba77d6fe5dd4c7",
+      "sha256": "2714646202b469212c27a8a56ee9b028dfab006fe125c9e76cc05fd1281926fc",
+      "tokens": {
+        "answer_tokens": 1009976,
+        "padded_tokens": 25214052,
+        "prompt_tokens": 23525918,
+        "seconds": 28478.812199080363
+      },
+      "width": "e3aa9cd23ac58275c8837d1f2ce3b2ec189739f493b18f21ba52d0b37e05443f"
+    },
+    "B2_10": {
+      "actual_lr": "51e8d4a8f3dbde7c5110374ca4827c4877c9d6674e6fb6819a13fec53375d849",
+      "calib": {
+        "counts": {
+          "Atomic": {
+            "correct": 150,
+            "n": 160
+          },
+          "Binding": {
+            "correct": 48,
+            "n": 80
+          },
+          "Composition": {
+            "correct": 25,
+            "n": 120
+          },
+          "Counterfactual": {
+            "correct": 136,
+            "n": 160
+          },
+          "Identity": {
+            "correct": 152,
+            "n": 160
+          },
+          "Mixed": {
+            "correct": 11,
+            "n": 80
+          },
+          "Native": {
+            "correct": 831,
+            "n": 942
+          }
+        },
+        "exact": "84557/113040",
+        "score": 0.7480272469922151
+      },
+      "dir": "output/V2_P8_AUG_005/recovered/V2_P8_AUG_005/B2_20261213_10",
+      "initial": "45befc2a56b2cc366902f79eae34d23210e0f704d298e76dc91b947d36c27035",
+      "order": "911c664cbdf7960c7f3c05e2a44a17dc5fb3ee0b8d8a31e7a95100687f6a8de8",
+      "params": 5177344,
+      "path": "output/V2_P8_PLANS/registered/Augmented/B2_20261213_10.json",
+      "qv": "40c0f747fd7f6b887ee2b23dedfb1deb86429fea223a815987ba77d6fe5dd4c7",
+      "sha256": "026a3a7e5ba96395912f4f63c3bbe2dbb5bd434b7331dc966dd7b7154e707351",
+      "tokens": {
+        "answer_tokens": 1009976,
+        "padded_tokens": 25214052,
+        "prompt_tokens": 23525918,
+        "seconds": 16691.3256490496
+      },
+      "width": "e3aa9cd23ac58275c8837d1f2ce3b2ec189739f493b18f21ba52d0b37e05443f"
+    },
+    "B2_3": {
+      "actual_lr": "273a56667791d24c6fb97fe1fe59e92aa440d52d7692032e919ce72ffbd63cc0",
+      "calib": {
+        "counts": {
+          "Atomic": {
+            "correct": 153,
+            "n": 160
+          },
+          "Binding": {
+            "correct": 48,
+            "n": 80
+          },
+          "Composition": {
+            "correct": 29,
+            "n": 120
+          },
+          "Counterfactual": {
+            "correct": 124,
+            "n": 160
+          },
+          "Identity": {
+            "correct": 154,
+            "n": 160
+          },
+          "Mixed": {
+            "correct": 13,
+            "n": 80
+          },
+          "Native": {
+            "correct": 825,
+            "n": 942
+          }
+        },
+        "exact": "134935/180864",
+        "score": 0.7460578113941967
+      },
+      "dir": "output/V2_P8_AUG_004/recovered/V2_P8_AUG_004/B2_20261213_3",
+      "initial": "45befc2a56b2cc366902f79eae34d23210e0f704d298e76dc91b947d36c27035",
+      "order": "911c664cbdf7960c7f3c05e2a44a17dc5fb3ee0b8d8a31e7a95100687f6a8de8",
+      "params": 5177344,
+      "path": "output/V2_P8_PLANS/registered/Augmented/B2_20261213_3.json",
+      "qv": "40c0f747fd7f6b887ee2b23dedfb1deb86429fea223a815987ba77d6fe5dd4c7",
+      "sha256": "34e33cb7314accd7ba3864c86f19e93cc1b0d45a6e18bd497590ae02f4900912",
+      "tokens": {
+        "answer_tokens": 1009976,
+        "padded_tokens": 25214052,
+        "prompt_tokens": 23525918,
+        "seconds": 26762.184710389003
+      },
+      "width": "e3aa9cd23ac58275c8837d1f2ce3b2ec189739f493b18f21ba52d0b37e05443f"
+    },
+    "E_10": {
+      "actual_lr": "51e8d4a8f3dbde7c5110374ca4827c4877c9d6674e6fb6819a13fec53375d849",
+      "calib": {
+        "counts": {
+          "Atomic": {
+            "correct": 153,
+            "n": 160
+          },
+          "Binding": {
+            "correct": 49,
+            "n": 80
+          },
+          "Composition": {
+            "correct": 26,
+            "n": 120
+          },
+          "Counterfactual": {
+            "correct": 134,
+            "n": 160
+          },
+          "Identity": {
+            "correct": 153,
+            "n": 160
+          },
+          "Mixed": {
+            "correct": 10,
+            "n": 80
+          },
+          "Native": {
+            "correct": 827,
+            "n": 942
+          }
+        },
+        "exact": "338053/452160",
+        "score": 0.7476402158527955
+      },
+      "dir": "output/V2_P8_AUG_005/recovered/V2_P8_AUG_005/E_20261213_10",
+      "initial": "fefa63298e5267e253de9624a865bef266c5ebaa643825432ef632e66f867612",
+      "order": "911c664cbdf7960c7f3c05e2a44a17dc5fb3ee0b8d8a31e7a95100687f6a8de8",
+      "params": 11490336,
+      "path": "output/V2_P8_PLANS/registered/Augmented/E_20261213_10.json",
+      "qv": "40c0f747fd7f6b887ee2b23dedfb1deb86429fea223a815987ba77d6fe5dd4c7",
+      "sha256": "7cde3d5e63a8325111412eb01f787fa4060f18c25589aa2eef662ed29cc476f4",
+      "tokens": {
+        "answer_tokens": 1009976,
+        "padded_tokens": 25214052,
+        "prompt_tokens": 23525918,
+        "seconds": 22084.971784449648
+      },
+      "width": "e3aa9cd23ac58275c8837d1f2ce3b2ec189739f493b18f21ba52d0b37e05443f"
+    },
+    "E_3": {
+      "actual_lr": "273a56667791d24c6fb97fe1fe59e92aa440d52d7692032e919ce72ffbd63cc0",
+      "calib": {
+        "counts": {
+          "Atomic": {
+            "correct": 148,
+            "n": 160
+          },
+          "Binding": {
+            "correct": 49,
+            "n": 80
+          },
+          "Composition": {
+            "correct": 29,
+            "n": 120
+          },
+          "Counterfactual": {
+            "correct": 122,
+            "n": 160
+          },
+          "Identity": {
+            "correct": 155,
+            "n": 160
+          },
+          "Mixed": {
+            "correct": 18,
+            "n": 80
+          },
+          "Native": {
+            "correct": 819,
+            "n": 942
+          }
+        },
+        "exact": "674621/904320",
+        "score": 0.7459980980184006
+      },
+      "dir": "output/V2_P8_AUG_002/recovered/V2_P8_AUG_002/E_20261213_3",
+      "initial": "fefa63298e5267e253de9624a865bef266c5ebaa643825432ef632e66f867612",
+      "order": "911c664cbdf7960c7f3c05e2a44a17dc5fb3ee0b8d8a31e7a95100687f6a8de8",
+      "params": 11490336,
+      "path": "output/V2_P8_PLANS/registered/Augmented/E_20261213_3.json",
+      "qv": "40c0f747fd7f6b887ee2b23dedfb1deb86429fea223a815987ba77d6fe5dd4c7",
+      "sha256": "53237621efee0e36ccf22c9d2747d931731511e4d93d13510893d8a6e6bc27fd",
+      "tokens": {
+        "answer_tokens": 1009976,
+        "padded_tokens": 25214052,
+        "prompt_tokens": 23525918,
+        "seconds": 23622.294545284938
+      },
+      "width": "e3aa9cd23ac58275c8837d1f2ce3b2ec189739f493b18f21ba52d0b37e05443f"
+    },
+    "I_10": {
+      "actual_lr": "51e8d4a8f3dbde7c5110374ca4827c4877c9d6674e6fb6819a13fec53375d849",
+      "calib": {
+        "counts": {
+          "Atomic": {
+            "correct": 151,
+            "n": 160
+          },
+          "Binding": {
+            "correct": 50,
+            "n": 80
+          },
+          "Composition": {
+            "correct": 26,
+            "n": 120
+          },
+          "Counterfactual": {
+            "correct": 129,
+            "n": 160
+          },
+          "Identity": {
+            "correct": 155,
+            "n": 160
+          },
+          "Mixed": {
+            "correct": 9,
+            "n": 80
+          },
+          "Native": {
+            "correct": 816,
+            "n": 942
+          }
+        },
+        "exact": "668471/904320",
+        "score": 0.7391974079971692
+      },
+      "dir": "output/V2_P8_AUG_005/recovered/V2_P8_AUG_005/I_20261213_10",
+      "initial": "fefa63298e5267e253de9624a865bef266c5ebaa643825432ef632e66f867612",
+      "order": "911c664cbdf7960c7f3c05e2a44a17dc5fb3ee0b8d8a31e7a95100687f6a8de8",
+      "params": 11490336,
+      "path": "output/V2_P8_PLANS/registered/Augmented/I_20261213_10.json",
+      "qv": "40c0f747fd7f6b887ee2b23dedfb1deb86429fea223a815987ba77d6fe5dd4c7",
+      "sha256": "edf33e8bc68229b1636f8f70d163f1de99e138112f68f0250ef12eb0316e6af2",
+      "tokens": {
+        "answer_tokens": 1009976,
+        "padded_tokens": 25214052,
+        "prompt_tokens": 23525918,
+        "seconds": 32549.077020311262
+      },
+      "width": "e3aa9cd23ac58275c8837d1f2ce3b2ec189739f493b18f21ba52d0b37e05443f"
+    },
+    "I_3": {
+      "actual_lr": "273a56667791d24c6fb97fe1fe59e92aa440d52d7692032e919ce72ffbd63cc0",
+      "calib": {
+        "counts": {
+          "Atomic": {
+            "correct": 153,
+            "n": 160
+          },
+          "Binding": {
+            "correct": 48,
+            "n": 80
+          },
+          "Composition": {
+            "correct": 27,
+            "n": 120
+          },
+          "Counterfactual": {
+            "correct": 126,
+            "n": 160
+          },
+          "Identity": {
+            "correct": 154,
+            "n": 160
+          },
+          "Mixed": {
+            "correct": 15,
+            "n": 80
+          },
+          "Native": {
+            "correct": 827,
+            "n": 942
+          }
+        },
+        "exact": "15049/20096",
+        "score": 0.7488554936305732
+      },
+      "dir": "output/V2_P8_AUG_003/recovered/V2_P8_AUG_003/I_20261213_3",
+      "initial": "fefa63298e5267e253de9624a865bef266c5ebaa643825432ef632e66f867612",
+      "order": "911c664cbdf7960c7f3c05e2a44a17dc5fb3ee0b8d8a31e7a95100687f6a8de8",
+      "params": 11490336,
+      "path": "output/V2_P8_PLANS/registered/Augmented/I_20261213_3.json",
+      "qv": "40c0f747fd7f6b887ee2b23dedfb1deb86429fea223a815987ba77d6fe5dd4c7",
+      "sha256": "c967bde4bf71429a12c3477a239202b9e70b2f396cf671faa852d103239e4379",
+      "tokens": {
+        "answer_tokens": 1009976,
+        "padded_tokens": 25214052,
+        "prompt_tokens": 23525918,
+        "seconds": 33032.56418238208
+      },
+      "width": "e3aa9cd23ac58275c8837d1f2ce3b2ec189739f493b18f21ba52d0b37e05443f"
+    }
+  },
+  "completed_jobs": [
+    "E_20261213_10",
+    "I_20261213_10",
+    "B1_20261213_10",
+    "B2_20261213_10"
+  ],
+  "contract": {
+    "amendment_01": "3e51723c9c9344d95a2dc5c823c4a09f16e86b1909035b4d7c778ccb8afa23f2",
+    "amendment_02": "0a09e0780b6c8d6caa87dcde19850d8b02db7a93e5d2c6cbfc408429860afd99",
+    "original_files": 13,
+    "p0": "2f4a88fd50b43a03ca12bb26d229831830e55dfdf7da20a158e9d754f4f39029"
+  },
+  "first_minus_second": {
+    "10": {
+      "E-B1": {
+        "native": {
+          "harms": [
+            "apigen:25844",
+            "apigen:15482",
+            "apigen:39145",
+            "apigen:41120",
+            "apigen:55806",
+            "apigen:42580"
+          ],
+          "repairs": [
+            "apigen:26524",
+            "apigen:45102",
+            "apigen:11256",
+            "apigen:56415",
+            "apigen:55473",
+            "apigen:38361",
+            "apigen:41716",
+            "apigen:15400"
+          ]
+        },
+        "synthetic": {
+          "harms": [
+            "7149d0f47c0a6a1c46e7ff1a",
+            "af88d8a51d167c8afdfde6b4",
+            "95ba57940faf247615ebf4a0",
+            "c8e8b264178f5fdfadcb073e",
+            "a8290377df1ddad7cdf0cb02",
+            "ae51e10defe4ee149f0058ca",
+            "5c5c5e217e6497511af6a84f",
+            "12d51960b62d883adddaa40c",
+            "ecf9b09463284074d49e8dff",
+            "a5b2437d7a7f938d984f7351",
+            "c3522281d8bf7f351da4a2ac",
+            "9ad5142374973144c7e4ab21",
+            "2fe7a5d83c225a560a91b31b",
+            "024dc089507a14eb9899ccab",
+            "305ff34663603b82e111b6fa",
+            "1a0777cfc0500f5d2df4a2e6",
+            "ebf5b5f16da29df9da22b710",
+            "06ed3cb06b61c45a3ce84fcb",
+            "04dfe6d95db9184aedb93a6e"
+          ],
+          "repairs": [
+            "d58a0e48e94f6767da10a731",
+            "fc285a3c9645e54c3b274171",
+            "327ae02c307120d86001a7c1",
+            "9295718235b2356b06493ad6",
+            "3802ddec1408061459d07ea8",
+            "024c822be60098786e75afee",
+            "890a978d98e6b272697d37eb",
+            "5c2ab35ef9ac05fe90bbe3b2",
+            "bd17fa3fea213e3fdc5d9f90",
+            "3c248ec984961882c6309638",
+            "19a358b263e7ee78391bdffd",
+            "c18a1d0bf4fe12f412f25a1f",
+            "eba63899d5cd2f5e0fa11618",
+            "c91e0412736deeb138151949",
+            "19e377adf611c541d4498c50",
+            "1df124f83228d02fe376524e",
+            "3410fa1ba7fa20502e527f55",
+            "8047522702d96d5c8f0ad222",
+            "b72e34ef0031000d40616c6d",
+            "0e70747d73a4db6a6f8b7752",
+            "7523807d894014680a4c22c3",
+            "6519e173c9461a3ff424b212",
+            "ceeb204acfeebeb667260611",
+            "4d5196553a583a91d88fda34",
+            "2b1c24eae653c5649b6826b3",
+            "566fa21e9c1a2ec10f7bb0ef"
+          ]
+        }
+      },
+      "E-B2": {
+        "native": {
+          "harms": [
+            "apigen:25844",
+            "apigen:39145",
+            "apigen:41120",
+            "apigen:40412",
+            "apigen:38036",
+            "apigen:55806",
+            "apigen:43705",
+            "apigen:45656",
+            "apigen:42580",
+            "apigen:39988",
+            "apigen:28307",
+            "apigen:29360",
+            "apigen:32001"
+          ],
+          "repairs": [
+            "apigen:54594",
+            "apigen:20010",
+            "apigen:1270",
+            "apigen:45102",
+            "apigen:11256",
+            "apigen:56415",
+            "apigen:55473",
+            "apigen:38361",
+            "apigen:41716"
+          ]
+        },
+        "synthetic": {
+          "harms": [
+            "4cfc9072552b7a6dcba4fe7c",
+            "0e3a9adef840e251aea14ebf",
+            "af88d8a51d167c8afdfde6b4",
+            "95ba57940faf247615ebf4a0",
+            "c8e8b264178f5fdfadcb073e",
+            "2a8262b45ad0b34f58d83c5c",
+            "a8290377df1ddad7cdf0cb02",
+            "ae51e10defe4ee149f0058ca",
+            "ef66d934b695fdfe5cbc147e",
+            "5c5c5e217e6497511af6a84f",
+            "12d51960b62d883adddaa40c",
+            "ecf9b09463284074d49e8dff",
+            "a5b2437d7a7f938d984f7351",
+            "c3522281d8bf7f351da4a2ac",
+            "2fe7a5d83c225a560a91b31b",
+            "0d89f32d93ab478aa18072a7",
+            "1a0777cfc0500f5d2df4a2e6",
+            "ebf5b5f16da29df9da22b710",
+            "06ed3cb06b61c45a3ce84fcb",
+            "04dfe6d95db9184aedb93a6e"
+          ],
+          "repairs": [
+            "d58a0e48e94f6767da10a731",
+            "cd0ac79f321832290f97227e",
+            "f135bd2c0f970d509c76d484",
+            "05d96ac64d890f61fdc8b993",
+            "327ae02c307120d86001a7c1",
+            "9295718235b2356b06493ad6",
+            "aeadc275948badf238a3559e",
+            "19a358b263e7ee78391bdffd",
+            "eba63899d5cd2f5e0fa11618",
+            "c91e0412736deeb138151949",
+            "19e377adf611c541d4498c50",
+            "c17dfa2d5993c2a63a8d61ce",
+            "a7cb1e417fa757b6fb9f0c95",
+            "1df124f83228d02fe376524e",
+            "4f2301fd9386b4c16bfbcfd0",
+            "8047522702d96d5c8f0ad222",
+            "b72e34ef0031000d40616c6d",
+            "0e70747d73a4db6a6f8b7752",
+            "7523807d894014680a4c22c3",
+            "6519e173c9461a3ff424b212",
+            "ceeb204acfeebeb667260611",
+            "2b1c24eae653c5649b6826b3",
+            "566fa21e9c1a2ec10f7bb0ef"
+          ]
+        }
+      },
+      "E-I": {
+        "native": {
+          "harms": [
+            "apigen:25844",
+            "apigen:29952",
+            "apigen:15482",
+            "apigen:39145",
+            "apigen:41120",
+            "apigen:42580"
+          ],
+          "repairs": [
+            "apigen:2685",
+            "apigen:26524",
+            "apigen:53078",
+            "apigen:54594",
+            "apigen:20010",
+            "apigen:45102",
+            "apigen:11256",
+            "apigen:56415",
+            "apigen:23059",
+            "apigen:55473",
+            "apigen:38361",
+            "apigen:44478",
+            "apigen:41993",
+            "apigen:41716",
+            "apigen:17446",
+            "apigen:27546",
+            "apigen:15400"
+          ]
+        },
+        "synthetic": {
+          "harms": [
+            "0e3a9adef840e251aea14ebf",
+            "b46dc9225c993fcca054afd7",
+            "add43196879e7df16af32d68",
+            "c8e8b264178f5fdfadcb073e",
+            "2a8262b45ad0b34f58d83c5c",
+            "a8290377df1ddad7cdf0cb02",
+            "ae51e10defe4ee149f0058ca",
+            "5c5c5e217e6497511af6a84f",
+            "12d51960b62d883adddaa40c",
+            "ecf9b09463284074d49e8dff",
+            "a5b2437d7a7f938d984f7351",
+            "c3522281d8bf7f351da4a2ac",
+            "2fe7a5d83c225a560a91b31b",
+            "a6d2e8d7be1f324d8bc0a7ff",
+            "024dc089507a14eb9899ccab",
+            "0d89f32d93ab478aa18072a7",
+            "ebf5b5f16da29df9da22b710",
+            "06ed3cb06b61c45a3ce84fcb",
+            "04dfe6d95db9184aedb93a6e"
+          ],
+          "repairs": [
+            "d58a0e48e94f6767da10a731",
+            "cd0ac79f321832290f97227e",
+            "fac11bb8f560e90a7c2dfaaf",
+            "327ae02c307120d86001a7c1",
+            "fc2d2b76b674819fa22def5e",
+            "9295718235b2356b06493ad6",
+            "5c2ab35ef9ac05fe90bbe3b2",
+            "bd17fa3fea213e3fdc5d9f90",
+            "eba63899d5cd2f5e0fa11618",
+            "c91e0412736deeb138151949",
+            "19e377adf611c541d4498c50",
+            "1df124f83228d02fe376524e",
+            "a36fb98badaf5d58303a7947",
+            "4f2301fd9386b4c16bfbcfd0",
+            "8047522702d96d5c8f0ad222",
+            "0e70747d73a4db6a6f8b7752",
+            "7523807d894014680a4c22c3",
+            "6519e173c9461a3ff424b212",
+            "ceeb204acfeebeb667260611",
+            "4d5196553a583a91d88fda34",
+            "0da142f67ad75aad6e0e6aae",
+            "2b1c24eae653c5649b6826b3",
+            "c81a21b3e9e78b41b2216e2a",
+            "566fa21e9c1a2ec10f7bb0ef"
+          ]
+        }
+      },
+      "I-B1": {
+        "native": {
+          "harms": [
+            "apigen:2685",
+            "apigen:53078",
+            "apigen:54594",
+            "apigen:20010",
+            "apigen:23059",
+            "apigen:44478",
+            "apigen:41993",
+            "apigen:55806",
+            "apigen:17446",
+            "apigen:27546"
+          ],
+          "repairs": [
+            "apigen:29952"
+          ]
+        },
+        "synthetic": {
+          "harms": [
+            "7149d0f47c0a6a1c46e7ff1a",
+            "cd0ac79f321832290f97227e",
+            "af88d8a51d167c8afdfde6b4",
+            "95ba57940faf247615ebf4a0",
+            "fac11bb8f560e90a7c2dfaaf",
+            "fc2d2b76b674819fa22def5e",
+            "a36fb98badaf5d58303a7947",
+            "4f2301fd9386b4c16bfbcfd0",
+            "9ad5142374973144c7e4ab21",
+            "305ff34663603b82e111b6fa",
+            "0da142f67ad75aad6e0e6aae",
+            "1a0777cfc0500f5d2df4a2e6",
+            "c81a21b3e9e78b41b2216e2a"
+          ],
+          "repairs": [
+            "fc285a3c9645e54c3b274171",
+            "0e3a9adef840e251aea14ebf",
+            "b46dc9225c993fcca054afd7",
+            "add43196879e7df16af32d68",
+            "2a8262b45ad0b34f58d83c5c",
+            "3802ddec1408061459d07ea8",
+            "024c822be60098786e75afee",
+            "890a978d98e6b272697d37eb",
+            "3c248ec984961882c6309638",
+            "19a358b263e7ee78391bdffd",
+            "c18a1d0bf4fe12f412f25a1f",
+            "3410fa1ba7fa20502e527f55",
+            "b72e34ef0031000d40616c6d",
+            "a6d2e8d7be1f324d8bc0a7ff",
+            "0d89f32d93ab478aa18072a7"
+          ]
+        }
+      },
+      "I-B2": {
+        "native": {
+          "harms": [
+            "apigen:2685",
+            "apigen:26524",
+            "apigen:53078",
+            "apigen:23059",
+            "apigen:44478",
+            "apigen:40412",
+            "apigen:38036",
+            "apigen:41993",
+            "apigen:55806",
+            "apigen:43705",
+            "apigen:45656",
+            "apigen:39988",
+            "apigen:17446",
+            "apigen:27546",
+            "apigen:15400",
+            "apigen:28307",
+            "apigen:29360",
+            "apigen:32001"
+          ],
+          "repairs": [
+            "apigen:1270",
+            "apigen:29952",
+            "apigen:15482"
+          ]
+        },
+        "synthetic": {
+          "harms": [
+            "4cfc9072552b7a6dcba4fe7c",
+            "af88d8a51d167c8afdfde6b4",
+            "95ba57940faf247615ebf4a0",
+            "fac11bb8f560e90a7c2dfaaf",
+            "fc2d2b76b674819fa22def5e",
+            "ef66d934b695fdfe5cbc147e",
+            "5c2ab35ef9ac05fe90bbe3b2",
+            "bd17fa3fea213e3fdc5d9f90",
+            "a36fb98badaf5d58303a7947",
+            "4d5196553a583a91d88fda34",
+            "0da142f67ad75aad6e0e6aae",
+            "1a0777cfc0500f5d2df4a2e6",
+            "c81a21b3e9e78b41b2216e2a"
+          ],
+          "repairs": [
+            "b46dc9225c993fcca054afd7",
+            "f135bd2c0f970d509c76d484",
+            "add43196879e7df16af32d68",
+            "05d96ac64d890f61fdc8b993",
+            "aeadc275948badf238a3559e",
+            "19a358b263e7ee78391bdffd",
+            "c17dfa2d5993c2a63a8d61ce",
+            "a7cb1e417fa757b6fb9f0c95",
+            "b72e34ef0031000d40616c6d",
+            "a6d2e8d7be1f324d8bc0a7ff",
+            "024dc089507a14eb9899ccab"
+          ]
+        }
+      }
+    },
+    "3": {
+      "E-B0": {
+        "native": {
+          "harms": [
+            "apigen:16485",
+            "apigen:25844",
+            "apigen:1270",
+            "apigen:10806",
+            "apigen:49699",
+            "apigen:41120",
+            "apigen:18683",
+            "apigen:55473",
+            "apigen:55806",
+            "apigen:45733",
+            "apigen:17446"
+          ],
+          "repairs": [
+            "apigen:59383",
+            "apigen:59687",
+            "apigen:9060",
+            "apigen:33127",
+            "apigen:37635",
+            "apigen:43814",
+            "apigen:59480",
+            "apigen:35876",
+            "apigen:47743",
+            "apigen:1133",
+            "apigen:11256",
+            "apigen:18394",
+            "apigen:20491",
+            "apigen:1593",
+            "apigen:17413",
+            "apigen:36816",
+            "apigen:41716",
+            "apigen:23259"
+          ]
+        },
+        "synthetic": {
+          "harms": [
+            "4a34b5f0947a2a8e41533e3b",
+            "fc285a3c9645e54c3b274171",
+            "dba9d06fe39da2753ce1586c",
+            "be7cb8753fbb1ef28a144cbc",
+            "edb6c048df585167f21fb11c",
+            "a0c23d5de3a1daa102852135",
+            "fa3d7315f19872dc24d443d2",
+            "0c3590dbf2676a05f7004894",
+            "b72e34ef0031000d40616c6d",
+            "c4a6343e1a022d5bd355bc7e",
+            "9f26fc972100c3e1b0bd8350",
+            "be157592dd732d06ec0d4870",
+            "a6d2e8d7be1f324d8bc0a7ff",
+            "7534b2068b5077b8e857dc16",
+            "8e9d65f3165593d7bdfaf87e",
+            "5f81db43557c1a876df93a9b",
+            "04dfe6d95db9184aedb93a6e"
+          ],
+          "repairs": [
+            "eba63899d5cd2f5e0fa11618",
+            "c17dfa2d5993c2a63a8d61ce",
+            "193ad44d9b38fa2bc734adc9",
+            "728865435e799c970963e86a",
+            "7b2537a36d23e59e6101effc",
+            "c3522281d8bf7f351da4a2ac",
+            "16ca836d5255a9e1c34e6e91",
+            "ad275f6e8d143930c86b7642",
+            "558e6cfa8e427e1dfba8b036",
+            "388a95e5785dadcaff6e5dec",
+            "4d5196553a583a91d88fda34",
+            "1a0777cfc0500f5d2df4a2e6",
+            "c17ed7d5405b24caa9629641",
+            "7ea5f601b014ba1c0dff8ec2",
+            "566fa21e9c1a2ec10f7bb0ef"
+          ]
+        }
+      },
+      "E-B1": {
+        "native": {
+          "harms": [
+            "apigen:16485",
+            "apigen:25844",
+            "apigen:1270",
+            "apigen:45102",
+            "apigen:49699",
+            "apigen:18683",
+            "apigen:55473",
+            "apigen:43705",
+            "apigen:45656",
+            "apigen:33734",
+            "apigen:39988",
+            "apigen:45733",
+            "apigen:17446",
+            "apigen:15400",
+            "apigen:29360",
+            "apigen:59866"
+          ],
+          "repairs": [
+            "apigen:27558",
+            "apigen:311",
+            "apigen:18394",
+            "apigen:16091",
+            "apigen:20491",
+            "apigen:1593",
+            "apigen:17413",
+            "apigen:36816",
+            "apigen:41716",
+            "apigen:11406"
+          ]
+        },
+        "synthetic": {
+          "harms": [
+            "4a34b5f0947a2a8e41533e3b",
+            "5ae2bfd0c91d13ca5464a96f",
+            "fc285a3c9645e54c3b274171",
+            "dba9d06fe39da2753ce1586c",
+            "be7cb8753fbb1ef28a144cbc",
+            "edb6c048df585167f21fb11c",
+            "6df54153636698e7060dfc13",
+            "a2451a24478a5096a7a91982",
+            "e4db0f44d766e8d3802e2842",
+            "e89d1228e80b76e484dddfdb",
+            "84e423d4615e7a8985049303",
+            "47ce67e83ffb8189bc0d8257",
+            "45e56a810341d2e755bbf0d4",
+            "fa3d7315f19872dc24d443d2",
+            "0c3590dbf2676a05f7004894",
+            "4f2301fd9386b4c16bfbcfd0",
+            "b72e34ef0031000d40616c6d",
+            "9f26fc972100c3e1b0bd8350",
+            "a6d2e8d7be1f324d8bc0a7ff",
+            "8e9d65f3165593d7bdfaf87e",
+            "0d89f32d93ab478aa18072a7"
+          ],
+          "repairs": [
+            "9613ef0017d51eadec0b29f0",
+            "f135bd2c0f970d509c76d484",
+            "c17dfa2d5993c2a63a8d61ce",
+            "193ad44d9b38fa2bc734adc9",
+            "7b2537a36d23e59e6101effc",
+            "16ca836d5255a9e1c34e6e91",
+            "ad275f6e8d143930c86b7642",
+            "558e6cfa8e427e1dfba8b036",
+            "388a95e5785dadcaff6e5dec",
+            "4d5196553a583a91d88fda34",
+            "0da142f67ad75aad6e0e6aae",
+            "1a0777cfc0500f5d2df4a2e6",
+            "c17ed7d5405b24caa9629641",
+            "7ea5f601b014ba1c0dff8ec2",
+            "566fa21e9c1a2ec10f7bb0ef"
+          ]
+        }
+      },
+      "E-B2": {
+        "native": {
+          "harms": [
+            "apigen:16485",
+            "apigen:25844",
+            "apigen:1270",
+            "apigen:45102",
+            "apigen:49699",
+            "apigen:54984",
+            "apigen:41770",
+            "apigen:18683",
+            "apigen:17131",
+            "apigen:55473",
+            "apigen:43705",
+            "apigen:45656",
+            "apigen:39988",
+            "apigen:45733",
+            "apigen:15400",
+            "apigen:29360"
+          ],
+          "repairs": [
+            "apigen:36133",
+            "apigen:27558",
+            "apigen:311",
+            "apigen:18394",
+            "apigen:20491",
+            "apigen:1593",
+            "apigen:17413",
+            "apigen:36816",
+            "apigen:41716",
+            "apigen:11406"
+          ]
+        },
+        "synthetic": {
+          "harms": [
+            "4a34b5f0947a2a8e41533e3b",
+            "5ae2bfd0c91d13ca5464a96f",
+            "fc285a3c9645e54c3b274171",
+            "edb6c048df585167f21fb11c",
+            "6df54153636698e7060dfc13",
+            "a2451a24478a5096a7a91982",
+            "84e423d4615e7a8985049303",
+            "fa3d7315f19872dc24d443d2",
+            "0c3590dbf2676a05f7004894",
+            "4f2301fd9386b4c16bfbcfd0",
+            "b72e34ef0031000d40616c6d",
+            "be157592dd732d06ec0d4870",
+            "a6d2e8d7be1f324d8bc0a7ff",
+            "8e9d65f3165593d7bdfaf87e"
+          ],
+          "repairs": [
+            "f135bd2c0f970d509c76d484",
+            "c17dfa2d5993c2a63a8d61ce",
+            "193ad44d9b38fa2bc734adc9",
+            "7b2537a36d23e59e6101effc",
+            "16ca836d5255a9e1c34e6e91",
+            "ad275f6e8d143930c86b7642",
+            "558e6cfa8e427e1dfba8b036",
+            "388a95e5785dadcaff6e5dec",
+            "4d5196553a583a91d88fda34",
+            "1a0777cfc0500f5d2df4a2e6",
+            "c17ed7d5405b24caa9629641",
+            "7ea5f601b014ba1c0dff8ec2",
+            "6f7e21e6bec2443d08b8660a",
+            "566fa21e9c1a2ec10f7bb0ef"
+          ]
+        }
+      },
+      "E-I": {
+        "native": {
+          "harms": [
+            "apigen:52954",
+            "apigen:16485",
+            "apigen:25844",
+            "apigen:1270",
+            "apigen:49699",
+            "apigen:32724",
+            "apigen:18683",
+            "apigen:17131",
+            "apigen:55473",
+            "apigen:55806",
+            "apigen:43705",
+            "apigen:45656",
+            "apigen:39988",
+            "apigen:45733",
+            "apigen:17446",
+            "apigen:15400",
+            "apigen:28307"
+          ],
+          "repairs": [
+            "apigen:36133",
+            "apigen:18394",
+            "apigen:16091",
+            "apigen:20491",
+            "apigen:1593",
+            "apigen:17413",
+            "apigen:36816",
+            "apigen:41716",
+            "apigen:11406"
+          ]
+        },
+        "synthetic": {
+          "harms": [
+            "4a34b5f0947a2a8e41533e3b",
+            "5ae2bfd0c91d13ca5464a96f",
+            "fc285a3c9645e54c3b274171",
+            "edb6c048df585167f21fb11c",
+            "6df54153636698e7060dfc13",
+            "a2451a24478a5096a7a91982",
+            "e89d1228e80b76e484dddfdb",
+            "84e423d4615e7a8985049303",
+            "47ce67e83ffb8189bc0d8257",
+            "45e56a810341d2e755bbf0d4",
+            "fa3d7315f19872dc24d443d2",
+            "0c3590dbf2676a05f7004894",
+            "4f2301fd9386b4c16bfbcfd0",
+            "b72e34ef0031000d40616c6d",
+            "9f26fc972100c3e1b0bd8350",
+            "a6d2e8d7be1f324d8bc0a7ff",
+            "8e9d65f3165593d7bdfaf87e",
+            "04dfe6d95db9184aedb93a6e"
+          ],
+          "repairs": [
+            "f135bd2c0f970d509c76d484",
+            "6027fa9feef30b9b418c6d63",
+            "c17dfa2d5993c2a63a8d61ce",
+            "193ad44d9b38fa2bc734adc9",
+            "a7cb1e417fa757b6fb9f0c95",
+            "7b2537a36d23e59e6101effc",
+            "c3522281d8bf7f351da4a2ac",
+            "16ca836d5255a9e1c34e6e91",
+            "ad275f6e8d143930c86b7642",
+            "388a95e5785dadcaff6e5dec",
+            "4d5196553a583a91d88fda34",
+            "0da142f67ad75aad6e0e6aae",
+            "1a0777cfc0500f5d2df4a2e6",
+            "c17ed7d5405b24caa9629641",
+            "7ea5f601b014ba1c0dff8ec2",
+            "566fa21e9c1a2ec10f7bb0ef"
+          ]
+        }
+      },
+      "I-B0": {
+        "native": {
+          "harms": [
+            "apigen:36133",
+            "apigen:10806",
+            "apigen:16091",
+            "apigen:41120",
+            "apigen:11406"
+          ],
+          "repairs": [
+            "apigen:59383",
+            "apigen:52954",
+            "apigen:59687",
+            "apigen:9060",
+            "apigen:33127",
+            "apigen:37635",
+            "apigen:43814",
+            "apigen:59480",
+            "apigen:35876",
+            "apigen:47743",
+            "apigen:1133",
+            "apigen:11256",
+            "apigen:32724",
+            "apigen:17131",
+            "apigen:43705",
+            "apigen:45656",
+            "apigen:39988",
+            "apigen:23259",
+            "apigen:15400",
+            "apigen:28307"
+          ]
+        },
+        "synthetic": {
+          "harms": [
+            "dba9d06fe39da2753ce1586c",
+            "be7cb8753fbb1ef28a144cbc",
+            "f135bd2c0f970d509c76d484",
+            "6027fa9feef30b9b418c6d63",
+            "a0c23d5de3a1daa102852135",
+            "a7cb1e417fa757b6fb9f0c95",
+            "c4a6343e1a022d5bd355bc7e",
+            "be157592dd732d06ec0d4870",
+            "7534b2068b5077b8e857dc16",
+            "5f81db43557c1a876df93a9b",
+            "0da142f67ad75aad6e0e6aae"
+          ],
+          "repairs": [
+            "5ae2bfd0c91d13ca5464a96f",
+            "6df54153636698e7060dfc13",
+            "a2451a24478a5096a7a91982",
+            "e89d1228e80b76e484dddfdb",
+            "84e423d4615e7a8985049303",
+            "47ce67e83ffb8189bc0d8257",
+            "45e56a810341d2e755bbf0d4",
+            "eba63899d5cd2f5e0fa11618",
+            "728865435e799c970963e86a",
+            "4f2301fd9386b4c16bfbcfd0",
+            "558e6cfa8e427e1dfba8b036"
+          ]
+        }
+      },
+      "I-B1": {
+        "native": {
+          "harms": [
+            "apigen:36133",
+            "apigen:45102",
+            "apigen:33734",
+            "apigen:29360",
+            "apigen:59866"
+          ],
+          "repairs": [
+            "apigen:52954",
+            "apigen:27558",
+            "apigen:311",
+            "apigen:32724",
+            "apigen:17131",
+            "apigen:55806",
+            "apigen:28307"
+          ]
+        },
+        "synthetic": {
+          "harms": [
+            "dba9d06fe39da2753ce1586c",
+            "be7cb8753fbb1ef28a144cbc",
+            "e4db0f44d766e8d3802e2842",
+            "6027fa9feef30b9b418c6d63",
+            "a7cb1e417fa757b6fb9f0c95",
+            "c3522281d8bf7f351da4a2ac",
+            "0d89f32d93ab478aa18072a7"
+          ],
+          "repairs": [
+            "9613ef0017d51eadec0b29f0",
+            "558e6cfa8e427e1dfba8b036",
+            "04dfe6d95db9184aedb93a6e"
+          ]
+        }
+      },
+      "I-B2": {
+        "native": {
+          "harms": [
+            "apigen:45102",
+            "apigen:54984",
+            "apigen:41770",
+            "apigen:16091",
+            "apigen:29360"
+          ],
+          "repairs": [
+            "apigen:52954",
+            "apigen:27558",
+            "apigen:311",
+            "apigen:32724",
+            "apigen:55806",
+            "apigen:17446",
+            "apigen:28307"
+          ]
+        },
+        "synthetic": {
+          "harms": [
+            "6027fa9feef30b9b418c6d63",
+            "a7cb1e417fa757b6fb9f0c95",
+            "c3522281d8bf7f351da4a2ac",
+            "be157592dd732d06ec0d4870",
+            "0da142f67ad75aad6e0e6aae"
+          ],
+          "repairs": [
+            "e89d1228e80b76e484dddfdb",
+            "47ce67e83ffb8189bc0d8257",
+            "45e56a810341d2e755bbf0d4",
+            "9f26fc972100c3e1b0bd8350",
+            "558e6cfa8e427e1dfba8b036",
+            "6f7e21e6bec2443d08b8660a",
+            "04dfe6d95db9184aedb93a6e"
+          ]
+        }
+      }
+    }
+  },
+  "receipt": "6c679360e33bffeaeceb248c901e548d82785c0ed5d9a4a75a637444725b2a5c",
+  "run": "V2_P8_AUG_005"
+}
